@@ -9,6 +9,7 @@ from sods_packages.imported.nix_pdf2svg import nix_pdf2svg
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_graphviz import nix_graphviz
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_example_robot_data = package(
   name='example-robot-data',
@@ -28,6 +29,7 @@ nix_example_robot_data = package(
     nix_doxygen,
     nix_ghostscript_with_X,
     nix_graphviz,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Set of robot URDFs for benchmarking and developed examples',

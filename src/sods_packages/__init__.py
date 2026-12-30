@@ -2362,7 +2362,9 @@ from sods_packages.imported.nix_Microsoft_Extensions_Hosting_Abstractions_10_0_1
 from sods_packages.imported.nix_Microsoft_Extensions_Hosting_Abstractions_10_0_3 import nix_Microsoft_Extensions_Hosting_Abstractions_10_0_3
 from sods_packages.imported.nix_Microsoft_Extensions_Hosting_Abstractions_6_0_0 import nix_Microsoft_Extensions_Hosting_Abstractions_6_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Hosting_Abstractions_8_0_0 import nix_Microsoft_Extensions_Hosting_Abstractions_8_0_0
+from sods_packages.imported.nix_Microsoft_Extensions_Hosting_Systemd import nix_Microsoft_Extensions_Hosting_Systemd
 from sods_packages.imported.nix_Microsoft_Extensions_Hosting_WindowsServices import nix_Microsoft_Extensions_Hosting_WindowsServices
+from sods_packages.imported.nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_0 import nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_1 import nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_1
 from sods_packages.imported.nix_Microsoft_Extensions_Http import nix_Microsoft_Extensions_Http
 from sods_packages.imported.nix_Microsoft_Extensions_Http_10_0_13 import nix_Microsoft_Extensions_Http_10_0_13
@@ -2968,6 +2970,7 @@ from sods_packages.imported.nix_MonoMod_RuntimeDetour_HookGen_22_1_4_3 import ni
 from sods_packages.imported.nix_MonoMod_Utils import nix_MonoMod_Utils
 from sods_packages.imported.nix_MonoMod_Utils_22_1_4_3 import nix_MonoMod_Utils_22_1_4_3
 from sods_packages.imported.nix_MonoTorrent import nix_MonoTorrent
+from sods_packages.imported.nix_MonoTorrent_3_0_0_beta_rev0106 import nix_MonoTorrent_3_0_0_beta_rev0106
 from sods_packages.imported.nix_Monocypher import nix_Monocypher
 from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_MooX import nix_MooX
@@ -3542,6 +3545,7 @@ from sods_packages.imported.nix_Reposilite import nix_Reposilite
 from sods_packages.imported.nix_RestSharp import nix_RestSharp
 from sods_packages.imported.nix_RestSharp_Serializers_SystemTextJson import nix_RestSharp_Serializers_SystemTextJson
 from sods_packages.imported.nix_ReusableTasks import nix_ReusableTasks
+from sods_packages.imported.nix_ReusableTasks_2_0_2 import nix_ReusableTasks_2_0_2
 from sods_packages.imported.nix_ReverseMarkdown import nix_ReverseMarkdown
 from sods_packages.imported.nix_Revrs import nix_Revrs
 from sods_packages.imported.nix_Revrs_1_0_6 import nix_Revrs_1_0_6
@@ -4489,6 +4493,7 @@ from sods_packages.imported.nix_System_ServiceProcess_ServiceController import n
 from sods_packages.imported.nix_System_ServiceProcess_ServiceController_10_0_14 import nix_System_ServiceProcess_ServiceController_10_0_14
 from sods_packages.imported.nix_System_ServiceProcess_ServiceController_10_0_16 import nix_System_ServiceProcess_ServiceController_10_0_16
 from sods_packages.imported.nix_System_ServiceProcess_ServiceController_11_0_1 import nix_System_ServiceProcess_ServiceController_11_0_1
+from sods_packages.imported.nix_System_ServiceProcess_ServiceController_8_0_0 import nix_System_ServiceProcess_ServiceController_8_0_0
 from sods_packages.imported.nix_System_ServiceProcess_ServiceController_8_0_1 import nix_System_ServiceProcess_ServiceController_8_0_1
 from sods_packages.imported.nix_System_Speech import nix_System_Speech
 from sods_packages.imported.nix_System_Text_Encoding import nix_System_Text_Encoding
@@ -10139,6 +10144,7 @@ from sods_packages.imported.nix_dotmatch import nix_dotmatch
 from sods_packages.imported.nix_dotnet_aspnetcore_runtime_8_0_34 import nix_dotnet_aspnetcore_runtime_8_0_34
 from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dotnet_aspnetcore_runtime_wrapped
 from sods_packages.imported.nix_dotnet_ef import nix_dotnet_ef
+from sods_packages.imported.nix_dotnet_ef_8_0_0 import nix_dotnet_ef_8_0_0
 from sods_packages.imported.nix_dotnet_ef_8_0_22 import nix_dotnet_ef_8_0_22
 from sods_packages.imported.nix_dotnet_format import nix_dotnet_format
 from sods_packages.imported.nix_dotnet_outdated_tool import nix_dotnet_outdated_tool
@@ -20314,6 +20320,7 @@ from sods_packages.imported.nix_nbytes import nix_nbytes
 from sods_packages.imported.nix_nc4nix import nix_nc4nix
 from sods_packages.imported.nix_ncalayer import nix_ncalayer
 from sods_packages.imported.nix_ncbi_vdb import nix_ncbi_vdb
+from sods_packages.imported.nix_nccl import nix_nccl
 from sods_packages.imported.nix_ncclient import nix_ncclient
 from sods_packages.imported.nix_ncdc import nix_ncdc
 from sods_packages.imported.nix_ncdns import nix_ncdns
@@ -28400,6 +28407,7 @@ from sods_packages.imported.nix_tensorboard_data_server import nix_tensorboard_d
 from sods_packages.imported.nix_tensorboardx import nix_tensorboardx
 from sods_packages.imported.nix_tensorflow_lite import nix_tensorflow_lite
 from sods_packages.imported.nix_tensorman import nix_tensorman
+from sods_packages.imported.nix_tensorrt import nix_tensorrt
 from sods_packages.imported.nix_tenv import nix_tenv
 from sods_packages.imported.nix_teos import nix_teos
 from sods_packages.imported.nix_teos_watchtower_plugin import nix_teos_watchtower_plugin
@@ -28993,14 +29001,35 @@ from sods_packages.imported.nix_tootik import nix_tootik
 from sods_packages.imported.nix_top_closure import nix_top_closure
 from sods_packages.imported.nix_topcoat_cli import nix_topcoat_cli
 from sods_packages.imported.nix_topcom import nix_topcom
+from sods_packages.imported.nix_topfew import nix_topfew
+from sods_packages.imported.nix_topfew_rs import nix_topfew_rs
 from sods_packages.imported.nix_topgit import nix_topgit
+from sods_packages.imported.nix_topgrade import nix_topgrade
+from sods_packages.imported.nix_topiary import nix_topiary
+from sods_packages.imported.nix_topicctl import nix_topicctl
 from sods_packages.imported.nix_toposort import nix_toposort
+from sods_packages.imported.nix_toppra import nix_toppra
+from sods_packages.imported.nix_topydo import nix_topydo
 from sods_packages.imported.nix_tor import nix_tor
+from sods_packages.imported.nix_tor_browser import nix_tor_browser
 from sods_packages.imported.nix_torch import nix_torch
+from sods_packages.imported.nix_torch_tensorrt import nix_torch_tensorrt
 from sods_packages.imported.nix_torchmetrics import nix_torchmetrics
 from sods_packages.imported.nix_torchvision import nix_torchvision
+from sods_packages.imported.nix_torcs import nix_torcs
+from sods_packages.imported.nix_torcs_without_data import nix_torcs_without_data
+from sods_packages.imported.nix_torctl import nix_torctl
+from sods_packages.imported.nix_tork import nix_tork
 from sods_packages.imported.nix_tornado import nix_tornado
+from sods_packages.imported.nix_torque import nix_torque
 from sods_packages.imported.nix_torrent import nix_torrent
+from sods_packages.imported.nix_torrentstream import nix_torrentstream
+from sods_packages.imported.nix_torrserver import nix_torrserver
+from sods_packages.imported.nix_torsocks import nix_torsocks
+from sods_packages.imported.nix_tortoisehg import nix_tortoisehg
+from sods_packages.imported.nix_torus_trooper import nix_torus_trooper
+from sods_packages.imported.nix_toss import nix_toss
+from sods_packages.imported.nix_totem import nix_totem
 from sods_packages.imported.nix_totem_pl_parser import nix_totem_pl_parser
 from sods_packages.imported.nix_tox import nix_tox
 from sods_packages.imported.nix_tpm2_tools import nix_tpm2_tools
@@ -32119,7 +32148,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Hosting.Abstractions-10.0.3', nix_Microsoft_Extensions_Hosting_Abstractions_10_0_3),
   ('Microsoft.Extensions.Hosting.Abstractions-6.0.0', nix_Microsoft_Extensions_Hosting_Abstractions_6_0_0),
   ('Microsoft.Extensions.Hosting.Abstractions-8.0.0', nix_Microsoft_Extensions_Hosting_Abstractions_8_0_0),
+  ('Microsoft.Extensions.Hosting.Systemd', nix_Microsoft_Extensions_Hosting_Systemd),
   ('Microsoft.Extensions.Hosting.WindowsServices', nix_Microsoft_Extensions_Hosting_WindowsServices),
+  ('Microsoft.Extensions.Hosting.WindowsServices-8.0.0', nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_0),
   ('Microsoft.Extensions.Hosting.WindowsServices-8.0.1', nix_Microsoft_Extensions_Hosting_WindowsServices_8_0_1),
   ('Microsoft.Extensions.Http', nix_Microsoft_Extensions_Http),
   ('Microsoft.Extensions.Http-10.0.13', nix_Microsoft_Extensions_Http_10_0_13),
@@ -32725,6 +32756,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MonoMod.Utils', nix_MonoMod_Utils),
   ('MonoMod.Utils-22.1.4.3', nix_MonoMod_Utils_22_1_4_3),
   ('MonoTorrent', nix_MonoTorrent),
+  ('MonoTorrent-3.0.0-beta.rev0106', nix_MonoTorrent_3_0_0_beta_rev0106),
   ('Monocypher', nix_Monocypher),
   ('Moo', nix_Moo),
   ('MooX', nix_MooX),
@@ -33299,6 +33331,7 @@ PACKAGES: Map[str, Package] = Map([
   ('RestSharp', nix_RestSharp),
   ('RestSharp.Serializers.SystemTextJson', nix_RestSharp_Serializers_SystemTextJson),
   ('ReusableTasks', nix_ReusableTasks),
+  ('ReusableTasks-2.0.2', nix_ReusableTasks_2_0_2),
   ('ReverseMarkdown', nix_ReverseMarkdown),
   ('Revrs', nix_Revrs),
   ('Revrs-1.0.6', nix_Revrs_1_0_6),
@@ -34246,6 +34279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.ServiceProcess.ServiceController-10.0.14', nix_System_ServiceProcess_ServiceController_10_0_14),
   ('System.ServiceProcess.ServiceController-10.0.16', nix_System_ServiceProcess_ServiceController_10_0_16),
   ('System.ServiceProcess.ServiceController-11.0.1', nix_System_ServiceProcess_ServiceController_11_0_1),
+  ('System.ServiceProcess.ServiceController-8.0.0', nix_System_ServiceProcess_ServiceController_8_0_0),
   ('System.ServiceProcess.ServiceController-8.0.1', nix_System_ServiceProcess_ServiceController_8_0_1),
   ('System.Speech', nix_System_Speech),
   ('System.Text.Encoding', nix_System_Text_Encoding),
@@ -39896,6 +39930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotnet-aspnetcore-runtime', nix_dotnet_aspnetcore_runtime_8_0_34),
   ('dotnet-aspnetcore-runtime-wrapped', nix_dotnet_aspnetcore_runtime_wrapped),
   ('dotnet-ef', nix_dotnet_ef),
+  ('dotnet-ef-8.0.0', nix_dotnet_ef_8_0_0),
   ('dotnet-ef-8.0.22', nix_dotnet_ef_8_0_22),
   ('dotnet-format', nix_dotnet_format),
   ('dotnet-outdated-tool', nix_dotnet_outdated_tool),
@@ -50071,6 +50106,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nc4nix', nix_nc4nix),
   ('ncalayer', nix_ncalayer),
   ('ncbi-vdb', nix_ncbi_vdb),
+  ('nccl', nix_nccl),
   ('ncclient', nix_ncclient),
   ('ncdc', nix_ncdc),
   ('ncdns', nix_ncdns),
@@ -58157,6 +58193,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tensorboardx', nix_tensorboardx),
   ('tensorflow-lite', nix_tensorflow_lite),
   ('tensorman', nix_tensorman),
+  ('tensorrt', nix_tensorrt),
   ('tenv', nix_tenv),
   ('teos', nix_teos),
   ('teos-watchtower-plugin', nix_teos_watchtower_plugin),
@@ -58750,14 +58787,35 @@ PACKAGES: Map[str, Package] = Map([
   ('top-closure', nix_top_closure),
   ('topcoat-cli', nix_topcoat_cli),
   ('topcom', nix_topcom),
+  ('topfew', nix_topfew),
+  ('topfew-rs', nix_topfew_rs),
   ('topgit', nix_topgit),
+  ('topgrade', nix_topgrade),
+  ('topiary', nix_topiary),
+  ('topicctl', nix_topicctl),
   ('toposort', nix_toposort),
+  ('toppra', nix_toppra),
+  ('topydo', nix_topydo),
   ('tor', nix_tor),
+  ('tor-browser', nix_tor_browser),
   ('torch', nix_torch),
+  ('torch-tensorrt', nix_torch_tensorrt),
   ('torchmetrics', nix_torchmetrics),
   ('torchvision', nix_torchvision),
+  ('torcs', nix_torcs),
+  ('torcs-without-data', nix_torcs_without_data),
+  ('torctl', nix_torctl),
+  ('tork', nix_tork),
   ('tornado', nix_tornado),
+  ('torque', nix_torque),
   ('torrent', nix_torrent),
+  ('torrentstream', nix_torrentstream),
+  ('torrserver', nix_torrserver),
+  ('torsocks', nix_torsocks),
+  ('tortoisehg', nix_tortoisehg),
+  ('torus-trooper', nix_torus_trooper),
+  ('toss', nix_toss),
+  ('totem', nix_totem),
   ('totem-pl-parser', nix_totem_pl_parser),
   ('tox', nix_tox),
   ('tpm2-tools', nix_tpm2_tools),

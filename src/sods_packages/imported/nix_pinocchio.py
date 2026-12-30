@@ -17,6 +17,10 @@ from sods_packages.imported.nix_coal import nix_coal
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
+from sods_packages.imported.nix_octomap import nix_octomap
+from sods_packages.imported.nix_assimp import nix_assimp
+from sods_packages.imported.nix_qhull import nix_qhull
 
 nix_pinocchio = package(
   name='pinocchio',
@@ -44,6 +48,10 @@ nix_pinocchio = package(
     nix_urdfdom,
     nix_cmake,
     nix_eigen,
+    nix_urdfdom_headers,
+    nix_octomap,
+    nix_assimp,
+    nix_qhull,
   ),
   impure_host_toolchain=True,
   synopsis='Fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives',

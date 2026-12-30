@@ -18,6 +18,18 @@ from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_libdmapsharing = package(
   name='libdmapsharing',
@@ -47,6 +59,18 @@ nix_libdmapsharing = package(
     nix_gtk_doc,
     nix_gdk_pixbuf,
     nix_docbook_xsl_nons,
+    nix_gnum4,
+    nix_docbook_xml,
+    nix_gettext,
+    nix_libdrm,
+    nix_lerc,
+    nix_libtiff,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Library that implements the DMAP family of protocols',

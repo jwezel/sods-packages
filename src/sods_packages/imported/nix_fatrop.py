@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_blasfeo import nix_blasfeo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_fatrop = package(
   name='fatrop',
@@ -21,6 +22,7 @@ nix_fatrop = package(
   inputs=(
     nix_gtest,
     nix_blasfeo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Nonlinear optimal control problem solver that aims to be fast, support a broad class of optimal control problems and achieve a high numerical robustness',

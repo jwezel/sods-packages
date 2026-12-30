@@ -13,6 +13,8 @@ from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_cbc import nix_cbc
 from sods_packages.imported.nix_osi import nix_osi
 from sods_packages.imported.nix_clp import nix_clp
+from sods_packages.imported.nix_coinutils import nix_coinutils
+from sods_packages.imported.nix_cgl import nix_cgl
 
 nix_bonmin = package(
   name='bonmin',
@@ -36,6 +38,8 @@ nix_bonmin = package(
     nix_cbc,
     nix_osi,
     nix_clp,
+    nix_coinutils,
+    nix_cgl,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source code for solving general MINLP (Mixed Integer NonLinear Programming) problems',

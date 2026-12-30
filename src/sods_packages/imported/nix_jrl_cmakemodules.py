@@ -16,6 +16,14 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_jrl_cmakemodules = package(
   name='jrl-cmakemodules',
@@ -41,6 +49,14 @@ nix_jrl_cmakemodules = package(
     nix_nanobind,
     nix_catch2_3_16_1,
     nix_pytest,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_iniconfig,
+    nix_cmake,
+    nix_eigen,
+    nix_catch2,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='CMake utility toolbox',

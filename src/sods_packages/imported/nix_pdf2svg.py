@@ -6,6 +6,43 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_poppler_glib import nix_poppler_glib
 from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_openjpeg import nix_openjpeg
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_pdf2svg = package(
   name='pdf2svg',
@@ -22,6 +59,43 @@ nix_pdf2svg = package(
   inputs=(
     nix_poppler_glib,
     nix_cairo,
+    nix_krb5,
+    nix_libtool,
+    nix_gnum4,
+    nix_expat,
+    nix_nss,
+    nix_curl,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_libssh2,
+    nix_libpsl,
+    nix_autoconf,
+    nix_libxau,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_libtiff,
+    nix_automake,
+    nix_openssl,
+    nix_nspr,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_openjpeg,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='PDF converter to SVG format',

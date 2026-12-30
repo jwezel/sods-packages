@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_blasfeo import nix_blasfeo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hpipm = package(
   name='hpipm',
@@ -19,6 +20,7 @@ nix_hpipm = package(
   build_system=cmake_build_system,
   inputs=(
     nix_blasfeo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance interior-point-method QP and QCQP solvers',

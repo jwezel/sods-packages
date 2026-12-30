@@ -8,6 +8,8 @@ from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_cgl import nix_cgl
+from sods_packages.imported.nix_coinutils import nix_coinutils
+from sods_packages.imported.nix_osi import nix_osi
 
 nix_cbc = package(
   name='cbc',
@@ -26,6 +28,8 @@ nix_cbc = package(
     zlib,
     nix_clp,
     nix_cgl,
+    nix_coinutils,
+    nix_osi,
   ),
   impure_host_toolchain=True,
   synopsis='Mixed integer programming solver',

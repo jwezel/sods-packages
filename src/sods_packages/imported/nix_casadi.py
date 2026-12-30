@@ -22,6 +22,17 @@ from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_superscs import nix_superscs
+from sods_packages.imported.nix_qdldl import nix_qdldl
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_simde import nix_simde
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_coinutils import nix_coinutils
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_osi import nix_osi
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_cgl import nix_cgl
 
 nix_casadi = package(
   name='casadi',
@@ -53,6 +64,17 @@ nix_casadi = package(
     nix_sleqp,
     nix_clp,
     nix_superscs,
+    nix_qdldl,
+    nix_llvm,
+    nix_simde,
+    nix_clang,
+    nix_cereal,
+    nix_coinutils,
+    nix_cmake,
+    nix_eigen,
+    nix_osi,
+    nix_ninja,
+    nix_cgl,
   ),
   impure_host_toolchain=True,
   synopsis='Symbolic framework for numeric optimization',

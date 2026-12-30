@@ -8,6 +8,8 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods.pkgs import zlib
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gmime = package(
   name='gmime',
@@ -25,6 +27,8 @@ nix_gmime = package(
     zlib,
     nix_glib,
     nix_libgpg_error,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C/C++ library for creating, editing and parsing MIME messages and structures',

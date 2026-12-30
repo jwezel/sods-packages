@@ -15,6 +15,7 @@ from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_assimp import nix_assimp
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_coal = package(
   name='coal',
@@ -40,6 +41,7 @@ nix_coal = package(
     nix_assimp,
     nix_qhull,
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Collision Detection Library, previously hpp-fcl',
