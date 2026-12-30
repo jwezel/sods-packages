@@ -5288,6 +5288,7 @@ from sods_packages.imported.nix_actionlint import nix_actionlint
 from sods_packages.imported.nix_actions_languageserver import nix_actions_languageserver
 from sods_packages.imported.nix_activate_linux import nix_activate_linux
 from sods_packages.imported.nix_activemq import nix_activemq
+from sods_packages.imported.nix_activesupport import nix_activesupport
 from sods_packages.imported.nix_activitywatch import nix_activitywatch
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
@@ -8862,6 +8863,7 @@ from sods_packages.imported.nix_concord import nix_concord
 from sods_packages.imported.nix_concord_tui import nix_concord_tui
 from sods_packages.imported.nix_concurrent_extra import nix_concurrent_extra
 from sods_packages.imported.nix_concurrent_output import nix_concurrent_output
+from sods_packages.imported.nix_concurrent_ruby import nix_concurrent_ruby
 from sods_packages.imported.nix_concurrently import nix_concurrently
 from sods_packages.imported.nix_conda_shell import nix_conda_shell
 from sods_packages.imported.nix_conduit import nix_conduit
@@ -8907,6 +8909,7 @@ from sods_packages.imported.nix_conmon import nix_conmon
 from sods_packages.imported.nix_conmon_rs import nix_conmon_rs
 from sods_packages.imported.nix_connect import nix_connect
 from sods_packages.imported.nix_connect_box3 import nix_connect_box3
+from sods_packages.imported.nix_connection_pool import nix_connection_pool
 from sods_packages.imported.nix_connectome_workbench import nix_connectome_workbench
 from sods_packages.imported.nix_connman import nix_connman
 from sods_packages.imported.nix_connman_notify import nix_connman_notify
@@ -9488,6 +9491,7 @@ from sods_packages.imported.nix_curly import nix_curly
 from sods_packages.imported.nix_curseofwar import nix_curseofwar
 from sods_packages.imported.nix_curseradio import nix_curseradio
 from sods_packages.imported.nix_curses import nix_curses
+from sods_packages.imported.nix_curses_1_4_6 import nix_curses_1_4_6
 from sods_packages.imported.nix_cursewords import nix_cursewords
 from sods_packages.imported.nix_cursor import nix_cursor
 from sods_packages.imported.nix_cursor_cli import nix_cursor_cli
@@ -10392,6 +10396,7 @@ from sods_packages.imported.nix_domain_check import nix_domain_check
 from sods_packages.imported.nix_domain_exporter import nix_domain_exporter
 from sods_packages.imported.nix_domain_local_await import nix_domain_local_await
 from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_domain_name_ruby import nix_domain_name_ruby
 from sods_packages.imported.nix_domain_shims import nix_domain_shims
 from sods_packages.imported.nix_domainpc import nix_domainpc
 from sods_packages.imported.nix_domination import nix_domination
@@ -14487,6 +14492,7 @@ from sods_packages.imported.nix_hatchling import nix_hatchling
 from sods_packages.imported.nix_hath_rust import nix_hath_rust
 from sods_packages.imported.nix_hatsu import nix_hatsu
 from sods_packages.imported.nix_haunt import nix_haunt
+from sods_packages.imported.nix_haveapi_client import nix_haveapi_client
 from sods_packages.imported.nix_haveged import nix_haveged
 from sods_packages.imported.nix_haven import nix_haven
 from sods_packages.imported.nix_havn import nix_havn
@@ -14692,6 +14698,7 @@ from sods_packages.imported.nix_highfive_mpi import nix_highfive_mpi
 from sods_packages.imported.nix_highlight import nix_highlight
 from sods_packages.imported.nix_highlight_pointer import nix_highlight_pointer
 from sods_packages.imported.nix_highline import nix_highline
+from sods_packages.imported.nix_highline_3_1_1 import nix_highline_3_1_1
 from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_highscore import nix_highscore
 from sods_packages.imported.nix_highscore_blastem import nix_highscore_blastem
@@ -14937,12 +14944,14 @@ from sods_packages.imported.nix_httm import nix_httm
 from sods_packages.imported.nix_httmock import nix_httmock
 from sods_packages.imported.nix_http import nix_http
 from sods_packages.imported.nix_http_0_4_0 import nix_http_0_4_0
+from sods_packages.imported.nix_http_accept import nix_http_accept
 from sods_packages.imported.nix_http_api_data import nix_http_api_data
 from sods_packages.imported.nix_http_client import nix_http_client
 from sods_packages.imported.nix_http_client_openssl import nix_http_client_openssl
 from sods_packages.imported.nix_http_client_restricted import nix_http_client_restricted
 from sods_packages.imported.nix_http_client_tls import nix_http_client_tls
 from sods_packages.imported.nix_http_conduit import nix_http_conduit
+from sods_packages.imported.nix_http_cookie import nix_http_cookie
 from sods_packages.imported.nix_http_date import nix_http_date
 from sods_packages.imported.nix_http_download import nix_http_download
 from sods_packages.imported.nix_http_getter import nix_http_getter
@@ -15149,6 +15158,7 @@ from sods_packages.imported.nix_hypseus_singe import nix_hypseus_singe
 from sods_packages.imported.nix_hysteria import nix_hysteria
 from sods_packages.imported.nix_hyx import nix_hyx
 from sods_packages.imported.nix_i_ming import nix_i_ming
+from sods_packages.imported.nix_i18n import nix_i18n
 from sods_packages.imported.nix_i18next_cli import nix_i18next_cli
 from sods_packages.imported.nix_i2c_tools import nix_i2c_tools
 from sods_packages.imported.nix_i2p import nix_i2p
@@ -19719,6 +19729,8 @@ from sods_packages.imported.nix_mim_solvers import nix_mim_solvers
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
 from sods_packages.imported.nix_mimalloc_2_2_7 import nix_mimalloc_2_2_7
 from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_mime_types_3_5_2 import nix_mime_types_3_5_2
+from sods_packages.imported.nix_mime_types_data import nix_mime_types_data
 from sods_packages.imported.nix_mimeo import nix_mimeo
 from sods_packages.imported.nix_mimetic import nix_mimetic
 from sods_packages.imported.nix_mimic import nix_mimic
@@ -20820,6 +20832,7 @@ from sods_packages.imported.nix_netperf import nix_netperf
 from sods_packages.imported.nix_netplan import nix_netplan
 from sods_packages.imported.nix_netproc import nix_netproc
 from sods_packages.imported.nix_netproxrc import nix_netproxrc
+from sods_packages.imported.nix_netrc import nix_netrc
 from sods_packages.imported.nix_netris import nix_netris
 from sods_packages.imported.nix_netron import nix_netron
 from sods_packages.imported.nix_netrw import nix_netrw
@@ -22155,6 +22168,7 @@ from sods_packages.imported.nix_openssh_test import nix_openssh_test
 from sods_packages.imported.nix_openssh_with_gssapi import nix_openssh_with_gssapi
 from sods_packages.imported.nix_openssh_with_hpn import nix_openssh_with_hpn
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_openssl_3_3_3 import nix_openssl_3_3_3
 from sods_packages.imported.nix_openssl_4_1_1 import nix_openssl_4_1_1
 from sods_packages.imported.nix_openssl_gclient import nix_openssl_gclient
 from sods_packages.imported.nix_openstack_rs import nix_openstack_rs
@@ -25462,6 +25476,7 @@ from sods_packages.imported.nix_requests_mock import nix_requests_mock
 from sods_packages.imported.nix_requests_oauthlib import nix_requests_oauthlib
 from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
 from sods_packages.imported.nix_requests_unixsocket import nix_requests_unixsocket
+from sods_packages.imported.nix_require_all import nix_require_all
 from sods_packages.imported.nix_requirements_parser import nix_requirements_parser
 from sods_packages.imported.nix_rerebase import nix_rerebase
 from sods_packages.imported.nix_reredirect import nix_reredirect
@@ -25490,6 +25505,7 @@ from sods_packages.imported.nix_resourcet import nix_resourcet
 from sods_packages.imported.nix_responder import nix_responder
 from sods_packages.imported.nix_responses import nix_responses
 from sods_packages.imported.nix_respx import nix_respx
+from sods_packages.imported.nix_rest_client import nix_rest_client
 from sods_packages.imported.nix_restate import nix_restate
 from sods_packages.imported.nix_resterm import nix_resterm
 from sods_packages.imported.nix_restic import nix_restic
@@ -29850,6 +29866,7 @@ from sods_packages.imported.nix_tyxml import nix_tyxml
 from sods_packages.imported.nix_tz import nix_tz
 from sods_packages.imported.nix_tzdata import nix_tzdata
 from sods_packages.imported.nix_tzf_rs import nix_tzf_rs
+from sods_packages.imported.nix_tzinfo import nix_tzinfo
 from sods_packages.imported.nix_tzlocal import nix_tzlocal
 from sods_packages.imported.nix_tzpfms import nix_tzpfms
 from sods_packages.imported.nix_tzupdate import nix_tzupdate
@@ -30738,6 +30755,8 @@ from sods_packages.imported.nix_vpnc import nix_vpnc
 from sods_packages.imported.nix_vpnc_scripts import nix_vpnc_scripts
 from sods_packages.imported.nix_vpp import nix_vpp
 from sods_packages.imported.nix_vprof import nix_vprof
+from sods_packages.imported.nix_vpsadmin_client import nix_vpsadmin_client
+from sods_packages.imported.nix_vpsfree_client import nix_vpsfree_client
 from sods_packages.imported.nix_vpv import nix_vpv
 from sods_packages.imported.nix_vpxtool import nix_vpxtool
 from sods_packages.imported.nix_vrb import nix_vrb
@@ -36610,6 +36629,7 @@ PACKAGES: Map[str, Package] = Map([
   ('actions-languageserver', nix_actions_languageserver),
   ('activate-linux', nix_activate_linux),
   ('activemq', nix_activemq),
+  ('activesupport', nix_activesupport),
   ('activitywatch', nix_activitywatch),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
@@ -40184,6 +40204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('concord-tui', nix_concord_tui),
   ('concurrent-extra', nix_concurrent_extra),
   ('concurrent-output', nix_concurrent_output),
+  ('concurrent-ruby', nix_concurrent_ruby),
   ('concurrently', nix_concurrently),
   ('conda-shell', nix_conda_shell),
   ('conduit', nix_conduit),
@@ -40229,6 +40250,7 @@ PACKAGES: Map[str, Package] = Map([
   ('conmon-rs', nix_conmon_rs),
   ('connect', nix_connect),
   ('connect-box3', nix_connect_box3),
+  ('connection_pool', nix_connection_pool),
   ('connectome-workbench', nix_connectome_workbench),
   ('connman', nix_connman),
   ('connman-notify', nix_connman_notify),
@@ -40810,6 +40832,7 @@ PACKAGES: Map[str, Package] = Map([
   ('curseofwar', nix_curseofwar),
   ('curseradio', nix_curseradio),
   ('curses', nix_curses),
+  ('curses-1.4.6', nix_curses_1_4_6),
   ('cursewords', nix_cursewords),
   ('cursor', nix_cursor),
   ('cursor-cli', nix_cursor_cli),
@@ -41714,6 +41737,7 @@ PACKAGES: Map[str, Package] = Map([
   ('domain-exporter', nix_domain_exporter),
   ('domain-local-await', nix_domain_local_await),
   ('domain-name', nix_domain_name),
+  ('domain_name', nix_domain_name_ruby),
   ('domain_shims', nix_domain_shims),
   ('domainpc', nix_domainpc),
   ('domination', nix_domination),
@@ -45809,6 +45833,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hath-rust', nix_hath_rust),
   ('hatsu', nix_hatsu),
   ('haunt', nix_haunt),
+  ('haveapi-client', nix_haveapi_client),
   ('haveged', nix_haveged),
   ('haven', nix_haven),
   ('havn', nix_havn),
@@ -46014,6 +46039,7 @@ PACKAGES: Map[str, Package] = Map([
   ('highlight', nix_highlight),
   ('highlight-pointer', nix_highlight_pointer),
   ('highline', nix_highline),
+  ('highline-3.1.1', nix_highline_3_1_1),
   ('highs', nix_highs),
   ('highscore', nix_highscore),
   ('highscore-blastem', nix_highscore_blastem),
@@ -46259,12 +46285,14 @@ PACKAGES: Map[str, Package] = Map([
   ('httmock', nix_httmock),
   ('http', nix_http),
   ('http-0.4-0', nix_http_0_4_0),
+  ('http-accept', nix_http_accept),
   ('http-api-data', nix_http_api_data),
   ('http-client', nix_http_client),
   ('http-client-openssl', nix_http_client_openssl),
   ('http-client-restricted', nix_http_client_restricted),
   ('http-client-tls', nix_http_client_tls),
   ('http-conduit', nix_http_conduit),
+  ('http-cookie', nix_http_cookie),
   ('http-date', nix_http_date),
   ('http-download', nix_http_download),
   ('http-getter', nix_http_getter),
@@ -46471,6 +46499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hysteria', nix_hysteria),
   ('hyx', nix_hyx),
   ('i.ming', nix_i_ming),
+  ('i18n', nix_i18n),
   ('i18next-cli', nix_i18next_cli),
   ('i2c-tools', nix_i2c_tools),
   ('i2p', nix_i2p),
@@ -51041,6 +51070,8 @@ PACKAGES: Map[str, Package] = Map([
   ('mimalloc', nix_mimalloc),
   ('mimalloc-2.2.7', nix_mimalloc_2_2_7),
   ('mime-types', nix_mime_types),
+  ('mime-types-3.5.2', nix_mime_types_3_5_2),
+  ('mime-types-data', nix_mime_types_data),
   ('mimeo', nix_mimeo),
   ('mimetic', nix_mimetic),
   ('mimic', nix_mimic),
@@ -52142,6 +52173,7 @@ PACKAGES: Map[str, Package] = Map([
   ('netplan', nix_netplan),
   ('netproc', nix_netproc),
   ('netproxrc', nix_netproxrc),
+  ('netrc', nix_netrc),
   ('netris', nix_netris),
   ('netron', nix_netron),
   ('netrw', nix_netrw),
@@ -53477,6 +53509,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openssh-with-gssapi', nix_openssh_with_gssapi),
   ('openssh-with-hpn', nix_openssh_with_hpn),
   ('openssl', nix_openssl),
+  ('openssl-3.3.3', nix_openssl_3_3_3),
   ('openssl-4.1.1', nix_openssl_4_1_1),
   ('openssl-gclient', nix_openssl_gclient),
   ('openstack-rs', nix_openstack_rs),
@@ -56784,6 +56817,7 @@ PACKAGES: Map[str, Package] = Map([
   ('requests-oauthlib', nix_requests_oauthlib),
   ('requests-toolbelt', nix_requests_toolbelt),
   ('requests-unixsocket', nix_requests_unixsocket),
+  ('require_all', nix_require_all),
   ('requirements-parser', nix_requirements_parser),
   ('rerebase', nix_rerebase),
   ('reredirect', nix_reredirect),
@@ -56812,6 +56846,7 @@ PACKAGES: Map[str, Package] = Map([
   ('responder', nix_responder),
   ('responses', nix_responses),
   ('respx', nix_respx),
+  ('rest-client', nix_rest_client),
   ('restate', nix_restate),
   ('resterm', nix_resterm),
   ('restic', nix_restic),
@@ -61172,6 +61207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tz', nix_tz),
   ('tzdata', nix_tzdata),
   ('tzf-rs', nix_tzf_rs),
+  ('tzinfo', nix_tzinfo),
   ('tzlocal', nix_tzlocal),
   ('tzpfms', nix_tzpfms),
   ('tzupdate', nix_tzupdate),
@@ -62060,6 +62096,8 @@ PACKAGES: Map[str, Package] = Map([
   ('vpnc-scripts', nix_vpnc_scripts),
   ('vpp', nix_vpp),
   ('vprof', nix_vprof),
+  ('vpsadmin-client', nix_vpsadmin_client),
+  ('vpsfree-client', nix_vpsfree_client),
   ('vpv', nix_vpv),
   ('vpxtool', nix_vpxtool),
   ('vrb', nix_vrb),
