@@ -193236,11 +193236,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_woxi"
   },
+  "wp-cli": {
+    "attr": "wp-cli",
+    "module": "nix_wp_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wp_cli"
+  },
+  "wp-scanner": {
+    "attr": "wp-scanner",
+    "module": "nix_wp_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wp_scanner"
+  },
+  "wp4nix": {
+    "attr": "wp4nix",
+    "module": "nix_wp4nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wp4nix"
+  },
+  "wpa_gui": {
+    "attr": "wpa_supplicant_gui",
+    "module": "nix_wpa_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpa_gui"
+  },
+  "wpa_supplicant": {
+    "attr": "wpa_supplicant",
+    "module": "nix_wpa_supplicant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpa_supplicant"
+  },
+  "wpaperd": {
+    "attr": "wpaperd",
+    "module": "nix_wpaperd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpaperd"
+  },
+  "wpawolf": {
+    "attr": "wpawolf",
+    "module": "nix_wpawolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpawolf"
+  },
+  "wpcleaner": {
+    "attr": "wpcleaner",
+    "module": "nix_wpcleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpcleaner"
+  },
   "wpebackend-fdo": {
     "attr": "libwpe-fdo",
     "module": "nix_wpebackend_fdo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wpebackend_fdo"
+  },
+  "wpgtk": {
+    "attr": "wpgtk",
+    "module": "nix_wpgtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpgtk"
+  },
+  "wpm": {
+    "attr": "wpm",
+    "module": "nix_wpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpm"
+  },
+  "wpprobe": {
+    "attr": "wpprobe",
+    "module": "nix_wpprobe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpprobe"
+  },
+  "wprecon": {
+    "attr": "wprecon",
+    "module": "nix_wprecon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wprecon"
+  },
+  "wprs": {
+    "attr": "wprs",
+    "module": "nix_wprs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wprs"
+  },
+  "wqy-microhei": {
+    "attr": "wqy_microhei",
+    "module": "nix_wqy_microhei",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wqy_microhei"
+  },
+  "wqy-zenhei": {
+    "attr": "wqy_zenhei",
+    "module": "nix_wqy_zenhei",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wqy_zenhei"
+  },
+  "wraith": {
+    "attr": "wraith",
+    "module": "nix_wraith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wraith"
+  },
+  "wrangler": {
+    "attr": "wrangler",
+    "module": "nix_wrangler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrangler"
+  },
+  "wrap": {
+    "attr": "wrap",
+    "module": "nix_wrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrap"
   },
   "wrapt": {
     "attr": "dependency:/nix/store/3mf4xlr79n62cipjzrw2kd2sixihj072-python3.14-wrapt-2.2.2.drv",

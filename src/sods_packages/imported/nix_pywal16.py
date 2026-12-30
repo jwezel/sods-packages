@@ -4,6 +4,38 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_feh import nix_feh
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_imagemagick import nix_imagemagick
 
 nix_pywal16 = package(
   name='pywal16',
@@ -17,6 +49,40 @@ nix_pywal16 = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_krb5,
+    nix_libice,
+    nix_curl,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_setuptools,
+    nix_wheel,
+    nix_freetype,
+    nix_iniconfig,
+    nix_libx11,
+    nix_libxt,
+    nix_libssh2,
+    nix_libpsl,
+    nix_installer,
+    nix_feh,
+    nix_libwebp,
+    nix_fftw_double,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_openssl,
+    nix_xorgproto,
+    nix_python3,
+    nix_nghttp3,
+    nix_pytest,
+    nix_libpng_apng,
+    nix_libjpeg_turbo,
+    nix_imagemagick,
+  ),
   impure_host_toolchain=True,
   synopsis='16 colors fork of pywal',
   home_page='https://github.com/eylles/pywal16',

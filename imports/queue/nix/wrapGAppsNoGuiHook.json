@@ -1,0 +1,55 @@
+{
+  "attr": "wrapGAppsNoGuiHook",
+  "error": "wrap-gapps-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "wrap-gapps-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2s1h40s2ik9dzigjbpsdq4bbd4nmhzb1-wrap-gapps-hook.drv": {
+        "attr": "wrap-gapps-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/2s1h40s2ik9dzigjbpsdq4bbd4nmhzb1-wrap-gapps-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "wrap-gapps-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "wrap-gapps-hook",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/2s1h40s2ik9dzigjbpsdq4bbd4nmhzb1-wrap-gapps-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "wrap-gapps-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "wrap-gapps-hook",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

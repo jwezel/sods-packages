@@ -1,0 +1,55 @@
+{
+  "attr": "wrapGNUstepAppsHook",
+  "error": "wrapGNUstepAppsHook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "wrapGNUstepAppsHook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/sbb9psk37cy3pbn6vyd7a0r97q7gb5i8-wrapGNUstepAppsHook.drv": {
+        "attr": "wrapGNUstepAppsHook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/sbb9psk37cy3pbn6vyd7a0r97q7gb5i8-wrapGNUstepAppsHook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "wrapGNUstepAppsHook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "wrapGNUstepAppsHook",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/sbb9psk37cy3pbn6vyd7a0r97q7gb5i8-wrapGNUstepAppsHook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "wrapGNUstepAppsHook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "wrapGNUstepAppsHook",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -31480,7 +31480,25 @@ from sods_packages.imported.nix_wownero import nix_wownero
 from sods_packages.imported.nix_wowup_cf import nix_wowup_cf
 from sods_packages.imported.nix_wox import nix_wox
 from sods_packages.imported.nix_woxi import nix_woxi
+from sods_packages.imported.nix_wp_cli import nix_wp_cli
+from sods_packages.imported.nix_wp_scanner import nix_wp_scanner
+from sods_packages.imported.nix_wp4nix import nix_wp4nix
+from sods_packages.imported.nix_wpa_gui import nix_wpa_gui
+from sods_packages.imported.nix_wpa_supplicant import nix_wpa_supplicant
+from sods_packages.imported.nix_wpaperd import nix_wpaperd
+from sods_packages.imported.nix_wpawolf import nix_wpawolf
+from sods_packages.imported.nix_wpcleaner import nix_wpcleaner
 from sods_packages.imported.nix_wpebackend_fdo import nix_wpebackend_fdo
+from sods_packages.imported.nix_wpgtk import nix_wpgtk
+from sods_packages.imported.nix_wpm import nix_wpm
+from sods_packages.imported.nix_wpprobe import nix_wpprobe
+from sods_packages.imported.nix_wprecon import nix_wprecon
+from sods_packages.imported.nix_wprs import nix_wprs
+from sods_packages.imported.nix_wqy_microhei import nix_wqy_microhei
+from sods_packages.imported.nix_wqy_zenhei import nix_wqy_zenhei
+from sods_packages.imported.nix_wraith import nix_wraith
+from sods_packages.imported.nix_wrangler import nix_wrangler
+from sods_packages.imported.nix_wrap import nix_wrap
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
 from sods_packages.imported.nix_wsjtx import nix_wsjtx
@@ -63275,7 +63293,25 @@ PACKAGES: Map[str, Package] = Map([
   ('wowup-cf', nix_wowup_cf),
   ('wox', nix_wox),
   ('woxi', nix_woxi),
+  ('wp-cli', nix_wp_cli),
+  ('wp-scanner', nix_wp_scanner),
+  ('wp4nix', nix_wp4nix),
+  ('wpa_gui', nix_wpa_gui),
+  ('wpa_supplicant', nix_wpa_supplicant),
+  ('wpaperd', nix_wpaperd),
+  ('wpawolf', nix_wpawolf),
+  ('wpcleaner', nix_wpcleaner),
   ('wpebackend-fdo', nix_wpebackend_fdo),
+  ('wpgtk', nix_wpgtk),
+  ('wpm', nix_wpm),
+  ('wpprobe', nix_wpprobe),
+  ('wprecon', nix_wprecon),
+  ('wprs', nix_wprs),
+  ('wqy-microhei', nix_wqy_microhei),
+  ('wqy-zenhei', nix_wqy_zenhei),
+  ('wraith', nix_wraith),
+  ('wrangler', nix_wrangler),
+  ('wrap', nix_wrap),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),
   ('wsjtx', nix_wsjtx),
