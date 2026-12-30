@@ -12,6 +12,7 @@ from sods_packages.imported.nix_veriT import nix_veriT
 from sods_packages.imported.nix_vampire_for_isabelle import nix_vampire_for_isabelle
 from sods_packages.imported.nix_net_tools import nix_net_tools
 from sods_packages.imported.nix_csdp import nix_csdp
+from sods_packages.imported.nix_cvc5 import nix_cvc5
 
 nix_isabelle = package(
   name='isabelle',
@@ -32,6 +33,7 @@ nix_isabelle = package(
     nix_vampire_for_isabelle,
     nix_net_tools,
     nix_csdp,
+    nix_cvc5,
   ),
   impure_host_toolchain=True,
   synopsis='Generic proof assistant',
