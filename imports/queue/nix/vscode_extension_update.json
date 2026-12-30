@@ -1,6 +1,8 @@
 {
   "attr": "vscode-extension-update",
   "error": "vscode-extension-update: missing source metadata",
+  "last_triage_at": "2026-12-30T16:40:19Z",
+  "last_triage_error": "vscode-extension-update is writeScriptBin over the in-tree Nixpkgs script pkgs/by-name/vs/vscode-extension-update/vscode_extension_update.py (builtins.readFile); the recipe embeds a Nixpkgs maintainer update helper with no fetchable upstream source URL/hash",
   "metadata": {
     "attr": "vscode-extension-update",
     "availableOnHost": true,
@@ -51,5 +53,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
