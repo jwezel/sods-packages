@@ -31123,7 +31123,29 @@ from sods_packages.imported.nix_wev import nix_wev
 from sods_packages.imported.nix_weylus import nix_weylus
 from sods_packages.imported.nix_wezterm import nix_wezterm
 from sods_packages.imported.nix_wf_config import nix_wf_config
+from sods_packages.imported.nix_wf_recorder import nix_wf_recorder
+from sods_packages.imported.nix_wf_touch import nix_wf_touch
+from sods_packages.imported.nix_wfa2_lib import nix_wfa2_lib
+from sods_packages.imported.nix_wfuzz import nix_wfuzz
+from sods_packages.imported.nix_wfview import nix_wfview
+from sods_packages.imported.nix_wg_ddns import nix_wg_ddns
+from sods_packages.imported.nix_wg_friendly_peer_names import nix_wg_friendly_peer_names
+from sods_packages.imported.nix_wg_netmanager import nix_wg_netmanager
+from sods_packages.imported.nix_wgautomesh import nix_wgautomesh
+from sods_packages.imported.nix_wgcf import nix_wgcf
 from sods_packages.imported.nix_wget import nix_wget
+from sods_packages.imported.nix_wget2 import nix_wget2
+from sods_packages.imported.nix_wgetpaste import nix_wgetpaste
+from sods_packages.imported.nix_wgnord_unresholved import nix_wgnord_unresholved
+from sods_packages.imported.nix_wgo import nix_wgo
+from sods_packages.imported.nix_wgpu_native import nix_wgpu_native
+from sods_packages.imported.nix_wgpu_utils import nix_wgpu_utils
+from sods_packages.imported.nix_wgsl_analyzer import nix_wgsl_analyzer
+from sods_packages.imported.nix_whale import nix_whale
+from sods_packages.imported.nix_what import nix_what
+from sods_packages.imported.nix_whatfiles import nix_whatfiles
+from sods_packages.imported.nix_whatip import nix_whatip
+from sods_packages.imported.nix_whatsapp_chat_exporter import nix_whatsapp_chat_exporter
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
 from sods_packages.imported.nix_whereami import nix_whereami
@@ -62603,7 +62625,29 @@ PACKAGES: Map[str, Package] = Map([
   ('weylus', nix_weylus),
   ('wezterm', nix_wezterm),
   ('wf-config', nix_wf_config),
+  ('wf-recorder', nix_wf_recorder),
+  ('wf-touch', nix_wf_touch),
+  ('wfa2-lib', nix_wfa2_lib),
+  ('wfuzz', nix_wfuzz),
+  ('wfview', nix_wfview),
+  ('wg-ddns', nix_wg_ddns),
+  ('wg-friendly-peer-names', nix_wg_friendly_peer_names),
+  ('wg-netmanager', nix_wg_netmanager),
+  ('wgautomesh', nix_wgautomesh),
+  ('wgcf', nix_wgcf),
   ('wget', nix_wget),
+  ('wget2', nix_wget2),
+  ('wgetpaste', nix_wgetpaste),
+  ('wgnord-unresholved', nix_wgnord_unresholved),
+  ('wgo', nix_wgo),
+  ('wgpu-native', nix_wgpu_native),
+  ('wgpu-utils', nix_wgpu_utils),
+  ('wgsl-analyzer', nix_wgsl_analyzer),
+  ('whale', nix_whale),
+  ('what', nix_what),
+  ('whatfiles', nix_whatfiles),
+  ('whatip', nix_whatip),
+  ('whatsapp-chat-exporter', nix_whatsapp_chat_exporter),
   ('wheel', nix_wheel),
   ('wheezy.template', nix_wheezy_template),
   ('whereami', nix_whereami),
