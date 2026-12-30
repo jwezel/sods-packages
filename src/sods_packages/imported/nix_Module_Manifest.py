@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_Params_Util import nix_Params_Util
 from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_Module_Manifest = package(
   name='Module-Manifest',
@@ -25,6 +27,8 @@ nix_Module_Manifest = package(
     nix_Test_Exception,
     nix_Params_Util,
     nix_Test_Warn,
+    nix_libxcrypt,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='Parse and examine a Perl distribution MANIFEST file',

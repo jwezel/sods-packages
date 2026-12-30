@@ -16,6 +16,8 @@ from sods_packages.imported.nix_DBI import nix_DBI
 from sods_packages.imported.nix_mysql_client import nix_mysql_client
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libmysqlconnectorcpp import nix_libmysqlconnectorcpp
+from sods_packages.imported.nix_Module_Manifest import nix_Module_Manifest
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
 
 nix_DBD_mysql = package(
   name='DBD-mysql',
@@ -42,6 +44,8 @@ nix_DBD_mysql = package(
     nix_mysql_client,
     zstd,
     nix_libmysqlconnectorcpp,
+    nix_Module_Manifest,
+    nix_Params_Util,
   ),
   impure_host_toolchain=True,
   synopsis='MySQL driver for the Perl5 Database Interface (DBI)',

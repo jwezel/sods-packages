@@ -16,6 +16,9 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_help2man import nix_help2man
 
 nix_verilator = package(
   name='verilator',
@@ -41,6 +44,9 @@ nix_verilator = package(
     bison,
     nix_python3,
     which,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_help2man,
   ),
   impure_host_toolchain=True,
   synopsis='Fast and robust (System)Verilog simulator/compiler and linter',

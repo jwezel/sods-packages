@@ -1,0 +1,55 @@
+{
+  "attr": "versionCheckHook",
+  "error": "version-check-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "version-check-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/rv5xwx17k6f53iir5zamhrj4c9h2hgk3-version-check-hook.drv": {
+        "attr": "version-check-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lookup for $version in the output of --help and --version",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/rv5xwx17k6f53iir5zamhrj4c9h2hgk3-version-check-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "version-check-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "version-check-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Lookup for $version in the output of --help and --version",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/rv5xwx17k6f53iir5zamhrj4c9h2hgk3-version-check-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "version-check-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "version-check-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

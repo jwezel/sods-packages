@@ -8,6 +8,7 @@ from sods_packages.imported.nix_mako import nix_mako
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
 
 nix_venus_protocol = package(
   name='venus-protocol',
@@ -25,6 +26,7 @@ nix_venus_protocol = package(
     nix_meson,
     nix_python3,
     nix_ninja,
+    nix_markupsafe,
   ),
   impure_host_toolchain=True,
   synopsis='Venus virtio protocol specification',

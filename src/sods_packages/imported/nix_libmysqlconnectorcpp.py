@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_mysql_client import nix_mysql_client
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libmysqlconnectorcpp = package(
   name='libmysqlconnectorcpp',
@@ -21,6 +22,7 @@ nix_libmysqlconnectorcpp = package(
     nix_boost,
     nix_openssl,
     nix_mysql_client,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library for connecting to mysql servers',

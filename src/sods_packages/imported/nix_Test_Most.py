@@ -10,6 +10,13 @@ from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Test_Differences import nix_Test_Differences
 from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
+from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
 
 nix_Test_Most = package(
   name='Test-Most',
@@ -29,6 +36,13 @@ nix_Test_Most = package(
     nix_Test_Deep,
     nix_Test_Differences,
     nix_Test_Warn,
+    nix_Class_Data_Inheritable,
+    nix_Capture_Tiny,
+    nix_libxcrypt,
+    nix_Algorithm_Diff,
+    nix_Devel_StackTrace,
+    nix_Sub_Uplevel,
+    nix_Text_Diff,
   ),
   impure_host_toolchain=True,
   synopsis='Most commonly needed test functions and features',

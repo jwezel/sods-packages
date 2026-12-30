@@ -8,6 +8,11 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Manifest import nix_Module_Manifest
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_ExtUtils_Helpers import nix_ExtUtils_Helpers
+from sods_packages.imported.nix_ExtUtils_Config import nix_ExtUtils_Config
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_InstallPaths
 
 nix_Test_DistManifest = package(
   name='Test-DistManifest',
@@ -25,6 +30,11 @@ nix_Test_DistManifest = package(
     nix_Module_Manifest,
     nix_Module_Build,
     nix_Module_Build_Tiny,
+    nix_libxcrypt,
+    nix_ExtUtils_Helpers,
+    nix_ExtUtils_Config,
+    nix_Params_Util,
+    nix_ExtUtils_InstallPaths,
   ),
   impure_host_toolchain=True,
   synopsis='Author test that validates a package MANIFEST',
