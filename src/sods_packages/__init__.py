@@ -30058,6 +30058,7 @@ from sods_packages.imported.nix_upcloud_cli import nix_upcloud_cli
 from sods_packages.imported.nix_update_checker import nix_update_checker
 from sods_packages.imported.nix_update_dotdee import nix_update_dotdee
 from sods_packages.imported.nix_update_nix_fetchgit import nix_update_nix_fetchgit
+from sods_packages.imported.nix_update_python_libraries import nix_update_python_libraries
 from sods_packages.imported.nix_update_resolv_conf import nix_update_resolv_conf
 from sods_packages.imported.nix_update_systemd_resolved import nix_update_systemd_resolved
 from sods_packages.imported.nix_updatecli import nix_updatecli
@@ -60883,6 +60884,7 @@ PACKAGES: Map[str, Package] = Map([
   ('update-checker', nix_update_checker),
   ('update-dotdee', nix_update_dotdee),
   ('update-nix-fetchgit', nix_update_nix_fetchgit),
+  ('update-python-libraries', nix_update_python_libraries),
   ('update-resolv-conf', nix_update_resolv_conf),
   ('update-systemd-resolved', nix_update_systemd_resolved),
   ('updatecli', nix_updatecli),

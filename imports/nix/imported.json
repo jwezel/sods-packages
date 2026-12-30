@@ -184483,6 +184483,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_update_nix_fetchgit"
   },
+  "update-python-libraries": {
+    "attr": "update-python-libraries",
+    "module": "nix_update_python_libraries",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_update_python_libraries"
+  },
   "update-resolv-conf": {
     "attr": "update-resolv-conf",
     "module": "nix_update_resolv_conf",
