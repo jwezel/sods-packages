@@ -28823,16 +28823,35 @@ from sods_packages.imported.nix_tlclient import nix_tlclient
 from sods_packages.imported.nix_tld import nix_tld
 from sods_packages.imported.nix_tldextract import nix_tldextract
 from sods_packages.imported.nix_tldfinder import nix_tldfinder
+from sods_packages.imported.nix_tldr import nix_tldr
+from sods_packages.imported.nix_tldx import nix_tldx
+from sods_packages.imported.nix_tlf import nix_tlf
 from sods_packages.imported.nix_tllist import nix_tllist
+from sods_packages.imported.nix_tlmi_auth import nix_tlmi_auth
+from sods_packages.imported.nix_tlock import nix_tlock
 from sods_packages.imported.nix_tlottie import nix_tlottie
+from sods_packages.imported.nix_tlp import nix_tlp
+from sods_packages.imported.nix_tlp_pd import nix_tlp_pd
+from sods_packages.imported.nix_tlrc import nix_tlrc
 from sods_packages.imported.nix_tlrender import nix_tlrender
 from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tls_2_1_5 import nix_tls_2_1_5
 from sods_packages.imported.nix_tls_lwt import nix_tls_lwt
 from sods_packages.imported.nix_tls_mirage import nix_tls_mirage
 from sods_packages.imported.nix_tls_session_manager import nix_tls_session_manager
+from sods_packages.imported.nix_tlsanalyzer import nix_tlsanalyzer
+from sods_packages.imported.nix_tlsclient import nix_tlsclient
+from sods_packages.imported.nix_tlsinfo import nix_tlsinfo
+from sods_packages.imported.nix_tlspool import nix_tlspool
+from sods_packages.imported.nix_tlsrouter import nix_tlsrouter
+from sods_packages.imported.nix_tlsrpt_reporter import nix_tlsrpt_reporter
+from sods_packages.imported.nix_tlsx import nix_tlsx
+from sods_packages.imported.nix_tlwg import nix_tlwg
 from sods_packages.imported.nix_tmarkdown import nix_tmarkdown
+from sods_packages.imported.nix_tmate import nix_tmate
+from sods_packages.imported.nix_tmate_ssh_server import nix_tmate_ssh_server
 from sods_packages.imported.nix_tmath import nix_tmath
+from sods_packages.imported.nix_tmatrix import nix_tmatrix
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tmx2lua import nix_tmx2lua
 from sods_packages.imported.nix_tnt import nix_tnt
@@ -58439,16 +58458,35 @@ PACKAGES: Map[str, Package] = Map([
   ('tld', nix_tld),
   ('tldextract', nix_tldextract),
   ('tldfinder', nix_tldfinder),
+  ('tldr', nix_tldr),
+  ('tldx', nix_tldx),
+  ('tlf', nix_tlf),
   ('tllist', nix_tllist),
+  ('tlmi-auth', nix_tlmi_auth),
+  ('tlock', nix_tlock),
   ('tlottie', nix_tlottie),
+  ('tlp', nix_tlp),
+  ('tlp-pd', nix_tlp_pd),
+  ('tlrc', nix_tlrc),
   ('tlrender', nix_tlrender),
   ('tls', nix_tls),
   ('tls-2.1.5', nix_tls_2_1_5),
   ('tls-lwt', nix_tls_lwt),
   ('tls-mirage', nix_tls_mirage),
   ('tls-session-manager', nix_tls_session_manager),
+  ('tlsanalyzer', nix_tlsanalyzer),
+  ('tlsclient', nix_tlsclient),
+  ('tlsinfo', nix_tlsinfo),
+  ('tlspool', nix_tlspool),
+  ('tlsrouter', nix_tlsrouter),
+  ('tlsrpt-reporter', nix_tlsrpt_reporter),
+  ('tlsx', nix_tlsx),
+  ('tlwg', nix_tlwg),
   ('tmarkdown', nix_tmarkdown),
+  ('tmate', nix_tmate),
+  ('tmate-ssh-server', nix_tmate_ssh_server),
   ('tmath', nix_tmath),
+  ('tmatrix', nix_tmatrix),
   ('tmux', nix_tmux),
   ('tmx2lua', nix_tmx2lua),
   ('tnt', nix_tnt),

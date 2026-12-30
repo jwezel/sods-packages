@@ -12,6 +12,8 @@ from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
 
 nix_Pod_Spell = package(
   name='Pod-Spell',
@@ -33,6 +35,8 @@ nix_Pod_Spell = package(
     nix_Path_Tiny,
     nix_File_ShareDir,
     nix_Pod_Parser,
+    nix_libxcrypt,
+    nix_Class_Inspector,
   ),
   impure_host_toolchain=True,
   synopsis='Formatter for spellchecking Pod',

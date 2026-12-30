@@ -22,6 +22,22 @@ from sods_packages.imported.nix_Readonly import nix_Readonly
 from sods_packages.imported.nix_String_Format import nix_String_Format
 from sods_packages.imported.nix_Config_Tiny import nix_Config_Tiny
 from sods_packages.imported.nix_List_SomeUtils import nix_List_SomeUtils
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Lingua_EN_Inflect import nix_Lingua_EN_Inflect
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
+from sods_packages.imported.nix_IO_String import nix_IO_String
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_Perl_Critic = package(
   name='Perl-Critic',
@@ -53,6 +69,22 @@ nix_Perl_Critic = package(
     nix_String_Format,
     nix_Config_Tiny,
     nix_List_SomeUtils,
+    nix_Class_Data_Inheritable,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_Params_Util,
+    nix_Lingua_EN_Inflect,
+    nix_Try_Tiny,
+    nix_Class_Tiny,
+    nix_Devel_StackTrace,
+    nix_Clone,
+    nix_Task_Weaken,
+    nix_Module_Runtime,
+    nix_Path_Tiny,
+    nix_IO_String,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Critique Perl source code for best-practices',

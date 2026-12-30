@@ -8,6 +8,11 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_PPI import nix_PPI
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Readonly import nix_Readonly
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
+from sods_packages.imported.nix_IO_String import nix_IO_String
 
 nix_PPIx_QuoteLike = package(
   name='PPIx-QuoteLike',
@@ -25,6 +30,11 @@ nix_PPIx_QuoteLike = package(
     nix_PPI,
     nix_Module_Build,
     nix_Readonly,
+    nix_libxcrypt,
+    nix_Params_Util,
+    nix_Clone,
+    nix_Task_Weaken,
+    nix_IO_String,
   ),
   impure_host_toolchain=True,
   synopsis='Parse Perl string literals and string-literal-like things',

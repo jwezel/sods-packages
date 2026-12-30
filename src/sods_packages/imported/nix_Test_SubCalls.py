@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Hook_LexWrap import nix_Hook_LexWrap
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_SubCalls = package(
   name='Test-SubCalls',
@@ -21,6 +22,7 @@ nix_Test_SubCalls = package(
   inputs=(
     nix_perl,
     nix_Hook_LexWrap,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Track the number of times subs are called',

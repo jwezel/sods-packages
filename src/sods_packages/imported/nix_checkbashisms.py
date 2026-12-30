@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_checkbashisms = package(
   name='checkbashisms',
@@ -19,6 +20,7 @@ nix_checkbashisms = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Check shell scripts for non-portable syntax',

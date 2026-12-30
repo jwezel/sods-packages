@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import perl_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_Object = package(
   name='Test-Object',
@@ -19,6 +20,7 @@ nix_Test_Object = package(
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Thoroughly testing objects via registered handlers',

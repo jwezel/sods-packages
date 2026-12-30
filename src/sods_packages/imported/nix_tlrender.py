@@ -27,6 +27,11 @@ from sods_packages.imported.nix_opencolorio import nix_opencolorio
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_tlrender = package(
   name='tlrender',
@@ -63,6 +68,11 @@ nix_tlrender = package(
     nix_libpng_apng,
     nix_libjpeg_turbo,
     xz,
+    nix_brotli,
+    nix_lerc,
+    nix_cmake,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Open source library for building playback and review applications',

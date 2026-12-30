@@ -10,6 +10,13 @@ from sods_packages.imported.nix_PPI import nix_PPI
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Readonly import nix_Readonly
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
+from sods_packages.imported.nix_IO_String import nix_IO_String
 
 nix_PPIx_Utilities = package(
   name='PPIx-Utilities',
@@ -29,6 +36,13 @@ nix_PPIx_Utilities = package(
     nix_Module_Build,
     nix_Test_Deep,
     nix_Readonly,
+    nix_Class_Data_Inheritable,
+    nix_libxcrypt,
+    nix_Params_Util,
+    nix_Devel_StackTrace,
+    nix_Clone,
+    nix_Task_Weaken,
+    nix_IO_String,
   ),
   impure_host_toolchain=True,
   synopsis='Extensions to PPI|PPI',

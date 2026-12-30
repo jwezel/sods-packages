@@ -14,6 +14,8 @@ from sods_packages.imported.nix_Clone import nix_Clone
 from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_IO_String import nix_IO_String
 from sods_packages.imported.nix_Test_SubCalls import nix_Test_SubCalls
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Hook_LexWrap import nix_Hook_LexWrap
 
 nix_PPI = package(
   name='PPI',
@@ -37,6 +39,8 @@ nix_PPI = package(
     nix_Task_Weaken,
     nix_IO_String,
     nix_Test_SubCalls,
+    nix_libxcrypt,
+    nix_Hook_LexWrap,
   ),
   impure_host_toolchain=True,
   synopsis='Parse, Analyze and Manipulate Perl (without perl)',

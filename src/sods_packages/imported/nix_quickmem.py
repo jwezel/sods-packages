@@ -8,6 +8,11 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_arpa2cm import nix_arpa2cm
 from sods_packages.imported.nix_arpa2common import nix_arpa2common
 from sods_packages.imported.nix_graphviz import nix_graphviz
+from sods_packages.imported.nix_ragel import nix_ragel
+from sods_packages.imported.nix_libsodium import nix_libsodium
+from sods_packages.imported.nix_e2fsprogs import nix_e2fsprogs
+from sods_packages.imported.nix_lmdb import nix_lmdb
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_quickmem = package(
   name='quickmem',
@@ -25,6 +30,11 @@ nix_quickmem = package(
     nix_arpa2cm,
     nix_arpa2common,
     nix_graphviz,
+    nix_ragel,
+    nix_libsodium,
+    nix_e2fsprogs,
+    nix_lmdb,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Memory pooling for ARPA2 projects',

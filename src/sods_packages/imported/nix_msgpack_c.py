@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_msgpack_c = package(
   name='msgpack-c',
@@ -21,6 +22,7 @@ nix_msgpack_c = package(
   inputs=(
     zlib,
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='MessagePack implementation for C',

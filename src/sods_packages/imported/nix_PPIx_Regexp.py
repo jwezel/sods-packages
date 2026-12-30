@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_PPI import nix_PPI
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
+from sods_packages.imported.nix_IO_String import nix_IO_String
 
 nix_PPIx_Regexp = package(
   name='PPIx-Regexp',
@@ -23,6 +28,11 @@ nix_PPIx_Regexp = package(
     nix_perl,
     nix_PPI,
     nix_Module_Build,
+    nix_libxcrypt,
+    nix_Params_Util,
+    nix_Clone,
+    nix_Task_Weaken,
+    nix_IO_String,
   ),
   impure_host_toolchain=True,
   synopsis='Parse regular expressions',
