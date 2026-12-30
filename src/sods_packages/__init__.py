@@ -31304,8 +31304,8 @@ from sods_packages.imported.nix_wiliwili import nix_wiliwili
 from sods_packages.imported.nix_wily import nix_wily
 from sods_packages.imported.nix_wimboot import nix_wimboot
 from sods_packages.imported.nix_wimlib import nix_wimlib
-from sods_packages.imported.nix_win2xcur import nix_win2xcur
 from sods_packages.imported.nix_win_spice import nix_win_spice
+from sods_packages.imported.nix_win2xcur import nix_win2xcur
 from sods_packages.imported.nix_winboat import nix_winboat
 from sods_packages.imported.nix_winbox import nix_winbox
 from sods_packages.imported.nix_windmill import nix_windmill
@@ -31525,11 +31525,28 @@ from sods_packages.imported.nix_wstsound import nix_wstsound
 from sods_packages.imported.nix_wstunnel import nix_wstunnel
 from sods_packages.imported.nix_wsysmon import nix_wsysmon
 from sods_packages.imported.nix_wt import nix_wt
+from sods_packages.imported.nix_wtcat import nix_wtcat
+from sods_packages.imported.nix_wtf import nix_wtf
 from sods_packages.imported.nix_wtf8 import nix_wtf8
+from sods_packages.imported.nix_wtfis import nix_wtfis
 from sods_packages.imported.nix_wtforms import nix_wtforms
+from sods_packages.imported.nix_wtfutil import nix_wtfutil
+from sods_packages.imported.nix_wthrr import nix_wthrr
+from sods_packages.imported.nix_wtp import nix_wtp
+from sods_packages.imported.nix_wttrbar import nix_wttrbar
+from sods_packages.imported.nix_wtwitch import nix_wtwitch
 from sods_packages.imported.nix_wtype import nix_wtype
 from sods_packages.imported.nix_wuffs import nix_wuffs
+from sods_packages.imported.nix_wush import nix_wush
 from sods_packages.imported.nix_wuss import nix_wuss
+from sods_packages.imported.nix_wuzz import nix_wuzz
+from sods_packages.imported.nix_wv import nix_wv
+from sods_packages.imported.nix_wv2 import nix_wv2
+from sods_packages.imported.nix_wvdial import nix_wvdial
+from sods_packages.imported.nix_wvkbd import nix_wvkbd
+from sods_packages.imported.nix_wvstreams import nix_wvstreams
+from sods_packages.imported.nix_wwcd import nix_wwcd
+from sods_packages.imported.nix_wxc import nix_wxc
 from sods_packages.imported.nix_wxinspector import nix_wxinspector
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxpython_4_2_5 import nix_wxpython_4_2_5
@@ -63136,8 +63153,8 @@ PACKAGES: Map[str, Package] = Map([
   ('wily', nix_wily),
   ('wimboot', nix_wimboot),
   ('wimlib', nix_wimlib),
-  ('win2xcur', nix_win2xcur),
   ('win-spice', nix_win_spice),
+  ('win2xcur', nix_win2xcur),
   ('winboat', nix_winboat),
   ('winbox', nix_winbox),
   ('windmill', nix_windmill),
@@ -63357,11 +63374,28 @@ PACKAGES: Map[str, Package] = Map([
   ('wstunnel', nix_wstunnel),
   ('wsysmon', nix_wsysmon),
   ('wt', nix_wt),
+  ('wtcat', nix_wtcat),
+  ('wtf', nix_wtf),
   ('wtf8', nix_wtf8),
+  ('wtfis', nix_wtfis),
   ('wtforms', nix_wtforms),
+  ('wtfutil', nix_wtfutil),
+  ('wthrr', nix_wthrr),
+  ('wtp', nix_wtp),
+  ('wttrbar', nix_wttrbar),
+  ('wtwitch', nix_wtwitch),
   ('wtype', nix_wtype),
   ('wuffs', nix_wuffs),
+  ('wush', nix_wush),
   ('wuss', nix_wuss),
+  ('wuzz', nix_wuzz),
+  ('wv', nix_wv),
+  ('wv2', nix_wv2),
+  ('wvdial', nix_wvdial),
+  ('wvkbd', nix_wvkbd),
+  ('wvstreams', nix_wvstreams),
+  ('wwcd', nix_wwcd),
+  ('wxc', nix_wxc),
   ('wxinspector', nix_wxinspector),
   ('wxpython', nix_wxpython),
   ('wxpython-4.2.5', nix_wxpython_4_2_5),

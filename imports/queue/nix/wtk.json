@@ -1,0 +1,32 @@
+{
+  "attr": "wtk",
+  "error": "sun-java-wtk: not available on the import host platform (Nixpkgs platforms: i686-linux)",
+  "metadata": {
+    "attr": "wtk",
+    "availableOnHost": false,
+    "buildSystem": "unknown",
+    "dependencyGraph": {},
+    "description": "Sun Java Wireless Toolkit 2.5.2_01 for CLDC",
+    "doCheck": true,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "",
+    "homepage": "http://java.sun.com/products/sjwtoolkit/download.html",
+    "license": "",
+    "name": "sun-java-wtk-2.5.2_01",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-linux"
+    ],
+    "pname": "sun-java-wtk",
+    "source": null,
+    "sourceReason": null,
+    "sourceRoot": null,
+    "version": "2.5.2_01"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
