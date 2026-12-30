@@ -188400,6 +188400,9 @@
     "variable": "nix_volctl"
   },
   "volk": {
+    "aliases": [
+      "vulkan-volk"
+    ],
     "attr": "volk",
     "module": "nix_volk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -188896,20 +188899,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vuetorrent"
   },
+  "vul": {
+    "attr": "vul",
+    "module": "nix_vul",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vul"
+  },
   "vulkan": {
     "attr": "dependency:/nix/store/lp6ghvgl2ms0zxjcyg5zhy18cnvfa941-python3.14-vulkan-1.3.275.1.drv",
     "module": "nix_vulkan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan"
   },
+  "vulkan-caps-viewer": {
+    "attr": "vulkan-caps-viewer",
+    "module": "nix_vulkan_caps_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkan_caps_viewer"
+  },
+  "vulkan-cts": {
+    "attr": "vulkan-cts",
+    "module": "nix_vulkan_cts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkan_cts"
+  },
   "vulkan-extension-layer": {
-    "attr": "dependency:/nix/store/khxyx7akba2bi4ja6fiv98knyhj32nzy-vulkan-extension-layer-1.4.363.0.drv",
+    "attr": "vulkan-extension-layer",
     "module": "nix_vulkan_extension_layer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_extension_layer"
   },
+  "vulkan-hdr-layer-kwin6": {
+    "attr": "vulkan-hdr-layer-kwin6",
+    "module": "nix_vulkan_hdr_layer_kwin6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkan_hdr_layer_kwin6"
+  },
   "vulkan-headers": {
-    "attr": "dependency:/nix/store/8f89vba6zpv4n8ynadx7kzs27zd4bn59-vulkan-headers-1.4.363.0.drv",
+    "attr": "vulkan-headers",
     "module": "nix_vulkan_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_headers"
@@ -188920,47 +188947,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_headers_1_4_350"
   },
+  "vulkan-helper": {
+    "attr": "vulkan-helper",
+    "module": "nix_vulkan_helper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkan_helper"
+  },
   "vulkan-loader": {
-    "attr": "dependency:/nix/store/rx1p6f5ajy2y6n62hgc6wcp0mpi8rjn4-vulkan-loader-1.4.363.0.drv",
+    "attr": "vulkan-loader",
     "module": "nix_vulkan_loader",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_loader"
   },
   "vulkan-memory-allocator": {
-    "attr": "dependency:/nix/store/9d80czif1qizv0gg7d22ldywgb9qks6k-vulkan-memory-allocator-3.5.0.drv",
+    "attr": "vulkan-memory-allocator",
     "module": "nix_vulkan_memory_allocator",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_memory_allocator"
   },
   "vulkan-tools": {
-    "attr": "dependency:/nix/store/hzg5x80c5qla02iahiy95rxjfpi7lm3v-vulkan-tools-1.4.363.0.drv",
+    "attr": "vulkan-tools",
     "module": "nix_vulkan_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_tools"
   },
   "vulkan-tools-lunarg": {
-    "attr": "dependency:/nix/store/kagr63v6cfsz98bg240qpy38bn2sj1iw-vulkan-tools-lunarg-1.4.363.0.drv",
+    "attr": "vulkan-tools-lunarg",
     "module": "nix_vulkan_tools_lunarg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_tools_lunarg"
   },
   "vulkan-utility-libraries": {
-    "attr": "dependency:/nix/store/nk4l44k3v77rnmxanxs20zfjxyadxlky-vulkan-utility-libraries-1.4.363.0.drv",
+    "attr": "vulkan-utility-libraries",
     "module": "nix_vulkan_utility_libraries",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_utility_libraries"
   },
   "vulkan-validation-layers": {
-    "attr": "dependency:/nix/store/hjbwlyl3z0r989gqxcj33apif7p5cli8-vulkan-validation-layers-1.4.363.0.drv",
+    "attr": "vulkan-validation-layers",
     "module": "nix_vulkan_validation_layers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulkan_validation_layers"
   },
+  "vulkanscenegraph": {
+    "attr": "vulkanscenegraph",
+    "module": "nix_vulkanscenegraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkanscenegraph"
+  },
+  "vulncheck": {
+    "attr": "vulncheck",
+    "module": "nix_vulncheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulncheck"
+  },
+  "vulnix": {
+    "attr": "vulnix",
+    "module": "nix_vulnix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulnix"
+  },
   "vulnx": {
-    "attr": "cvemap",
+    "attr": "vulnx",
     "module": "nix_vulnx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulnx"
+  },
+  "vuls": {
+    "attr": "vuls",
+    "module": "nix_vuls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vuls"
+  },
+  "vultisig-cli": {
+    "attr": "vultisig-cli",
+    "module": "nix_vultisig_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vultisig_cli"
+  },
+  "vultr": {
+    "attr": "vultr",
+    "module": "nix_vultr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vultr"
+  },
+  "vultr-cli": {
+    "attr": "vultr-cli",
+    "module": "nix_vultr_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vultr_cli"
   },
   "vulture": {
     "attr": "dependency:/nix/store/j46wd55bgd4jl9xj127k8pv6iiqfy719-python3.14-vulture-2.16.drv",
@@ -188968,11 +189043,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vulture"
   },
+  "vunnel": {
+    "attr": "vunnel",
+    "module": "nix_vunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vunnel"
+  },
   "vvenc": {
-    "attr": "dependency:/nix/store/pbvhwdjlnb1n136wsqcnrnkzr4c855vd-vvenc-1.14.0.drv",
+    "attr": "vvenc",
     "module": "nix_vvenc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vvenc"
+  },
+  "vvvvvv": {
+    "attr": "vvvvvv",
+    "module": "nix_vvvvvv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vvvvvv"
   },
   "w3lib": {
     "attr": "dependency:/nix/store/bdvda6npcpadxmw43d9iirklfra54rxd-python3.14-w3lib-2.5.0.drv",

@@ -30774,19 +30774,33 @@ from sods_packages.imported.nix_vty_unix import nix_vty_unix
 from sods_packages.imported.nix_vue import nix_vue
 from sods_packages.imported.nix_vue_language_server import nix_vue_language_server
 from sods_packages.imported.nix_vuetorrent import nix_vuetorrent
+from sods_packages.imported.nix_vul import nix_vul
 from sods_packages.imported.nix_vulkan import nix_vulkan
+from sods_packages.imported.nix_vulkan_caps_viewer import nix_vulkan_caps_viewer
+from sods_packages.imported.nix_vulkan_cts import nix_vulkan_cts
 from sods_packages.imported.nix_vulkan_extension_layer import nix_vulkan_extension_layer
+from sods_packages.imported.nix_vulkan_hdr_layer_kwin6 import nix_vulkan_hdr_layer_kwin6
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_vulkan_headers_1_4_350 import nix_vulkan_headers_1_4_350
+from sods_packages.imported.nix_vulkan_helper import nix_vulkan_helper
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_vulkan_memory_allocator import nix_vulkan_memory_allocator
 from sods_packages.imported.nix_vulkan_tools import nix_vulkan_tools
 from sods_packages.imported.nix_vulkan_tools_lunarg import nix_vulkan_tools_lunarg
 from sods_packages.imported.nix_vulkan_utility_libraries import nix_vulkan_utility_libraries
 from sods_packages.imported.nix_vulkan_validation_layers import nix_vulkan_validation_layers
+from sods_packages.imported.nix_vulkanscenegraph import nix_vulkanscenegraph
+from sods_packages.imported.nix_vulncheck import nix_vulncheck
+from sods_packages.imported.nix_vulnix import nix_vulnix
 from sods_packages.imported.nix_vulnx import nix_vulnx
+from sods_packages.imported.nix_vuls import nix_vuls
+from sods_packages.imported.nix_vultisig_cli import nix_vultisig_cli
+from sods_packages.imported.nix_vultr import nix_vultr
+from sods_packages.imported.nix_vultr_cli import nix_vultr_cli
 from sods_packages.imported.nix_vulture import nix_vulture
+from sods_packages.imported.nix_vunnel import nix_vunnel
 from sods_packages.imported.nix_vvenc import nix_vvenc
+from sods_packages.imported.nix_vvvvvv import nix_vvvvvv
 from sods_packages.imported.nix_w3lib import nix_w3lib
 from sods_packages.imported.nix_w3m import nix_w3m
 from sods_packages.imported.nix_wacz import nix_wacz
@@ -61973,19 +61987,33 @@ PACKAGES: Map[str, Package] = Map([
   ('vue', nix_vue),
   ('vue-language-server', nix_vue_language_server),
   ('vuetorrent', nix_vuetorrent),
+  ('vul', nix_vul),
   ('vulkan', nix_vulkan),
+  ('vulkan-caps-viewer', nix_vulkan_caps_viewer),
+  ('vulkan-cts', nix_vulkan_cts),
   ('vulkan-extension-layer', nix_vulkan_extension_layer),
+  ('vulkan-hdr-layer-kwin6', nix_vulkan_hdr_layer_kwin6),
   ('vulkan-headers', nix_vulkan_headers),
   ('vulkan-headers-1.4.350', nix_vulkan_headers_1_4_350),
+  ('vulkan-helper', nix_vulkan_helper),
   ('vulkan-loader', nix_vulkan_loader),
   ('vulkan-memory-allocator', nix_vulkan_memory_allocator),
   ('vulkan-tools', nix_vulkan_tools),
   ('vulkan-tools-lunarg', nix_vulkan_tools_lunarg),
   ('vulkan-utility-libraries', nix_vulkan_utility_libraries),
   ('vulkan-validation-layers', nix_vulkan_validation_layers),
+  ('vulkanscenegraph', nix_vulkanscenegraph),
+  ('vulncheck', nix_vulncheck),
+  ('vulnix', nix_vulnix),
   ('vulnx', nix_vulnx),
+  ('vuls', nix_vuls),
+  ('vultisig-cli', nix_vultisig_cli),
+  ('vultr', nix_vultr),
+  ('vultr-cli', nix_vultr_cli),
   ('vulture', nix_vulture),
+  ('vunnel', nix_vunnel),
   ('vvenc', nix_vvenc),
+  ('vvvvvv', nix_vvvvvv),
   ('w3lib', nix_w3lib),
   ('w3m', nix_w3m),
   ('wacz', nix_wacz),

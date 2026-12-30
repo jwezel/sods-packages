@@ -11,6 +11,9 @@ from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_vulkan_utility_libraries import nix_vulkan_utility_libraries
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_vulkan_extension_layer = package(
   name='vulkan-extension-layer',
@@ -31,6 +34,9 @@ nix_vulkan_extension_layer = package(
     nix_libxcb,
     nix_libx11,
     nix_vulkan_utility_libraries,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Layers providing Vulkan features when native support is unavailable',

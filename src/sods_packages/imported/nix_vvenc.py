@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_vvenc = package(
   name='vvenc',
@@ -20,6 +21,7 @@ nix_vvenc = package(
   outputs=('out', 'lib', 'dev'),
   inputs=(
     nix_nlohmann_json,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Fraunhofer Versatile Video Encoder',

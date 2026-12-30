@@ -19,6 +19,9 @@ from sods_packages.imported.nix_vulkan_utility_libraries import nix_vulkan_utili
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_vulkan_validation_layers = package(
   name='vulkan-validation-layers',
@@ -48,6 +51,9 @@ nix_vulkan_validation_layers = package(
     nix_spirv_headers,
     nix_python3,
     nix_libffi,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Official Khronos Vulkan validation layers',
