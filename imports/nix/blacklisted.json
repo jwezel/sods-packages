@@ -2012,5 +2012,149 @@
       }
     },
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootCM3588NAS": {
+    "attr": "ubootCM3588NAS",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootLibreTechCC": {
+    "attr": "ubootLibreTechCC",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootNanoPCT4": {
+    "attr": "ubootNanoPCT4",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootNanoPCT6": {
+    "attr": "ubootNanoPCT6",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootNanoPiR5S": {
+    "attr": "ubootNanoPiR5S",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOdroidC2": {
+    "attr": "ubootOdroidC2",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOlimexA64Olinuxino": {
+    "attr": "ubootOlimexA64Olinuxino",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOlimexA64Teres1": {
+    "attr": "ubootOlimexA64Teres1",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePi3": {
+    "attr": "ubootOrangePi3",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePi3B": {
+    "attr": "ubootOrangePi3B",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePi5": {
+    "attr": "ubootOrangePi5",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePi5Max": {
+    "attr": "ubootOrangePi5Max",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePi5Plus": {
+    "attr": "ubootOrangePi5Plus",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePiZero2": {
+    "attr": "ubootOrangePiZero2",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePiZero3": {
+    "attr": "ubootOrangePiZero3",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootOrangePiZeroPlus2H5": {
+    "attr": "ubootOrangePiZeroPlus2H5",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
   }
 }
