@@ -9,6 +9,22 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_casttube import nix_casttube
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ifaddr import nix_ifaddr
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_pychromecast = package(
   name='pychromecast',
@@ -28,6 +44,22 @@ nix_pychromecast = package(
     nix_protobuf_7_36_2,
     nix_python3,
     nix_casttube,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_urllib3,
+    nix_abseil_cpp,
+    nix_requests,
+    nix_ifaddr,
+    nix_pytest,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for Python to communicate with the Google Chromecast',

@@ -50147,6 +50147,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_colored"
   },
+  "colored-traceback": {
+    "attr": "dependency:/nix/store/jwwkn34zn8jp7qn55629al44c7gz11gk-python3.14-colored-traceback-0.4.2.drv",
+    "module": "nix_colored_traceback",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_colored_traceback"
+  },
   "coloredlogs": {
     "attr": "coloredlogs",
     "module": "nix_coloredlogs",
@@ -122136,6 +122142,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_music_discord_rpc"
   },
+  "musicbrainzngs": {
+    "attr": "dependency:/nix/store/4xx7syqvipj6j14ynkbr8zhyzclyksmk-python3.14-musicbrainzngs-0.7.1.drv",
+    "module": "nix_musicbrainzngs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musicbrainzngs"
+  },
   "musicfree-desktop": {
     "attr": "musicfree-desktop",
     "module": "nix_musicfree_desktop",
@@ -130678,6 +130690,10 @@
     "variable": "nix_onestepback"
   },
   "onetbb": {
+    "aliases": [
+      "tbb",
+      "tbb_2022"
+    ],
     "attr": "onetbb",
     "module": "nix_onetbb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -131426,6 +131442,12 @@
     "module": "nix_opencc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencc"
+  },
+  "opencc-1.4.2": {
+    "attr": "dependency:/nix/store/s8ya2ql7adsy5i6jykzmzd7db21qylq8-python3.14-opencc-1.4.2.drv",
+    "module": "nix_opencc_1_4_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencc_1_4_2"
   },
   "opence-unwrapped": {
     "attr": "opence-unwrapped",
@@ -140104,6 +140126,12 @@
     "module": "nix_plex_mpv_shim",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plex_mpv_shim"
+  },
+  "plexapi": {
+    "attr": "dependency:/nix/store/x1h5kq8vjdh6j9hjp6b2nk49w920zzpy-python3.14-plexapi-4.18.3.drv",
+    "module": "nix_plexapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plexapi"
   },
   "plexmediaserver": {
     "aliases": [
@@ -172218,11 +172246,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tattoy"
   },
+  "tau-radio": {
+    "attr": "tau-radio",
+    "module": "nix_tau_radio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tau_radio"
+  },
+  "tau-tower": {
+    "attr": "tau-tower",
+    "module": "nix_tau_tower",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tau_tower"
+  },
+  "tauno-monitor": {
+    "attr": "tauno-monitor",
+    "module": "nix_tauno_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tauno_monitor"
+  },
+  "tauon": {
+    "attr": "tauon",
+    "module": "nix_tauon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tauon"
+  },
   "tauri": {
     "attr": "cargo-tauri",
     "module": "nix_tauri",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tauri"
+  },
+  "tautulli": {
+    "attr": "tautulli",
+    "module": "nix_tautulli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tautulli"
+  },
+  "taws": {
+    "attr": "taws",
+    "module": "nix_taws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taws"
+  },
+  "taxi": {
+    "aliases": [
+      "taxi-cli"
+    ],
+    "attr": "taxi",
+    "module": "nix_taxi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taxi"
+  },
+  "tayga": {
+    "attr": "tayga",
+    "module": "nix_tayga",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tayga"
+  },
+  "taze": {
+    "attr": "taze",
+    "module": "nix_taze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taze"
+  },
+  "tbe": {
+    "attr": "tbe",
+    "module": "nix_tbe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tbe"
   },
   "tblib": {
     "attr": "dependency:/nix/store/hi1sh7hiv7f5xv69x5sh6iwfjli0w6mx-python3.14-tblib-3.2.2.drv",
@@ -172231,19 +172322,60 @@
     "variable": "nix_tblib"
   },
   "tblite": {
-    "attr": "dependency:/nix/store/arla5m187icly7s4j6hvqnvs2hgc7gp9-tblite-0.8.0.drv",
+    "attr": "tblite",
     "module": "nix_tblite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tblite"
   },
+  "tbls": {
+    "attr": "tbls",
+    "module": "nix_tbls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tbls"
+  },
+  "tboot": {
+    "attr": "tboot",
+    "module": "nix_tboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tboot"
+  },
+  "tbox": {
+    "attr": "tbox",
+    "module": "nix_tbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tbox"
+  },
+  "tbtools": {
+    "attr": "tbtools",
+    "module": "nix_tbtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tbtools"
+  },
+  "tbump": {
+    "attr": "tbump",
+    "module": "nix_tbump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tbump"
+  },
+  "tcat": {
+    "attr": "tcat",
+    "module": "nix_tcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcat"
+  },
   "tcb": {
-    "attr": "dependency:/nix/store/08jbasv7ljx6mmbli0mmbxrb8an93fp7-tcb-1.2.drv",
+    "attr": "tcb",
     "module": "nix_tcb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcb"
   },
   "tcl": {
-    "attr": "dependency:/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv",
+    "aliases": [
+      "tcl-8_6",
+      "tcl-9_0",
+      "tcl-9_1"
+    ],
+    "attr": "tcl",
     "module": "nix_tcl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcl"

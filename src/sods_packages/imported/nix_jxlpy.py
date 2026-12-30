@@ -8,6 +8,11 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_jxlpy = package(
   name='jxlpy',
@@ -25,6 +30,11 @@ nix_jxlpy = package(
     nix_cython,
     nix_libjxl,
     nix_python3,
+    nix_packaging,
+    nix_brotli,
+    nix_libhwy,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Cython bindings and Pillow plugin for JPEG XL',

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_emacs import nix_emacs
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_trexio = package(
   name='trexio',
@@ -26,6 +27,7 @@ nix_trexio = package(
     nix_hdf5_cpp,
     nix_swig,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='File format and library for the storage of quantum chemical wave functions',

@@ -8275,6 +8275,7 @@ from sods_packages.imported.nix_colord import nix_colord
 from sods_packages.imported.nix_colord_gtk import nix_colord_gtk
 from sods_packages.imported.nix_colordiff import nix_colordiff
 from sods_packages.imported.nix_colored import nix_colored
+from sods_packages.imported.nix_colored_traceback import nix_colored_traceback
 from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
 from sods_packages.imported.nix_colorful import nix_colorful
 from sods_packages.imported.nix_colorfuldarkglobal6_kde import nix_colorfuldarkglobal6_kde
@@ -19910,6 +19911,7 @@ from sods_packages.imported.nix_musializer import nix_musializer
 from sods_packages.imported.nix_music_assistant import nix_music_assistant
 from sods_packages.imported.nix_music_assistant_desktop import nix_music_assistant_desktop
 from sods_packages.imported.nix_music_discord_rpc import nix_music_discord_rpc
+from sods_packages.imported.nix_musicbrainzngs import nix_musicbrainzngs
 from sods_packages.imported.nix_musicfree_desktop import nix_musicfree_desktop
 from sods_packages.imported.nix_musicpod import nix_musicpod
 from sods_packages.imported.nix_musicpresence import nix_musicpresence
@@ -21417,6 +21419,7 @@ from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_oc
 from sods_packages.imported.nix_opencascade_occt_8_0_1 import nix_opencascade_occt_8_0_1
 from sods_packages.imported.nix_opencbm import nix_opencbm
 from sods_packages.imported.nix_opencc import nix_opencc
+from sods_packages.imported.nix_opencc_1_4_2 import nix_opencc_1_4_2
 from sods_packages.imported.nix_opence_unwrapped import nix_opence_unwrapped
 from sods_packages.imported.nix_opencflite import nix_opencflite
 from sods_packages.imported.nix_opencl_caps_viewer import nix_opencl_caps_viewer
@@ -22824,6 +22827,7 @@ from sods_packages.imported.nix_pleroma_bot import nix_pleroma_bot
 from sods_packages.imported.nix_plex_desktop import nix_plex_desktop
 from sods_packages.imported.nix_plex_htpc import nix_plex_htpc
 from sods_packages.imported.nix_plex_mpv_shim import nix_plex_mpv_shim
+from sods_packages.imported.nix_plexapi import nix_plexapi
 from sods_packages.imported.nix_plexmediaserver import nix_plexmediaserver
 from sods_packages.imported.nix_plezy import nix_plezy
 from sods_packages.imported.nix_plfit import nix_plfit
@@ -28061,9 +28065,25 @@ from sods_packages.imported.nix_tasty_th import nix_tasty_th
 from sods_packages.imported.nix_taterclient_ddnet import nix_taterclient_ddnet
 from sods_packages.imported.nix_tatl import nix_tatl
 from sods_packages.imported.nix_tattoy import nix_tattoy
+from sods_packages.imported.nix_tau_radio import nix_tau_radio
+from sods_packages.imported.nix_tau_tower import nix_tau_tower
+from sods_packages.imported.nix_tauno_monitor import nix_tauno_monitor
+from sods_packages.imported.nix_tauon import nix_tauon
 from sods_packages.imported.nix_tauri import nix_tauri
+from sods_packages.imported.nix_tautulli import nix_tautulli
+from sods_packages.imported.nix_taws import nix_taws
+from sods_packages.imported.nix_taxi import nix_taxi
+from sods_packages.imported.nix_tayga import nix_tayga
+from sods_packages.imported.nix_taze import nix_taze
+from sods_packages.imported.nix_tbe import nix_tbe
 from sods_packages.imported.nix_tblib import nix_tblib
 from sods_packages.imported.nix_tblite import nix_tblite
+from sods_packages.imported.nix_tbls import nix_tbls
+from sods_packages.imported.nix_tboot import nix_tboot
+from sods_packages.imported.nix_tbox import nix_tbox
+from sods_packages.imported.nix_tbtools import nix_tbtools
+from sods_packages.imported.nix_tbump import nix_tbump
+from sods_packages.imported.nix_tcat import nix_tcat
 from sods_packages.imported.nix_tcb import nix_tcb
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_tclap import nix_tclap
@@ -37284,6 +37304,7 @@ PACKAGES: Map[str, Package] = Map([
   ('colord-gtk', nix_colord_gtk),
   ('colordiff', nix_colordiff),
   ('colored', nix_colored),
+  ('colored-traceback', nix_colored_traceback),
   ('coloredlogs', nix_coloredlogs),
   ('colorful', nix_colorful),
   ('colorfuldarkglobal6-kde', nix_colorfuldarkglobal6_kde),
@@ -48919,6 +48940,7 @@ PACKAGES: Map[str, Package] = Map([
   ('music-assistant', nix_music_assistant),
   ('music-assistant-desktop', nix_music_assistant_desktop),
   ('music-discord-rpc', nix_music_discord_rpc),
+  ('musicbrainzngs', nix_musicbrainzngs),
   ('musicfree-desktop', nix_musicfree_desktop),
   ('musicpod', nix_musicpod),
   ('musicpresence', nix_musicpresence),
@@ -50426,6 +50448,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opencascade-occt-8.0.1', nix_opencascade_occt_8_0_1),
   ('opencbm', nix_opencbm),
   ('opencc', nix_opencc),
+  ('opencc-1.4.2', nix_opencc_1_4_2),
   ('opence-unwrapped', nix_opence_unwrapped),
   ('opencflite', nix_opencflite),
   ('opencl-caps-viewer', nix_opencl_caps_viewer),
@@ -51833,6 +51856,7 @@ PACKAGES: Map[str, Package] = Map([
   ('plex-desktop', nix_plex_desktop),
   ('plex-htpc', nix_plex_htpc),
   ('plex-mpv-shim', nix_plex_mpv_shim),
+  ('plexapi', nix_plexapi),
   ('plexmediaserver', nix_plexmediaserver),
   ('plezy', nix_plezy),
   ('plfit', nix_plfit),
@@ -57070,9 +57094,25 @@ PACKAGES: Map[str, Package] = Map([
   ('taterclient-ddnet', nix_taterclient_ddnet),
   ('tatl', nix_tatl),
   ('tattoy', nix_tattoy),
+  ('tau-radio', nix_tau_radio),
+  ('tau-tower', nix_tau_tower),
+  ('tauno-monitor', nix_tauno_monitor),
+  ('tauon', nix_tauon),
   ('tauri', nix_tauri),
+  ('tautulli', nix_tautulli),
+  ('taws', nix_taws),
+  ('taxi', nix_taxi),
+  ('tayga', nix_tayga),
+  ('taze', nix_taze),
+  ('tbe', nix_tbe),
   ('tblib', nix_tblib),
   ('tblite', nix_tblite),
+  ('tbls', nix_tbls),
+  ('tboot', nix_tboot),
+  ('tbox', nix_tbox),
+  ('tbtools', nix_tbtools),
+  ('tbump', nix_tbump),
+  ('tcat', nix_tcat),
   ('tcb', nix_tcb),
   ('tcl', nix_tcl),
   ('tclap', nix_tclap),
