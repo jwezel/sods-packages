@@ -1,0 +1,55 @@
+{
+  "attr": "wolfram-notebook",
+  "error": "wolfram-notebook: missing source metadata",
+  "metadata": {
+    "attr": "wolfram-notebook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6vj2434njfds073nxfpq1w9bfk3v79jd-wolfram-notebook.drv": {
+        "attr": "wolfram-notebook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/6vj2434njfds073nxfpq1w9bfk3v79jd-wolfram-notebook.drv",
+        "homepage": "",
+        "license": "",
+        "name": "wolfram-notebook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/6vj2434njfds073nxfpq1w9bfk3v79jd-wolfram-notebook.drv",
+    "homepage": "",
+    "license": "",
+    "name": "wolfram-notebook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

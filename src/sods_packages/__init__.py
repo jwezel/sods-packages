@@ -31438,8 +31438,28 @@ from sods_packages.imported.nix_wofi import nix_wofi
 from sods_packages.imported.nix_wofi_emoji import nix_wofi_emoji
 from sods_packages.imported.nix_wofi_pass import nix_wofi_pass
 from sods_packages.imported.nix_wofi_power_menu import nix_wofi_power_menu
+from sods_packages.imported.nix_woke import nix_woke
+from sods_packages.imported.nix_wol import nix_wol
+from sods_packages.imported.nix_wolf_shaper import nix_wolf_shaper
+from sods_packages.imported.nix_wolfebin import nix_wolfebin
+from sods_packages.imported.nix_wolfstoneextract import nix_wolfstoneextract
+from sods_packages.imported.nix_wonderbrushed import nix_wonderbrushed
+from sods_packages.imported.nix_woodpecker_agent import nix_woodpecker_agent
+from sods_packages.imported.nix_woodpecker_cli import nix_woodpecker_cli
+from sods_packages.imported.nix_woodpecker_pipeline_transform import nix_woodpecker_pipeline_transform
+from sods_packages.imported.nix_woodpecker_plugin_git import nix_woodpecker_plugin_git
+from sods_packages.imported.nix_woodpecker_server import nix_woodpecker_server
+from sods_packages.imported.nix_woof_doom import nix_woof_doom
+from sods_packages.imported.nix_woomer import nix_woomer
+from sods_packages.imported.nix_wootility import nix_wootility
+from sods_packages.imported.nix_wooz import nix_wooz
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
 from sods_packages.imported.nix_word8 import nix_word8
+from sods_packages.imported.nix_wordbook import nix_wordbook
+from sods_packages.imported.nix_wordcraft import nix_wordcraft
+from sods_packages.imported.nix_wordgrinder import nix_wordgrinder
+from sods_packages.imported.nix_wordnet import nix_wordnet
+from sods_packages.imported.nix_wordpress import nix_wordpress
 from sods_packages.imported.nix_wpebackend_fdo import nix_wpebackend_fdo
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
@@ -63193,8 +63213,28 @@ PACKAGES: Map[str, Package] = Map([
   ('wofi-emoji', nix_wofi_emoji),
   ('wofi-pass', nix_wofi_pass),
   ('wofi-power-menu', nix_wofi_power_menu),
+  ('woke', nix_woke),
+  ('wol', nix_wol),
+  ('wolf-shaper', nix_wolf_shaper),
+  ('wolfebin', nix_wolfebin),
+  ('wolfstoneextract', nix_wolfstoneextract),
+  ('wonderbrushed', nix_wonderbrushed),
+  ('woodpecker-agent', nix_woodpecker_agent),
+  ('woodpecker-cli', nix_woodpecker_cli),
+  ('woodpecker-pipeline-transform', nix_woodpecker_pipeline_transform),
+  ('woodpecker-plugin-git', nix_woodpecker_plugin_git),
+  ('woodpecker-server', nix_woodpecker_server),
+  ('woof-doom', nix_woof_doom),
+  ('woomer', nix_woomer),
+  ('wootility', nix_wootility),
+  ('wooz', nix_wooz),
   ('word-wrap', nix_word_wrap),
   ('word8', nix_word8),
+  ('wordbook', nix_wordbook),
+  ('wordcraft', nix_wordcraft),
+  ('wordgrinder', nix_wordgrinder),
+  ('wordnet', nix_wordnet),
+  ('wordpress', nix_wordpress),
   ('wpebackend-fdo', nix_wpebackend_fdo),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),

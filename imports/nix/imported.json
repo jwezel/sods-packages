@@ -192976,6 +192976,96 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wofi_power_menu"
   },
+  "woke": {
+    "attr": "woke",
+    "module": "nix_woke",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woke"
+  },
+  "wol": {
+    "attr": "wol",
+    "module": "nix_wol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wol"
+  },
+  "wolf-shaper": {
+    "attr": "wolf-shaper",
+    "module": "nix_wolf_shaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wolf_shaper"
+  },
+  "wolfebin": {
+    "attr": "wolfebin",
+    "module": "nix_wolfebin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wolfebin"
+  },
+  "wolfstoneextract": {
+    "attr": "wolfstoneextract",
+    "module": "nix_wolfstoneextract",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wolfstoneextract"
+  },
+  "wonderbrushed": {
+    "attr": "wonderbrushed",
+    "module": "nix_wonderbrushed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wonderbrushed"
+  },
+  "woodpecker-agent": {
+    "attr": "woodpecker-agent",
+    "module": "nix_woodpecker_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woodpecker_agent"
+  },
+  "woodpecker-cli": {
+    "attr": "woodpecker-cli",
+    "module": "nix_woodpecker_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woodpecker_cli"
+  },
+  "woodpecker-pipeline-transform": {
+    "attr": "woodpecker-pipeline-transform",
+    "module": "nix_woodpecker_pipeline_transform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woodpecker_pipeline_transform"
+  },
+  "woodpecker-plugin-git": {
+    "attr": "woodpecker-plugin-git",
+    "module": "nix_woodpecker_plugin_git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woodpecker_plugin_git"
+  },
+  "woodpecker-server": {
+    "attr": "woodpecker-server",
+    "module": "nix_woodpecker_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woodpecker_server"
+  },
+  "woof-doom": {
+    "attr": "woof-doom",
+    "module": "nix_woof_doom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woof_doom"
+  },
+  "woomer": {
+    "attr": "woomer",
+    "module": "nix_woomer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woomer"
+  },
+  "wootility": {
+    "attr": "wootility",
+    "module": "nix_wootility",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wootility"
+  },
+  "wooz": {
+    "attr": "wooz",
+    "module": "nix_wooz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wooz"
+  },
   "word-wrap": {
     "attr": "dependency:/nix/store/54jq9k8incwk6n39q1s9wdkhkh8qk9ag-word-wrap-0.5.drv",
     "module": "nix_word_wrap",
@@ -192987,6 +193077,36 @@
     "module": "nix_word8",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_word8"
+  },
+  "wordbook": {
+    "attr": "wordbook",
+    "module": "nix_wordbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordbook"
+  },
+  "wordcraft": {
+    "attr": "wordcraft",
+    "module": "nix_wordcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordcraft"
+  },
+  "wordgrinder": {
+    "attr": "wordgrinder",
+    "module": "nix_wordgrinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordgrinder"
+  },
+  "wordnet": {
+    "attr": "wordnet",
+    "module": "nix_wordnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordnet"
+  },
+  "wordpress": {
+    "attr": "wordpress",
+    "module": "nix_wordpress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordpress"
   },
   "wpebackend-fdo": {
     "attr": "libwpe-fdo",
