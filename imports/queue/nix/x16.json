@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "x16",
-  "error": "nix eval timed out for x16",
+  "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
+  "last_triage_at": "2026-12-30T23:50:27Z",
+  "last_triage_error": "x16 alias resolves to existing x16-emulator package; build fails while fetching sources for its 735-package transitive closure: ucx 1.23.2 origin uses git-fetch commit refs/tags/v1.23.2, but upstream openucx/ucx has no refs/tags/v1.23.2 (git fetch fails). Path: x16-emulator -> sdl2-compat -> sdl3 -> ibus -> gtk4 -> gst-plugins-bad -> spandsp -> fftw-double -> openmpi -> ucx. Several other closure sources are git-fetch origins too. No repository fixes applied yet. Remaining work: resolve the ucx source (verify Nixpkgs rev/upstream tag or correct importer origin handling), then check/build the rest of the closure and x16-emulator.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "status": "needs-triage"
