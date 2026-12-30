@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libxv import nix_libxv
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxvmc = package(
   name='libxvmc',
@@ -26,6 +27,7 @@ nix_libxvmc = package(
     nix_libxext,
     nix_libx11,
     nix_xorgproto,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='X-Video Motion Compensation API',

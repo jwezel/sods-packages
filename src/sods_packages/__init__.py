@@ -31778,6 +31778,31 @@ from sods_packages.imported.nix_xf86_video_ast import nix_xf86_video_ast
 from sods_packages.imported.nix_xf86_video_ati import nix_xf86_video_ati
 from sods_packages.imported.nix_xf86_video_chips import nix_xf86_video_chips
 from sods_packages.imported.nix_xf86_video_cirrus import nix_xf86_video_cirrus
+from sods_packages.imported.nix_xf86_video_dummy import nix_xf86_video_dummy
+from sods_packages.imported.nix_xf86_video_fbdev import nix_xf86_video_fbdev
+from sods_packages.imported.nix_xf86_video_geode import nix_xf86_video_geode
+from sods_packages.imported.nix_xf86_video_i128 import nix_xf86_video_i128
+from sods_packages.imported.nix_xf86_video_i740 import nix_xf86_video_i740
+from sods_packages.imported.nix_xf86_video_intel import nix_xf86_video_intel
+from sods_packages.imported.nix_xf86_video_mga import nix_xf86_video_mga
+from sods_packages.imported.nix_xf86_video_neomagic import nix_xf86_video_neomagic
+from sods_packages.imported.nix_xf86_video_nested import nix_xf86_video_nested
+from sods_packages.imported.nix_xf86_video_nouveau import nix_xf86_video_nouveau
+from sods_packages.imported.nix_xf86_video_nv import nix_xf86_video_nv
+from sods_packages.imported.nix_xf86_video_omap import nix_xf86_video_omap
+from sods_packages.imported.nix_xf86_video_openchrome import nix_xf86_video_openchrome
+from sods_packages.imported.nix_xf86_video_qxl import nix_xf86_video_qxl
+from sods_packages.imported.nix_xf86_video_r128 import nix_xf86_video_r128
+from sods_packages.imported.nix_xf86_video_s3virge import nix_xf86_video_s3virge
+from sods_packages.imported.nix_xf86_video_savage import nix_xf86_video_savage
+from sods_packages.imported.nix_xf86_video_siliconmotion import nix_xf86_video_siliconmotion
+from sods_packages.imported.nix_xf86_video_sis import nix_xf86_video_sis
+from sods_packages.imported.nix_xf86_video_sisusb import nix_xf86_video_sisusb
+from sods_packages.imported.nix_xf86_video_suncg6 import nix_xf86_video_suncg6
+from sods_packages.imported.nix_xf86_video_sunffb import nix_xf86_video_sunffb
+from sods_packages.imported.nix_xf86_video_sunleo import nix_xf86_video_sunleo
+from sods_packages.imported.nix_xf86_video_tdfx import nix_xf86_video_tdfx
+from sods_packages.imported.nix_xf86_video_trident import nix_xf86_video_trident
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
 from sods_packages.imported.nix_xfconf import nix_xfconf
@@ -63804,6 +63829,31 @@ PACKAGES: Map[str, Package] = Map([
   ('xf86-video-ati', nix_xf86_video_ati),
   ('xf86-video-chips', nix_xf86_video_chips),
   ('xf86-video-cirrus', nix_xf86_video_cirrus),
+  ('xf86-video-dummy', nix_xf86_video_dummy),
+  ('xf86-video-fbdev', nix_xf86_video_fbdev),
+  ('xf86-video-geode', nix_xf86_video_geode),
+  ('xf86-video-i128', nix_xf86_video_i128),
+  ('xf86-video-i740', nix_xf86_video_i740),
+  ('xf86-video-intel', nix_xf86_video_intel),
+  ('xf86-video-mga', nix_xf86_video_mga),
+  ('xf86-video-neomagic', nix_xf86_video_neomagic),
+  ('xf86-video-nested', nix_xf86_video_nested),
+  ('xf86-video-nouveau', nix_xf86_video_nouveau),
+  ('xf86-video-nv', nix_xf86_video_nv),
+  ('xf86-video-omap', nix_xf86_video_omap),
+  ('xf86-video-openchrome', nix_xf86_video_openchrome),
+  ('xf86-video-qxl', nix_xf86_video_qxl),
+  ('xf86-video-r128', nix_xf86_video_r128),
+  ('xf86-video-s3virge', nix_xf86_video_s3virge),
+  ('xf86-video-savage', nix_xf86_video_savage),
+  ('xf86-video-siliconmotion', nix_xf86_video_siliconmotion),
+  ('xf86-video-sis', nix_xf86_video_sis),
+  ('xf86-video-sisusb', nix_xf86_video_sisusb),
+  ('xf86-video-suncg6', nix_xf86_video_suncg6),
+  ('xf86-video-sunffb', nix_xf86_video_sunffb),
+  ('xf86-video-sunleo', nix_xf86_video_sunleo),
+  ('xf86-video-tdfx', nix_xf86_video_tdfx),
+  ('xf86-video-trident', nix_xf86_video_trident),
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
   ('xfce4-panel', nix_xfce4_panel),
   ('xfconf', nix_xfconf),

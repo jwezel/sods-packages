@@ -195085,6 +195085,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_cirrus"
   },
+  "xf86-video-dummy": {
+    "attr": "xf86-video-dummy",
+    "module": "nix_xf86_video_dummy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_dummy"
+  },
+  "xf86-video-fbdev": {
+    "attr": "xf86-video-fbdev",
+    "module": "nix_xf86_video_fbdev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_fbdev"
+  },
+  "xf86-video-geode": {
+    "attr": "xf86-video-geode",
+    "module": "nix_xf86_video_geode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_geode"
+  },
+  "xf86-video-i128": {
+    "attr": "xf86-video-i128",
+    "module": "nix_xf86_video_i128",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_i128"
+  },
+  "xf86-video-i740": {
+    "attr": "xf86-video-i740",
+    "module": "nix_xf86_video_i740",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_i740"
+  },
+  "xf86-video-intel": {
+    "attr": "xf86-video-intel",
+    "module": "nix_xf86_video_intel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_intel"
+  },
+  "xf86-video-mga": {
+    "attr": "xf86-video-mga",
+    "module": "nix_xf86_video_mga",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_mga"
+  },
+  "xf86-video-neomagic": {
+    "attr": "xf86-video-neomagic",
+    "module": "nix_xf86_video_neomagic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_neomagic"
+  },
+  "xf86-video-nested": {
+    "attr": "xf86-video-nested",
+    "module": "nix_xf86_video_nested",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_nested"
+  },
+  "xf86-video-nouveau": {
+    "attr": "xf86-video-nouveau",
+    "module": "nix_xf86_video_nouveau",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_nouveau"
+  },
+  "xf86-video-nv": {
+    "attr": "xf86-video-nv",
+    "module": "nix_xf86_video_nv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_nv"
+  },
+  "xf86-video-omap": {
+    "attr": "xf86-video-omap",
+    "module": "nix_xf86_video_omap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_omap"
+  },
+  "xf86-video-openchrome": {
+    "attr": "xf86-video-openchrome",
+    "module": "nix_xf86_video_openchrome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_openchrome"
+  },
+  "xf86-video-qxl": {
+    "attr": "xf86-video-qxl",
+    "module": "nix_xf86_video_qxl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_qxl"
+  },
+  "xf86-video-r128": {
+    "attr": "xf86-video-r128",
+    "module": "nix_xf86_video_r128",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_r128"
+  },
+  "xf86-video-s3virge": {
+    "attr": "xf86-video-s3virge",
+    "module": "nix_xf86_video_s3virge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_s3virge"
+  },
+  "xf86-video-savage": {
+    "attr": "xf86-video-savage",
+    "module": "nix_xf86_video_savage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_savage"
+  },
+  "xf86-video-siliconmotion": {
+    "attr": "xf86-video-siliconmotion",
+    "module": "nix_xf86_video_siliconmotion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_siliconmotion"
+  },
+  "xf86-video-sis": {
+    "attr": "xf86-video-sis",
+    "module": "nix_xf86_video_sis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_sis"
+  },
+  "xf86-video-sisusb": {
+    "attr": "xf86-video-sisusb",
+    "module": "nix_xf86_video_sisusb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_sisusb"
+  },
+  "xf86-video-suncg6": {
+    "attr": "xf86-video-suncg6",
+    "module": "nix_xf86_video_suncg6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_suncg6"
+  },
+  "xf86-video-sunffb": {
+    "attr": "xf86-video-sunffb",
+    "module": "nix_xf86_video_sunffb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_sunffb"
+  },
+  "xf86-video-sunleo": {
+    "attr": "xf86-video-sunleo",
+    "module": "nix_xf86_video_sunleo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_sunleo"
+  },
+  "xf86-video-tdfx": {
+    "attr": "xf86-video-tdfx",
+    "module": "nix_xf86_video_tdfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_tdfx"
+  },
+  "xf86-video-trident": {
+    "attr": "xf86-video-trident",
+    "module": "nix_xf86_video_trident",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_trident"
+  },
   "xfce4-dev-tools": {
     "attr": "dependency:/nix/store/ck5ar3bhbh0z2kr4dy4ava2f3xf5d2cp-xfce4-dev-tools-4.20.0.drv",
     "module": "nix_xfce4_dev_tools",
