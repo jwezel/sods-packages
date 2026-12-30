@@ -37,6 +37,10 @@ from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_SDL_net import nix_SDL_net
+from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
 
 nix_t4kcommon = package(
   name='t4kcommon',
@@ -83,6 +87,10 @@ nix_t4kcommon = package(
     nix_libffi,
     nix_libjpeg_turbo,
     xz,
+    nix_pkg_config,
+    nix_cmake,
+    nix_SDL_net,
+    nix_SDL_ttf,
   ),
   impure_host_toolchain=True,
   synopsis='Library of code shared between tuxmath and tuxtype',

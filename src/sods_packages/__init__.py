@@ -21161,6 +21161,7 @@ from sods_packages.imported.nix_nvidia_optical_flow_sdk import nix_nvidia_optica
 from sods_packages.imported.nix_nvidia_system_monitor_qt import nix_nvidia_system_monitor_qt
 from sods_packages.imported.nix_nvidia_texture_tools import nix_nvidia_texture_tools
 from sods_packages.imported.nix_nvidia_vaapi_driver import nix_nvidia_vaapi_driver
+from sods_packages.imported.nix_nvidia_x11 import nix_nvidia_x11
 from sods_packages.imported.nix_nvidia_oc import nix_nvidia_oc
 from sods_packages.imported.nix_nvim_hs import nix_nvim_hs
 from sods_packages.imported.nix_nvim_hs_contrib import nix_nvim_hs_contrib
@@ -29384,8 +29385,28 @@ from sods_packages.imported.nix_turingdb import nix_turingdb
 from sods_packages.imported.nix_turingplus import nix_turingplus
 from sods_packages.imported.nix_turingplus_bootstrap import nix_turingplus_bootstrap
 from sods_packages.imported.nix_turn_rs import nix_turn_rs
+from sods_packages.imported.nix_turnon import nix_turnon
+from sods_packages.imported.nix_turnstile import nix_turnstile
+from sods_packages.imported.nix_turntable import nix_turntable
 from sods_packages.imported.nix_turso import nix_turso
+from sods_packages.imported.nix_turso_cli import nix_turso_cli
 from sods_packages.imported.nix_turtle import nix_turtle
+from sods_packages.imported.nix_turtle_build import nix_turtle_build
+from sods_packages.imported.nix_tusd import nix_tusd
+from sods_packages.imported.nix_tusk import nix_tusk
+from sods_packages.imported.nix_tut import nix_tut
+from sods_packages.imported.nix_tutanota_desktop import nix_tutanota_desktop
+from sods_packages.imported.nix_tux_manager import nix_tux_manager
+from sods_packages.imported.nix_tuxbox import nix_tuxbox
+from sods_packages.imported.nix_tuxclocker import nix_tuxclocker
+from sods_packages.imported.nix_tuxclocker_nvidia_plugin import nix_tuxclocker_nvidia_plugin
+from sods_packages.imported.nix_tuxclocker_plugins import nix_tuxclocker_plugins
+from sods_packages.imported.nix_tuxedo import nix_tuxedo
+from sods_packages.imported.nix_tuxedo_rs import nix_tuxedo_rs
+from sods_packages.imported.nix_tuxguitar import nix_tuxguitar
+from sods_packages.imported.nix_tuxmux import nix_tuxmux
+from sods_packages.imported.nix_tuxpaint import nix_tuxpaint
+from sods_packages.imported.nix_tuxtype import nix_tuxtype
 from sods_packages.imported.nix_twain import nix_twain
 from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_twisted import nix_twisted
@@ -51242,6 +51263,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nvidia-system-monitor-qt', nix_nvidia_system_monitor_qt),
   ('nvidia-texture-tools', nix_nvidia_texture_tools),
   ('nvidia-vaapi-driver', nix_nvidia_vaapi_driver),
+  ('nvidia-x11', nix_nvidia_x11),
   ('nvidia_oc', nix_nvidia_oc),
   ('nvim-hs', nix_nvim_hs),
   ('nvim-hs-contrib', nix_nvim_hs_contrib),
@@ -59465,8 +59487,28 @@ PACKAGES: Map[str, Package] = Map([
   ('turingplus', nix_turingplus),
   ('turingplus-bootstrap', nix_turingplus_bootstrap),
   ('turn-rs', nix_turn_rs),
+  ('turnon', nix_turnon),
+  ('turnstile', nix_turnstile),
+  ('turntable', nix_turntable),
   ('turso', nix_turso),
+  ('turso-cli', nix_turso_cli),
   ('turtle', nix_turtle),
+  ('turtle-build', nix_turtle_build),
+  ('tusd', nix_tusd),
+  ('tusk', nix_tusk),
+  ('tut', nix_tut),
+  ('tutanota-desktop', nix_tutanota_desktop),
+  ('tux-manager', nix_tux_manager),
+  ('tuxbox', nix_tuxbox),
+  ('tuxclocker', nix_tuxclocker),
+  ('tuxclocker-nvidia-plugin', nix_tuxclocker_nvidia_plugin),
+  ('tuxclocker-plugins', nix_tuxclocker_plugins),
+  ('tuxedo', nix_tuxedo),
+  ('tuxedo-rs', nix_tuxedo_rs),
+  ('tuxguitar', nix_tuxguitar),
+  ('tuxmux', nix_tuxmux),
+  ('tuxpaint', nix_tuxpaint),
+  ('tuxtype', nix_tuxtype),
   ('twain', nix_twain),
   ('twine', nix_twine),
   ('twisted', nix_twisted),

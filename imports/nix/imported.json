@@ -129822,6 +129822,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nvidia_vaapi_driver"
   },
+  "nvidia-x11": {
+    "attr": "dependency:/nix/store/x7qhfsddm8mf8vcpb5g3lvcid65bjbj4-nvidia-x11-620.85.02.drv",
+    "module": "nix_nvidia_x11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_x11"
+  },
   "nvidia_oc": {
     "attr": "nvidia_oc",
     "module": "nix_nvidia_oc",
@@ -180354,17 +180360,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_turn_rs"
   },
+  "turnon": {
+    "attr": "turnon",
+    "module": "nix_turnon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turnon"
+  },
+  "turnstile": {
+    "attr": "turnstile",
+    "module": "nix_turnstile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turnstile"
+  },
+  "turntable": {
+    "attr": "turntable",
+    "module": "nix_turntable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turntable"
+  },
   "turso": {
-    "attr": "limbo",
+    "attr": "turso",
     "module": "nix_turso",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_turso"
   },
+  "turso-cli": {
+    "attr": "turso-cli",
+    "module": "nix_turso_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turso_cli"
+  },
   "turtle": {
-    "attr": "dependency:/nix/store/sws9s41x3qb0ii3zwq2xk8xqnpmmil6v-turtle-1.6.2.drv",
+    "attr": "turtle",
     "module": "nix_turtle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_turtle"
+  },
+  "turtle-build": {
+    "attr": "turtle-build",
+    "module": "nix_turtle_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turtle_build"
+  },
+  "tusd": {
+    "attr": "tusd",
+    "module": "nix_tusd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tusd"
+  },
+  "tusk": {
+    "attr": "tusk",
+    "module": "nix_tusk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tusk"
+  },
+  "tut": {
+    "attr": "tut",
+    "module": "nix_tut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tut"
+  },
+  "tutanota-desktop": {
+    "attr": "tutanota-desktop",
+    "module": "nix_tutanota_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tutanota_desktop"
+  },
+  "tux-manager": {
+    "attr": "tux-manager",
+    "module": "nix_tux_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tux_manager"
+  },
+  "tuxbox": {
+    "attr": "tuxbox",
+    "module": "nix_tuxbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxbox"
+  },
+  "tuxclocker": {
+    "aliases": [
+      "tuxclocker-without-unfree"
+    ],
+    "attr": "tuxclocker",
+    "module": "nix_tuxclocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxclocker"
+  },
+  "tuxclocker-nvidia-plugin": {
+    "attr": "tuxclocker-nvidia-plugin",
+    "module": "nix_tuxclocker_nvidia_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxclocker_nvidia_plugin"
+  },
+  "tuxclocker-plugins": {
+    "attr": "tuxclocker-plugins",
+    "module": "nix_tuxclocker_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxclocker_plugins"
+  },
+  "tuxedo": {
+    "attr": "tuxedo",
+    "module": "nix_tuxedo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxedo"
+  },
+  "tuxedo-rs": {
+    "attr": "tuxedo-rs",
+    "module": "nix_tuxedo_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxedo_rs"
+  },
+  "tuxguitar": {
+    "attr": "tuxguitar",
+    "module": "nix_tuxguitar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxguitar"
+  },
+  "tuxmux": {
+    "attr": "tuxmux",
+    "module": "nix_tuxmux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxmux"
+  },
+  "tuxpaint": {
+    "attr": "tuxpaint",
+    "module": "nix_tuxpaint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxpaint"
+  },
+  "tuxtype": {
+    "attr": "tuxtype",
+    "module": "nix_tuxtype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxtype"
   },
   "twain": {
     "attr": "dependency:/nix/store/psiia3dxy8fwr2830pn3a47846fxrx98-twain-2.2.0.1.drv",
