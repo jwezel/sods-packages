@@ -46,6 +46,12 @@ from sods.pkgs import xz
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_mupdf import nix_mupdf
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_arcan = package(
   name='arcan',
@@ -102,6 +108,12 @@ nix_arcan = package(
     nix_ffmpeg,
     nix_mupdf,
     nix_mesa_libgbm,
+    nix_brotli,
+    nix_gettext,
+    nix_graphite2,
+    nix_systemd_minimal_libs,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Combined Display Server, Multimedia Framework, Game Engine',

@@ -31609,13 +31609,29 @@ from sods_packages.imported.nix_xadrian import nix_xadrian
 from sods_packages.imported.nix_xalan_c import nix_xalan_c
 from sods_packages.imported.nix_xan import nix_xan
 from sods_packages.imported.nix_xandikos import nix_xandikos
+from sods_packages.imported.nix_xannotate import nix_xannotate
+from sods_packages.imported.nix_xaos import nix_xaos
 from sods_packages.imported.nix_xapian import nix_xapian
+from sods_packages.imported.nix_xapian_omega import nix_xapian_omega
 from sods_packages.imported.nix_xapp import nix_xapp
+from sods_packages.imported.nix_xapp_symbolic_icons import nix_xapp_symbolic_icons
+from sods_packages.imported.nix_xapp_thumbnailers import nix_xapp_thumbnailers
 from sods_packages.imported.nix_xar import nix_xar
+from sods_packages.imported.nix_xar_minimal import nix_xar_minimal
+from sods_packages.imported.nix_xarcan import nix_xarcan
+from sods_packages.imported.nix_xarchiver import nix_xarchiver
 from sods_packages.imported.nix_xarray import nix_xarray
+from sods_packages.imported.nix_xash3d_fwgs import nix_xash3d_fwgs
+from sods_packages.imported.nix_xastir import nix_xastir
 from sods_packages.imported.nix_xauth import nix_xauth
+from sods_packages.imported.nix_xautocfg import nix_xautocfg
+from sods_packages.imported.nix_xautoclick import nix_xautoclick
+from sods_packages.imported.nix_xautolock import nix_xautolock
+from sods_packages.imported.nix_xautomation import nix_xautomation
 from sods_packages.imported.nix_xavs import nix_xavs
 from sods_packages.imported.nix_xavs2 import nix_xavs2
+from sods_packages.imported.nix_xawtv import nix_xawtv
+from sods_packages.imported.nix_xbacklight import nix_xbacklight
 from sods_packages.imported.nix_xbitmaps import nix_xbitmaps
 from sods_packages.imported.nix_xbyak import nix_xbyak
 from sods_packages.imported.nix_xcb_imdkit import nix_xcb_imdkit
@@ -63498,13 +63514,29 @@ PACKAGES: Map[str, Package] = Map([
   ('xalan-c', nix_xalan_c),
   ('xan', nix_xan),
   ('xandikos', nix_xandikos),
+  ('xannotate', nix_xannotate),
+  ('xaos', nix_xaos),
   ('xapian', nix_xapian),
+  ('xapian-omega', nix_xapian_omega),
   ('xapp', nix_xapp),
+  ('xapp-symbolic-icons', nix_xapp_symbolic_icons),
+  ('xapp-thumbnailers', nix_xapp_thumbnailers),
   ('xar', nix_xar),
+  ('xar-minimal', nix_xar_minimal),
+  ('xarcan', nix_xarcan),
+  ('xarchiver', nix_xarchiver),
   ('xarray', nix_xarray),
+  ('xash3d-fwgs', nix_xash3d_fwgs),
+  ('xastir', nix_xastir),
   ('xauth', nix_xauth),
+  ('xautocfg', nix_xautocfg),
+  ('xautoclick', nix_xautoclick),
+  ('xautolock', nix_xautolock),
+  ('xautomation', nix_xautomation),
   ('xavs', nix_xavs),
   ('xavs2', nix_xavs2),
+  ('xawtv', nix_xawtv),
+  ('xbacklight', nix_xbacklight),
   ('xbitmaps', nix_xbitmaps),
   ('xbyak', nix_xbyak),
   ('xcb-imdkit', nix_xcb_imdkit),

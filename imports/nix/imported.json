@@ -194022,28 +194022,79 @@
     "variable": "nix_xan"
   },
   "xandikos": {
-    "attr": "dependency:/nix/store/k05cmsl9arifxhz7b8pm5bqi3jbmy0ca-xandikos-0.4.9.drv",
+    "attr": "xandikos",
     "module": "nix_xandikos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xandikos"
   },
+  "xannotate": {
+    "attr": "xannotate",
+    "module": "nix_xannotate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xannotate"
+  },
+  "xaos": {
+    "attr": "xaos",
+    "module": "nix_xaos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xaos"
+  },
   "xapian": {
-    "attr": "dependency:/nix/store/jq2cgjp5y0f6mb56mszf487l2kbdpm0l-xapian-1.4.31.drv",
+    "aliases": [
+      "xapian_1_4"
+    ],
+    "attr": "xapian",
     "module": "nix_xapian",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xapian"
   },
+  "xapian-omega": {
+    "attr": "xapian-omega",
+    "module": "nix_xapian_omega",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xapian_omega"
+  },
   "xapp": {
-    "attr": "dependency:/nix/store/m3bwdahxb1wiyzl781a9spwn2rj5hgm7-xapp-3.4.4.drv",
+    "attr": "xapp",
     "module": "nix_xapp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xapp"
   },
+  "xapp-symbolic-icons": {
+    "attr": "xapp-symbolic-icons",
+    "module": "nix_xapp_symbolic_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xapp_symbolic_icons"
+  },
+  "xapp-thumbnailers": {
+    "attr": "xapp-thumbnailers",
+    "module": "nix_xapp_thumbnailers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xapp_thumbnailers"
+  },
   "xar": {
-    "attr": "dependency:/nix/store/x3p6n1gg5xqiiks7p5l3r1z7yijnvshd-xar-503.drv",
+    "attr": "xar",
     "module": "nix_xar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xar"
+  },
+  "xar-minimal": {
+    "attr": "xarMinimal",
+    "module": "nix_xar_minimal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xar_minimal"
+  },
+  "xarcan": {
+    "attr": "xarcan",
+    "module": "nix_xarcan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xarcan"
+  },
+  "xarchiver": {
+    "attr": "xarchiver",
+    "module": "nix_xarchiver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xarchiver"
   },
   "xarray": {
     "attr": "dependency:/nix/store/0rxzzis8ad5q9zbl0fcx320xnf8jsmwq-python3.14-xarray-2026.09.0.drv",
@@ -194051,23 +194102,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xarray"
   },
+  "xash3d-fwgs": {
+    "attr": "xash3d-fwgs",
+    "module": "nix_xash3d_fwgs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xash3d_fwgs"
+  },
+  "xastir": {
+    "attr": "xastir",
+    "module": "nix_xastir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xastir"
+  },
   "xauth": {
-    "attr": "dependency:/nix/store/l7s7sdj0h1xymi5ahz8qfp4ajqr8v375-xauth-1.1.5.drv",
+    "attr": "xauth",
     "module": "nix_xauth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xauth"
   },
+  "xautocfg": {
+    "attr": "xautocfg",
+    "module": "nix_xautocfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xautocfg"
+  },
+  "xautoclick": {
+    "attr": "xautoclick",
+    "module": "nix_xautoclick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xautoclick"
+  },
+  "xautolock": {
+    "attr": "xautolock",
+    "module": "nix_xautolock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xautolock"
+  },
+  "xautomation": {
+    "attr": "xautomation",
+    "module": "nix_xautomation",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xautomation"
+  },
   "xavs": {
-    "attr": "dependency:/nix/store/7nyq4clir66y9mq30kfbnl1xn72sawqv-xavs-55.drv",
+    "attr": "xavs",
     "module": "nix_xavs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xavs"
   },
   "xavs2": {
-    "attr": "dependency:/nix/store/i6ablm0c98sd2q276s34qln81ls4zkdi-xavs2-1.4.drv",
+    "attr": "xavs2",
     "module": "nix_xavs2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xavs2"
+  },
+  "xawtv": {
+    "attr": "xawtv",
+    "module": "nix_xawtv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xawtv"
+  },
+  "xbacklight": {
+    "attr": "xbacklight",
+    "module": "nix_xbacklight",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xbacklight"
   },
   "xbitmaps": {
     "attr": "dependency:/nix/store/7r2wnh45fqic55ng9ayzbhasdiafalcv-xbitmaps-1.1.3.drv",
