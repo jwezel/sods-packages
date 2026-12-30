@@ -7887,6 +7887,7 @@ from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
 from sods_packages.imported.nix_clang import nix_clang
 from sods_packages.imported.nix_clang_19_1_7 import nix_clang_19_1_7
+from sods_packages.imported.nix_clang_20_1_8 import nix_clang_20_1_8
 from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_22_0_0_rocm import nix_clang_22_0_0_rocm
 from sods_packages.imported.nix_clang_22_1_8 import nix_clang_22_1_8
@@ -27994,9 +27995,30 @@ from sods_packages.imported.nix_tango_cpp import nix_tango_cpp
 from sods_packages.imported.nix_tango_database import nix_tango_database
 from sods_packages.imported.nix_tango_icon_theme import nix_tango_icon_theme
 from sods_packages.imported.nix_tango_idl import nix_tango_idl
+from sods_packages.imported.nix_tangram import nix_tangram
+from sods_packages.imported.nix_tanidvr import nix_tanidvr
+from sods_packages.imported.nix_tanka import nix_tanka
+from sods_packages.imported.nix_tantivy_go import nix_tantivy_go
+from sods_packages.imported.nix_taoup import nix_taoup
+from sods_packages.imported.nix_tap import nix_tap
+from sods_packages.imported.nix_tap_plugins import nix_tap_plugins
 from sods_packages.imported.nix_taplo import nix_taplo
+from sods_packages.imported.nix_taproot_assets import nix_taproot_assets
+from sods_packages.imported.nix_tapview import nix_tapview
 from sods_packages.imported.nix_tar_conduit import nix_tar_conduit
 from sods_packages.imported.nix_tar_unix import nix_tar_unix
+from sods_packages.imported.nix_tar2ext4 import nix_tar2ext4
+from sods_packages.imported.nix_taradino import nix_taradino
+from sods_packages.imported.nix_tarantool import nix_tarantool
+from sods_packages.imported.nix_target_isns import nix_target_isns
+from sods_packages.imported.nix_targetcli_fb import nix_targetcli_fb
+from sods_packages.imported.nix_tarlz import nix_tarlz
+from sods_packages.imported.nix_tarmac import nix_tarmac
+from sods_packages.imported.nix_tarsnap import nix_tarsnap
+from sods_packages.imported.nix_tarsnapper import nix_tarsnapper
+from sods_packages.imported.nix_tarssh import nix_tarssh
+from sods_packages.imported.nix_tartan import nix_tartan
+from sods_packages.imported.nix_tarts import nix_tarts
 from sods_packages.imported.nix_taskflow import nix_taskflow
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_tasty_ant_xml import nix_tasty_ant_xml
@@ -36850,6 +36872,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clamtk', nix_clamtk),
   ('clang', nix_clang),
   ('clang-19.1.7', nix_clang_19_1_7),
+  ('clang-20.1.8', nix_clang_20_1_8),
   ('clang-21.1.8', nix_clang_21_1_8),
   ('clang-22.0.0-rocm', nix_clang_22_0_0_rocm),
   ('clang-22.1.8', nix_clang_22_1_8),
@@ -56957,9 +56980,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tango-database', nix_tango_database),
   ('tango-icon-theme', nix_tango_icon_theme),
   ('tango-idl', nix_tango_idl),
+  ('tangram', nix_tangram),
+  ('tanidvr', nix_tanidvr),
+  ('tanka', nix_tanka),
+  ('tantivy-go', nix_tantivy_go),
+  ('taoup', nix_taoup),
+  ('tap', nix_tap),
+  ('tap-plugins', nix_tap_plugins),
   ('taplo', nix_taplo),
+  ('taproot-assets', nix_taproot_assets),
+  ('tapview', nix_tapview),
   ('tar-conduit', nix_tar_conduit),
   ('tar-unix', nix_tar_unix),
+  ('tar2ext4', nix_tar2ext4),
+  ('taradino', nix_taradino),
+  ('tarantool', nix_tarantool),
+  ('target-isns', nix_target_isns),
+  ('targetcli-fb', nix_targetcli_fb),
+  ('tarlz', nix_tarlz),
+  ('tarmac', nix_tarmac),
+  ('tarsnap', nix_tarsnap),
+  ('tarsnapper', nix_tarsnapper),
+  ('tarssh', nix_tarssh),
+  ('tartan', nix_tartan),
+  ('tarts', nix_tarts),
   ('taskflow', nix_taskflow),
   ('tasty', nix_tasty),
   ('tasty-ant-xml', nix_tasty_ant_xml),

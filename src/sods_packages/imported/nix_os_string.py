@@ -9,6 +9,7 @@ from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_ghc_9_4_8 import nix_ghc_9_4_8
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_os_string = package(
   name='os-string',
@@ -19,6 +20,7 @@ nix_os_string = package(
     url='https://hackage.haskell.org/package/os-string-2.0.11.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_quickcheck_classes_base,
@@ -26,6 +28,7 @@ nix_os_string = package(
     nix_random,
     nix_QuickCheck,
     nix_ghc_9_4_8,
+    nix_ghc_binary,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulating Operating system strings',

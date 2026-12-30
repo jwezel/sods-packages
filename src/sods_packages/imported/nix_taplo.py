@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_taplo = package(
   name='taplo',
@@ -23,6 +24,7 @@ nix_taplo = package(
     nix_rustc,
     nix_openssl,
     nix_cargo_1_99_1,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='TOML toolkit written in Rust',

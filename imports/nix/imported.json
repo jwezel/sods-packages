@@ -47781,6 +47781,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang_19_1_7"
   },
+  "clang-20.1.8": {
+    "attr": "dependency:/nix/store/4a0r8d1s33zzvkv1dxip1iapihgh036m-clang-20.1.8.drv",
+    "module": "nix_clang_20_1_8",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_20_1_8"
+  },
   "clang-21.1.8": {
     "attr": "dependency:/nix/store/bmyzkfbdf3nbzypbdxlgc0bx5idcaygr-clang-21.1.8.drv",
     "module": "nix_clang_21_1_8",
@@ -171805,16 +171811,70 @@
     "variable": "nix_tango_icon_theme"
   },
   "tango-idl": {
-    "attr": "dependency:/nix/store/gfvif3krx9h5fs2skn2c1s558crf0r05-tango-idl-6.0.4.drv",
+    "attr": "tango-idl",
     "module": "nix_tango_idl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tango_idl"
   },
+  "tangram": {
+    "attr": "tangram",
+    "module": "nix_tangram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tangram"
+  },
+  "tanidvr": {
+    "attr": "tanidvr",
+    "module": "nix_tanidvr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tanidvr"
+  },
+  "tanka": {
+    "attr": "tanka",
+    "module": "nix_tanka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tanka"
+  },
+  "tantivy-go": {
+    "attr": "tantivy-go",
+    "module": "nix_tantivy_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tantivy_go"
+  },
+  "taoup": {
+    "attr": "taoup",
+    "module": "nix_taoup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taoup"
+  },
+  "tap": {
+    "attr": "tap",
+    "module": "nix_tap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tap"
+  },
+  "tap-plugins": {
+    "attr": "tap-plugins",
+    "module": "nix_tap_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tap_plugins"
+  },
   "taplo": {
-    "attr": "dependency:/nix/store/kxb69a4za2dgv28jv7fr7rd2i857r184-taplo-0.10.0.drv",
+    "attr": "taplo",
     "module": "nix_taplo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_taplo"
+  },
+  "taproot-assets": {
+    "attr": "taproot-assets",
+    "module": "nix_taproot_assets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taproot_assets"
+  },
+  "tapview": {
+    "attr": "tapview",
+    "module": "nix_tapview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tapview"
   },
   "tar-conduit": {
     "attr": "dependency:/nix/store/830x1bz1nvy6j5cn92pgidrjxnymk2yz-tar-conduit-0.4.1.drv",
@@ -171827,6 +171887,78 @@
     "module": "nix_tar_unix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tar_unix"
+  },
+  "tar2ext4": {
+    "attr": "tar2ext4",
+    "module": "nix_tar2ext4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tar2ext4"
+  },
+  "taradino": {
+    "attr": "taradino",
+    "module": "nix_taradino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taradino"
+  },
+  "tarantool": {
+    "attr": "tarantool",
+    "module": "nix_tarantool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarantool"
+  },
+  "target-isns": {
+    "attr": "target-isns",
+    "module": "nix_target_isns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_target_isns"
+  },
+  "targetcli-fb": {
+    "attr": "targetcli-fb",
+    "module": "nix_targetcli_fb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_targetcli_fb"
+  },
+  "tarlz": {
+    "attr": "tarlz",
+    "module": "nix_tarlz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarlz"
+  },
+  "tarmac": {
+    "attr": "tarmac",
+    "module": "nix_tarmac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarmac"
+  },
+  "tarsnap": {
+    "attr": "tarsnap",
+    "module": "nix_tarsnap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarsnap"
+  },
+  "tarsnapper": {
+    "attr": "tarsnapper",
+    "module": "nix_tarsnapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarsnapper"
+  },
+  "tarssh": {
+    "attr": "tarssh",
+    "module": "nix_tarssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarssh"
+  },
+  "tartan": {
+    "attr": "tartan",
+    "module": "nix_tartan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tartan"
+  },
+  "tarts": {
+    "attr": "tarts",
+    "module": "nix_tarts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tarts"
   },
   "taskflow": {
     "attr": "dependency:/nix/store/i08qkxgpvhpv1p5rg87cxwihjrpmpfcw-taskflow-4.1.0.drv",
