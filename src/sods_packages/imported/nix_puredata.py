@@ -8,6 +8,10 @@ from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_fftw_double import nix_fftw_double
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_puredata = package(
   name='puredata',
@@ -24,6 +28,10 @@ nix_puredata = package(
     nix_gettext,
     nix_fftw_double,
     nix_alsa_lib,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Real-time graphical programming environment for audio, video, and graphical processing',

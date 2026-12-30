@@ -7,6 +7,14 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libarchive import nix_libarchive
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libticonv import nix_libticonv
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libtifiles2 = package(
   name='libtifiles2',
@@ -23,6 +31,14 @@ nix_libtifiles2 = package(
     nix_libarchive,
     nix_glib,
     nix_libticonv,
+    nix_libtool,
+    nix_gnum4,
+    nix_attr,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_acl,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='This library is part of the TiLP framework',

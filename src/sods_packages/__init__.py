@@ -628,6 +628,7 @@ from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
 from sods_packages.imported.nix_Class_Load import nix_Class_Load
 from sods_packages.imported.nix_Class_Load_XS import nix_Class_Load_XS
 from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
+from sods_packages.imported.nix_Class_MethodMaker import nix_Class_MethodMaker
 from sods_packages.imported.nix_Class_Mix import nix_Class_Mix
 from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
 from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
@@ -978,6 +979,7 @@ from sods_packages.imported.nix_File_Slurper import nix_File_Slurper
 from sods_packages.imported.nix_File_Tail import nix_File_Tail
 from sods_packages.imported.nix_File_Touch import nix_File_Touch
 from sods_packages.imported.nix_File_TreeCreate import nix_File_TreeCreate
+from sods_packages.imported.nix_File_Type import nix_File_Type
 from sods_packages.imported.nix_File_Which import nix_File_Which
 from sods_packages.imported.nix_File_chdir import nix_File_chdir
 from sods_packages.imported.nix_File_pushd import nix_File_pushd
@@ -4464,6 +4466,7 @@ from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Tavis_UriTemplates import nix_Tavis_UriTemplates
 from sods_packages.imported.nix_Template_Toolkit import nix_Template_Toolkit
 from sods_packages.imported.nix_Tencent_QCloud_Cos_Sdk import nix_Tencent_QCloud_Cos_Sdk
+from sods_packages.imported.nix_Term_ProgressBar import nix_Term_ProgressBar
 from sods_packages.imported.nix_Term_ReadLine_Gnu import nix_Term_ReadLine_Gnu
 from sods_packages.imported.nix_Term_Shell import nix_Term_Shell
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
@@ -14528,6 +14531,7 @@ from sods_packages.imported.nix_humanity_icon_theme import nix_humanity_icon_the
 from sods_packages.imported.nix_humanize import nix_humanize
 from sods_packages.imported.nix_humanize_0_unstable_2026_06_06 import nix_humanize_0_unstable_2026_06_06
 from sods_packages.imported.nix_humblebundle_downloader import nix_humblebundle_downloader
+from sods_packages.imported.nix_humblewx import nix_humblewx
 from sods_packages.imported.nix_humioctl import nix_humioctl
 from sods_packages.imported.nix_huniq import nix_huniq
 from sods_packages.imported.nix_hunk import nix_hunk
@@ -28551,15 +28555,25 @@ from sods_packages.imported.nix_tikzit import nix_tikzit
 from sods_packages.imported.nix_tilda import nix_tilda
 from sods_packages.imported.nix_tile_downloader import nix_tile_downloader
 from sods_packages.imported.nix_tile38 import nix_tile38
+from sods_packages.imported.nix_tiled import nix_tiled
 from sods_packages.imported.nix_tiledb import nix_tiledb
+from sods_packages.imported.nix_tilem import nix_tilem
+from sods_packages.imported.nix_tilemaker import nix_tilemaker
+from sods_packages.imported.nix_tiling_gallery import nix_tiling_gallery
+from sods_packages.imported.nix_tilix import nix_tilix
 from sods_packages.imported.nix_tilt import nix_tilt
 from sods_packages.imported.nix_timbl import nix_timbl
+from sods_packages.imported.nix_timblserver import nix_timblserver
+from sods_packages.imported.nix_timbreid import nix_timbreid
 from sods_packages.imported.nix_time import nix_time
 from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_time_decode import nix_time_decode
+from sods_packages.imported.nix_time_ghc_modules import nix_time_ghc_modules
 from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
 from sods_packages.imported.nix_time_locale_compat import nix_time_locale_compat
 from sods_packages.imported.nix_time_machine import nix_time_machine
 from sods_packages.imported.nix_time_manager import nix_time_manager
+from sods_packages.imported.nix_time12 import nix_time12
 from sods_packages.imported.nix_time_now import nix_time_now
 from sods_packages.imported.nix_time_now_0_16_0 import nix_time_now_0_16_0
 from sods_packages.imported.nix_timed import nix_timed
@@ -28567,9 +28581,19 @@ from sods_packages.imported.nix_timedesc import nix_timedesc
 from sods_packages.imported.nix_timedesc_tzdb import nix_timedesc_tzdb
 from sods_packages.imported.nix_timedesc_tzlocal import nix_timedesc_tzlocal
 from sods_packages.imported.nix_timeit import nix_timeit
+from sods_packages.imported.nix_timekpr import nix_timekpr
+from sods_packages.imported.nix_timelapse_deflicker import nix_timelapse_deflicker
 from sods_packages.imported.nix_timelens import nix_timelens
+from sods_packages.imported.nix_timelimit import nix_timelimit
+from sods_packages.imported.nix_timeline import nix_timeline
+from sods_packages.imported.nix_timeloop import nix_timeloop
 from sods_packages.imported.nix_timeout_decorator import nix_timeout_decorator
+from sods_packages.imported.nix_timer import nix_timer
 from sods_packages.imported.nix_timerep import nix_timerep
+from sods_packages.imported.nix_times_newer_roman import nix_times_newer_roman
+from sods_packages.imported.nix_timescaledb_parallel_copy import nix_timescaledb_parallel_copy
+from sods_packages.imported.nix_timescaledb_tune import nix_timescaledb_tune
+from sods_packages.imported.nix_timeshift import nix_timeshift
 from sods_packages.imported.nix_timezone import nix_timezone
 from sods_packages.imported.nix_timezone_olson import nix_timezone_olson
 from sods_packages.imported.nix_timezone_series import nix_timezone_series
@@ -29274,6 +29298,7 @@ from sods_packages.imported.nix_yaml_cpp import nix_yaml_cpp
 from sods_packages.imported.nix_yaml_filter import nix_yaml_filter
 from sods_packages.imported.nix_yaml_sexp import nix_yaml_sexp
 from sods_packages.imported.nix_yamllint import nix_yamllint
+from sods_packages.imported.nix_yamlordereddictloader import nix_yamlordereddictloader
 from sods_packages.imported.nix_yamlx import nix_yamlx
 from sods_packages.imported.nix_yangson import nix_yangson
 from sods_packages.imported.nix_yara import nix_yara
@@ -30016,6 +30041,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Class-Load', nix_Class_Load),
   ('Class-Load-XS', nix_Class_Load_XS),
   ('Class-Method-Modifiers', nix_Class_Method_Modifiers),
+  ('Class-MethodMaker', nix_Class_MethodMaker),
   ('Class-Mix', nix_Class_Mix),
   ('Class-Singleton', nix_Class_Singleton),
   ('Class-Tiny', nix_Class_Tiny),
@@ -30366,6 +30392,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Tail', nix_File_Tail),
   ('File-Touch', nix_File_Touch),
   ('File-TreeCreate', nix_File_TreeCreate),
+  ('File-Type', nix_File_Type),
   ('File-Which', nix_File_Which),
   ('File-chdir', nix_File_chdir),
   ('File-pushd', nix_File_pushd),
@@ -33852,6 +33879,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Tavis.UriTemplates', nix_Tavis_UriTemplates),
   ('Template-Toolkit', nix_Template_Toolkit),
   ('Tencent.QCloud.Cos.Sdk', nix_Tencent_QCloud_Cos_Sdk),
+  ('Term-ProgressBar', nix_Term_ProgressBar),
   ('Term-ReadLine-Gnu', nix_Term_ReadLine_Gnu),
   ('Term-Shell', nix_Term_Shell),
   ('Term-Table', nix_Term_Table),
@@ -43916,6 +43944,7 @@ PACKAGES: Map[str, Package] = Map([
   ('humanize', nix_humanize),
   ('humanize-0-unstable-2026-06-06', nix_humanize_0_unstable_2026_06_06),
   ('humblebundle-downloader', nix_humblebundle_downloader),
+  ('humblewx', nix_humblewx),
   ('humioctl', nix_humioctl),
   ('huniq', nix_huniq),
   ('hunk', nix_hunk),
@@ -57939,15 +57968,25 @@ PACKAGES: Map[str, Package] = Map([
   ('tilda', nix_tilda),
   ('tile-downloader', nix_tile_downloader),
   ('tile38', nix_tile38),
+  ('tiled', nix_tiled),
   ('tiledb', nix_tiledb),
+  ('tilem', nix_tilem),
+  ('tilemaker', nix_tilemaker),
+  ('tiling-gallery', nix_tiling_gallery),
+  ('tilix', nix_tilix),
   ('tilt', nix_tilt),
   ('timbl', nix_timbl),
+  ('timblserver', nix_timblserver),
+  ('timbreid', nix_timbreid),
   ('time', nix_time),
   ('time-compat', nix_time_compat),
+  ('time-decode', nix_time_decode),
+  ('time-ghc-modules', nix_time_ghc_modules),
   ('time-hourglass', nix_time_hourglass),
   ('time-locale-compat', nix_time_locale_compat),
   ('time-machine', nix_time_machine),
   ('time-manager', nix_time_manager),
+  ('time12', nix_time12),
   ('time_now', nix_time_now),
   ('time_now-0.16.0', nix_time_now_0_16_0),
   ('timed', nix_timed),
@@ -57955,9 +57994,19 @@ PACKAGES: Map[str, Package] = Map([
   ('timedesc-tzdb', nix_timedesc_tzdb),
   ('timedesc-tzlocal', nix_timedesc_tzlocal),
   ('timeit', nix_timeit),
+  ('timekpr', nix_timekpr),
+  ('timelapse-deflicker', nix_timelapse_deflicker),
   ('timelens', nix_timelens),
+  ('timelimit', nix_timelimit),
+  ('timeline', nix_timeline),
+  ('timeloop', nix_timeloop),
   ('timeout-decorator', nix_timeout_decorator),
+  ('timer', nix_timer),
   ('timerep', nix_timerep),
+  ('times-newer-roman', nix_times_newer_roman),
+  ('timescaledb-parallel-copy', nix_timescaledb_parallel_copy),
+  ('timescaledb-tune', nix_timescaledb_tune),
+  ('timeshift', nix_timeshift),
   ('timezone', nix_timezone),
   ('timezone-olson', nix_timezone_olson),
   ('timezone-series', nix_timezone_series),
@@ -58662,6 +58711,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yaml-filter', nix_yaml_filter),
   ('yaml-sexp', nix_yaml_sexp),
   ('yamllint', nix_yamllint),
+  ('yamlordereddictloader', nix_yamlordereddictloader),
   ('yamlx', nix_yamlx),
   ('yangson', nix_yangson),
   ('yara', nix_yara),
