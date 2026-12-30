@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_nanobench = package(
   name='nanobench',
@@ -16,6 +17,9 @@ nix_nanobench = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Simple, fast, accurate single-header microbenchmarking functionality for C++11/14/17/20',
   home_page='https://nanobench.ankerl.com/',

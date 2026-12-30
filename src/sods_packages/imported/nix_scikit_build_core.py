@@ -18,6 +18,20 @@ from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_cattrs import nix_cattrs
+from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
+from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_build import nix_build
+from sods_packages.imported.nix_pygments import nix_pygments
 
 nix_scikit_build_core = package(
   name='scikit-build-core',
@@ -46,6 +60,20 @@ nix_scikit_build_core = package(
     nix_setuptools_scm,
     nix_trove_classifiers,
     nix_tomlkit,
+    nix_numpy,
+    nix_platformdirs,
+    nix_python_discovery,
+    nix_filelock,
+    nix_attrs,
+    nix_iniconfig,
+    nix_cattrs,
+    nix_virtualenv,
+    nix_pytest,
+    nix_pyproject_hooks,
+    nix_distlib,
+    nix_typing_extensions,
+    nix_build,
+    nix_pygments,
   ),
   impure_host_toolchain=True,
   synopsis='Next generation Python CMake adaptor and Python API for plugins',

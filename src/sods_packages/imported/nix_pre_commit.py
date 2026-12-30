@@ -4,6 +4,35 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_pytest_env import nix_pytest_env
+from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_go import nix_go
+from sods_packages.imported.nix_re_assert import nix_re_assert
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_nodeenv import nix_nodeenv
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_coursier import nix_coursier
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_cabal_install import nix_cabal_install
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pre_commit = package(
   name='pre-commit',
@@ -17,6 +46,37 @@ nix_pre_commit = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_perl,
+    nix_regex,
+    nix_libxcrypt,
+    nix_execnet,
+    nix_python_discovery,
+    nix_pytest_env,
+    nix_git_minimal,
+    nix_platformdirs,
+    nix_go,
+    nix_re_assert,
+    nix_setuptools,
+    nix_pytest_xdist,
+    nix_virtualenv,
+    nix_nodeenv,
+    nix_wheel,
+    nix_coursier,
+    nix_pyyaml,
+    nix_python_dotenv,
+    nix_installer,
+    nix_dotnet_sdk,
+    nix_cffi,
+    nix_cabal_install,
+    nix_python3,
+    nix_cargo,
+    nix_distlib,
+    nix_filelock,
+    nix_nodejs,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Framework for managing and maintaining multi-language pre-commit hooks',
   home_page='https://pre-commit.com/',

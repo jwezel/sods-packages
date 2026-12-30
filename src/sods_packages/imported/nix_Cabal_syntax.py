@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_alex import nix_alex
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_Cabal_syntax = package(
   name='Cabal-syntax',
@@ -18,6 +19,7 @@ nix_Cabal_syntax = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_alex,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='A library for working with .cabal files',

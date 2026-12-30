@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_network_uri import nix_network_uri
 from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_th_compat import nix_th_compat
 
 nix_HTTP = package(
   name='HTTP',
@@ -21,6 +23,8 @@ nix_HTTP = package(
   inputs=(
     nix_network_uri,
     nix_network,
+    nix_ghc,
+    nix_th_compat,
   ),
   impure_host_toolchain=True,
   synopsis='A library for client-side HTTP',

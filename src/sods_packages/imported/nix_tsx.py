@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
+from sods_packages.imported.nix_pnpm import nix_pnpm
 
 nix_tsx = package(
   name='tsx',
@@ -22,6 +23,7 @@ nix_tsx = package(
   inputs=(
     nix_pnpm_10_34_7,
     nix_nodejs_slim,
+    nix_pnpm,
   ),
   impure_host_toolchain=True,
   synopsis='TypeScript Execute (tsx): The easiest way to run TypeScript in Node.js',

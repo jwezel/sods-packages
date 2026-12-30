@@ -24,6 +24,16 @@ from sods_packages.imported.nix_echo import nix_echo
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
 from sods_packages.imported.nix_hackage_security import nix_hackage_security
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_atomic_counter import nix_atomic_counter
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_ed25519 import nix_ed25519
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_directory_ospath_streaming import nix_directory_ospath_streaming
 
 nix_cabal_install = package(
   name='cabal-install',
@@ -56,6 +66,16 @@ nix_cabal_install = package(
     nix_base16_bytestring,
     nix_hackage_security,
     nix_hooks_exe,
+    nix_ghc,
+    nix_base64_bytestring,
+    nix_hashable,
+    nix_splitmix,
+    nix_atomic_counter,
+    nix_network,
+    nix_ed25519,
+    nix_th_compat,
+    nix_unordered_containers,
+    nix_directory_ospath_streaming,
   ),
   impure_host_toolchain=True,
   synopsis='The command-line interface for Cabal and Hackage',

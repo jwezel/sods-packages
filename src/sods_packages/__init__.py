@@ -4642,6 +4642,7 @@ from sods_packages.imported.nix_SystemTextJson_JsonDiffPatch import nix_SystemTe
 from sods_packages.imported.nix_SystemdJournal2Gelf import nix_SystemdJournal2Gelf
 from sods_packages.imported.nix_TMDbLib import nix_TMDbLib
 from sods_packages.imported.nix_TPTP import nix_TPTP
+from sods_packages.imported.nix_TT2020 import nix_TT2020
 from sods_packages.imported.nix_TagLibSharp import nix_TagLibSharp
 from sods_packages.imported.nix_TagLibSharp_Lidarr import nix_TagLibSharp_Lidarr
 from sods_packages.imported.nix_Tambura import nix_Tambura
@@ -29281,8 +29282,30 @@ from sods_packages.imported.nix_tsort import nix_tsort
 from sods_packages.imported.nix_tsshd import nix_tsshd
 from sods_packages.imported.nix_tsukae import nix_tsukae
 from sods_packages.imported.nix_tsukimi import nix_tsukimi
+from sods_packages.imported.nix_tsung import nix_tsung
 from sods_packages.imported.nix_tsx import nix_tsx
+from sods_packages.imported.nix_tt import nix_tt
+from sods_packages.imported.nix_tt_burnin import nix_tt_burnin
+from sods_packages.imported.nix_tt_logger import nix_tt_logger
+from sods_packages.imported.nix_tt_metal import nix_tt_metal
+from sods_packages.imported.nix_tt_rss import nix_tt_rss
+from sods_packages.imported.nix_tt_rss_plugin_auth_ldap import nix_tt_rss_plugin_auth_ldap
+from sods_packages.imported.nix_tt_rss_plugin_data_migration import nix_tt_rss_plugin_data_migration
+from sods_packages.imported.nix_tt_rss_plugin_feediron import nix_tt_rss_plugin_feediron
+from sods_packages.imported.nix_tt_rss_plugin_ff_instagram import nix_tt_rss_plugin_ff_instagram
+from sods_packages.imported.nix_tt_rss_plugin_freshapi import nix_tt_rss_plugin_freshapi
+from sods_packages.imported.nix_tt_rss_theme_feedly import nix_tt_rss_theme_feedly
+from sods_packages.imported.nix_tt_smi import nix_tt_smi
+from sods_packages.imported.nix_tt_system_tools import nix_tt_system_tools
+from sods_packages.imported.nix_tt_topology import nix_tt_topology
+from sods_packages.imported.nix_tt_umd import nix_tt_umd
+from sods_packages.imported.nix_ttaenc import nix_ttaenc
+from sods_packages.imported.nix_ttags import nix_ttags
+from sods_packages.imported.nix_ttchat import nix_ttchat
+from sods_packages.imported.nix_ttconv import nix_ttconv
+from sods_packages.imported.nix_ttdl import nix_ttdl
 from sods_packages.imported.nix_ttf_bitstream_vera import nix_ttf_bitstream_vera
+from sods_packages.imported.nix_ttf_envy_code_r import nix_ttf_envy_code_r
 from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
 from sods_packages.imported.nix_ttfautohint_py import nix_ttfautohint_py
 from sods_packages.imported.nix_ttp import nix_ttp
@@ -34629,6 +34652,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SystemdJournal2Gelf', nix_SystemdJournal2Gelf),
   ('TMDbLib', nix_TMDbLib),
   ('TPTP', nix_TPTP),
+  ('TT2020', nix_TT2020),
   ('TagLibSharp', nix_TagLibSharp),
   ('TagLibSharp-Lidarr', nix_TagLibSharp_Lidarr),
   ('Tambura', nix_Tambura),
@@ -59268,8 +59292,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tsshd', nix_tsshd),
   ('tsukae', nix_tsukae),
   ('tsukimi', nix_tsukimi),
+  ('tsung', nix_tsung),
   ('tsx', nix_tsx),
+  ('tt', nix_tt),
+  ('tt-burnin', nix_tt_burnin),
+  ('tt-logger', nix_tt_logger),
+  ('tt-metal', nix_tt_metal),
+  ('tt-rss', nix_tt_rss),
+  ('tt-rss-plugin-auth-ldap', nix_tt_rss_plugin_auth_ldap),
+  ('tt-rss-plugin-data-migration', nix_tt_rss_plugin_data_migration),
+  ('tt-rss-plugin-feediron', nix_tt_rss_plugin_feediron),
+  ('tt-rss-plugin-ff-instagram', nix_tt_rss_plugin_ff_instagram),
+  ('tt-rss-plugin-freshapi', nix_tt_rss_plugin_freshapi),
+  ('tt-rss-theme-feedly', nix_tt_rss_theme_feedly),
+  ('tt-smi', nix_tt_smi),
+  ('tt-system-tools', nix_tt_system_tools),
+  ('tt-topology', nix_tt_topology),
+  ('tt-umd', nix_tt_umd),
+  ('ttaenc', nix_ttaenc),
+  ('ttags', nix_ttags),
+  ('ttchat', nix_ttchat),
+  ('ttconv', nix_ttconv),
+  ('ttdl', nix_ttdl),
   ('ttf-bitstream-vera', nix_ttf_bitstream_vera),
+  ('ttf-envy-code-r', nix_ttf_envy_code_r),
   ('ttfautohint', nix_ttfautohint),
   ('ttfautohint-py', nix_ttfautohint_py),
   ('ttp', nix_ttp),

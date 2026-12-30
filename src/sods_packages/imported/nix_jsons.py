@@ -8,6 +8,14 @@ from sods_packages.imported.nix_typish import nix_typish
 from sods_packages.imported.nix_attrs import nix_attrs
 from sods_packages.imported.nix_tzdata import nix_tzdata
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
 
 nix_jsons = package(
   name='jsons',
@@ -27,6 +35,14 @@ nix_jsons = package(
     nix_attrs,
     nix_tzdata,
     nix_python3,
+    nix_iniconfig,
+    nix_pluggy,
+    nix_pytest,
+    nix_wheel,
+    nix_installer,
+    nix_setuptools,
+    nix_packaging,
+    nix_pygments,
   ),
   impure_host_toolchain=True,
   synopsis='Turn Python objects into dicts or json strings and back',
