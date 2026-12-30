@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_openmpi import nix_openmpi
 
 nix_viskores = package(
   name='viskores',
@@ -23,6 +24,7 @@ nix_viskores = package(
     nix_onetbb,
     nix_cmake,
     nix_ninja,
+    nix_openmpi,
   ),
   impure_host_toolchain=True,
   synopsis='Visualization library for many-threaded devices',

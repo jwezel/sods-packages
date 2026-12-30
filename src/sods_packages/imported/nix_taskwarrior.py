@@ -9,6 +9,7 @@ from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_taskwarrior = package(
   name='taskwarrior',
@@ -30,6 +31,7 @@ nix_taskwarrior = package(
     nix_nettle,
     nix_gnutls,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Highly flexible command-line tool to manage TODO lists',

@@ -187298,7 +187298,9 @@
   "virtualbox": {
     "aliases": [
       "virtualboxHardened",
-      "virtualboxHeadless"
+      "virtualboxHeadless",
+      "virtualboxKvm",
+      "virtualboxWithExtpack"
     ],
     "attr": "virtualbox",
     "module": "nix_virtualbox",
@@ -187312,16 +187314,46 @@
     "variable": "nix_virtualbox_extpack"
   },
   "virtualenv": {
-    "attr": "dependency:/nix/store/7grak7mn15bp9ap6bmm01n2njjbqz3hf-python3.14-virtualenv-21.14.12.drv",
+    "attr": "virtualenv",
     "module": "nix_virtualenv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_virtualenv"
   },
+  "virtualenv-clone": {
+    "attr": "virtualenv-clone",
+    "module": "nix_virtualenv_clone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_virtualenv_clone"
+  },
+  "virtualgl": {
+    "attr": "virtualgl",
+    "module": "nix_virtualgl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_virtualgl"
+  },
+  "virtualgl-lib": {
+    "attr": "virtualglLib",
+    "module": "nix_virtualgl_lib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_virtualgl_lib"
+  },
   "virtualpg": {
-    "attr": "dependency:/nix/store/gh08nn5cf94gnc95ns3hb4gg52qpridi-virtualpg-2.0.1.drv",
+    "attr": "virtualpg",
     "module": "nix_virtualpg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_virtualpg"
+  },
+  "vis": {
+    "attr": "vis",
+    "module": "nix_vis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vis"
+  },
+  "visidata": {
+    "attr": "visidata",
+    "module": "nix_visidata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_visidata"
   },
   "visitors": {
     "attr": "dependency:/nix/store/g9ammrzkwhy0c5bspifnk78vy2b538dh-ocaml5.3.0-visitors-20250212.drv",
@@ -187336,16 +187368,106 @@
     "variable": "nix_visitors_20251010"
   },
   "viskores": {
-    "attr": "dependency:/nix/store/1gb51hirs429dk91a74sgj01zd03dy5a-viskores-1.1.1.drv",
+    "attr": "viskores",
     "module": "nix_viskores",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_viskores"
+  },
+  "visp": {
+    "attr": "visp",
+    "module": "nix_visp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_visp"
+  },
+  "vista-fonts": {
+    "attr": "vista-fonts",
+    "module": "nix_vista_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vista_fonts"
+  },
+  "vista-fonts-chs": {
+    "attr": "vista-fonts-chs",
+    "module": "nix_vista_fonts_chs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vista_fonts_chs"
+  },
+  "vista-fonts-cht": {
+    "attr": "vista-fonts-cht",
+    "module": "nix_vista_fonts_cht",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vista_fonts_cht"
+  },
+  "visual-hexdiff": {
+    "attr": "visual-hexdiff",
+    "module": "nix_visual_hexdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_visual_hexdiff"
+  },
+  "visual-paradigm-ce": {
+    "attr": "visual-paradigm-ce",
+    "module": "nix_visual_paradigm_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_visual_paradigm_ce"
   },
   "visualboyadvance-m": {
     "attr": "vbam",
     "module": "nix_visualboyadvance_m",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_visualboyadvance_m"
+  },
+  "visualvm": {
+    "attr": "visualvm",
+    "module": "nix_visualvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_visualvm"
+  },
+  "vit": {
+    "attr": "vit",
+    "module": "nix_vit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vit"
+  },
+  "vita3k": {
+    "attr": "vita3k",
+    "module": "nix_vita3k",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vita3k"
+  },
+  "vital": {
+    "attr": "vital",
+    "module": "nix_vital",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vital"
+  },
+  "vite": {
+    "attr": "vite",
+    "module": "nix_vite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vite"
+  },
+  "vitejs": {
+    "attr": "vitejs",
+    "module": "nix_vitejs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vitejs"
+  },
+  "vitess": {
+    "attr": "vitess",
+    "module": "nix_vitess",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vitess"
+  },
+  "vitetris": {
+    "attr": "vitetris",
+    "module": "nix_vitetris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vitetris"
+  },
+  "viu": {
+    "attr": "viu",
+    "module": "nix_viu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viu"
   },
   "vkbasalt-cli": {
     "attr": "dependency:/nix/store/2g0l604xwkhqdr0k4q3mwkrdaly9mv91-vkbasalt-cli-3.1.1.drv",

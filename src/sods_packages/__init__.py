@@ -30517,11 +30517,31 @@ from sods_packages.imported.nix_virtual_ans import nix_virtual_ans
 from sods_packages.imported.nix_virtualbox import nix_virtualbox
 from sods_packages.imported.nix_virtualbox_extpack import nix_virtualbox_extpack
 from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_virtualenv_clone import nix_virtualenv_clone
+from sods_packages.imported.nix_virtualgl import nix_virtualgl
+from sods_packages.imported.nix_virtualgl_lib import nix_virtualgl_lib
 from sods_packages.imported.nix_virtualpg import nix_virtualpg
+from sods_packages.imported.nix_vis import nix_vis
+from sods_packages.imported.nix_visidata import nix_visidata
 from sods_packages.imported.nix_visitors import nix_visitors
 from sods_packages.imported.nix_visitors_20251010 import nix_visitors_20251010
 from sods_packages.imported.nix_viskores import nix_viskores
+from sods_packages.imported.nix_visp import nix_visp
+from sods_packages.imported.nix_vista_fonts import nix_vista_fonts
+from sods_packages.imported.nix_vista_fonts_chs import nix_vista_fonts_chs
+from sods_packages.imported.nix_vista_fonts_cht import nix_vista_fonts_cht
+from sods_packages.imported.nix_visual_hexdiff import nix_visual_hexdiff
+from sods_packages.imported.nix_visual_paradigm_ce import nix_visual_paradigm_ce
 from sods_packages.imported.nix_visualboyadvance_m import nix_visualboyadvance_m
+from sods_packages.imported.nix_visualvm import nix_visualvm
+from sods_packages.imported.nix_vit import nix_vit
+from sods_packages.imported.nix_vita3k import nix_vita3k
+from sods_packages.imported.nix_vital import nix_vital
+from sods_packages.imported.nix_vite import nix_vite
+from sods_packages.imported.nix_vitejs import nix_vitejs
+from sods_packages.imported.nix_vitess import nix_vitess
+from sods_packages.imported.nix_vitetris import nix_vitetris
+from sods_packages.imported.nix_viu import nix_viu
 from sods_packages.imported.nix_vkbasalt_cli import nix_vkbasalt_cli
 from sods_packages.imported.nix_vl_convert_python import nix_vl_convert_python
 from sods_packages.imported.nix_vlc import nix_vlc
@@ -61491,11 +61511,31 @@ PACKAGES: Map[str, Package] = Map([
   ('virtualbox', nix_virtualbox),
   ('virtualbox-extpack', nix_virtualbox_extpack),
   ('virtualenv', nix_virtualenv),
+  ('virtualenv-clone', nix_virtualenv_clone),
+  ('virtualgl', nix_virtualgl),
+  ('virtualgl-lib', nix_virtualgl_lib),
   ('virtualpg', nix_virtualpg),
+  ('vis', nix_vis),
+  ('visidata', nix_visidata),
   ('visitors', nix_visitors),
   ('visitors-20251010', nix_visitors_20251010),
   ('viskores', nix_viskores),
+  ('visp', nix_visp),
+  ('vista-fonts', nix_vista_fonts),
+  ('vista-fonts-chs', nix_vista_fonts_chs),
+  ('vista-fonts-cht', nix_vista_fonts_cht),
+  ('visual-hexdiff', nix_visual_hexdiff),
+  ('visual-paradigm-ce', nix_visual_paradigm_ce),
   ('visualboyadvance-m', nix_visualboyadvance_m),
+  ('visualvm', nix_visualvm),
+  ('vit', nix_vit),
+  ('vita3k', nix_vita3k),
+  ('vital', nix_vital),
+  ('vite', nix_vite),
+  ('vitejs', nix_vitejs),
+  ('vitess', nix_vitess),
+  ('vitetris', nix_vitetris),
+  ('viu', nix_viu),
   ('vkbasalt-cli', nix_vkbasalt_cli),
   ('vl-convert-python', nix_vl_convert_python),
   ('vlc', nix_vlc),
