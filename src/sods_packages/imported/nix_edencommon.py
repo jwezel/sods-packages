@@ -11,6 +11,14 @@ from sods_packages.imported.nix_folly import nix_folly
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_gflags import nix_gflags
 from sods_packages.imported.nix_wangle import nix_wangle
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_fizz import nix_fizz
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_libsodium import nix_libsodium
+from sods_packages.imported.nix_mvfst import nix_mvfst
+from sods_packages.imported.nix_xxhash import nix_xxhash
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_edencommon = package(
   name='edencommon',
@@ -32,6 +40,14 @@ nix_edencommon = package(
     nix_gtest,
     nix_gflags,
     nix_wangle,
+    nix_fmt,
+    nix_fizz,
+    nix_boost,
+    nix_libsodium,
+    nix_mvfst,
+    nix_xxhash,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis="Shared library for Meta's source control filesystem tools (EdenFS and Watchman)",

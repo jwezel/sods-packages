@@ -24624,6 +24624,7 @@ from sods_packages.imported.nix_python_socks import nix_python_socks
 from sods_packages.imported.nix_python_swiftclient import nix_python_swiftclient
 from sods_packages.imported.nix_python_troveclient import nix_python_troveclient
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
+from sods_packages.imported.nix_python_watcherclient import nix_python_watcherclient
 from sods_packages.imported.nix_python_wayland_extra import nix_python_wayland_extra
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
 from sods_packages.imported.nix_python_yubico import nix_python_yubico
@@ -30892,10 +30893,26 @@ from sods_packages.imported.nix_wasm_text_gen import nix_wasm_text_gen
 from sods_packages.imported.nix_wasm_tools import nix_wasm_tools
 from sods_packages.imported.nix_wasmedge import nix_wasmedge
 from sods_packages.imported.nix_wasmer import nix_wasmer
+from sods_packages.imported.nix_wasmer_pack import nix_wasmer_pack
+from sods_packages.imported.nix_wasmi import nix_wasmi
+from sods_packages.imported.nix_wasmserve import nix_wasmserve
+from sods_packages.imported.nix_wasmtime import nix_wasmtime
 from sods_packages.imported.nix_wassima import nix_wassima
+from sods_packages.imported.nix_wast_refmt import nix_wast_refmt
+from sods_packages.imported.nix_wastebin import nix_wastebin
 from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_watchdogd import nix_watchdogd
 from sods_packages.imported.nix_watcher import nix_watcher
+from sods_packages.imported.nix_watchexec import nix_watchexec
 from sods_packages.imported.nix_watchfiles import nix_watchfiles
+from sods_packages.imported.nix_watchgha import nix_watchgha
+from sods_packages.imported.nix_watchlog import nix_watchlog
+from sods_packages.imported.nix_watchman import nix_watchman
+from sods_packages.imported.nix_watchmate import nix_watchmate
+from sods_packages.imported.nix_watson import nix_watson
+from sods_packages.imported.nix_watt import nix_watt
+from sods_packages.imported.nix_wavefunctioncollapse import nix_wavefunctioncollapse
+from sods_packages.imported.nix_wavegain import nix_wavegain
 from sods_packages.imported.nix_wavpack import nix_wavpack
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
@@ -55904,6 +55921,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-swiftclient', nix_python_swiftclient),
   ('python-troveclient', nix_python_troveclient),
   ('python-ulid', nix_python_ulid),
+  ('python-watcherclient', nix_python_watcherclient),
   ('python-wayland-extra', nix_python_wayland_extra),
   ('python-xlib', nix_python_xlib),
   ('python-yubico', nix_python_yubico),
@@ -62172,10 +62190,26 @@ PACKAGES: Map[str, Package] = Map([
   ('wasm-tools', nix_wasm_tools),
   ('wasmedge', nix_wasmedge),
   ('wasmer', nix_wasmer),
+  ('wasmer-pack', nix_wasmer_pack),
+  ('wasmi', nix_wasmi),
+  ('wasmserve', nix_wasmserve),
+  ('wasmtime', nix_wasmtime),
   ('wassima', nix_wassima),
+  ('wast-refmt', nix_wast_refmt),
+  ('wastebin', nix_wastebin),
   ('watchdog', nix_watchdog),
+  ('watchdogd', nix_watchdogd),
   ('watcher', nix_watcher),
+  ('watchexec', nix_watchexec),
   ('watchfiles', nix_watchfiles),
+  ('watchgha', nix_watchgha),
+  ('watchlog', nix_watchlog),
+  ('watchman', nix_watchman),
+  ('watchmate', nix_watchmate),
+  ('watson', nix_watson),
+  ('watt', nix_watt),
+  ('wavefunctioncollapse', nix_wavefunctioncollapse),
+  ('wavegain', nix_wavegain),
   ('wavpack', nix_wavpack),
   ('wayland', nix_wayland),
   ('wayland-protocols', nix_wayland_protocols),
