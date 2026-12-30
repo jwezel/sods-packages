@@ -10,6 +10,7 @@ from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_libvpx import nix_libvpx
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libtoxcore = package(
   name='libtoxcore',
@@ -32,6 +33,7 @@ nix_libtoxcore = package(
     nix_libvpx,
     ncurses,
     nix_check,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='P2P FOSS instant messaging application aimed to replace Skype',

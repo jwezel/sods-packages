@@ -29031,7 +29031,29 @@ from sods_packages.imported.nix_torus_trooper import nix_torus_trooper
 from sods_packages.imported.nix_toss import nix_toss
 from sods_packages.imported.nix_totem import nix_totem
 from sods_packages.imported.nix_totem_pl_parser import nix_totem_pl_parser
+from sods_packages.imported.nix_totp_cli import nix_totp_cli
+from sods_packages.imported.nix_touchegg import nix_touchegg
+from sods_packages.imported.nix_touchosc import nix_touchosc
+from sods_packages.imported.nix_touying import nix_touying
+from sods_packages.imported.nix_tower_pixel_dungeon import nix_tower_pixel_dungeon
 from sods_packages.imported.nix_tox import nix_tox
+from sods_packages.imported.nix_tox_node import nix_tox_node
+from sods_packages.imported.nix_toxic import nix_toxic
+from sods_packages.imported.nix_toxiproxy import nix_toxiproxy
+from sods_packages.imported.nix_toxvpn import nix_toxvpn
+from sods_packages.imported.nix_toybox import nix_toybox
+from sods_packages.imported.nix_tp_auto_kbbl import nix_tp_auto_kbbl
+from sods_packages.imported.nix_tparse import nix_tparse
+from sods_packages.imported.nix_tparted import nix_tparted
+from sods_packages.imported.nix_tpi import nix_tpi
+from sods_packages.imported.nix_tplay import nix_tplay
+from sods_packages.imported.nix_tpm_fido import nix_tpm_fido
+from sods_packages.imported.nix_tpm_quote_tools import nix_tpm_quote_tools
+from sods_packages.imported.nix_tpm_tools import nix_tpm_tools
+from sods_packages.imported.nix_tpm_trust import nix_tpm_trust
+from sods_packages.imported.nix_tpm2_abrmd import nix_tpm2_abrmd
+from sods_packages.imported.nix_tpm2_openssl import nix_tpm2_openssl
+from sods_packages.imported.nix_tpm2_pkcs11 import nix_tpm2_pkcs11
 from sods_packages.imported.nix_tpm2_tools import nix_tpm2_tools
 from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
 from sods_packages.imported.nix_tqdm import nix_tqdm
@@ -58817,7 +58839,29 @@ PACKAGES: Map[str, Package] = Map([
   ('toss', nix_toss),
   ('totem', nix_totem),
   ('totem-pl-parser', nix_totem_pl_parser),
+  ('totp-cli', nix_totp_cli),
+  ('touchegg', nix_touchegg),
+  ('touchosc', nix_touchosc),
+  ('touying', nix_touying),
+  ('tower-pixel-dungeon', nix_tower_pixel_dungeon),
   ('tox', nix_tox),
+  ('tox-node', nix_tox_node),
+  ('toxic', nix_toxic),
+  ('toxiproxy', nix_toxiproxy),
+  ('toxvpn', nix_toxvpn),
+  ('toybox', nix_toybox),
+  ('tp-auto-kbbl', nix_tp_auto_kbbl),
+  ('tparse', nix_tparse),
+  ('tparted', nix_tparted),
+  ('tpi', nix_tpi),
+  ('tplay', nix_tplay),
+  ('tpm-fido', nix_tpm_fido),
+  ('tpm-quote-tools', nix_tpm_quote_tools),
+  ('tpm-tools', nix_tpm_tools),
+  ('tpm-trust', nix_tpm_trust),
+  ('tpm2-abrmd', nix_tpm2_abrmd),
+  ('tpm2-openssl', nix_tpm2_openssl),
+  ('tpm2-pkcs11', nix_tpm2_pkcs11),
   ('tpm2-tools', nix_tpm2_tools),
   ('tpm2-tss', nix_tpm2_tss),
   ('tqdm', nix_tqdm),
