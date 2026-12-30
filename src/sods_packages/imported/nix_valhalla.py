@@ -24,6 +24,23 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_cxxopts import nix_cxxopts
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_czmq import nix_czmq
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_valhalla = package(
   name='valhalla',
@@ -60,6 +77,23 @@ nix_valhalla = package(
     nix_luajit,
     nix_cxxopts,
     nix_python3,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_protobuf,
+    nix_lerc,
+    nix_icu4c,
+    nix_libssh2,
+    nix_libpsl,
+    nix_czmq,
+    nix_nghttp2,
+    nix_abseil_cpp,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source Routing Engine for OpenStreetMap',

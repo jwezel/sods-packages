@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_openvaf = package(
   name='openvaf',
@@ -16,6 +19,11 @@ nix_openvaf = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_llvm,
+    nix_rustc,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Verilog-A compiler',
   home_page='https://github.com/OpenVAF/OpenVAF-Reloaded',

@@ -15444,6 +15444,7 @@ from sods_packages.imported.nix_intel_compute_runtime_legacy1 import nix_intel_c
 from sods_packages.imported.nix_intel_gmmlib import nix_intel_gmmlib
 from sods_packages.imported.nix_intel_gpu_tools import nix_intel_gpu_tools
 from sods_packages.imported.nix_intel_graphics_compiler import nix_intel_graphics_compiler
+from sods_packages.imported.nix_intel_hybrid_driver import nix_intel_hybrid_driver
 from sods_packages.imported.nix_intel_ipsec_mb import nix_intel_ipsec_mb
 from sods_packages.imported.nix_intel_llvm import nix_intel_llvm
 from sods_packages.imported.nix_intel_lpmd import nix_intel_lpmd
@@ -30230,11 +30231,26 @@ from sods_packages.imported.nix_v2ray_geoip import nix_v2ray_geoip
 from sods_packages.imported.nix_v2raya import nix_v2raya
 from sods_packages.imported.nix_v2rayn import nix_v2rayn
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
+from sods_packages.imported.nix_v4l2_relayd import nix_v4l2_relayd
+from sods_packages.imported.nix_v4l2_to_ndi import nix_v4l2_to_ndi
+from sods_packages.imported.nix_vacask import nix_vacask
+from sods_packages.imported.nix_vacuum_go import nix_vacuum_go
+from sods_packages.imported.nix_vacuum_tube import nix_vacuum_tube
+from sods_packages.imported.nix_vagrant import nix_vagrant
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_vala_language_server import nix_vala_language_server
+from sods_packages.imported.nix_vala_lint import nix_vala_lint
+from sods_packages.imported.nix_valdi import nix_valdi
+from sods_packages.imported.nix_vale import nix_vale
+from sods_packages.imported.nix_vale_ls import nix_vale_ls
+from sods_packages.imported.nix_valent import nix_valent
+from sods_packages.imported.nix_valentina import nix_valentina
+from sods_packages.imported.nix_valeronoi import nix_valeronoi
 from sods_packages.imported.nix_valgrind import nix_valgrind
 from sods_packages.imported.nix_valhalla import nix_valhalla
 from sods_packages.imported.nix_vali import nix_vali
 from sods_packages.imported.nix_validation_selective import nix_validation_selective
+from sods_packages.imported.nix_validator_nu import nix_validator_nu
 from sods_packages.imported.nix_validators import nix_validators
 from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_valkey import nix_valkey
@@ -46182,6 +46198,7 @@ PACKAGES: Map[str, Package] = Map([
   ('intel-gmmlib', nix_intel_gmmlib),
   ('intel-gpu-tools', nix_intel_gpu_tools),
   ('intel-graphics-compiler', nix_intel_graphics_compiler),
+  ('intel-hybrid-driver', nix_intel_hybrid_driver),
   ('intel-ipsec-mb', nix_intel_ipsec_mb),
   ('intel-llvm', nix_intel_llvm),
   ('intel-lpmd', nix_intel_lpmd),
@@ -60968,11 +60985,26 @@ PACKAGES: Map[str, Package] = Map([
   ('v2raya', nix_v2raya),
   ('v2rayn', nix_v2rayn),
   ('v4l-utils', nix_v4l_utils),
+  ('v4l2-relayd', nix_v4l2_relayd),
+  ('v4l2-to-ndi', nix_v4l2_to_ndi),
+  ('vacask', nix_vacask),
+  ('vacuum-go', nix_vacuum_go),
+  ('vacuum-tube', nix_vacuum_tube),
+  ('vagrant', nix_vagrant),
   ('vala', nix_vala),
+  ('vala-language-server', nix_vala_language_server),
+  ('vala-lint', nix_vala_lint),
+  ('valdi', nix_valdi),
+  ('vale', nix_vale),
+  ('vale-ls', nix_vale_ls),
+  ('valent', nix_valent),
+  ('valentina', nix_valentina),
+  ('valeronoi', nix_valeronoi),
   ('valgrind', nix_valgrind),
   ('valhalla', nix_valhalla),
   ('vali', nix_vali),
   ('validation-selective', nix_validation_selective),
+  ('validator-nu', nix_validator_nu),
   ('validators', nix_validators),
   ('valijson', nix_valijson),
   ('valkey', nix_valkey),

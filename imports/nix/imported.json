@@ -94408,6 +94408,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_intel_graphics_compiler"
   },
+  "intel-hybrid-driver": {
+    "attr": "vaapi-intel-hybrid",
+    "module": "nix_intel_hybrid_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_hybrid_driver"
+  },
   "intel-ipsec-mb": {
     "attr": "intel-ipsec-mb",
     "module": "nix_intel_ipsec_mb",
@@ -185541,26 +185547,116 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_v4l_utils"
   },
+  "v4l2-relayd": {
+    "attr": "v4l2-relayd",
+    "module": "nix_v4l2_relayd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_v4l2_relayd"
+  },
+  "v4l2-to-ndi": {
+    "attr": "v4l2-to-ndi",
+    "module": "nix_v4l2_to_ndi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_v4l2_to_ndi"
+  },
+  "vacask": {
+    "attr": "vacask",
+    "module": "nix_vacask",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vacask"
+  },
+  "vacuum-go": {
+    "attr": "vacuum-go",
+    "module": "nix_vacuum_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vacuum_go"
+  },
+  "vacuum-tube": {
+    "attr": "vacuum-tube",
+    "module": "nix_vacuum_tube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vacuum_tube"
+  },
+  "vagrant": {
+    "attr": "vagrant",
+    "module": "nix_vagrant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vagrant"
+  },
   "vala": {
-    "attr": "dependency:/nix/store/wm9jnqjgfg6wb2nfkhyq4pzpcsq9cqxz-vala-0.56.19.drv",
+    "aliases": [
+      "vala_0_56"
+    ],
+    "attr": "vala",
     "module": "nix_vala",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vala"
   },
+  "vala-language-server": {
+    "attr": "vala-language-server",
+    "module": "nix_vala_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vala_language_server"
+  },
+  "vala-lint": {
+    "attr": "vala-lint",
+    "module": "nix_vala_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vala_lint"
+  },
+  "valdi": {
+    "attr": "valdi",
+    "module": "nix_valdi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valdi"
+  },
+  "vale": {
+    "attr": "vale",
+    "module": "nix_vale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vale"
+  },
+  "vale-ls": {
+    "attr": "vale-ls",
+    "module": "nix_vale_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vale_ls"
+  },
+  "valent": {
+    "attr": "valent",
+    "module": "nix_valent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valent"
+  },
+  "valentina": {
+    "attr": "valentina",
+    "module": "nix_valentina",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valentina"
+  },
+  "valeronoi": {
+    "attr": "valeronoi",
+    "module": "nix_valeronoi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valeronoi"
+  },
   "valgrind": {
-    "attr": "dependency:/nix/store/v2iylycnyhxx5jl285iydaql5l993pn9-valgrind-3.27.1.drv",
+    "aliases": [
+      "valgrind-light"
+    ],
+    "attr": "valgrind",
     "module": "nix_valgrind",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_valgrind"
   },
   "valhalla": {
-    "attr": "dependency:/nix/store/bsvw7q6844qcfpc1akcdxaxsi4gpsgga-valhalla-3.9.3.drv",
+    "attr": "valhalla",
     "module": "nix_valhalla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_valhalla"
   },
   "vali": {
-    "attr": "dependency:/nix/store/v5a1sj0ikiwqb1kb4mknpqw58l89yw5h-vali-0.1.1.drv",
+    "attr": "vali",
     "module": "nix_vali",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vali"
@@ -185571,6 +185667,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_validation_selective"
   },
+  "validator-nu": {
+    "attr": "validator-nu",
+    "module": "nix_validator_nu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_validator_nu"
+  },
   "validators": {
     "attr": "dependency:/nix/store/qk3k5xlixy2478v0kl805a04dv3pi24w-python3.14-validators-0.35.0.drv",
     "module": "nix_validators",
@@ -185578,13 +185680,13 @@
     "variable": "nix_validators"
   },
   "valijson": {
-    "attr": "dependency:/nix/store/1qpzvrnsfp8aa9fc134q7iiz8ykdwrca-valijson-1.1.4.drv",
+    "attr": "valijson",
     "module": "nix_valijson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_valijson"
   },
   "valkey": {
-    "attr": "dependency:/nix/store/xkh7vxayy7c3lb72m6pmb3gj3k27b4il-python3.14-valkey-6.1.1.drv",
+    "attr": "valkey",
     "module": "nix_valkey",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_valkey"
