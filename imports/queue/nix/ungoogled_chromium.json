@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "ungoogled-chromium",
   "error": "ungoogled-chromium: missing source metadata",
+  "last_triage_at": "2026-12-30T12:00:22Z",
+  "last_triage_error": "ungoogled-chromium is a source-less makeWrapper wrapper (buildCommand) around chromium.browser; the real Chromium recipe builds from a multi-source unpackPhase/chromiumDeps map with no single src and its dependency graph has 706 packages, above the importer limit of 128. Converting or building it needs custom gclient/GN multi-source handling not supported by SODS.",
   "metadata": {
     "attr": "ungoogled-chromium",
     "availableOnHost": true,
@@ -72249,5 +72252,5 @@
     "version": "159.0.8154.58"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
