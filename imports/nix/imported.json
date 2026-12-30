@@ -42637,6 +42637,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bwbasic"
   },
+  "bwidget": {
+    "attr": "dependency:/nix/store/8xvyrfj51nb0c16l5i7rxfwyimq168s3-bwidget-1.10.0.drv",
+    "module": "nix_bwidget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bwidget"
+  },
   "bwm-ng": {
     "attr": "bwm_ng",
     "module": "nix_bwm_ng",
@@ -174645,11 +174651,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_thc_ipv6"
   },
+  "thc-secure-delete": {
+    "attr": "thc-secure-delete",
+    "module": "nix_thc_secure_delete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thc_secure_delete"
+  },
+  "thcrap-proton": {
+    "attr": "thcrap-steam-proton-wrapper",
+    "module": "nix_thcrap_proton",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thcrap_proton"
+  },
   "the-foundation": {
-    "attr": "dependency:/nix/store/w6c8027bai3njf1r93q3l32bhx8r3k4p-the-foundation-1.14.1.drv",
+    "attr": "the-foundation",
     "module": "nix_the_foundation",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_the_foundation"
+  },
+  "the-legend-of-edgar": {
+    "attr": "the-legend-of-edgar",
+    "module": "nix_the_legend_of_edgar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_the_legend_of_edgar"
   },
   "the-neue-black": {
     "attr": "the-neue-black",
@@ -174657,17 +174681,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_the_neue_black"
   },
+  "the-powder-toy": {
+    "attr": "the-powder-toy",
+    "module": "nix_the_powder_toy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_the_powder_toy"
+  },
+  "the-way": {
+    "attr": "the-way",
+    "module": "nix_the_way",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_the_way"
+  },
   "the_platinum_searcher": {
     "attr": "platinum-searcher",
     "module": "nix_the_platinum_searcher",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_the_platinum_searcher"
   },
+  "theano": {
+    "attr": "theano",
+    "module": "nix_theano",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theano"
+  },
+  "theattyr": {
+    "attr": "theattyr",
+    "module": "nix_theattyr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theattyr"
+  },
+  "theclicker": {
+    "attr": "theclicker",
+    "module": "nix_theclicker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theclicker"
+  },
+  "theforceengine": {
+    "attr": "theforceengine",
+    "module": "nix_theforceengine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theforceengine"
+  },
+  "theft": {
+    "attr": "theft",
+    "module": "nix_theft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theft"
+  },
   "thefuzz": {
     "attr": "dependency:/nix/store/wpzmrn5yz456d9dfgyrspb8i0nmbv9q0-python3.14-thefuzz-0.22.1.drv",
     "module": "nix_thefuzz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_thefuzz"
+  },
+  "theharvester": {
+    "attr": "theharvester",
+    "module": "nix_theharvester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theharvester"
+  },
+  "thelounge": {
+    "attr": "thelounge",
+    "module": "nix_thelounge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thelounge"
+  },
+  "theme-sh": {
+    "attr": "theme-sh",
+    "module": "nix_theme_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_theme_sh"
+  },
+  "themechanger": {
+    "attr": "themechanger",
+    "module": "nix_themechanger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_themechanger"
+  },
+  "themix-gui": {
+    "attr": "themix-gui",
+    "module": "nix_themix_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_themix_gui"
   },
   "theora": {
     "attr": "dependency:/nix/store/dvpaqq6ziga7m5gphi55zdjbf630ab2i-ocaml4.14.5-theora-1.0.0.drv",
@@ -174676,16 +174772,52 @@
     "variable": "nix_theora"
   },
   "thepeg": {
-    "attr": "dependency:/nix/store/5ppx2mmaak9ac64ynmj4zzhhj345ix3v-thepeg-2.3.0.drv",
+    "attr": "thepeg",
     "module": "nix_thepeg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_thepeg"
+  },
+  "therion": {
+    "attr": "therion",
+    "module": "nix_therion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_therion"
+  },
+  "thermald": {
+    "attr": "thermald",
+    "module": "nix_thermald",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thermald"
   },
   "these": {
     "attr": "dependency:/nix/store/jsfcmjj4r5k7x1qcicy2fap9h2k71zr0-these-1.2.1.drv",
     "module": "nix_these",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_these"
+  },
+  "thicket": {
+    "attr": "thicket",
+    "module": "nix_thicket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thicket"
+  },
+  "thin-provisioning-tools": {
+    "attr": "thin-provisioning-tools",
+    "module": "nix_thin_provisioning_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thin_provisioning_tools"
+  },
+  "thinkfan": {
+    "attr": "thinkfan",
+    "module": "nix_thinkfan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thinkfan"
+  },
+  "thinkpad-scripts": {
+    "attr": "thinkpad-scripts",
+    "module": "nix_thinkpad_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thinkpad_scripts"
   },
   "thor": {
     "attr": "dependency:/nix/store/1f8cm6x5djnd0vccmbl7dv0nic1i1nav-ruby3.4-thor-1.4.0.drv",
@@ -175022,6 +175154,12 @@
     "module": "nix_tk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tk"
+  },
+  "tkimg": {
+    "attr": "dependency:/nix/store/jzyhkk02n8h6sx7bydnn68yna8b88ikz-tkimg-2.1.1.drv",
+    "module": "nix_tkimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tkimg"
   },
   "tkinter": {
     "attr": "dependency:/nix/store/rzm62izlcgclkh6g4bnnpg3ksl1i7dqv-python3.14-tkinter-3.14.10.drv",

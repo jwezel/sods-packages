@@ -11,6 +11,13 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_hepmc3 import nix_hepmc3
 from sods_packages.imported.nix_fastjet import nix_fastjet
 from sods_packages.imported.nix_lhapdf import nix_lhapdf
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_fastjet_contrib import nix_fastjet_contrib
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_thepeg = package(
   name='thepeg',
@@ -30,6 +37,13 @@ nix_thepeg = package(
     nix_hepmc3,
     nix_fastjet,
     nix_lhapdf,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_fastjet_contrib,
+    nix_autoconf,
+    nix_hdf5_cpp,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Toolkit for High Energy Physics Event Generation',

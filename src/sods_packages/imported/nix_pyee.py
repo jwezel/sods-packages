@@ -31,6 +31,8 @@ from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
 
 nix_pyee = package(
   name='pyee',
@@ -71,6 +73,8 @@ nix_pyee = package(
     nix_python3,
     nix_pytest,
     nix_zope_interface,
+    nix_pytest_asyncio,
+    nix_hyperlink,
   ),
   impure_host_toolchain=True,
   synopsis="Port of Node.js's EventEmitter to Python",

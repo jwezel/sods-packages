@@ -9,6 +9,8 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_lm_sensors = package(
   name='lm-sensors',
@@ -29,6 +31,8 @@ nix_lm_sensors = package(
     bison,
     nix_bash_interactive,
     which,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for reading hardware sensors - maintained fork',

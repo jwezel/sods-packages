@@ -7047,6 +7047,7 @@ from sods_packages.imported.nix_bviplus import nix_bviplus
 from sods_packages.imported.nix_bwa import nix_bwa
 from sods_packages.imported.nix_bwa_mem2 import nix_bwa_mem2
 from sods_packages.imported.nix_bwbasic import nix_bwbasic
+from sods_packages.imported.nix_bwidget import nix_bwidget
 from sods_packages.imported.nix_bwm_ng import nix_bwm_ng
 from sods_packages.imported.nix_bws import nix_bws
 from sods_packages.imported.nix_byacc import nix_byacc
@@ -28448,13 +28449,34 @@ from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
 from sods_packages.imported.nix_thanos import nix_thanos
 from sods_packages.imported.nix_thc_hydra import nix_thc_hydra
 from sods_packages.imported.nix_thc_ipv6 import nix_thc_ipv6
+from sods_packages.imported.nix_thc_secure_delete import nix_thc_secure_delete
+from sods_packages.imported.nix_thcrap_proton import nix_thcrap_proton
 from sods_packages.imported.nix_the_foundation import nix_the_foundation
+from sods_packages.imported.nix_the_legend_of_edgar import nix_the_legend_of_edgar
 from sods_packages.imported.nix_the_neue_black import nix_the_neue_black
+from sods_packages.imported.nix_the_powder_toy import nix_the_powder_toy
+from sods_packages.imported.nix_the_way import nix_the_way
 from sods_packages.imported.nix_the_platinum_searcher import nix_the_platinum_searcher
+from sods_packages.imported.nix_theano import nix_theano
+from sods_packages.imported.nix_theattyr import nix_theattyr
+from sods_packages.imported.nix_theclicker import nix_theclicker
+from sods_packages.imported.nix_theforceengine import nix_theforceengine
+from sods_packages.imported.nix_theft import nix_theft
 from sods_packages.imported.nix_thefuzz import nix_thefuzz
+from sods_packages.imported.nix_theharvester import nix_theharvester
+from sods_packages.imported.nix_thelounge import nix_thelounge
+from sods_packages.imported.nix_theme_sh import nix_theme_sh
+from sods_packages.imported.nix_themechanger import nix_themechanger
+from sods_packages.imported.nix_themix_gui import nix_themix_gui
 from sods_packages.imported.nix_theora import nix_theora
 from sods_packages.imported.nix_thepeg import nix_thepeg
+from sods_packages.imported.nix_therion import nix_therion
+from sods_packages.imported.nix_thermald import nix_thermald
 from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_thicket import nix_thicket
+from sods_packages.imported.nix_thin_provisioning_tools import nix_thin_provisioning_tools
+from sods_packages.imported.nix_thinkfan import nix_thinkfan
+from sods_packages.imported.nix_thinkpad_scripts import nix_thinkpad_scripts
 from sods_packages.imported.nix_thor import nix_thor
 from sods_packages.imported.nix_thread_table import nix_thread_table
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
@@ -28511,6 +28533,7 @@ from sods_packages.imported.nix_tinyxml2 import nix_tinyxml2
 from sods_packages.imported.nix_tinyxxd import nix_tinyxxd
 from sods_packages.imported.nix_titlecase import nix_titlecase
 from sods_packages.imported.nix_tk import nix_tk
+from sods_packages.imported.nix_tkimg import nix_tkimg
 from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_tl_expected import nix_tl_expected
 from sods_packages.imported.nix_tld import nix_tld
@@ -36353,6 +36376,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bwa', nix_bwa),
   ('bwa-mem2', nix_bwa_mem2),
   ('bwbasic', nix_bwbasic),
+  ('bwidget', nix_bwidget),
   ('bwm-ng', nix_bwm_ng),
   ('bws', nix_bws),
   ('byacc', nix_byacc),
@@ -57754,13 +57778,34 @@ PACKAGES: Map[str, Package] = Map([
   ('thanos', nix_thanos),
   ('thc-hydra', nix_thc_hydra),
   ('thc-ipv6', nix_thc_ipv6),
+  ('thc-secure-delete', nix_thc_secure_delete),
+  ('thcrap-proton', nix_thcrap_proton),
   ('the-foundation', nix_the_foundation),
+  ('the-legend-of-edgar', nix_the_legend_of_edgar),
   ('the-neue-black', nix_the_neue_black),
+  ('the-powder-toy', nix_the_powder_toy),
+  ('the-way', nix_the_way),
   ('the_platinum_searcher', nix_the_platinum_searcher),
+  ('theano', nix_theano),
+  ('theattyr', nix_theattyr),
+  ('theclicker', nix_theclicker),
+  ('theforceengine', nix_theforceengine),
+  ('theft', nix_theft),
   ('thefuzz', nix_thefuzz),
+  ('theharvester', nix_theharvester),
+  ('thelounge', nix_thelounge),
+  ('theme-sh', nix_theme_sh),
+  ('themechanger', nix_themechanger),
+  ('themix-gui', nix_themix_gui),
   ('theora', nix_theora),
   ('thepeg', nix_thepeg),
+  ('therion', nix_therion),
+  ('thermald', nix_thermald),
   ('these', nix_these),
+  ('thicket', nix_thicket),
+  ('thin-provisioning-tools', nix_thin_provisioning_tools),
+  ('thinkfan', nix_thinkfan),
+  ('thinkpad-scripts', nix_thinkpad_scripts),
   ('thor', nix_thor),
   ('thread-table', nix_thread_table),
   ('threadpoolctl', nix_threadpoolctl),
@@ -57817,6 +57862,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tinyxxd', nix_tinyxxd),
   ('titlecase', nix_titlecase),
   ('tk', nix_tk),
+  ('tkimg', nix_tkimg),
   ('tkinter', nix_tkinter),
   ('tl-expected', nix_tl_expected),
   ('tld', nix_tld),

@@ -10,6 +10,21 @@ from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_tkinter import nix_tkinter
 
 nix_yoda = package(
   name='yoda',
@@ -30,6 +45,21 @@ nix_yoda = package(
     nix_numpy,
     nix_bash_interactive,
     nix_python3,
+    nix_kiwisolver,
+    nix_packaging,
+    nix_six,
+    nix_libtool,
+    nix_gnum4,
+    nix_pillow,
+    nix_contourpy,
+    nix_gettext,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_pyparsing,
+    nix_autoconf,
+    nix_cycler,
+    nix_automake,
+    nix_tkinter,
   ),
   impure_host_toolchain=True,
   synopsis='Provides small set of data analysis (specifically histogramming) classes',

@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_six import nix_six
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_hiro = package(
   name='hiro',
@@ -24,6 +27,9 @@ nix_hiro = package(
     nix_six,
     nix_mock,
     nix_python3,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Time manipulation utilities for Python',

@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_clang_root = package(
   name='clang-root',
@@ -21,6 +23,8 @@ nix_clang_root = package(
   inputs=(
     nix_llvm_22_1_8,
     nix_python3,
+    nix_llvm,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Clang with the patches required by ROOT's C++ interpreter",

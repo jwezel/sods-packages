@@ -9,6 +9,8 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libmatemixer = package(
   name='libmatemixer',
@@ -26,6 +28,8 @@ nix_libmatemixer = package(
     nix_systemd_minimal_libs,
     nix_alsa_lib,
     nix_glib,
+    nix_libcap,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Mixer library for MATE',

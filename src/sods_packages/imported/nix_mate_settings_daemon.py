@@ -16,6 +16,57 @@ from sods_packages.imported.nix_libnotify import nix_libnotify
 from sods_packages.imported.nix_dconf import nix_dconf
 from sods_packages.imported.nix_libmatemixer import nix_libmatemixer
 from sods_packages.imported.nix_libmatekbd import nix_libmatekbd
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_xkeyboard_config import nix_xkeyboard_config
+from sods_packages.imported.nix_iso_codes import nix_iso_codes
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_mate_settings_daemon = package(
   name='mate-settings-daemon',
@@ -41,6 +92,57 @@ nix_mate_settings_daemon = package(
     nix_dconf,
     nix_libmatemixer,
     nix_libmatekbd,
+    nix_wayland,
+    nix_libxdamage,
+    nix_expat,
+    nix_libice,
+    nix_libsm,
+    nix_pango,
+    nix_librsvg,
+    nix_brotli,
+    nix_libxrandr,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libstartup_notification,
+    nix_libx11,
+    nix_lerc,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_libcap,
+    nix_graphite2,
+    nix_xkeyboard_config,
+    nix_iso_codes,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_fribidi,
+    nix_libtiff,
+    nix_gsettings_desktop_schemas,
+    nix_nspr,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxi,
+    nix_libxfixes,
+    nix_cairo,
+    nix_libxkbfile,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='MATE settings daemon',

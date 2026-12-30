@@ -19,6 +19,26 @@ from sods_packages.imported.nix_types_deprecated import nix_types_deprecated
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_librt import nix_librt
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_ast_serialize import nix_ast_serialize
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mypy import nix_mypy
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_coredis = package(
   name='coredis',
@@ -48,6 +68,26 @@ nix_coredis = package(
     nix_pytest_asyncio,
     nix_python3,
     nix_hatchling,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_wrapt,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_editables,
+    nix_mypy_extensions,
+    nix_librt,
+    nix_wheel,
+    nix_ast_serialize,
+    nix_iniconfig,
+    nix_mypy,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_flit_core,
+    nix_tomlkit,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Async redis client with support for redis server, cluster & sentinel',
