@@ -29582,6 +29582,8 @@ from sods_packages.imported.nix_ubase import nix_ubase
 from sods_packages.imported.nix_ubertooth import nix_ubertooth
 from sods_packages.imported.nix_ubi_reader import nix_ubi_reader
 from sods_packages.imported.nix_ubidump import nix_ubidump
+from sods_packages.imported.nix_uboot_qemu_x86_64_defconfig import nix_uboot_qemu_x86_64_defconfig
+from sods_packages.imported.nix_uboot_qemu_x86_defconfig import nix_uboot_qemu_x86_defconfig
 from sods_packages.imported.nix_ubus import nix_ubus
 from sods_packages.imported.nix_uc_micro_py import nix_uc_micro_py
 from sods_packages.imported.nix_ucc import nix_ucc
@@ -59815,6 +59817,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ubertooth', nix_ubertooth),
   ('ubi_reader', nix_ubi_reader),
   ('ubidump', nix_ubidump),
+  ('uboot-qemu-x86_64_defconfig', nix_uboot_qemu_x86_64_defconfig),
+  ('uboot-qemu-x86_defconfig', nix_uboot_qemu_x86_defconfig),
   ('ubus', nix_ubus),
   ('uc-micro-py', nix_uc_micro_py),
   ('ucc', nix_ucc),

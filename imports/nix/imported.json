@@ -181582,6 +181582,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ubidump"
   },
+  "uboot-qemu-x86_64_defconfig": {
+    "attr": "ubootQemuX86_64",
+    "module": "nix_uboot_qemu_x86_64_defconfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uboot_qemu_x86_64_defconfig"
+  },
+  "uboot-qemu-x86_defconfig": {
+    "attr": "ubootQemuX86",
+    "module": "nix_uboot_qemu_x86_defconfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uboot_qemu_x86_defconfig"
+  },
   "ubus": {
     "attr": "dependency:/nix/store/2wxhq4gnhawvgqrc7vgqhjyf12ragk22-ubus-0-unstable-2025-10-17.drv",
     "module": "nix_ubus",
