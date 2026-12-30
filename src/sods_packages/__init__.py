@@ -29499,14 +29499,36 @@ from sods_packages.imported.nix_typing_inspect import nix_typing_inspect
 from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
 from sods_packages.imported.nix_typioca import nix_typioca
 from sods_packages.imported.nix_typish import nix_typish
+from sods_packages.imported.nix_typography import nix_typography
 from sods_packages.imported.nix_typogrify import nix_typogrify
+from sods_packages.imported.nix_typora import nix_typora
+from sods_packages.imported.nix_typos import nix_typos
+from sods_packages.imported.nix_typos_lsp import nix_typos_lsp
+from sods_packages.imported.nix_typr import nix_typr
+from sods_packages.imported.nix_typship import nix_typship
 from sods_packages.imported.nix_typst import nix_typst
+from sods_packages.imported.nix_typst_ansi_hl import nix_typst_ansi_hl
+from sods_packages.imported.nix_typst_live import nix_typst_live
 from sods_packages.imported.nix_typst_symbols import nix_typst_symbols
+from sods_packages.imported.nix_typstwriter import nix_typstwriter
+from sods_packages.imported.nix_typstyle import nix_typstyle
+from sods_packages.imported.nix_typtea import nix_typtea
 from sods_packages.imported.nix_tyre import nix_tyre
+from sods_packages.imported.nix_tyrolienne import nix_tyrolienne
+from sods_packages.imported.nix_tyson import nix_tyson
+from sods_packages.imported.nix_tytanic import nix_tytanic
+from sods_packages.imported.nix_tytools import nix_tytools
 from sods_packages.imported.nix_tyxml import nix_tyxml
+from sods_packages.imported.nix_tz import nix_tz
 from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_tzf_rs import nix_tzf_rs
 from sods_packages.imported.nix_tzlocal import nix_tzlocal
+from sods_packages.imported.nix_tzpfms import nix_tzpfms
+from sods_packages.imported.nix_tzupdate import nix_tzupdate
+from sods_packages.imported.nix_u_config import nix_u_config
 from sods_packages.imported.nix_u_msgpack_python import nix_u_msgpack_python
+from sods_packages.imported.nix_u_root import nix_u_root
+from sods_packages.imported.nix_u001 import nix_u001
 from sods_packages.imported.nix_ua_parser import nix_ua_parser
 from sods_packages.imported.nix_ua_parser_builtins import nix_ua_parser_builtins
 from sods_packages.imported.nix_uasm import nix_uasm
@@ -59661,14 +59683,36 @@ PACKAGES: Map[str, Package] = Map([
   ('typing-inspection', nix_typing_inspection),
   ('typioca', nix_typioca),
   ('typish', nix_typish),
+  ('typography', nix_typography),
   ('typogrify', nix_typogrify),
+  ('typora', nix_typora),
+  ('typos', nix_typos),
+  ('typos-lsp', nix_typos_lsp),
+  ('typr', nix_typr),
+  ('typship', nix_typship),
   ('typst', nix_typst),
+  ('typst-ansi-hl', nix_typst_ansi_hl),
+  ('typst-live', nix_typst_live),
   ('typst-symbols', nix_typst_symbols),
+  ('typstwriter', nix_typstwriter),
+  ('typstyle', nix_typstyle),
+  ('typtea', nix_typtea),
   ('tyre', nix_tyre),
+  ('tyrolienne', nix_tyrolienne),
+  ('tyson', nix_tyson),
+  ('tytanic', nix_tytanic),
+  ('tytools', nix_tytools),
   ('tyxml', nix_tyxml),
+  ('tz', nix_tz),
   ('tzdata', nix_tzdata),
+  ('tzf-rs', nix_tzf_rs),
   ('tzlocal', nix_tzlocal),
+  ('tzpfms', nix_tzpfms),
+  ('tzupdate', nix_tzupdate),
+  ('u-config', nix_u_config),
   ('u-msgpack-python', nix_u_msgpack_python),
+  ('u-root', nix_u_root),
+  ('u001', nix_u001),
   ('ua-parser', nix_ua_parser),
   ('ua-parser-builtins', nix_ua_parser_builtins),
   ('uasm', nix_uasm),
