@@ -189428,29 +189428,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wally_cli"
   },
+  "wambo": {
+    "attr": "wambo",
+    "module": "nix_wambo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wambo"
+  },
+  "wamr": {
+    "attr": "wamr",
+    "module": "nix_wamr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wamr"
+  },
+  "wamrc": {
+    "attr": "wamrc",
+    "module": "nix_wamrc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wamrc"
+  },
   "wand": {
     "attr": "dependency:/nix/store/6gmyv93s3rwy6wcnj5qijlqf6aj9qp23-python3.14-wand-0.7.3.drv",
     "module": "nix_wand",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wand"
   },
+  "wander": {
+    "attr": "wander",
+    "module": "nix_wander",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wander"
+  },
+  "wanderer": {
+    "attr": "wanderer",
+    "module": "nix_wanderer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wanderer"
+  },
   "wandio": {
-    "attr": "dependency:/nix/store/srwxikqhx34v0xpsh685cj7an8mil8l5-wandio-4.2.7-1.drv",
+    "attr": "wandio",
     "module": "nix_wandio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wandio"
   },
   "wangle": {
-    "attr": "dependency:/nix/store/wmjszzbfrxjsn1yn7j7fikazybryg8py-wangle-2026.07.27.00.drv",
+    "attr": "wangle",
     "module": "nix_wangle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wangle"
   },
+  "wannier90": {
+    "attr": "wannier90",
+    "module": "nix_wannier90",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wannier90"
+  },
+  "wapiti": {
+    "attr": "wapiti",
+    "module": "nix_wapiti",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wapiti"
+  },
+  "wappalyzergo": {
+    "attr": "wappalyzergo",
+    "module": "nix_wappalyzergo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wappalyzergo"
+  },
+  "warehouse": {
+    "attr": "warehouse",
+    "module": "nix_warehouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warehouse"
+  },
+  "wargus": {
+    "attr": "wargus",
+    "module": "nix_wargus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wargus"
+  },
+  "warmup-s3-archives": {
+    "attr": "warmup-s3-archives",
+    "module": "nix_warmup_s3_archives",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warmup_s3_archives"
+  },
   "warp": {
-    "attr": "dependency:/nix/store/zh70pv3nlxz6b9ak7ss75cdj059jgl8c-warp-3.4.15.drv",
+    "attr": "warp",
     "module": "nix_warp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_warp"
+  },
+  "warp-terminal": {
+    "attr": "warp-terminal",
+    "module": "nix_warp_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warp_terminal"
   },
   "warp-tls": {
     "attr": "dependency:/nix/store/v50x37rmspq3bv3ly6z7nhmfri43kssg-warp-tls-3.4.14.drv",
@@ -189458,11 +189530,51 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_warp_tls"
   },
+  "warpd": {
+    "attr": "warpd",
+    "module": "nix_warpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warpd"
+  },
+  "warpgate": {
+    "attr": "warpgate",
+    "module": "nix_warpgate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warpgate"
+  },
+  "warpinator": {
+    "attr": "warpinator",
+    "module": "nix_warpinator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warpinator"
+  },
+  "warzone2100": {
+    "attr": "warzone2100",
+    "module": "nix_warzone2100",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_warzone2100"
+  },
+  "wash-cli": {
+    "attr": "wash-cli",
+    "module": "nix_wash_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wash_cli"
+  },
   "wasm": {
-    "attr": "dependency:/nix/store/bywcqlnsgqij2d9cxxf1389aw8khqws6-ocaml5.4.1-wasm-2.0.2.drv",
+    "attr": "wasm",
     "module": "nix_wasm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wasm"
+  },
+  "wasm-bindgen-cli": {
+    "aliases": [
+      "wasm-bindgen-cli_0_2_100",
+      "wasm-bindgen-cli_0_2_104"
+    ],
+    "attr": "wasm-bindgen-cli",
+    "module": "nix_wasm_bindgen_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_bindgen_cli"
   },
   "wasmedge": {
     "attr": "dependency:/nix/store/nal4fggs7w92qwiq9rwbhj7w7gg0cis6-wasmedge-0.18.1.drv",

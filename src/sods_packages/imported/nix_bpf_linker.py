@@ -4,6 +4,12 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_btfdump import nix_btfdump
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_bpf_linker = package(
   name='bpf-linker',
@@ -16,6 +22,14 @@ nix_bpf_linker = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_llvm,
+    nix_clang,
+    nix_rustc,
+    nix_btfdump,
+    nix_cargo,
+    nix_libxml2,
+  ),
   impure_host_toolchain=True,
   synopsis='Simple BPF static linker',
   home_page='https://github.com/aya-rs/bpf-linker',

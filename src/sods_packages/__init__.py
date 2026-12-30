@@ -30861,12 +30861,30 @@ from sods_packages.imported.nix_wallust import nix_wallust
 from sods_packages.imported.nix_wallutils import nix_wallutils
 from sods_packages.imported.nix_wally import nix_wally
 from sods_packages.imported.nix_wally_cli import nix_wally_cli
+from sods_packages.imported.nix_wambo import nix_wambo
+from sods_packages.imported.nix_wamr import nix_wamr
+from sods_packages.imported.nix_wamrc import nix_wamrc
 from sods_packages.imported.nix_wand import nix_wand
+from sods_packages.imported.nix_wander import nix_wander
+from sods_packages.imported.nix_wanderer import nix_wanderer
 from sods_packages.imported.nix_wandio import nix_wandio
 from sods_packages.imported.nix_wangle import nix_wangle
+from sods_packages.imported.nix_wannier90 import nix_wannier90
+from sods_packages.imported.nix_wapiti import nix_wapiti
+from sods_packages.imported.nix_wappalyzergo import nix_wappalyzergo
+from sods_packages.imported.nix_warehouse import nix_warehouse
+from sods_packages.imported.nix_wargus import nix_wargus
+from sods_packages.imported.nix_warmup_s3_archives import nix_warmup_s3_archives
 from sods_packages.imported.nix_warp import nix_warp
+from sods_packages.imported.nix_warp_terminal import nix_warp_terminal
 from sods_packages.imported.nix_warp_tls import nix_warp_tls
+from sods_packages.imported.nix_warpd import nix_warpd
+from sods_packages.imported.nix_warpgate import nix_warpgate
+from sods_packages.imported.nix_warpinator import nix_warpinator
+from sods_packages.imported.nix_warzone2100 import nix_warzone2100
+from sods_packages.imported.nix_wash_cli import nix_wash_cli
 from sods_packages.imported.nix_wasm import nix_wasm
+from sods_packages.imported.nix_wasm_bindgen_cli import nix_wasm_bindgen_cli
 from sods_packages.imported.nix_wasmedge import nix_wasmedge
 from sods_packages.imported.nix_wassima import nix_wassima
 from sods_packages.imported.nix_watchdog import nix_watchdog
@@ -62117,12 +62135,30 @@ PACKAGES: Map[str, Package] = Map([
   ('wallutils', nix_wallutils),
   ('wally', nix_wally),
   ('wally-cli', nix_wally_cli),
+  ('wambo', nix_wambo),
+  ('wamr', nix_wamr),
+  ('wamrc', nix_wamrc),
   ('wand', nix_wand),
+  ('wander', nix_wander),
+  ('wanderer', nix_wanderer),
   ('wandio', nix_wandio),
   ('wangle', nix_wangle),
+  ('wannier90', nix_wannier90),
+  ('wapiti', nix_wapiti),
+  ('wappalyzergo', nix_wappalyzergo),
+  ('warehouse', nix_warehouse),
+  ('wargus', nix_wargus),
+  ('warmup-s3-archives', nix_warmup_s3_archives),
   ('warp', nix_warp),
+  ('warp-terminal', nix_warp_terminal),
   ('warp-tls', nix_warp_tls),
+  ('warpd', nix_warpd),
+  ('warpgate', nix_warpgate),
+  ('warpinator', nix_warpinator),
+  ('warzone2100', nix_warzone2100),
+  ('wash-cli', nix_wash_cli),
   ('wasm', nix_wasm),
+  ('wasm-bindgen-cli', nix_wasm_bindgen_cli),
   ('wasmedge', nix_wasmedge),
   ('wassima', nix_wassima),
   ('watchdog', nix_watchdog),

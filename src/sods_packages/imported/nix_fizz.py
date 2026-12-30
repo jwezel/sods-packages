@@ -14,6 +14,10 @@ from sods_packages.imported.nix_gflags import nix_gflags
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_fizz = package(
   name='fizz',
@@ -38,6 +42,10 @@ nix_fizz = package(
     nix_openssl,
     zstd,
     nix_double_conversion,
+    nix_fmt,
+    nix_boost,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='C++14 implementation of the TLS-1.3 standard',

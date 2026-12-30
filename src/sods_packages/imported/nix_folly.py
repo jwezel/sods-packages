@@ -19,6 +19,8 @@ from sods_packages.imported.nix_fast_float import nix_fast_float
 from sods.pkgs import zstd
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods.pkgs import xz
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_folly = package(
   name='folly',
@@ -48,6 +50,8 @@ nix_folly = package(
     zstd,
     nix_double_conversion,
     xz,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source C++ library developed and used at Facebook',

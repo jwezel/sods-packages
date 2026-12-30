@@ -4,6 +4,65 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
+from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_flask import nix_flask
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_ruamel_yaml import nix_ruamel_yaml
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_hyperframe import nix_hyperframe
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyperclip import nix_pyperclip
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urwid import nix_urwid
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_aioquic import nix_aioquic
+from sods_packages.imported.nix_h2 import nix_h2
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tornado import nix_tornado
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
+from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_ldap3 import nix_ldap3
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_mitmproxy = package(
   name='mitmproxy',
@@ -17,6 +76,67 @@ nix_mitmproxy = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pyasn1,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_ruamel_yaml_clib,
+    nix_pylsqpack,
+    nix_idna,
+    nix_asgiref,
+    nix_h11,
+    nix_service_identity,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_flask,
+    nix_pytest_xdist,
+    nix_ruamel_yaml,
+    nix_werkzeug,
+    nix_hyperframe,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_pyperclip,
+    nix_hpack,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_pyparsing,
+    nix_attrs,
+    nix_brotli,
+    nix_pytest_timeout,
+    nix_blinker,
+    nix_click,
+    nix_markupsafe,
+    nix_installer,
+    nix_urwid,
+    nix_jinja2,
+    nix_ruamel_base,
+    nix_urllib3,
+    nix_aioquic,
+    nix_h2,
+    nix_lz4,
+    nix_cffi,
+    nix_tornado,
+    nix_argon2_cffi_bindings,
+    nix_pyasn1_modules,
+    nix_wcwidth,
+    nix_pytest_asyncio,
+    nix_wsproto,
+    nix_pyopenssl,
+    nix_requests,
+    nix_python3,
+    nix_argon2_cffi,
+    nix_pytest,
+    nix_certifi,
+    nix_ldap3,
+    nix_pycparser,
+    nix_itsdangerous,
+  ),
   impure_host_toolchain=True,
   synopsis='Man-in-the-middle proxy',
   home_page='https://mitmproxy.org/',

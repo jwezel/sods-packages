@@ -8,6 +8,8 @@ from sods_packages.imported.nix_ocaml_5_4_1 import nix_ocaml_5_4_1
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_ocaml5_4_1_findlib import nix_ocaml5_4_1_findlib
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_wasm = package(
   name='wasm',
@@ -27,6 +29,8 @@ nix_wasm = package(
     nix_dune,
     nix_menhir,
     nix_ocaml5_4_1_findlib,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Library to read and write WebAssembly (Wasm) files and manipulate their AST',

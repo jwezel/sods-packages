@@ -1,0 +1,33 @@
+{
+  "attr": "wasilibc",
+  "error": "wasilibc: not available on the import host platform (Nixpkgs platforms: wasm64-wasip1, wasm32-wasip1)",
+  "metadata": {
+    "attr": "wasilibc",
+    "availableOnHost": false,
+    "buildSystem": "unknown",
+    "dependencyGraph": {},
+    "description": "WASI libc implementation for WebAssembly",
+    "doCheck": true,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "",
+    "homepage": "https://wasi.dev",
+    "license": "",
+    "name": "wasilibc-32",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "wasm64-wasip1",
+      "wasm32-wasip1"
+    ],
+    "pname": "wasilibc",
+    "source": null,
+    "sourceReason": null,
+    "sourceRoot": null,
+    "version": "32"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
