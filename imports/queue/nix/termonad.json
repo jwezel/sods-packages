@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "termonad",
   "error": "termonad-with-packages: missing source metadata",
+  "last_triage_at": "2026-12-30T03:45:51Z",
+  "last_triage_error": "termonad-with-packages is a source-less GHC-with-packages makeWrapper environment; the underlying Nixpkgs termonad recipe is marked broken and requires a GHC/Cabal Haskell toolchain plus a large Hackage/GTK (gtk3, vte, gi-*) dependency closure that SODS cannot provide, and upstream publishes no binary release.",
   "metadata": {
     "attr": "termonad-with-packages",
     "availableOnHost": true,
@@ -209,5 +212,5 @@
     "version": "4.6.0.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
