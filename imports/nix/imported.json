@@ -188220,10 +188220,135 @@
     "variable": "nix_vorbis"
   },
   "vorbis-tools": {
-    "attr": "dependency:/nix/store/y7vr56kmbhnzj8k3bcip6hgxw93yq5rs-vorbis-tools-1.4.3.drv",
+    "attr": "vorbis-tools",
     "module": "nix_vorbis_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vorbis_tools"
+  },
+  "vorbisgain": {
+    "attr": "vorbisgain",
+    "module": "nix_vorbisgain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vorbisgain"
+  },
+  "vors": {
+    "attr": "vors",
+    "module": "nix_vors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vors"
+  },
+  "vorta": {
+    "attr": "vorta",
+    "module": "nix_vorta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vorta"
+  },
+  "vouch-proxy": {
+    "attr": "vouch-proxy",
+    "module": "nix_vouch_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vouch_proxy"
+  },
+  "vowpal-wabbit": {
+    "attr": "vowpal-wabbit",
+    "module": "nix_vowpal_wabbit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vowpal_wabbit"
+  },
+  "voxinput": {
+    "attr": "voxinput",
+    "module": "nix_voxinput",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_voxinput"
+  },
+  "voxtype": {
+    "aliases": [
+      "voxtype-hip",
+      "voxtype-onnx",
+      "voxtype-vulkan"
+    ],
+    "attr": "voxtype",
+    "module": "nix_voxtype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_voxtype"
+  },
+  "voyager": {
+    "attr": "voyager",
+    "module": "nix_voyager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_voyager"
+  },
+  "vp": {
+    "attr": "vp",
+    "module": "nix_vp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vp"
+  },
+  "vpcs": {
+    "attr": "vpcs",
+    "module": "nix_vpcs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpcs"
+  },
+  "vpkedit": {
+    "attr": "vpkedit",
+    "module": "nix_vpkedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpkedit"
+  },
+  "vpkmerge-cli": {
+    "attr": "vpkmerge-cli",
+    "module": "nix_vpkmerge_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpkmerge_cli"
+  },
+  "vpl-gpu-rt": {
+    "attr": "vpl-gpu-rt",
+    "module": "nix_vpl_gpu_rt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpl_gpu_rt"
+  },
+  "vpn-slice": {
+    "attr": "vpn-slice",
+    "module": "nix_vpn_slice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpn_slice"
+  },
+  "vpnc": {
+    "attr": "vpnc",
+    "module": "nix_vpnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpnc"
+  },
+  "vpnc-scripts": {
+    "attr": "vpnc-scripts",
+    "module": "nix_vpnc_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpnc_scripts"
+  },
+  "vpp": {
+    "attr": "vpp",
+    "module": "nix_vpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpp"
+  },
+  "vprof": {
+    "attr": "vprof",
+    "module": "nix_vprof",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vprof"
+  },
+  "vpv": {
+    "attr": "vpv",
+    "module": "nix_vpv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpv"
+  },
+  "vpxtool": {
+    "attr": "vpxtool",
+    "module": "nix_vpxtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vpxtool"
   },
   "vsqlite": {
     "attr": "dependency:/nix/store/942q26yyadya05kxy82mdhaq2j7nlvqp-vsqlite-0.3.13.drv",

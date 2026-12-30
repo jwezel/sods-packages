@@ -30666,6 +30666,26 @@ from sods_packages.imported.nix_voms import nix_voms
 from sods_packages.imported.nix_vopono import nix_vopono
 from sods_packages.imported.nix_vorbis import nix_vorbis
 from sods_packages.imported.nix_vorbis_tools import nix_vorbis_tools
+from sods_packages.imported.nix_vorbisgain import nix_vorbisgain
+from sods_packages.imported.nix_vors import nix_vors
+from sods_packages.imported.nix_vorta import nix_vorta
+from sods_packages.imported.nix_vouch_proxy import nix_vouch_proxy
+from sods_packages.imported.nix_vowpal_wabbit import nix_vowpal_wabbit
+from sods_packages.imported.nix_voxinput import nix_voxinput
+from sods_packages.imported.nix_voxtype import nix_voxtype
+from sods_packages.imported.nix_voyager import nix_voyager
+from sods_packages.imported.nix_vp import nix_vp
+from sods_packages.imported.nix_vpcs import nix_vpcs
+from sods_packages.imported.nix_vpkedit import nix_vpkedit
+from sods_packages.imported.nix_vpkmerge_cli import nix_vpkmerge_cli
+from sods_packages.imported.nix_vpl_gpu_rt import nix_vpl_gpu_rt
+from sods_packages.imported.nix_vpn_slice import nix_vpn_slice
+from sods_packages.imported.nix_vpnc import nix_vpnc
+from sods_packages.imported.nix_vpnc_scripts import nix_vpnc_scripts
+from sods_packages.imported.nix_vpp import nix_vpp
+from sods_packages.imported.nix_vprof import nix_vprof
+from sods_packages.imported.nix_vpv import nix_vpv
+from sods_packages.imported.nix_vpxtool import nix_vpxtool
 from sods_packages.imported.nix_vsqlite import nix_vsqlite
 from sods_packages.imported.nix_vswhere import nix_vswhere
 from sods_packages.imported.nix_vte import nix_vte
@@ -61765,6 +61785,26 @@ PACKAGES: Map[str, Package] = Map([
   ('vopono', nix_vopono),
   ('vorbis', nix_vorbis),
   ('vorbis-tools', nix_vorbis_tools),
+  ('vorbisgain', nix_vorbisgain),
+  ('vors', nix_vors),
+  ('vorta', nix_vorta),
+  ('vouch-proxy', nix_vouch_proxy),
+  ('vowpal-wabbit', nix_vowpal_wabbit),
+  ('voxinput', nix_voxinput),
+  ('voxtype', nix_voxtype),
+  ('voyager', nix_voyager),
+  ('vp', nix_vp),
+  ('vpcs', nix_vpcs),
+  ('vpkedit', nix_vpkedit),
+  ('vpkmerge-cli', nix_vpkmerge_cli),
+  ('vpl-gpu-rt', nix_vpl_gpu_rt),
+  ('vpn-slice', nix_vpn_slice),
+  ('vpnc', nix_vpnc),
+  ('vpnc-scripts', nix_vpnc_scripts),
+  ('vpp', nix_vpp),
+  ('vprof', nix_vprof),
+  ('vpv', nix_vpv),
+  ('vpxtool', nix_vpxtool),
   ('vsqlite', nix_vsqlite),
   ('vswhere', nix_vswhere),
   ('vte', nix_vte),
