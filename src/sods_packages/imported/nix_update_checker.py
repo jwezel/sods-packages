@@ -6,6 +6,14 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_update_checker = package(
   name='update-checker',
@@ -22,6 +30,14 @@ nix_update_checker = package(
   inputs=(
     nix_requests,
     nix_python3,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_urllib3,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Python module that will check for package updates',

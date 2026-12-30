@@ -143,6 +143,9 @@ from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_pydantic_settings import nix_pydantic_settings
+from sods_packages.imported.nix_httpx_sse import nix_httpx_sse
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
 
 nix_posthog = package(
   name='posthog',
@@ -296,6 +299,9 @@ nix_posthog = package(
     nix_jsonpointer,
     nix_itsdangerous,
     nix_pydantic_core,
+    nix_pydantic_settings,
+    nix_httpx_sse,
+    nix_python_dotenv,
   ),
   impure_host_toolchain=True,
   synopsis='Module for interacting with PostHog',

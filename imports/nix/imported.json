@@ -186237,7 +186237,7 @@
     "variable": "nix_vdu_controls"
   },
   "vector": {
-    "attr": "dependency:/nix/store/n0nzbrh9k9rgqcl6djw7s253zdk7plnv-vector-0.13.2.0.drv",
+    "attr": "vector",
     "module": "nix_vector",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vector"
@@ -186253,6 +186253,12 @@
     "module": "nix_vector_binary_instances",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vector_binary_instances"
+  },
+  "vector-blf": {
+    "attr": "vector-blf",
+    "module": "nix_vector_blf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vector_blf"
   },
   "vector-instances": {
     "attr": "dependency:/nix/store/hb9h4vw3ay7d3mk5dldrzzpchsa3sis5-vector-instances-3.4.3.drv",
@@ -186278,17 +186284,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vector_th_unbox"
   },
+  "vectorcode": {
+    "attr": "vectorcode",
+    "module": "nix_vectorcode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vectorcode"
+  },
+  "vectorcraft": {
+    "attr": "vectorcraft",
+    "module": "nix_vectorcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vectorcraft"
+  },
+  "vectoroids": {
+    "attr": "vectoroids",
+    "module": "nix_vectoroids",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vectoroids"
+  },
   "vectorscan": {
-    "attr": "dependency:/nix/store/3dcz9jhb83rsz4xrbfjdhx4sw5m67jr5-vectorscan-5.4.14.drv",
+    "attr": "vectorscan",
     "module": "nix_vectorscan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vectorscan"
+  },
+  "vega-cli": {
+    "attr": "vega-cli",
+    "module": "nix_vega_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vega_cli"
   },
   "vega-datasets": {
     "attr": "dependency:/nix/store/2h4z6768cfg1fr1c87jw72piv5x852sn-python3.14-vega-datasets-0.9.0.drv",
     "module": "nix_vega_datasets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vega_datasets"
+  },
+  "vega-lite": {
+    "attr": "vega-lite",
+    "module": "nix_vega_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vega_lite"
+  },
+  "vegeta": {
+    "attr": "vegeta",
+    "module": "nix_vegeta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vegeta"
+  },
+  "vegur": {
+    "attr": "vegur",
+    "module": "nix_vegur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vegur"
+  },
+  "veikk-linux-driver-gui": {
+    "attr": "veikk-linux-driver-gui",
+    "module": "nix_veikk_linux_driver_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veikk_linux_driver_gui"
+  },
+  "veila": {
+    "attr": "veila",
+    "module": "nix_veila",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veila"
+  },
+  "veilid": {
+    "attr": "veilid",
+    "module": "nix_veilid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veilid"
+  },
+  "velero": {
+    "attr": "velero",
+    "module": "nix_velero",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_velero"
+  },
+  "vellum": {
+    "attr": "vellum",
+    "module": "nix_vellum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vellum"
+  },
+  "velocitty": {
+    "attr": "velocitty",
+    "module": "nix_velocitty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_velocitty"
+  },
+  "velocity": {
+    "attr": "velocity",
+    "module": "nix_velocity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_velocity"
+  },
+  "veloren": {
+    "attr": "veloren",
+    "module": "nix_veloren",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veloren"
+  },
+  "venator": {
+    "attr": "venator",
+    "module": "nix_venator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_venator"
+  },
+  "vencord": {
+    "aliases": [
+      "vencord-web-extension"
+    ],
+    "attr": "vencord",
+    "module": "nix_vencord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vencord"
+  },
+  "vendir": {
+    "attr": "vendir",
+    "module": "nix_vendir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vendir"
+  },
+  "vengi-tools": {
+    "attr": "vengi-tools",
+    "module": "nix_vengi_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vengi_tools"
+  },
+  "ventoy": {
+    "aliases": [
+      "ventoy-full"
+    ],
+    "attr": "ventoy",
+    "module": "nix_ventoy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ventoy"
   },
   "venus-protocol": {
     "attr": "dependency:/nix/store/avnb87bnljmm1gxzmxxk9q18lwzm5w2a-venus-protocol-1.1.3.drv",

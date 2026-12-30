@@ -4,6 +4,60 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_termcolor import nix_termcolor
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_rdflib import nix_rdflib
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_language_tags import nix_language_tags
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_humanize import nix_humanize
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_uritemplate import nix_uritemplate
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
+from sods_packages.imported.nix_rfc3986 import nix_rfc3986
+from sods_packages.imported.nix_joblib import nix_joblib
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_validators import nix_validators
+from sods_packages.imported.nix_simpleeval import nix_simpleeval
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_python_slugify import nix_python_slugify
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_phonemizer = package(
   name='phonemizer',
@@ -16,6 +70,62 @@ nix_phonemizer = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_termcolor,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_rdflib,
+    nix_regex,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_isodate,
+    nix_pygments,
+    nix_language_tags,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_annotated_doc,
+    nix_chardet,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_humanize,
+    nix_jsonschema,
+    nix_pyparsing,
+    nix_attrs,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_referencing,
+    nix_pyyaml,
+    nix_uritemplate,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_jsonschema_specifications,
+    nix_typer,
+    nix_jinja2,
+    nix_urllib3,
+    nix_text_unidecode,
+    nix_rfc3986,
+    nix_joblib,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_lz4,
+    nix_pydantic,
+    nix_tabulate,
+    nix_validators,
+    nix_simpleeval,
+    nix_babel,
+    nix_psutil,
+    nix_requests,
+    nix_ply,
+    nix_python3,
+    nix_shellingham,
+    nix_python_slugify,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Simple text to phones converter for multiple languages',
   home_page='https://github.com/bootphon/phonemizer',

@@ -30345,12 +30345,33 @@ from sods_packages.imported.nix_vdu_controls import nix_vdu_controls
 from sods_packages.imported.nix_vector import nix_vector
 from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
 from sods_packages.imported.nix_vector_binary_instances import nix_vector_binary_instances
+from sods_packages.imported.nix_vector_blf import nix_vector_blf
 from sods_packages.imported.nix_vector_instances import nix_vector_instances
 from sods_packages.imported.nix_vector_space import nix_vector_space
 from sods_packages.imported.nix_vector_stream import nix_vector_stream
 from sods_packages.imported.nix_vector_th_unbox import nix_vector_th_unbox
+from sods_packages.imported.nix_vectorcode import nix_vectorcode
+from sods_packages.imported.nix_vectorcraft import nix_vectorcraft
+from sods_packages.imported.nix_vectoroids import nix_vectoroids
 from sods_packages.imported.nix_vectorscan import nix_vectorscan
+from sods_packages.imported.nix_vega_cli import nix_vega_cli
 from sods_packages.imported.nix_vega_datasets import nix_vega_datasets
+from sods_packages.imported.nix_vega_lite import nix_vega_lite
+from sods_packages.imported.nix_vegeta import nix_vegeta
+from sods_packages.imported.nix_vegur import nix_vegur
+from sods_packages.imported.nix_veikk_linux_driver_gui import nix_veikk_linux_driver_gui
+from sods_packages.imported.nix_veila import nix_veila
+from sods_packages.imported.nix_veilid import nix_veilid
+from sods_packages.imported.nix_velero import nix_velero
+from sods_packages.imported.nix_vellum import nix_vellum
+from sods_packages.imported.nix_velocitty import nix_velocitty
+from sods_packages.imported.nix_velocity import nix_velocity
+from sods_packages.imported.nix_veloren import nix_veloren
+from sods_packages.imported.nix_venator import nix_venator
+from sods_packages.imported.nix_vencord import nix_vencord
+from sods_packages.imported.nix_vendir import nix_vendir
+from sods_packages.imported.nix_vengi_tools import nix_vengi_tools
+from sods_packages.imported.nix_ventoy import nix_ventoy
 from sods_packages.imported.nix_venus_protocol import nix_venus_protocol
 from sods_packages.imported.nix_verboselogs import nix_verboselogs
 from sods_packages.imported.nix_verdict import nix_verdict
@@ -61171,12 +61192,33 @@ PACKAGES: Map[str, Package] = Map([
   ('vector', nix_vector),
   ('vector-algorithms', nix_vector_algorithms),
   ('vector-binary-instances', nix_vector_binary_instances),
+  ('vector-blf', nix_vector_blf),
   ('vector-instances', nix_vector_instances),
   ('vector-space', nix_vector_space),
   ('vector-stream', nix_vector_stream),
   ('vector-th-unbox', nix_vector_th_unbox),
+  ('vectorcode', nix_vectorcode),
+  ('vectorcraft', nix_vectorcraft),
+  ('vectoroids', nix_vectoroids),
   ('vectorscan', nix_vectorscan),
+  ('vega-cli', nix_vega_cli),
   ('vega-datasets', nix_vega_datasets),
+  ('vega-lite', nix_vega_lite),
+  ('vegeta', nix_vegeta),
+  ('vegur', nix_vegur),
+  ('veikk-linux-driver-gui', nix_veikk_linux_driver_gui),
+  ('veila', nix_veila),
+  ('veilid', nix_veilid),
+  ('velero', nix_velero),
+  ('vellum', nix_vellum),
+  ('velocitty', nix_velocitty),
+  ('velocity', nix_velocity),
+  ('veloren', nix_veloren),
+  ('venator', nix_venator),
+  ('vencord', nix_vencord),
+  ('vendir', nix_vendir),
+  ('vengi-tools', nix_vengi_tools),
+  ('ventoy', nix_ventoy),
   ('venus-protocol', nix_venus_protocol),
   ('verboselogs', nix_verboselogs),
   ('verdict', nix_verdict),
