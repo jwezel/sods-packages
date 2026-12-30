@@ -10,6 +10,21 @@ from sods_packages.imported.nix_flac import nix_flac
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_speex import nix_speex
 from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_vorbis_tools = package(
   name='vorbis-tools',
@@ -28,6 +43,21 @@ nix_vorbis_tools = package(
     nix_libvorbis,
     nix_speex,
     nix_libogg,
+    nix_krb5,
+    nix_libtool,
+    nix_gnum4,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_speexdsp,
+    nix_libssh2,
+    nix_libpsl,
+    nix_autoconf,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_automake,
+    nix_openssl,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Extra tools for Ogg-Vorbis audio codec',

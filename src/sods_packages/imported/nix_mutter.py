@@ -62,6 +62,36 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_eglexternalplatform import nix_eglexternalplatform
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libunwind import nix_libunwind
+from sods_packages.imported.nix_libxshmfence import nix_libxshmfence
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_glu import nix_glu
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libxfont_2 import nix_libxfont_2
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_mutter = package(
   name='mutter',
@@ -132,6 +162,36 @@ nix_mutter = package(
     nix_wayland_protocols,
     nix_libxinerama,
     nix_mesa_libgbm,
+    nix_expat,
+    nix_eglexternalplatform,
+    nix_libice,
+    nix_librsvg,
+    nix_brotli,
+    nix_libunwind,
+    nix_libxshmfence,
+    nix_libxft,
+    nix_freetype,
+    nix_lerc,
+    nix_glu,
+    nix_dbus,
+    nix_libxfont_2,
+    nix_graphite2,
+    nix_systemd_minimal_libs,
+    nix_fontconfig,
+    nix_libpciaccess,
+    nix_libxrender,
+    nix_libtiff,
+    nix_vulkan_loader,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Window manager for GNOME',

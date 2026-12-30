@@ -29,6 +29,29 @@ from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libcanberra import nix_libcanberra
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_p11_kit import nix_p11_kit
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_glib_networking import nix_glib_networking
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gnome_settings_daemon = package(
   name='gnome-settings-daemon',
@@ -65,6 +88,29 @@ nix_gnome_settings_daemon = package(
     nix_glib,
     nix_libcanberra,
     nix_libxfixes,
+    nix_libxcrypt,
+    nix_expat,
+    nix_modemmanager,
+    nix_brotli,
+    nix_freetype,
+    nix_p11_kit,
+    nix_lerc,
+    nix_gmp_with_cxx,
+    nix_libcap,
+    nix_nettle,
+    nix_gnutls,
+    nix_glib_networking,
+    nix_libtiff,
+    nix_xorgproto,
+    nix_meson,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='GNOME Settings Daemon',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_toluapp = package(
   name='toluapp',
@@ -19,6 +20,7 @@ nix_toluapp = package(
   build_system=cmake_build_system,
   inputs=(
     nix_lua,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool to integrate C/Cpp code with Lua',

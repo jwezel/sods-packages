@@ -58,6 +58,52 @@ from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_libseccomp import nix_libseccomp
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_db import nix_db
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_libarchive import nix_libarchive
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_p11_kit import nix_p11_kit
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_mesa_gl_headers import nix_mesa_gl_headers
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_glib_networking import nix_glib_networking
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gnome_shell = package(
   name='gnome-shell',
@@ -124,6 +170,52 @@ nix_gnome_shell = package(
     nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     nix_mesa_libgbm,
+    nix_wayland,
+    nix_libseccomp,
+    nix_expat,
+    nix_nss,
+    nix_db,
+    nix_pango,
+    nix_libarchive,
+    nix_attr,
+    nix_brotli,
+    nix_libdrm,
+    nix_graphene,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_p11_kit,
+    nix_lerc,
+    nix_dbus,
+    nix_gmp_with_cxx,
+    nix_hicolor_icon_theme,
+    nix_libcap,
+    nix_graphite2,
+    nix_nettle,
+    nix_libxau,
+    nix_mesa_gl_headers,
+    nix_fontconfig,
+    nix_gnutls,
+    nix_libxrender,
+    nix_glib_networking,
+    nix_libtiff,
+    nix_nspr,
+    nix_vulkan_loader,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_libxfixes,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_acl,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Core user interface for the GNOME desktop',

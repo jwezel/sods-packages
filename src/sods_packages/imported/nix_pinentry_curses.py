@@ -8,6 +8,13 @@ from sods_packages.imported.nix_libassuan import nix_libassuan
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_pinentry_curses = package(
   name='pinentry-curses',
@@ -25,6 +32,13 @@ nix_pinentry_curses = package(
     ncurses,
     nix_libsecret,
     nix_libgpg_error,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='GnuPG’s interface to passphrase input',

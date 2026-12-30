@@ -5541,6 +5541,7 @@ from sods_packages.imported.nix_apache_kafka import nix_apache_kafka
 from sods_packages.imported.nix_apache_libcloud import nix_apache_libcloud
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_storm import nix_apache_storm
+from sods_packages.imported.nix_apache_tomcat import nix_apache_tomcat
 from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_apachetomcatscanner import nix_apachetomcatscanner
 from sods_packages.imported.nix_apbs import nix_apbs
@@ -28906,13 +28907,30 @@ from sods_packages.imported.nix_tokio_console import nix_tokio_console
 from sods_packages.imported.nix_tokscale import nix_tokscale
 from sods_packages.imported.nix_tokstat import nix_tokstat
 from sods_packages.imported.nix_tokyocabinet import nix_tokyocabinet
+from sods_packages.imported.nix_tokyonight_gtk_theme import nix_tokyonight_gtk_theme
+from sods_packages.imported.nix_tokyotyrant import nix_tokyotyrant
+from sods_packages.imported.nix_tola import nix_tola
 from sods_packages.imported.nix_toluapp import nix_toluapp
+from sods_packages.imported.nix_tomat import nix_tomat
+from sods_packages.imported.nix_tomato_c import nix_tomato_c
+from sods_packages.imported.nix_tomb import nix_tomb
+from sods_packages.imported.nix_tombi import nix_tombi
+from sods_packages.imported.nix_tombl import nix_tombl
+from sods_packages.imported.nix_tomboy_ng import nix_tomboy_ng
+from sods_packages.imported.nix_tomcat_native import nix_tomcat_native
+from sods_packages.imported.nix_tome2 import nix_tome2
+from sods_packages.imported.nix_tome4 import nix_tome4
 from sods_packages.imported.nix_toml import nix_toml
 from sods_packages.imported.nix_toml_7_1_0 import nix_toml_7_1_0
+from sods_packages.imported.nix_toml_cli import nix_toml_cli
 from sods_packages.imported.nix_toml_f import nix_toml_f
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
 from sods_packages.imported.nix_toml_reader import nix_toml_reader
+from sods_packages.imported.nix_toml_sort import nix_toml_sort
+from sods_packages.imported.nix_toml_test import nix_toml_test
 from sods_packages.imported.nix_toml11 import nix_toml11
+from sods_packages.imported.nix_toml2json import nix_toml2json
+from sods_packages.imported.nix_toml2nix import nix_toml2nix
 from sods_packages.imported.nix_tomland import nix_tomland
 from sods_packages.imported.nix_tomli import nix_tomli
 from sods_packages.imported.nix_tomli_w import nix_tomli_w
@@ -35223,6 +35241,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-libcloud', nix_apache_libcloud),
   ('apache-orc', nix_apache_orc),
   ('apache-storm', nix_apache_storm),
+  ('apache-tomcat', nix_apache_tomcat),
   ('apache-users', nix_apache_users),
   ('apachetomcatscanner', nix_apachetomcatscanner),
   ('apbs', nix_apbs),
@@ -58588,13 +58607,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tokscale', nix_tokscale),
   ('tokstat', nix_tokstat),
   ('tokyocabinet', nix_tokyocabinet),
+  ('tokyonight-gtk-theme', nix_tokyonight_gtk_theme),
+  ('tokyotyrant', nix_tokyotyrant),
+  ('tola', nix_tola),
   ('toluapp', nix_toluapp),
+  ('tomat', nix_tomat),
+  ('tomato-c', nix_tomato_c),
+  ('tomb', nix_tomb),
+  ('tombi', nix_tombi),
+  ('tombl', nix_tombl),
+  ('tomboy-ng', nix_tomboy_ng),
+  ('tomcat-native', nix_tomcat_native),
+  ('tome2', nix_tome2),
+  ('tome4', nix_tome4),
   ('toml', nix_toml),
   ('toml-7.1.0', nix_toml_7_1_0),
+  ('toml-cli', nix_toml_cli),
   ('toml-f', nix_toml_f),
   ('toml-parser', nix_toml_parser),
   ('toml-reader', nix_toml_reader),
+  ('toml-sort', nix_toml_sort),
+  ('toml-test', nix_toml_test),
   ('toml11', nix_toml11),
+  ('toml2json', nix_toml2json),
+  ('toml2nix', nix_toml2nix),
   ('tomland', nix_tomland),
   ('tomli', nix_tomli),
   ('tomli-w', nix_tomli_w),

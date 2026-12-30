@@ -33358,6 +33358,17 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_storm"
   },
+  "apache-tomcat": {
+    "aliases": [
+      "tomcat10",
+      "tomcat11",
+      "tomcat9"
+    ],
+    "attr": "tomcat",
+    "module": "nix_apache_tomcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_tomcat"
+  },
   "apache-users": {
     "attr": "apache-users",
     "module": "nix_apache_users",
@@ -177429,11 +177440,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tokyocabinet"
   },
+  "tokyonight-gtk-theme": {
+    "attr": "tokyonight-gtk-theme",
+    "module": "nix_tokyonight_gtk_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tokyonight_gtk_theme"
+  },
+  "tokyotyrant": {
+    "attr": "tokyotyrant",
+    "module": "nix_tokyotyrant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tokyotyrant"
+  },
+  "tola": {
+    "attr": "tola",
+    "module": "nix_tola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tola"
+  },
   "toluapp": {
-    "attr": "dependency:/nix/store/pyjxanmhflp12fdq4x8f8bd30hq86xv5-toluapp-1.0.93.drv",
+    "attr": "toluapp",
     "module": "nix_toluapp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toluapp"
+  },
+  "tomat": {
+    "attr": "tomat",
+    "module": "nix_tomat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tomat"
+  },
+  "tomato-c": {
+    "attr": "tomato-c",
+    "module": "nix_tomato_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tomato_c"
+  },
+  "tomb": {
+    "attr": "tomb",
+    "module": "nix_tomb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tomb"
+  },
+  "tombi": {
+    "attr": "tombi",
+    "module": "nix_tombi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tombi"
+  },
+  "tombl": {
+    "attr": "tombl",
+    "module": "nix_tombl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tombl"
+  },
+  "tomboy-ng": {
+    "attr": "tomboy-ng",
+    "module": "nix_tomboy_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tomboy_ng"
+  },
+  "tomcat-native": {
+    "attr": "tomcat-native",
+    "module": "nix_tomcat_native",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tomcat_native"
+  },
+  "tome2": {
+    "attr": "tome2",
+    "module": "nix_tome2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tome2"
+  },
+  "tome4": {
+    "attr": "tome4",
+    "module": "nix_tome4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tome4"
   },
   "toml": {
     "attr": "dependency:/nix/store/1hqgqzc0dzq6rvxrllp735ziqx8hgpay-python3.14-toml-0.10.2.drv",
@@ -177447,8 +177530,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toml_7_1_0"
   },
+  "toml-cli": {
+    "attr": "toml-cli",
+    "module": "nix_toml_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml_cli"
+  },
   "toml-f": {
-    "attr": "dependency:/nix/store/2309284aa5362f83mk8ry9k306zagz4b-toml-f-0.5.1.drv",
+    "attr": "toml-f",
     "module": "nix_toml_f",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toml_f"
@@ -177465,11 +177554,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toml_reader"
   },
+  "toml-sort": {
+    "attr": "toml-sort",
+    "module": "nix_toml_sort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml_sort"
+  },
+  "toml-test": {
+    "attr": "toml-test",
+    "module": "nix_toml_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml_test"
+  },
   "toml11": {
-    "attr": "dependency:/nix/store/rk50ycy6ffv2zwgk5vmiijxwydw8i8m8-toml11-4.4.0.drv",
+    "attr": "toml11",
     "module": "nix_toml11",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toml11"
+  },
+  "toml2json": {
+    "attr": "toml2json",
+    "module": "nix_toml2json",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml2json"
+  },
+  "toml2nix": {
+    "attr": "toml2nix",
+    "module": "nix_toml2nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml2nix"
   },
   "tomland": {
     "attr": "dependency:/nix/store/qmzz19xjgsybl4ji9gh82vn0jn1vnygz-tomland-1.3.3.3.drv",

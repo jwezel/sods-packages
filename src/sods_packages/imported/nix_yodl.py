@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_icmake import nix_icmake
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_yodl = package(
   name='yodl',
@@ -24,6 +25,7 @@ nix_yodl = package(
     nix_perl,
     nix_icmake,
     nix_bash_interactive,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Package that implements a pre-document language and tools to process it',
