@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_mbedtls import nix_mbedtls
 
 nix_ustream_ssl = package(
   name='ustream-ssl',
@@ -24,6 +25,7 @@ nix_ustream_ssl = package(
   inputs=(
     nix_openssl,
     nix_cmake,
+    nix_mbedtls,
   ),
   impure_host_toolchain=True,
   synopsis='ustream SSL wrapper',

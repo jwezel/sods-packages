@@ -21,6 +21,21 @@ from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_janus_gateway = package(
   name='janus-gateway',
@@ -53,6 +68,21 @@ nix_janus_gateway = package(
     nix_glib,
     nix_sofia_sip,
     nix_ffmpeg,
+    nix_krb5,
+    nix_libtool,
+    nix_gnum4,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_libssh2,
+    nix_libpsl,
+    nix_autoconf,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_automake,
+    nix_openssl,
+    nix_nghttp3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='General purpose WebRTC server',

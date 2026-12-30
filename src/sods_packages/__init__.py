@@ -30039,14 +30039,27 @@ from sods_packages.imported.nix_usbview import nix_usbview
 from sods_packages.imported.nix_usearch import nix_usearch
 from sods_packages.imported.nix_user_agents import nix_user_agents
 from sods_packages.imported.nix_user_scanner import nix_user_scanner
+from sods_packages.imported.nix_userborn import nix_userborn
+from sods_packages.imported.nix_userhosts import nix_userhosts
+from sods_packages.imported.nix_usermount import nix_usermount
+from sods_packages.imported.nix_username_anarchy import nix_username_anarchy
+from sods_packages.imported.nix_usort import nix_usort
+from sods_packages.imported.nix_usql import nix_usql
+from sods_packages.imported.nix_usque import nix_usque
 from sods_packages.imported.nix_usrsctp import nix_usrsctp
+from sods_packages.imported.nix_ustr import nix_ustr
 from sods_packages.imported.nix_ustream_ssl import nix_ustream_ssl
+from sods_packages.imported.nix_ustreamer import nix_ustreamer
+from sods_packages.imported.nix_ut import nix_ut
+from sods_packages.imported.nix_ut1999 import nix_ut1999
+from sods_packages.imported.nix_ut2004 import nix_ut2004
 from sods_packages.imported.nix_utcp import nix_utcp
 from sods_packages.imported.nix_utf8_light import nix_utf8_light
 from sods_packages.imported.nix_utf8_string import nix_utf8_string
 from sods_packages.imported.nix_utf8cpp import nix_utf8cpp
 from sods_packages.imported.nix_utf8proc import nix_utf8proc
 from sods_packages.imported.nix_uthash import nix_uthash
+from sods_packages.imported.nix_uthenticode import nix_uthenticode
 from sods_packages.imported.nix_util_linux import nix_util_linux
 from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods_packages.imported.nix_util_macros import nix_util_macros
@@ -60617,14 +60630,27 @@ PACKAGES: Map[str, Package] = Map([
   ('usearch', nix_usearch),
   ('user-agents', nix_user_agents),
   ('user-scanner', nix_user_scanner),
+  ('userborn', nix_userborn),
+  ('userhosts', nix_userhosts),
+  ('usermount', nix_usermount),
+  ('username-anarchy', nix_username_anarchy),
+  ('usort', nix_usort),
+  ('usql', nix_usql),
+  ('usque', nix_usque),
   ('usrsctp', nix_usrsctp),
+  ('ustr', nix_ustr),
   ('ustream-ssl', nix_ustream_ssl),
+  ('ustreamer', nix_ustreamer),
+  ('ut', nix_ut),
+  ('ut1999', nix_ut1999),
+  ('ut2004', nix_ut2004),
   ('utcp', nix_utcp),
   ('utf8-light', nix_utf8_light),
   ('utf8-string', nix_utf8_string),
   ('utf8cpp', nix_utf8cpp),
   ('utf8proc', nix_utf8proc),
   ('uthash', nix_uthash),
+  ('uthenticode', nix_uthenticode),
   ('util-linux', nix_util_linux),
   ('util-linux-minimal', nix_util_linux_minimal),
   ('util-macros', nix_util_macros),
