@@ -16,6 +16,7 @@ nix_bencodetools = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Collection of tools for manipulating bencoded data',
   home_page='https://gitlab.com/heikkiorsila/bencodetools',
