@@ -10,6 +10,38 @@ from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_HTTP_Cookies import nix_HTTP_Cookies
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_intltool import nix_intltool
+from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libxfce4util = package(
   name='libxfce4util',
@@ -31,6 +63,38 @@ nix_libxfce4util = package(
     nix_glib,
     nix_vala,
     nix_python3,
+    nix_perl,
+    nix_libtool,
+    nix_WWW_RobotRules,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_Net_HTTP,
+    nix_LWP_MediaTypes,
+    nix_HTTP_Cookies,
+    nix_Compress_Raw_Zlib,
+    nix_IO_HTML,
+    nix_intltool,
+    nix_HTTP_Negotiate,
+    nix_Try_Tiny,
+    nix_libwww_perl,
+    nix_autoconf,
+    nix_Encode_Locale,
+    nix_File_Listing,
+    nix_IO_Compress,
+    nix_MIME_Base32,
+    nix_TimeDate,
+    nix_Clone,
+    nix_XML_Parser,
+    nix_automake,
+    nix_URI,
+    nix_HTML_Parser,
+    nix_gtk_doc,
+    nix_HTTP_Date,
+    nix_HTTP_CookieJar,
+    nix_HTML_Tagset,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Extension library for Xfce',

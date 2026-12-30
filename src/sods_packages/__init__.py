@@ -17079,6 +17079,7 @@ from sods_packages.imported.nix_libguytools import nix_libguytools
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
+from sods_packages.imported.nix_libhandy_0_0_13 import nix_libhandy_0_0_13
 from sods_packages.imported.nix_libhangul import nix_libhangul
 from sods_packages.imported.nix_libharu import nix_libharu
 from sods_packages.imported.nix_libhdhomerun import nix_libhdhomerun
@@ -28477,15 +28478,37 @@ from sods_packages.imported.nix_thicket import nix_thicket
 from sods_packages.imported.nix_thin_provisioning_tools import nix_thin_provisioning_tools
 from sods_packages.imported.nix_thinkfan import nix_thinkfan
 from sods_packages.imported.nix_thinkpad_scripts import nix_thinkpad_scripts
+from sods_packages.imported.nix_thokr import nix_thokr
+from sods_packages.imported.nix_thonny import nix_thonny
 from sods_packages.imported.nix_thor import nix_thor
+from sods_packages.imported.nix_thorium_reader import nix_thorium_reader
 from sods_packages.imported.nix_thread_table import nix_thread_table
+from sods_packages.imported.nix_threadcat import nix_threadcat
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
 from sods_packages.imported.nix_threads import nix_threads
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
+from sods_packages.imported.nix_threatest import nix_threatest
 from sods_packages.imported.nix_threejs_sage import nix_threejs_sage
+from sods_packages.imported.nix_threema_desktop import nix_threema_desktop
 from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_thrift_0_24_0 import nix_thrift_0_24_0
+from sods_packages.imported.nix_thrift_ls import nix_thrift_ls
 from sods_packages.imported.nix_throne import nix_throne
+from sods_packages.imported.nix_thronectl import nix_thronectl
+from sods_packages.imported.nix_throttled import nix_throttled
+from sods_packages.imported.nix_thruster import nix_thruster
+from sods_packages.imported.nix_thtk import nix_thtk
+from sods_packages.imported.nix_thttpd import nix_thttpd
+from sods_packages.imported.nix_thud import nix_thud
+from sods_packages.imported.nix_thumbdrives import nix_thumbdrives
+from sods_packages.imported.nix_thumbs import nix_thumbs
+from sods_packages.imported.nix_thumper import nix_thumper
+from sods_packages.imported.nix_thunar import nix_thunar
+from sods_packages.imported.nix_thunar_archive_plugin import nix_thunar_archive_plugin
+from sods_packages.imported.nix_thunar_dropbox import nix_thunar_dropbox
+from sods_packages.imported.nix_thunar_media_tags_plugin import nix_thunar_media_tags_plugin
+from sods_packages.imported.nix_thunar_shares_plugin import nix_thunar_shares_plugin
+from sods_packages.imported.nix_thunar_vcs_plugin import nix_thunar_vcs_plugin
 from sods_packages.imported.nix_tibs import nix_tibs
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
 from sods_packages.imported.nix_tidalapi import nix_tidalapi
@@ -29091,6 +29114,7 @@ from sods_packages.imported.nix_xerces_c import nix_xerces_c
 from sods_packages.imported.nix_xevd import nix_xevd
 from sods_packages.imported.nix_xeve import nix_xeve
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
+from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
 from sods_packages.imported.nix_xfconf import nix_xfconf
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
 from sods_packages.imported.nix_xgandalf import nix_xgandalf
@@ -46408,6 +46432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgweather', nix_libgweather),
   ('libgxps', nix_libgxps),
   ('libhandy', nix_libhandy),
+  ('libhandy-0.0.13', nix_libhandy_0_0_13),
   ('libhangul', nix_libhangul),
   ('libharu', nix_libharu),
   ('libhdhomerun', nix_libhdhomerun),
@@ -57806,15 +57831,37 @@ PACKAGES: Map[str, Package] = Map([
   ('thin-provisioning-tools', nix_thin_provisioning_tools),
   ('thinkfan', nix_thinkfan),
   ('thinkpad-scripts', nix_thinkpad_scripts),
+  ('thokr', nix_thokr),
+  ('thonny', nix_thonny),
   ('thor', nix_thor),
+  ('thorium-reader', nix_thorium_reader),
   ('thread-table', nix_thread_table),
+  ('threadcat', nix_threadcat),
   ('threadpoolctl', nix_threadpoolctl),
   ('threads', nix_threads),
   ('threadweaver', nix_threadweaver),
+  ('threatest', nix_threatest),
   ('threejs-sage', nix_threejs_sage),
+  ('threema-desktop', nix_threema_desktop),
   ('thrift', nix_thrift),
   ('thrift-0.24.0', nix_thrift_0_24_0),
+  ('thrift-ls', nix_thrift_ls),
   ('throne', nix_throne),
+  ('thronectl', nix_thronectl),
+  ('throttled', nix_throttled),
+  ('thruster', nix_thruster),
+  ('thtk', nix_thtk),
+  ('thttpd', nix_thttpd),
+  ('thud', nix_thud),
+  ('thumbdrives', nix_thumbdrives),
+  ('thumbs', nix_thumbs),
+  ('thumper', nix_thumper),
+  ('thunar', nix_thunar),
+  ('thunar-archive-plugin', nix_thunar_archive_plugin),
+  ('thunar-dropbox', nix_thunar_dropbox),
+  ('thunar-media-tags-plugin', nix_thunar_media_tags_plugin),
+  ('thunar-shares-plugin', nix_thunar_shares_plugin),
+  ('thunar-vcs-plugin', nix_thunar_vcs_plugin),
   ('tibs', nix_tibs),
   ('ticcutils', nix_ticcutils),
   ('tidalapi', nix_tidalapi),
@@ -58420,6 +58467,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xevd', nix_xevd),
   ('xeve', nix_xeve),
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
+  ('xfce4-panel', nix_xfce4_panel),
   ('xfconf', nix_xfconf),
   ('xfsprogs', nix_xfsprogs),
   ('xgandalf', nix_xgandalf),
