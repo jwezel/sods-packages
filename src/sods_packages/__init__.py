@@ -30023,6 +30023,7 @@ from sods_packages.imported.nix_unscii import nix_unscii
 from sods_packages.imported.nix_unshield import nix_unshield
 from sods_packages.imported.nix_unshieldv3 import nix_unshieldv3
 from sods_packages.imported.nix_unsilence import nix_unsilence
+from sods_packages.imported.nix_unsloth_desktop import nix_unsloth_desktop
 from sods_packages.imported.nix_unstick import nix_unstick
 from sods_packages.imported.nix_unstrctrd import nix_unstrctrd
 from sods_packages.imported.nix_unstructured_api import nix_unstructured_api
@@ -60777,6 +60778,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unshield', nix_unshield),
   ('unshieldv3', nix_unshieldv3),
   ('unsilence', nix_unsilence),
+  ('unsloth-desktop', nix_unsloth_desktop),
   ('unstick', nix_unstick),
   ('unstrctrd', nix_unstrctrd),
   ('unstructured-api', nix_unstructured_api),

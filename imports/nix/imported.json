@@ -184267,6 +184267,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unsilence"
   },
+  "unsloth-desktop": {
+    "attr": "unsloth-desktop",
+    "module": "nix_unsloth_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unsloth_desktop"
+  },
   "unstick": {
     "attr": "unstick",
     "module": "nix_unstick",
