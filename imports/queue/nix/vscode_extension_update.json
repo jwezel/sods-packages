@@ -1,0 +1,55 @@
+{
+  "attr": "vscode-extension-update",
+  "error": "vscode-extension-update: missing source metadata",
+  "metadata": {
+    "attr": "vscode-extension-update",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/67z7c8sh007j9y0fa9b5bjjl2mhnm2bl-vscode-extension-update.drv": {
+        "attr": "vscode-extension-update",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/67z7c8sh007j9y0fa9b5bjjl2mhnm2bl-vscode-extension-update.drv",
+        "homepage": "",
+        "license": "",
+        "name": "vscode-extension-update",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/67z7c8sh007j9y0fa9b5bjjl2mhnm2bl-vscode-extension-update.drv",
+    "homepage": "",
+    "license": "",
+    "name": "vscode-extension-update",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
