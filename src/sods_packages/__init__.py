@@ -7056,6 +7056,7 @@ from sods_packages.imported.nix_bypass_url_parser import nix_bypass_url_parser
 from sods_packages.imported.nix_byteable import nix_byteable
 from sods_packages.imported.nix_bytecode_viewer import nix_bytecode_viewer
 from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_bytes import nix_bytes
 from sods_packages.imported.nix_bytestring_lexing import nix_bytestring_lexing
 from sods_packages.imported.nix_bytestring_strict_builder import nix_bytestring_strict_builder
 from sods_packages.imported.nix_bytestring_to_vector import nix_bytestring_to_vector
@@ -17894,6 +17895,7 @@ from sods_packages.imported.nix_lincity import nix_lincity
 from sods_packages.imported.nix_lincity_ng import nix_lincity_ng
 from sods_packages.imported.nix_linden_hill import nix_linden_hill
 from sods_packages.imported.nix_line_awesome import nix_line_awesome
+from sods_packages.imported.nix_linear import nix_linear
 from sods_packages.imported.nix_linearicons_free import nix_linearicons_free
 from sods_packages.imported.nix_linebreak import nix_linebreak
 from sods_packages.imported.nix_linecast import nix_linecast
@@ -28326,11 +28328,27 @@ from sods_packages.imported.nix_testo_diff import nix_testo_diff
 from sods_packages.imported.nix_testo_util import nix_testo_util
 from sods_packages.imported.nix_testpath import nix_testpath
 from sods_packages.imported.nix_testscenarios import nix_testscenarios
+from sods_packages.imported.nix_testssl_sh import nix_testssl_sh
 from sods_packages.imported.nix_testtools import nix_testtools
 from sods_packages.imported.nix_tetgen import nix_tetgen
+from sods_packages.imported.nix_tether import nix_tether
+from sods_packages.imported.nix_tetragon import nix_tetragon
+from sods_packages.imported.nix_tetraproc import nix_tetraproc
+from sods_packages.imported.nix_tetrd import nix_tetrd
+from sods_packages.imported.nix_tetrio_desktop import nix_tetrio_desktop
+from sods_packages.imported.nix_tetrio_plus import nix_tetrio_plus
+from sods_packages.imported.nix_tetris import nix_tetris
+from sods_packages.imported.nix_tetro_tui import nix_tetro_tui
+from sods_packages.imported.nix_tev import nix_tev
 from sods_packages.imported.nix_tevent import nix_tevent
+from sods_packages.imported.nix_tewisay import nix_tewisay
+from sods_packages.imported.nix_tex_fmt import nix_tex_fmt
 from sods_packages.imported.nix_texi2html import nix_texi2html
+from sods_packages.imported.nix_texi2mdoc import nix_texi2mdoc
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_texinfo_interactive import nix_texinfo_interactive
+from sods_packages.imported.nix_texlab import nix_texlab
+from sods_packages.imported.nix_texlive import nix_texlive
 from sods_packages.imported.nix_texlive_bin import nix_texlive_bin
 from sods_packages.imported.nix_texmath import nix_texmath
 from sods_packages.imported.nix_text_ansi import nix_text_ansi
@@ -36275,6 +36293,7 @@ PACKAGES: Map[str, Package] = Map([
   ('byteable', nix_byteable),
   ('bytecode-viewer', nix_bytecode_viewer),
   ('byteorder', nix_byteorder),
+  ('bytes', nix_bytes),
   ('bytestring-lexing', nix_bytestring_lexing),
   ('bytestring-strict-builder', nix_bytestring_strict_builder),
   ('bytestring-to-vector', nix_bytestring_to_vector),
@@ -47113,6 +47132,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lincity-ng', nix_lincity_ng),
   ('linden-hill', nix_linden_hill),
   ('line-awesome', nix_line_awesome),
+  ('linear', nix_linear),
   ('linearicons-free', nix_linearicons_free),
   ('linebreak', nix_linebreak),
   ('linecast', nix_linecast),
@@ -57545,11 +57565,27 @@ PACKAGES: Map[str, Package] = Map([
   ('testo-util', nix_testo_util),
   ('testpath', nix_testpath),
   ('testscenarios', nix_testscenarios),
+  ('testssl.sh', nix_testssl_sh),
   ('testtools', nix_testtools),
   ('tetgen', nix_tetgen),
+  ('tether', nix_tether),
+  ('tetragon', nix_tetragon),
+  ('tetraproc', nix_tetraproc),
+  ('tetrd', nix_tetrd),
+  ('tetrio-desktop', nix_tetrio_desktop),
+  ('tetrio-plus', nix_tetrio_plus),
+  ('tetris', nix_tetris),
+  ('tetro-tui', nix_tetro_tui),
+  ('tev', nix_tev),
   ('tevent', nix_tevent),
+  ('tewisay', nix_tewisay),
+  ('tex-fmt', nix_tex_fmt),
   ('texi2html', nix_texi2html),
+  ('texi2mdoc', nix_texi2mdoc),
   ('texinfo', nix_texinfo),
+  ('texinfo-interactive', nix_texinfo_interactive),
+  ('texlab', nix_texlab),
+  ('texlive', nix_texlive),
   ('texlive-bin', nix_texlive_bin),
   ('texmath', nix_texmath),
   ('text-ansi', nix_text_ansi),

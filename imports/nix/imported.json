@@ -42691,6 +42691,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_byteorder"
   },
+  "bytes": {
+    "attr": "dependency:/nix/store/02zb1hdbl1sfxnxjmbgd7n0yklxwgv9p-bytes-0.17.5.drv",
+    "module": "nix_bytes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bytes"
+  },
   "bytestring-lexing": {
     "attr": "dependency:/nix/store/b0yxmh1yg9js7w771gh25cmm64wvdrrv-bytestring-lexing-0.5.0.15.drv",
     "module": "nix_bytestring_lexing",
@@ -109708,6 +109714,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_line_awesome"
   },
+  "linear": {
+    "attr": "dependency:/nix/store/p750b6wx08kjyfa10165xsgr963hv05c-linear-1.23.3.drv",
+    "module": "nix_linear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linear"
+  },
   "linearicons-free": {
     "attr": "linearicons-free",
     "module": "nix_linearicons_free",
@@ -173896,6 +173908,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_testscenarios"
   },
+  "testssl.sh": {
+    "attr": "testssl",
+    "module": "nix_testssl_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_testssl_sh"
+  },
   "testtools": {
     "attr": "dependency:/nix/store/abk4xsjpf66s85p6xwyryf3glj44zqcp-python3.14-testtools-2.9.1.drv",
     "module": "nix_testtools",
@@ -173903,28 +173921,127 @@
     "variable": "nix_testtools"
   },
   "tetgen": {
-    "attr": "dependency:/nix/store/m45sg88wgx6g3hz8mf3icwzs9kk90lgh-tetgen-1.6.0.drv",
+    "aliases": [
+      "tetgen_1_4"
+    ],
+    "attr": "tetgen",
     "module": "nix_tetgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tetgen"
   },
+  "tether": {
+    "attr": "tether",
+    "module": "nix_tether",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tether"
+  },
+  "tetragon": {
+    "attr": "tetragon",
+    "module": "nix_tetragon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetragon"
+  },
+  "tetraproc": {
+    "attr": "tetraproc",
+    "module": "nix_tetraproc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetraproc"
+  },
+  "tetrd": {
+    "attr": "tetrd",
+    "module": "nix_tetrd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetrd"
+  },
+  "tetrio-desktop": {
+    "attr": "tetrio-desktop",
+    "module": "nix_tetrio_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetrio_desktop"
+  },
+  "tetrio-plus": {
+    "attr": "tetrio-plus",
+    "module": "nix_tetrio_plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetrio_plus"
+  },
+  "tetris": {
+    "attr": "tetris",
+    "module": "nix_tetris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetris"
+  },
+  "tetro-tui": {
+    "attr": "tetro-tui",
+    "module": "nix_tetro_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetro_tui"
+  },
+  "tev": {
+    "attr": "tev",
+    "module": "nix_tev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tev"
+  },
   "tevent": {
-    "attr": "dependency:/nix/store/gmj6151qjrxmbk6nqqj2zvvd8hrrvb1v-tevent-0.17.2.drv",
+    "attr": "tevent",
     "module": "nix_tevent",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tevent"
   },
+  "tewisay": {
+    "attr": "tewisay",
+    "module": "nix_tewisay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tewisay"
+  },
+  "tex-fmt": {
+    "attr": "tex-fmt",
+    "module": "nix_tex_fmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tex_fmt"
+  },
   "texi2html": {
-    "attr": "dependency:/nix/store/n3b2nrlk7nn9zyssamxcbvjyc2p09ckj-texi2html-5.0.drv",
+    "attr": "texi2html",
     "module": "nix_texi2html",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_texi2html"
   },
+  "texi2mdoc": {
+    "attr": "texi2mdoc",
+    "module": "nix_texi2mdoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texi2mdoc"
+  },
   "texinfo": {
-    "attr": "dependency:/nix/store/1pixsxf730k4gjy6m7iij082crxwfd5v-texinfo-7.3.drv",
+    "aliases": [
+      "texinfo7"
+    ],
+    "attr": "texinfo",
     "module": "nix_texinfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_texinfo"
+  },
+  "texinfo-interactive": {
+    "attr": "texinfoInteractive",
+    "module": "nix_texinfo_interactive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texinfo_interactive"
+  },
+  "texlab": {
+    "attr": "texlab",
+    "module": "nix_texlab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texlab"
+  },
+  "texlive": {
+    "aliases": [
+      "texliveConTeXt"
+    ],
+    "attr": "texliveBookPub",
+    "module": "nix_texlive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texlive"
   },
   "texlive-bin": {
     "attr": "dependency:/nix/store/6fl62sy341zv0ld7yv5z07bbvx8h0p63-texlive-bin-2025.drv",

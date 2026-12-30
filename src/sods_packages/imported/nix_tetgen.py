@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_tetgen = package(
   name='tetgen',
@@ -14,6 +15,9 @@ nix_tetgen = package(
     url='https://wias-berlin.de/software/tetgen/1.5/src/tetgen1.6.0.tar.gz',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Quality Tetrahedral Mesh Generator and 3D Delaunay Triangulator',
   home_page='http://tetgen.org/',
