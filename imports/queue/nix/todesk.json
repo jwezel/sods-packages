@@ -1,0 +1,55 @@
+{
+  "attr": "todesk",
+  "error": "todesk: missing source metadata",
+  "metadata": {
+    "attr": "todesk",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6qmmlw43mml6fffdzw7f73d5hs355psw-todesk-4.7.2.0.drv": {
+        "attr": "todesk",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Remote Desktop Application",
+        "doCheck": false,
+        "drvPath": "/nix/store/6qmmlw43mml6fffdzw7f73d5hs355psw-todesk-4.7.2.0.drv",
+        "homepage": "https://www.todesk.com/linux.html",
+        "license": "",
+        "name": "todesk-4.7.2.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "todesk",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "4.7.2.0"
+      }
+    },
+    "description": "Remote Desktop Application",
+    "doCheck": false,
+    "drvPath": "/nix/store/6qmmlw43mml6fffdzw7f73d5hs355psw-todesk-4.7.2.0.drv",
+    "homepage": "https://www.todesk.com/linux.html",
+    "license": "",
+    "name": "todesk-4.7.2.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "todesk",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "4.7.2.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

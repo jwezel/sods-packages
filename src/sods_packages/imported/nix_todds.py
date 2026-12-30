@@ -10,6 +10,8 @@ from sods_packages.imported.nix_vectorscan import nix_vectorscan
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_ispc import nix_ispc
 from sods_packages.imported.nix_onetbb import nix_onetbb
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_todds = package(
   name='todds',
@@ -32,6 +34,8 @@ nix_todds = package(
     nix_boost,
     nix_ispc,
     nix_onetbb,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='CPU-based DDS encoder optimized for fast batch conversions with high encoding quality',

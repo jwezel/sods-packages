@@ -28881,10 +28881,30 @@ from sods_packages.imported.nix_tntdb import nix_tntdb
 from sods_packages.imported.nix_tntnet import nix_tntnet
 from sods_packages.imported.nix_to_html import nix_to_html
 from sods_packages.imported.nix_toast import nix_toast
+from sods_packages.imported.nix_toastify import nix_toastify
+from sods_packages.imported.nix_tocaia import nix_tocaia
+from sods_packages.imported.nix_tochd import nix_tochd
+from sods_packages.imported.nix_tock import nix_tock
+from sods_packages.imported.nix_tockloader import nix_tockloader
+from sods_packages.imported.nix_tocpdf import nix_tocpdf
 from sods_packages.imported.nix_todds import nix_todds
+from sods_packages.imported.nix_todo import nix_todo
+from sods_packages.imported.nix_todo_txt_cli import nix_todo_txt_cli
+from sods_packages.imported.nix_todofi_sh import nix_todofi_sh
+from sods_packages.imported.nix_todoist import nix_todoist
+from sods_packages.imported.nix_todoist_cli import nix_todoist_cli
+from sods_packages.imported.nix_todoman import nix_todoman
+from sods_packages.imported.nix_tofi import nix_tofi
 from sods_packages.imported.nix_tofu_ls import nix_tofu_ls
+from sods_packages.imported.nix_toilet import nix_toilet
+from sods_packages.imported.nix_toipe import nix_toipe
+from sods_packages.imported.nix_tokei import nix_tokei
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
 from sods_packages.imported.nix_tokenizers import nix_tokenizers
+from sods_packages.imported.nix_tokenspeed_triton_llvm import nix_tokenspeed_triton_llvm
+from sods_packages.imported.nix_tokio_console import nix_tokio_console
+from sods_packages.imported.nix_tokscale import nix_tokscale
+from sods_packages.imported.nix_tokstat import nix_tokstat
 from sods_packages.imported.nix_tokyocabinet import nix_tokyocabinet
 from sods_packages.imported.nix_toluapp import nix_toluapp
 from sods_packages.imported.nix_toml import nix_toml
@@ -58543,10 +58563,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tntnet', nix_tntnet),
   ('to-html', nix_to_html),
   ('toast', nix_toast),
+  ('toastify', nix_toastify),
+  ('tocaia', nix_tocaia),
+  ('tochd', nix_tochd),
+  ('tock', nix_tock),
+  ('tockloader', nix_tockloader),
+  ('tocpdf', nix_tocpdf),
   ('todds', nix_todds),
+  ('todo', nix_todo),
+  ('todo.txt-cli', nix_todo_txt_cli),
+  ('todofi.sh', nix_todofi_sh),
+  ('todoist', nix_todoist),
+  ('todoist-cli', nix_todoist_cli),
+  ('todoman', nix_todoman),
+  ('tofi', nix_tofi),
   ('tofu-ls', nix_tofu_ls),
+  ('toilet', nix_toilet),
+  ('toipe', nix_toipe),
+  ('tokei', nix_tokei),
   ('tokenize-rt', nix_tokenize_rt),
   ('tokenizers', nix_tokenizers),
+  ('tokenspeed-triton-llvm', nix_tokenspeed_triton_llvm),
+  ('tokio-console', nix_tokio_console),
+  ('tokscale', nix_tokscale),
+  ('tokstat', nix_tokstat),
   ('tokyocabinet', nix_tokyocabinet),
   ('toluapp', nix_toluapp),
   ('toml', nix_toml),

@@ -1,0 +1,87 @@
+{
+  "attr": "todoist-electron",
+  "error": "todoist-electron: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "todoist-electron",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/bkd37g0chnia56bqzb5h6ai1wk6snfjg-todoist-electron-9.20.0.drv": {
+        "attr": "todoist-electron",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "To-Do List App & Task Manager",
+        "doCheck": false,
+        "drvPath": "/nix/store/bkd37g0chnia56bqzb5h6ai1wk6snfjg-todoist-electron-9.20.0.drv",
+        "homepage": "https://www.todoist.com",
+        "license": "",
+        "name": "todoist-electron-9.20.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [
+          "aarch64-linux",
+          "version",
+          "x86_64-linux"
+        ],
+        "pname": "todoist-electron",
+        "source": {
+          "name": "todoist-electron-9.20.0-extracted",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage"
+          ],
+          "rev": "",
+          "sha256": "sha256-Rpn7cobgYQt06d+t5XDYUZTOc/pnpRJIEXZeDAiJIH8=",
+          "submodules": false,
+          "url": "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage",
+          "urls": [
+            "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "9.20.0"
+      }
+    },
+    "description": "To-Do List App & Task Manager",
+    "doCheck": false,
+    "drvPath": "/nix/store/bkd37g0chnia56bqzb5h6ai1wk6snfjg-todoist-electron-9.20.0.drv",
+    "homepage": "https://www.todoist.com",
+    "license": "",
+    "name": "todoist-electron-9.20.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [
+      "aarch64-linux",
+      "version",
+      "x86_64-linux"
+    ],
+    "pname": "todoist-electron",
+    "source": {
+      "name": "todoist-electron-9.20.0-extracted",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage"
+      ],
+      "rev": "",
+      "sha256": "sha256-Rpn7cobgYQt06d+t5XDYUZTOc/pnpRJIEXZeDAiJIH8=",
+      "submodules": false,
+      "url": "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage",
+      "urls": [
+        "https://electron-dl.todoist.net/linux/Todoist-linux-9.20.0-x86_64-latest.AppImage"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "9.20.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
