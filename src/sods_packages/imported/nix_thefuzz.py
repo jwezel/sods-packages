@@ -18,6 +18,7 @@ from sods_packages.imported.nix_levenshtein import nix_levenshtein
 from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
 
 nix_thefuzz = package(
   name='thefuzz',
@@ -45,6 +46,7 @@ nix_thefuzz = package(
     nix_installer,
     nix_python3,
     nix_pytest,
+    nix_hypothesis,
   ),
   impure_host_toolchain=True,
   synopsis='Fuzzy string matching for Python',

@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libao import nix_libao
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_libmad import nix_libmad
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_cdrdao = package(
   name='cdrdao',
@@ -24,6 +30,12 @@ nix_cdrdao = package(
     nix_libao,
     nix_libvorbis,
     nix_libmad,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_libogg,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool for recording audio or data CD-Rs in disk-at-once (DAO) mode',

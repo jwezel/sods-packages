@@ -67,6 +67,9 @@ from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_safetensors import nix_safetensors
+from sods_packages.imported.nix_hf_xet import nix_hf_xet
+from sods_packages.imported.nix_transformers import nix_transformers
 
 nix_ctranslate2 = package(
   name='ctranslate2',
@@ -146,6 +149,9 @@ nix_ctranslate2 = package(
     nix_filelock,
     nix_certifi,
     nix_pycparser,
+    nix_safetensors,
+    nix_hf_xet,
+    nix_transformers,
   ),
   impure_host_toolchain=True,
   synopsis='Fast inference engine for Transformer models',

@@ -78,6 +78,8 @@ from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_narwhals import nix_narwhals
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_soxr import nix_soxr
 
 nix_torchaudio = package(
   name='torchaudio',
@@ -166,6 +168,8 @@ nix_torchaudio = package(
     nix_narwhals,
     nix_certifi,
     nix_pycparser,
+    nix_lz4,
+    nix_soxr,
   ),
   impure_host_toolchain=True,
   synopsis='PyTorch audio library',

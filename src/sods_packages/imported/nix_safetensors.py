@@ -29,6 +29,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_safetensors = package(
   name='safetensors',
@@ -69,6 +70,7 @@ nix_safetensors = package(
     nix_cargo_1_99_1,
     nix_pytest,
     nix_filelock,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Fast (zero-copy) and safe (unlike pickle) format for storing tensors',

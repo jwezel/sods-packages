@@ -16,6 +16,7 @@ from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
 
 nix_expecttest = package(
   name='expecttest',
@@ -42,6 +43,7 @@ nix_expecttest = package(
     nix_python3,
     nix_pytest,
     nix_poetry_core,
+    nix_hypothesis,
   ),
   impure_host_toolchain=True,
   synopsis='EZ Yang "golden" tests (testing against a reference implementation)',

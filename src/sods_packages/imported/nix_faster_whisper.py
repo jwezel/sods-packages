@@ -52,6 +52,7 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hf_xet import nix_hf_xet
 
 nix_faster_whisper = package(
   name='faster-whisper',
@@ -114,6 +115,7 @@ nix_faster_whisper = package(
     nix_filelock,
     nix_certifi,
     nix_pycparser,
+    nix_hf_xet,
   ),
   impure_host_toolchain=True,
   synopsis='Faster Whisper transcription with CTranslate2',

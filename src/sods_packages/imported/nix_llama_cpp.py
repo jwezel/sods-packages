@@ -9,6 +9,12 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_glslang import nix_glslang
+from sods_packages.imported.nix_shaderc import nix_shaderc
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 
 nix_llama_cpp = package(
   name='llama-cpp',
@@ -28,6 +34,12 @@ nix_llama_cpp = package(
     nix_nodejs,
     nix_cmake,
     nix_ninja,
+    nix_vulkan_headers,
+    nix_spirv_tools,
+    nix_glslang,
+    nix_shaderc,
+    nix_vulkan_loader,
+    nix_spirv_headers,
   ),
   impure_host_toolchain=True,
   synopsis="Inference of Meta's LLaMA model (and others) in pure C/C++",

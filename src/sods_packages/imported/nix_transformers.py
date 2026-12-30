@@ -57,6 +57,8 @@ from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_httpx import nix_httpx
 
 nix_transformers = package(
   name='transformers',
@@ -124,6 +126,8 @@ nix_transformers = package(
     nix_filelock,
     nix_certifi,
     nix_pycparser,
+    nix_click,
+    nix_httpx,
   ),
   impure_host_toolchain=True,
   synopsis='Natural Language Processing for TensorFlow 2.0 and PyTorch',
