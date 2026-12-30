@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import xz
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_xdelta = package(
   name='xdelta',
@@ -20,6 +21,7 @@ nix_xdelta = package(
   source_root='xdelta3',
   inputs=(
     xz,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Binary differential compression in VCDIFF (RFC 3284) format',

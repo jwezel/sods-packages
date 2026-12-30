@@ -1,0 +1,55 @@
+{
+  "attr": "uhk-udev-rules",
+  "error": "uhk-udev-rules: missing source metadata",
+  "metadata": {
+    "attr": "uhk-udev-rules",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/za1yq5h1jwwj3dvyi9r319f5dxydcmqc-uhk-udev-rules-11.0.0.drv": {
+        "attr": "uhk-udev-rules",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "udev rules for UHK keyboards from https://ultimatehackingkeyboard.com",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/za1yq5h1jwwj3dvyi9r319f5dxydcmqc-uhk-udev-rules-11.0.0.drv",
+        "homepage": "",
+        "license": "",
+        "name": "uhk-udev-rules-11.0.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "uhk-udev-rules",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "11.0.0"
+      }
+    },
+    "description": "udev rules for UHK keyboards from https://ultimatehackingkeyboard.com",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/za1yq5h1jwwj3dvyi9r319f5dxydcmqc-uhk-udev-rules-11.0.0.drv",
+    "homepage": "",
+    "license": "",
+    "name": "uhk-udev-rules-11.0.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "uhk-udev-rules",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "11.0.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

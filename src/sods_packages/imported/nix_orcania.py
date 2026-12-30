@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_testtools import nix_testtools
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_testscenarios import nix_testscenarios
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_orcania = package(
   name='orcania',
@@ -21,6 +25,10 @@ nix_orcania = package(
   inputs=(
     nix_subunit,
     nix_check,
+    nix_testtools,
+    nix_cmake,
+    nix_testscenarios,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Potluck with different functions for different purposes that can be shared among C programs',

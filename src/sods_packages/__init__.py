@@ -17914,6 +17914,7 @@ from sods_packages.imported.nix_libuninameslist import nix_libuninameslist
 from sods_packages.imported.nix_libunique3 import nix_libunique3
 from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_libunwind import nix_libunwind
+from sods_packages.imported.nix_libunwind_21_1_8 import nix_libunwind_21_1_8
 from sods_packages.imported.nix_libupnp import nix_libupnp
 from sods_packages.imported.nix_liburcu import nix_liburcu
 from sods_packages.imported.nix_liburing import nix_liburing
@@ -29675,13 +29676,30 @@ from sods_packages.imported.nix_ugtrain import nix_ugtrain
 from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
 from sods_packages.imported.nix_uhd import nix_uhd
 from sods_packages.imported.nix_uhdm import nix_uhdm
+from sods_packages.imported.nix_uhexen2 import nix_uhexen2
+from sods_packages.imported.nix_uhhyou_plugins import nix_uhhyou_plugins
+from sods_packages.imported.nix_uhhyou_plugins_juce import nix_uhhyou_plugins_juce
+from sods_packages.imported.nix_uhk_agent import nix_uhk_agent
+from sods_packages.imported.nix_uhttpd import nix_uhttpd
 from sods_packages.imported.nix_uhttpmock import nix_uhttpmock
+from sods_packages.imported.nix_uhub import nix_uhub
+from sods_packages.imported.nix_uhubctl import nix_uhubctl
 from sods_packages.imported.nix_uid_wrapper import nix_uid_wrapper
+from sods_packages.imported.nix_uif2iso import nix_uif2iso
 from sods_packages.imported.nix_uim import nix_uim
+from sods_packages.imported.nix_uisp import nix_uisp
 from sods_packages.imported.nix_uitest import nix_uitest
+from sods_packages.imported.nix_uiua import nix_uiua
+from sods_packages.imported.nix_uiua386 import nix_uiua386
+from sods_packages.imported.nix_uivonim import nix_uivonim
 from sods_packages.imported.nix_ujson import nix_ujson
+from sods_packages.imported.nix_ukmm import nix_ukmm
 from sods_packages.imported.nix_ukpostcodeparser import nix_ukpostcodeparser
+from sods_packages.imported.nix_ulauncher import nix_ulauncher
 from sods_packages.imported.nix_ulfius import nix_ulfius
+from sods_packages.imported.nix_ulid import nix_ulid
+from sods_packages.imported.nix_ulogd import nix_ulogd
+from sods_packages.imported.nix_ultimate_doom_builder import nix_ultimate_doom_builder
 from sods_packages.imported.nix_umockdev import nix_umockdev
 from sods_packages.imported.nix_umpire import nix_umpire
 from sods_packages.imported.nix_unagi_chan import nix_unagi_chan
@@ -48216,6 +48234,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libunique3', nix_libunique3),
   ('libunistring', nix_libunistring),
   ('libunwind', nix_libunwind),
+  ('libunwind-21.1.8', nix_libunwind_21_1_8),
   ('libupnp', nix_libupnp),
   ('liburcu', nix_liburcu),
   ('liburing', nix_liburing),
@@ -59977,13 +59996,30 @@ PACKAGES: Map[str, Package] = Map([
   ('uharfbuzz', nix_uharfbuzz),
   ('uhd', nix_uhd),
   ('uhdm', nix_uhdm),
+  ('uhexen2', nix_uhexen2),
+  ('uhhyou-plugins', nix_uhhyou_plugins),
+  ('uhhyou-plugins-juce', nix_uhhyou_plugins_juce),
+  ('uhk-agent', nix_uhk_agent),
+  ('uhttpd', nix_uhttpd),
   ('uhttpmock', nix_uhttpmock),
+  ('uhub', nix_uhub),
+  ('uhubctl', nix_uhubctl),
   ('uid_wrapper', nix_uid_wrapper),
+  ('uif2iso', nix_uif2iso),
   ('uim', nix_uim),
+  ('uisp', nix_uisp),
   ('uitest', nix_uitest),
+  ('uiua', nix_uiua),
+  ('uiua386', nix_uiua386),
+  ('uivonim', nix_uivonim),
   ('ujson', nix_ujson),
+  ('ukmm', nix_ukmm),
   ('ukpostcodeparser', nix_ukpostcodeparser),
+  ('ulauncher', nix_ulauncher),
   ('ulfius', nix_ulfius),
+  ('ulid', nix_ulid),
+  ('ulogd', nix_ulogd),
+  ('ultimate-doom-builder', nix_ultimate_doom_builder),
   ('umockdev', nix_umockdev),
   ('umpire', nix_umpire),
   ('unagi-chan', nix_unagi_chan),

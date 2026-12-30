@@ -8,6 +8,10 @@ from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_orcania import nix_orcania
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_testtools import nix_testtools
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_testscenarios import nix_testscenarios
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_yder = package(
   name='yder',
@@ -25,6 +29,10 @@ nix_yder = package(
     nix_orcania,
     nix_subunit,
     nix_check,
+    nix_testtools,
+    nix_cmake,
+    nix_testscenarios,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Logging library for C applications',

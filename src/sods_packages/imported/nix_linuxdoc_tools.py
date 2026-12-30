@@ -12,6 +12,8 @@ from sods_packages.imported.nix_gnused import nix_gnused
 from sods.pkgs import flex
 from sods_packages.imported.nix_opensp import nix_opensp
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_linuxdoc_tools = package(
   name='linuxdoc-tools',
@@ -35,6 +37,8 @@ nix_linuxdoc_tools = package(
     flex,
     nix_opensp,
     which,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Toolset for processing LinuxDoc DTD SGML files',
