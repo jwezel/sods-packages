@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_doxygen import nix_doxygen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_editorconfig_core_c = package(
   name='editorconfig-core-c',
@@ -25,6 +26,7 @@ nix_editorconfig_core_c = package(
   inputs=(
     nix_pcre2,
     nix_doxygen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='EditorConfig core library written in C',

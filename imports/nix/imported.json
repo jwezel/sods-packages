@@ -26538,6 +26538,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SystemTextJson_JsonDiffPatch"
   },
+  "SystemdJournal2Gelf": {
+    "attr": "systemd-journal2gelf",
+    "module": "nix_SystemdJournal2Gelf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SystemdJournal2Gelf"
+  },
   "TMDbLib": {
     "attr": "dependency:/nix/store/h9wpm4zk6zjn96wl4afwkfrdqhfq6h41-TMDbLib-3.0.0.drv",
     "module": "nix_TMDbLib",
@@ -170600,14 +170606,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_system76_scheduler"
   },
+  "system76-wallpapers": {
+    "attr": "system76-wallpapers",
+    "module": "nix_system76_wallpapers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system76_wallpapers"
+  },
+  "systembus-notify": {
+    "attr": "systembus-notify",
+    "module": "nix_systembus_notify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systembus_notify"
+  },
   "systemc": {
-    "attr": "dependency:/nix/store/7rdcibsf32wjgd56hhd5nr7dnykqjjkc-systemc-3.0.3.drv",
+    "attr": "systemc",
     "module": "nix_systemc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemc"
   },
+  "systemctl-tui": {
+    "attr": "systemctl-tui",
+    "module": "nix_systemctl_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemctl_tui"
+  },
   "systemd": {
-    "attr": "dependency:/nix/store/1l2r6mk6qzvsixq4iybydby86dhxlfrd-systemd-262.2.drv",
+    "aliases": [
+      "systemdUkify"
+    ],
+    "attr": "systemd",
     "module": "nix_systemd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd"
@@ -170618,17 +170645,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_2_4_0"
   },
+  "systemd-bootchart": {
+    "attr": "systemd-bootchart",
+    "module": "nix_systemd_bootchart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_bootchart"
+  },
+  "systemd-credsubst": {
+    "attr": "systemd-credsubst",
+    "module": "nix_systemd_credsubst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_credsubst"
+  },
+  "systemd-language-server": {
+    "attr": "systemd-language-server",
+    "module": "nix_systemd_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_language_server"
+  },
+  "systemd-lock-handler": {
+    "attr": "systemd-lock-handler",
+    "module": "nix_systemd_lock_handler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_lock_handler"
+  },
+  "systemd-lsp": {
+    "attr": "systemd-lsp",
+    "module": "nix_systemd_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_lsp"
+  },
+  "systemd-manager-tui": {
+    "attr": "systemd-manager-tui",
+    "module": "nix_systemd_manager_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_manager_tui"
+  },
   "systemd-minimal": {
+    "aliases": [
+      "systemdMinimal"
+    ],
     "attr": "dependency:/nix/store/8r2idfixavfx5dd0qrkm46hwg1gyfm2k-systemd-minimal-262.2.drv",
     "module": "nix_systemd_minimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_minimal"
   },
   "systemd-minimal-libs": {
+    "aliases": [
+      "systemdLibs"
+    ],
     "attr": "dependency:/nix/store/invm4qvc6cgnisygzm6c5g6ajw5dhcvb-systemd-minimal-libs-262.2.drv",
     "module": "nix_systemd_minimal_libs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_minimal_libs"
+  },
+  "systemd-netlogd": {
+    "attr": "systemd-netlogd",
+    "module": "nix_systemd_netlogd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_netlogd"
   },
   "systemd-python": {
     "attr": "dependency:/nix/store/4qwkg13wkpy7crib4w6jbiwfp65pi5xc-python3.14-systemd-python-235.drv",
@@ -170636,17 +170711,63 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_python"
   },
+  "systemd-wait": {
+    "attr": "systemd-wait",
+    "module": "nix_systemd_wait",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemd_wait"
+  },
   "systemd_exporter": {
     "attr": "prometheus-systemd-exporter",
     "module": "nix_systemd_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_exporter"
   },
+  "systemdgenie": {
+    "attr": "systemdgenie",
+    "module": "nix_systemdgenie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemdgenie"
+  },
+  "systemfd": {
+    "attr": "systemfd",
+    "module": "nix_systemfd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemfd"
+  },
   "systemtap": {
+    "aliases": [
+      "systemtap-sdt",
+      "systemtap-unwrapped"
+    ],
     "attr": "dependency:/nix/store/kyi10lr9ngcwqmp544izx4nvpw5l75ay-systemtap-5.5.drv",
     "module": "nix_systemtap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemtap"
+  },
+  "systeroid": {
+    "attr": "systeroid",
+    "module": "nix_systeroid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systeroid"
+  },
+  "systrayhelper": {
+    "attr": "systrayhelper",
+    "module": "nix_systrayhelper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systrayhelper"
+  },
+  "sysvinit": {
+    "attr": "sysvinit",
+    "module": "nix_sysvinit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysvinit"
+  },
+  "sysvtools": {
+    "attr": "sysvtools",
+    "module": "nix_sysvtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysvtools"
   },
   "t1utils": {
     "attr": "dependency:/nix/store/7w14y5n0h7l47vfylh57hq6s4sm3ylcy-t1utils-1.42.drv",

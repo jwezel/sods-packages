@@ -4418,6 +4418,7 @@ from sods_packages.imported.nix_System_Xml_XmlDocument import nix_System_Xml_Xml
 from sods_packages.imported.nix_System_Xml_XmlDocument_4_3_0 import nix_System_Xml_XmlDocument_4_3_0
 from sods_packages.imported.nix_System_Xml_XmlSerializer import nix_System_Xml_XmlSerializer
 from sods_packages.imported.nix_SystemTextJson_JsonDiffPatch import nix_SystemTextJson_JsonDiffPatch
+from sods_packages.imported.nix_SystemdJournal2Gelf import nix_SystemdJournal2Gelf
 from sods_packages.imported.nix_TMDbLib import nix_TMDbLib
 from sods_packages.imported.nix_TagLibSharp import nix_TagLibSharp
 from sods_packages.imported.nix_TagLibSharp_Lidarr import nix_TagLibSharp_Lidarr
@@ -27796,14 +27797,31 @@ from sods_packages.imported.nix_system76_firmware import nix_system76_firmware
 from sods_packages.imported.nix_system76_keyboard_configurator import nix_system76_keyboard_configurator
 from sods_packages.imported.nix_system76_power import nix_system76_power
 from sods_packages.imported.nix_system76_scheduler import nix_system76_scheduler
+from sods_packages.imported.nix_system76_wallpapers import nix_system76_wallpapers
+from sods_packages.imported.nix_systembus_notify import nix_systembus_notify
 from sods_packages.imported.nix_systemc import nix_systemc
+from sods_packages.imported.nix_systemctl_tui import nix_systemctl_tui
 from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_2_4_0 import nix_systemd_2_4_0
+from sods_packages.imported.nix_systemd_bootchart import nix_systemd_bootchart
+from sods_packages.imported.nix_systemd_credsubst import nix_systemd_credsubst
+from sods_packages.imported.nix_systemd_language_server import nix_systemd_language_server
+from sods_packages.imported.nix_systemd_lock_handler import nix_systemd_lock_handler
+from sods_packages.imported.nix_systemd_lsp import nix_systemd_lsp
+from sods_packages.imported.nix_systemd_manager_tui import nix_systemd_manager_tui
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_systemd_netlogd import nix_systemd_netlogd
 from sods_packages.imported.nix_systemd_python import nix_systemd_python
+from sods_packages.imported.nix_systemd_wait import nix_systemd_wait
 from sods_packages.imported.nix_systemd_exporter import nix_systemd_exporter
+from sods_packages.imported.nix_systemdgenie import nix_systemdgenie
+from sods_packages.imported.nix_systemfd import nix_systemfd
 from sods_packages.imported.nix_systemtap import nix_systemtap
+from sods_packages.imported.nix_systeroid import nix_systeroid
+from sods_packages.imported.nix_systrayhelper import nix_systrayhelper
+from sods_packages.imported.nix_sysvinit import nix_sysvinit
+from sods_packages.imported.nix_sysvtools import nix_sysvtools
 from sods_packages.imported.nix_t1utils import nix_t1utils
 from sods_packages.imported.nix_tablib import nix_tablib
 from sods_packages.imported.nix_tabular import nix_tabular
@@ -33204,6 +33222,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Xml.XmlDocument-4.3.0', nix_System_Xml_XmlDocument_4_3_0),
   ('System.Xml.XmlSerializer', nix_System_Xml_XmlSerializer),
   ('SystemTextJson.JsonDiffPatch', nix_SystemTextJson_JsonDiffPatch),
+  ('SystemdJournal2Gelf', nix_SystemdJournal2Gelf),
   ('TMDbLib', nix_TMDbLib),
   ('TagLibSharp', nix_TagLibSharp),
   ('TagLibSharp-Lidarr', nix_TagLibSharp_Lidarr),
@@ -56582,14 +56601,31 @@ PACKAGES: Map[str, Package] = Map([
   ('system76-keyboard-configurator', nix_system76_keyboard_configurator),
   ('system76-power', nix_system76_power),
   ('system76-scheduler', nix_system76_scheduler),
+  ('system76-wallpapers', nix_system76_wallpapers),
+  ('systembus-notify', nix_systembus_notify),
   ('systemc', nix_systemc),
+  ('systemctl-tui', nix_systemctl_tui),
   ('systemd', nix_systemd),
   ('systemd-2.4.0', nix_systemd_2_4_0),
+  ('systemd-bootchart', nix_systemd_bootchart),
+  ('systemd-credsubst', nix_systemd_credsubst),
+  ('systemd-language-server', nix_systemd_language_server),
+  ('systemd-lock-handler', nix_systemd_lock_handler),
+  ('systemd-lsp', nix_systemd_lsp),
+  ('systemd-manager-tui', nix_systemd_manager_tui),
   ('systemd-minimal', nix_systemd_minimal),
   ('systemd-minimal-libs', nix_systemd_minimal_libs),
+  ('systemd-netlogd', nix_systemd_netlogd),
   ('systemd-python', nix_systemd_python),
+  ('systemd-wait', nix_systemd_wait),
   ('systemd_exporter', nix_systemd_exporter),
+  ('systemdgenie', nix_systemdgenie),
+  ('systemfd', nix_systemfd),
   ('systemtap', nix_systemtap),
+  ('systeroid', nix_systeroid),
+  ('systrayhelper', nix_systrayhelper),
+  ('sysvinit', nix_sysvinit),
+  ('sysvtools', nix_sysvtools),
   ('t1utils', nix_t1utils),
   ('tablib', nix_tablib),
   ('tabular', nix_tabular),
