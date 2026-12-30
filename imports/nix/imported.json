@@ -170005,6 +170005,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swiftpm"
   },
+  "swiftpm2nix": {
+    "attr": "swiftpm2nix",
+    "module": "nix_swiftpm2nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swiftpm2nix"
+  },
   "swiftshader": {
     "attr": "swiftshader",
     "module": "nix_swiftshader",

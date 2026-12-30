@@ -27699,6 +27699,7 @@ from sods_packages.imported.nix_swiften import nix_swiften
 from sods_packages.imported.nix_swiftformat import nix_swiftformat
 from sods_packages.imported.nix_swiftlint import nix_swiftlint
 from sods_packages.imported.nix_swiftpm import nix_swiftpm
+from sods_packages.imported.nix_swiftpm2nix import nix_swiftpm2nix
 from sods_packages.imported.nix_swiftshader import nix_swiftshader
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_swig_3_0_9_forth import nix_swig_3_0_9_forth
@@ -56527,6 +56528,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swiftformat', nix_swiftformat),
   ('swiftlint', nix_swiftlint),
   ('swiftpm', nix_swiftpm),
+  ('swiftpm2nix', nix_swiftpm2nix),
   ('swiftshader', nix_swiftshader),
   ('swig', nix_swig),
   ('swig-3.0.9-forth', nix_swig_3_0_9_forth),
