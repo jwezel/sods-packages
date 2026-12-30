@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "tuxclocker-plugins-with-unfree",
   "error": "tuxclocker-plugins-with-unfree: missing source metadata",
+  "last_triage_at": "2026-12-30T10:51:37Z",
+  "last_triage_error": "Package is buildable in principle, but the session budget ran out before the dependency chain finished. Applied: (1) fixed a pre-existing duplicate inputs= syntax error in src/sods_packages/imported/nix_glibc_locales.py that blocked loading the package registry; (2) added manual SODS package src/sods_packages/imported/nix_tuxclocker_plugins_with_unfree.py that merges the already-imported tuxclocker-plugins and tuxclocker-nvidia-plugin packages like Nixpkgs' symlinkJoin, and registered it in imports/nix/imported.json and src/sods_packages/__init__.py; (3) added systemic postUnpack sourceRoot parsing (sourceRoot=${sourceRoot}/sub, sourceRoot=$sourceRoot/sub, sourceRoot+=/sub) to imports/nix/eval-package.nix with sourceRootFromPostUnpack handling in src/sods/importers/nix.py and updated tests/importers/test_nix.py; (4) set source_root='source' in nix_icu4c.py so ICU initializes from its source/ subdirectory. Remaining: boost-build-4.4.1 (dependency of boost, needed by tuxclocker-nvidia-plugin) fails with 'No targets specified and no makefile found' because the generated nix_boost_build.py uses gnu_build_system while Nixpkgs uses custom buildPhase './bootstrap.sh' and installPhase './b2 install --prefix=$out' (plus bjam symlink). Fix boost-build with custom phases (unpack/build/install and bison input), then continue building boost, the remaining tuxclocker dependencies, tuxclocker-plugins, tuxclocker-nvidia-plugin and tuxclocker-plugins-with-unfree; after the build succeeds, run the offline pytest suite and remove the queue entry.",
   "metadata": {
     "attr": "tuxclocker-plugins-with-unfree",
     "availableOnHost": true,
