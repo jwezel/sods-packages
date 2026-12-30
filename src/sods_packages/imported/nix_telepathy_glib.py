@@ -11,6 +11,9 @@ from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_telepathy_glib = package(
   name='telepathy-glib',
@@ -31,6 +34,9 @@ nix_telepathy_glib = package(
     nix_glib,
     nix_vala,
     nix_python3,
+    nix_gettext,
+    nix_dbus,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='',

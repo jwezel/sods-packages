@@ -8,6 +8,7 @@ from sods.pkgs import readline
 from sods.pkgs import zlib
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_tde2e = package(
   name='tde2e',
@@ -25,6 +26,7 @@ nix_tde2e = package(
     zlib,
     nix_gperf,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform library for building Telegram clients',

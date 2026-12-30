@@ -4,6 +4,19 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_aws_lc import nix_aws_lc
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_harfbuzz_icu import nix_harfbuzz_icu
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_tectonic = package(
   name='tectonic',
@@ -16,6 +29,21 @@ nix_tectonic = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_expat,
+    nix_aws_lc,
+    nix_brotli,
+    nix_harfbuzz,
+    nix_freetype,
+    nix_icu4c,
+    nix_graphite2,
+    nix_rustc,
+    nix_fontconfig,
+    nix_openssl,
+    nix_harfbuzz_icu,
+    nix_cargo,
+    nix_libpng_apng,
+  ),
   impure_host_toolchain=True,
   synopsis='TeX/LaTeX engine, wrapped with a compatible biber',
   home_page='https://tectonic-typesetting.github.io/',

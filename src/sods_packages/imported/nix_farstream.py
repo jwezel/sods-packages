@@ -13,6 +13,18 @@ from sods_packages.imported.nix_gupnp_igd import nix_gupnp_igd
 from sods_packages.imported.nix_gst_libav import nix_gst_libav
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_gupnp import nix_gupnp
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libsoup import nix_libsoup
+from sods_packages.imported.nix_gssdp import nix_gssdp
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_farstream = package(
   name='farstream',
@@ -35,6 +47,18 @@ nix_farstream = package(
     nix_gst_libav,
     nix_gst_plugins_bad,
     nix_python3,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libdrm,
+    nix_gupnp,
+    nix_autoconf,
+    nix_libsoup,
+    nix_gssdp,
+    nix_automake,
+    nix_glib,
+    nix_libxml2,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Audio/Video Communications Framework formerly known as farsight',

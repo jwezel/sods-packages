@@ -28153,7 +28153,27 @@ from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
 from sods_packages.imported.nix_tecnoballz import nix_tecnoballz
 from sods_packages.imported.nix_tecoc import nix_tecoc
 from sods_packages.imported.nix_tectonic import nix_tectonic
+from sods_packages.imported.nix_teehee import nix_teehee
+from sods_packages.imported.nix_teensy_cmake_macros import nix_teensy_cmake_macros
+from sods_packages.imported.nix_teensy_loader_cli import nix_teensy_loader_cli
+from sods_packages.imported.nix_teeter_torture import nix_teeter_torture
+from sods_packages.imported.nix_teeworlds import nix_teeworlds
+from sods_packages.imported.nix_tegola import nix_tegola
+from sods_packages.imported.nix_teip import nix_teip
+from sods_packages.imported.nix_tektoncd_cli import nix_tektoncd_cli
+from sods_packages.imported.nix_tektoncd_cli_pac import nix_tektoncd_cli_pac
+from sods_packages.imported.nix_tela_circle_icon_theme import nix_tela_circle_icon_theme
+from sods_packages.imported.nix_tela_icon_theme import nix_tela_icon_theme
+from sods_packages.imported.nix_telegraf import nix_telegraf
+from sods_packages.imported.nix_telegram_bot_api import nix_telegram_bot_api
+from sods_packages.imported.nix_telegram_desktop_unwrapped import nix_telegram_desktop_unwrapped
+from sods_packages.imported.nix_telegraph import nix_telegraph
+from sods_packages.imported.nix_telemt import nix_telemt
+from sods_packages.imported.nix_telepathy_farstream import nix_telepathy_farstream
 from sods_packages.imported.nix_telepathy_glib import nix_telepathy_glib
+from sods_packages.imported.nix_telepathy_idle import nix_telepathy_idle
+from sods_packages.imported.nix_telepathy_mission_control import nix_telepathy_mission_control
+from sods_packages.imported.nix_teleport import nix_teleport
 from sods_packages.imported.nix_templ import nix_templ
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
@@ -28218,6 +28238,7 @@ from sods_packages.imported.nix_textutils import nix_textutils
 from sods_packages.imported.nix_textutils_kernel import nix_textutils_kernel
 from sods_packages.imported.nix_tftpy import nix_tftpy
 from sods_packages.imported.nix_tg_owt import nix_tg_owt
+from sods_packages.imported.nix_tg_owt_0_unstable_2026_12_09 import nix_tg_owt_0_unstable_2026_12_09
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 from sods_packages.imported.nix_th_compat import nix_th_compat
 from sods_packages.imported.nix_th_env import nix_th_env
@@ -28274,12 +28295,14 @@ from sods_packages.imported.nix_timezone_series import nix_timezone_series
 from sods_packages.imported.nix_timidity import nix_timidity
 from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
 from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
+from sods_packages.imported.nix_tinyasr import nix_tinyasr
 from sods_packages.imported.nix_tinycdb import nix_tinycdb
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
 from sods_packages.imported.nix_tinygettext import nix_tinygettext
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
 from sods_packages.imported.nix_tinygo import nix_tinygo
+from sods_packages.imported.nix_tinylid import nix_tinylid
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
 from sods_packages.imported.nix_tinytag import nix_tinytag
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
@@ -28299,6 +28322,8 @@ from sods_packages.imported.nix_tls_2_1_5 import nix_tls_2_1_5
 from sods_packages.imported.nix_tls_lwt import nix_tls_lwt
 from sods_packages.imported.nix_tls_mirage import nix_tls_mirage
 from sods_packages.imported.nix_tls_session_manager import nix_tls_session_manager
+from sods_packages.imported.nix_tmarkdown import nix_tmarkdown
+from sods_packages.imported.nix_tmath import nix_tmath
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tmx2lua import nix_tmx2lua
 from sods_packages.imported.nix_tnt import nix_tnt
@@ -57233,7 +57258,27 @@ PACKAGES: Map[str, Package] = Map([
   ('tecnoballz', nix_tecnoballz),
   ('tecoc', nix_tecoc),
   ('tectonic', nix_tectonic),
+  ('teehee', nix_teehee),
+  ('teensy-cmake-macros', nix_teensy_cmake_macros),
+  ('teensy-loader-cli', nix_teensy_loader_cli),
+  ('teeter-torture', nix_teeter_torture),
+  ('teeworlds', nix_teeworlds),
+  ('tegola', nix_tegola),
+  ('teip', nix_teip),
+  ('tektoncd-cli', nix_tektoncd_cli),
+  ('tektoncd-cli-pac', nix_tektoncd_cli_pac),
+  ('tela-circle-icon-theme', nix_tela_circle_icon_theme),
+  ('tela-icon-theme', nix_tela_icon_theme),
+  ('telegraf', nix_telegraf),
+  ('telegram-bot-api', nix_telegram_bot_api),
+  ('telegram-desktop-unwrapped', nix_telegram_desktop_unwrapped),
+  ('telegraph', nix_telegraph),
+  ('telemt', nix_telemt),
+  ('telepathy-farstream', nix_telepathy_farstream),
   ('telepathy-glib', nix_telepathy_glib),
+  ('telepathy-idle', nix_telepathy_idle),
+  ('telepathy-mission-control', nix_telepathy_mission_control),
+  ('teleport', nix_teleport),
   ('templ', nix_templ),
   ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
@@ -57298,6 +57343,7 @@ PACKAGES: Map[str, Package] = Map([
   ('textutils_kernel', nix_textutils_kernel),
   ('tftpy', nix_tftpy),
   ('tg_owt', nix_tg_owt),
+  ('tg_owt-0-unstable-2026-12-09', nix_tg_owt_0_unstable_2026_12_09),
   ('th-abstraction', nix_th_abstraction),
   ('th-compat', nix_th_compat),
   ('th-env', nix_th_env),
@@ -57354,12 +57400,14 @@ PACKAGES: Map[str, Package] = Map([
   ('timidity', nix_timidity),
   ('tiny-proxy', nix_tiny_proxy),
   ('tiny_httpd', nix_tiny_httpd),
+  ('tinyasr', nix_tinyasr),
   ('tinycdb', nix_tinycdb),
   ('tinycmmc', nix_tinycmmc),
   ('tinycss2', nix_tinycss2),
   ('tinygettext', nix_tinygettext),
   ('tinygltf', nix_tinygltf),
   ('tinygo', nix_tinygo),
+  ('tinylid', nix_tinylid),
   ('tinysparql', nix_tinysparql),
   ('tinytag', nix_tinytag),
   ('tinyxml', nix_tinyxml),
@@ -57379,6 +57427,8 @@ PACKAGES: Map[str, Package] = Map([
   ('tls-lwt', nix_tls_lwt),
   ('tls-mirage', nix_tls_mirage),
   ('tls-session-manager', nix_tls_session_manager),
+  ('tmarkdown', nix_tmarkdown),
+  ('tmath', nix_tmath),
   ('tmux', nix_tmux),
   ('tmx2lua', nix_tmx2lua),
   ('tnt', nix_tnt),

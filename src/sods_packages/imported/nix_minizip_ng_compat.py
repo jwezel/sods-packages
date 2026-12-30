@@ -10,6 +10,7 @@ from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods.pkgs import xz
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_minizip_ng_compat = package(
   name='minizip-ng-compat',
@@ -29,6 +30,7 @@ nix_minizip_ng_compat = package(
     nix_openssl,
     zstd,
     xz,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Fork of the popular zip manipulation library found in the zlib distribution',

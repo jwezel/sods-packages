@@ -33480,7 +33480,8 @@
   },
   "arduino": {
     "aliases": [
-      "arduino-core"
+      "arduino-core",
+      "teensyduino"
     ],
     "attr": "arduino",
     "module": "nix_arduino",
@@ -172787,16 +172788,142 @@
     "variable": "nix_tecoc"
   },
   "tectonic": {
+    "aliases": [
+      "tectonic-unwrapped"
+    ],
     "attr": "tectonic",
     "module": "nix_tectonic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tectonic"
   },
+  "teehee": {
+    "attr": "teehee",
+    "module": "nix_teehee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teehee"
+  },
+  "teensy-cmake-macros": {
+    "attr": "teensy-cmake-macros",
+    "module": "nix_teensy_cmake_macros",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teensy_cmake_macros"
+  },
+  "teensy-loader-cli": {
+    "attr": "teensy-loader-cli",
+    "module": "nix_teensy_loader_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teensy_loader_cli"
+  },
+  "teeter-torture": {
+    "attr": "teetertorture",
+    "module": "nix_teeter_torture",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teeter_torture"
+  },
+  "teeworlds": {
+    "aliases": [
+      "teeworlds-server"
+    ],
+    "attr": "teeworlds",
+    "module": "nix_teeworlds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teeworlds"
+  },
+  "tegola": {
+    "attr": "tegola",
+    "module": "nix_tegola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tegola"
+  },
+  "teip": {
+    "attr": "teip",
+    "module": "nix_teip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teip"
+  },
+  "tektoncd-cli": {
+    "attr": "tektoncd-cli",
+    "module": "nix_tektoncd_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tektoncd_cli"
+  },
+  "tektoncd-cli-pac": {
+    "attr": "tektoncd-cli-pac",
+    "module": "nix_tektoncd_cli_pac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tektoncd_cli_pac"
+  },
+  "tela-circle-icon-theme": {
+    "attr": "tela-circle-icon-theme",
+    "module": "nix_tela_circle_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tela_circle_icon_theme"
+  },
+  "tela-icon-theme": {
+    "attr": "tela-icon-theme",
+    "module": "nix_tela_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tela_icon_theme"
+  },
+  "telegraf": {
+    "attr": "telegraf",
+    "module": "nix_telegraf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telegraf"
+  },
+  "telegram-bot-api": {
+    "attr": "telegram-bot-api",
+    "module": "nix_telegram_bot_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telegram_bot_api"
+  },
+  "telegram-desktop-unwrapped": {
+    "attr": "telegram-desktop",
+    "module": "nix_telegram_desktop_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telegram_desktop_unwrapped"
+  },
+  "telegraph": {
+    "attr": "telegraph",
+    "module": "nix_telegraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telegraph"
+  },
+  "telemt": {
+    "attr": "telemt",
+    "module": "nix_telemt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telemt"
+  },
+  "telepathy-farstream": {
+    "attr": "telepathy-farstream",
+    "module": "nix_telepathy_farstream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepathy_farstream"
+  },
   "telepathy-glib": {
-    "attr": "dependency:/nix/store/pxr6k5zrqky716wnj77nkmw48zcn9qkp-telepathy-glib-0.24.2.drv",
+    "attr": "telepathy-glib",
     "module": "nix_telepathy_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_telepathy_glib"
+  },
+  "telepathy-idle": {
+    "attr": "telepathy-idle",
+    "module": "nix_telepathy_idle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepathy_idle"
+  },
+  "telepathy-mission-control": {
+    "attr": "telepathy-mission-control",
+    "module": "nix_telepathy_mission_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepathy_mission_control"
+  },
+  "teleport": {
+    "attr": "teleport",
+    "module": "nix_teleport",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teleport"
   },
   "templ": {
     "attr": "dependency:/nix/store/gbw5wwzpcxi044h61wbvipl2k7mfx9sp-templ-0.3.1118.drv",
@@ -173186,6 +173313,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tg_owt"
   },
+  "tg_owt-0-unstable-2026-12-09": {
+    "attr": "dependency:/nix/store/ri16wn2xc9w3126023rn79nar3amlbi7-tg_owt-0-unstable-2026-12-09.drv",
+    "module": "nix_tg_owt_0_unstable_2026_12_09",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tg_owt_0_unstable_2026_12_09"
+  },
   "th-abstraction": {
     "attr": "dependency:/nix/store/sk1kwp1m6hvsg5xzcbp5ihq5jl43cl2q-th-abstraction-0.7.2.0.drv",
     "module": "nix_th_abstraction",
@@ -173522,6 +173655,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiny_httpd"
   },
+  "tinyasr": {
+    "attr": "dependency:/nix/store/4wwbmzpxry8n2v5p4klw35ibp9xsm2aa-tinyasr-0-unstable-2026-11-25.drv",
+    "module": "nix_tinyasr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyasr"
+  },
   "tinycdb": {
     "attr": "dependency:/nix/store/jwx1fc2hgr653a4l5mgfssn2pdcsjzv5-tinycdb-0.81.drv",
     "module": "nix_tinycdb",
@@ -173557,6 +173696,12 @@
     "module": "nix_tinygo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinygo"
+  },
+  "tinylid": {
+    "attr": "dependency:/nix/store/bvl0vj85hn5mfw249zzhqv59p9jswdhj-tinylid-0-unstable-2026-12-07.drv",
+    "module": "nix_tinylid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinylid"
   },
   "tinysparql": {
     "attr": "dependency:/nix/store/qp8qncv13fgrb7di3gv67xqka69dzax5-tinysparql-3.12.0.drv",
@@ -173671,6 +173816,18 @@
     "module": "nix_tls_session_manager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tls_session_manager"
+  },
+  "tmarkdown": {
+    "attr": "dependency:/nix/store/dh8im5cwi9l038szb49jlvfl4fs85m0w-tmarkdown-0-unstable-2026-12-03.drv",
+    "module": "nix_tmarkdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmarkdown"
+  },
+  "tmath": {
+    "attr": "dependency:/nix/store/m2msca72c1bi64xbj6d6ib9wsw4z2kd0-tmath-0-unstable-2026-12-03.drv",
+    "module": "nix_tmath",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmath"
   },
   "tmux": {
     "attr": "dependency:/nix/store/pzngdsxcc0qk9nh87sl2ng43jjjg5i60-tmux-3.8.drv",
