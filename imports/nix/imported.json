@@ -192315,38 +192315,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wired"
   },
+  "wiredtiger": {
+    "attr": "wiredtiger",
+    "module": "nix_wiredtiger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiredtiger"
+  },
   "wireguard-exporter": {
     "attr": "prometheus-wireguard-exporter",
     "module": "nix_wireguard_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wireguard_exporter"
   },
+  "wireguard-go": {
+    "attr": "wireguard-go",
+    "module": "nix_wireguard_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireguard_go"
+  },
+  "wireguard-tools": {
+    "attr": "wireguard-tools",
+    "module": "nix_wireguard_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireguard_tools"
+  },
+  "wireguard-ui": {
+    "attr": "wireguard-ui",
+    "module": "nix_wireguard_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireguard_ui"
+  },
+  "wireguard-vanity-keygen": {
+    "attr": "wireguard-vanity-keygen",
+    "module": "nix_wireguard_vanity_keygen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireguard_vanity_keygen"
+  },
+  "wireless-regdb": {
+    "attr": "wireless-regdb",
+    "module": "nix_wireless_regdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireless_regdb"
+  },
   "wireless-tools": {
+    "aliases": [
+      "wirelesstools"
+    ],
     "attr": "dependency:/nix/store/f90i3g0y6qggj38hyz7sig7qdrxacn3h-wireless-tools-30.pre9.drv",
     "module": "nix_wireless_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wireless_tools"
   },
+  "wiremix": {
+    "attr": "wiremix",
+    "module": "nix_wiremix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiremix"
+  },
+  "wiremock": {
+    "attr": "wiremock",
+    "module": "nix_wiremock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiremock"
+  },
   "wireplumber": {
-    "attr": "dependency:/nix/store/5fx8y87ri7m1m68xwis8diw0kzxihs92-wireplumber-0.5.21.drv",
+    "attr": "wireplumber",
     "module": "nix_wireplumber",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wireplumber"
+  },
+  "wireproxy": {
+    "attr": "wireproxy",
+    "module": "nix_wireproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireproxy"
   },
   "wireshark-cli": {
     "aliases": [
       "tshark"
     ],
-    "attr": "dependency:/nix/store/cc84prb9c2rjiapix014r1rnp69g2mrr-wireshark-cli-4.6.10.drv",
+    "attr": "wireshark-cli",
     "module": "nix_wireshark_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wireshark_cli"
+  },
+  "wireshark-qt": {
+    "aliases": [
+      "wireshark-qt"
+    ],
+    "attr": "wireshark",
+    "module": "nix_wireshark_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireshark_qt"
+  },
+  "wireviz": {
+    "attr": "wireviz",
+    "module": "nix_wireviz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireviz"
+  },
+  "wireworld": {
+    "attr": "wireworld",
+    "module": "nix_wireworld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wireworld"
+  },
+  "wiringpi": {
+    "attr": "wiringpi",
+    "module": "nix_wiringpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiringpi"
+  },
+  "wiseunpacker": {
+    "attr": "wiseunpacker",
+    "module": "nix_wiseunpacker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiseunpacker"
+  },
+  "wishbone-tool": {
+    "attr": "wishbone-tool",
+    "module": "nix_wishbone_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wishbone_tool"
+  },
+  "wishlist": {
+    "attr": "wishlist",
+    "module": "nix_wishlist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wishlist"
+  },
+  "wit-bindgen": {
+    "attr": "wit-bindgen",
+    "module": "nix_wit_bindgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wit_bindgen"
   },
   "witch": {
     "attr": "dependency:/nix/store/gp5663ky6yd4as9h10bc8g663yzrjawj-witch-1.4.0.0.drv",
     "module": "nix_witch",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_witch"
+  },
+  "with": {
+    "attr": "with-shell",
+    "module": "nix_with",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_with"
   },
   "with-utf8": {
     "attr": "dependency:/nix/store/cn7xfw3lcvycs72g8nwbnx15bsdy3k1f-with-utf8-1.1.0.0.drv",
@@ -192359,6 +192473,24 @@
     "module": "nix_witherable",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_witherable"
+  },
+  "within": {
+    "attr": "within",
+    "module": "nix_within",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_within"
+  },
+  "witness": {
+    "attr": "witness",
+    "module": "nix_witness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_witness"
+  },
+  "witnessme": {
+    "attr": "witnessme",
+    "module": "nix_witnessme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_witnessme"
   },
   "wizards": {
     "attr": "dependency:/nix/store/6m9z8h2c29ng7c2yqkwlc8b5z2hmkc4h-wizards-1.0.3.drv",

@@ -31330,13 +31330,34 @@ from sods_packages.imported.nix_wiper import nix_wiper
 from sods_packages.imported.nix_wire import nix_wire
 from sods_packages.imported.nix_wire_desktop import nix_wire_desktop
 from sods_packages.imported.nix_wired import nix_wired
+from sods_packages.imported.nix_wiredtiger import nix_wiredtiger
 from sods_packages.imported.nix_wireguard_exporter import nix_wireguard_exporter
+from sods_packages.imported.nix_wireguard_go import nix_wireguard_go
+from sods_packages.imported.nix_wireguard_tools import nix_wireguard_tools
+from sods_packages.imported.nix_wireguard_ui import nix_wireguard_ui
+from sods_packages.imported.nix_wireguard_vanity_keygen import nix_wireguard_vanity_keygen
+from sods_packages.imported.nix_wireless_regdb import nix_wireless_regdb
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
+from sods_packages.imported.nix_wiremix import nix_wiremix
+from sods_packages.imported.nix_wiremock import nix_wiremock
 from sods_packages.imported.nix_wireplumber import nix_wireplumber
+from sods_packages.imported.nix_wireproxy import nix_wireproxy
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
+from sods_packages.imported.nix_wireshark_qt import nix_wireshark_qt
+from sods_packages.imported.nix_wireviz import nix_wireviz
+from sods_packages.imported.nix_wireworld import nix_wireworld
+from sods_packages.imported.nix_wiringpi import nix_wiringpi
+from sods_packages.imported.nix_wiseunpacker import nix_wiseunpacker
+from sods_packages.imported.nix_wishbone_tool import nix_wishbone_tool
+from sods_packages.imported.nix_wishlist import nix_wishlist
+from sods_packages.imported.nix_wit_bindgen import nix_wit_bindgen
 from sods_packages.imported.nix_witch import nix_witch
+from sods_packages.imported.nix_with import nix_with
 from sods_packages.imported.nix_with_utf8 import nix_with_utf8
 from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_within import nix_within
+from sods_packages.imported.nix_witness import nix_witness
+from sods_packages.imported.nix_witnessme import nix_witnessme
 from sods_packages.imported.nix_wizards import nix_wizards
 from sods_packages.imported.nix_wl_clipboard import nix_wl_clipboard
 from sods_packages.imported.nix_wl_freeze import nix_wl_freeze
@@ -62997,13 +63018,34 @@ PACKAGES: Map[str, Package] = Map([
   ('wire', nix_wire),
   ('wire-desktop', nix_wire_desktop),
   ('wired', nix_wired),
+  ('wiredtiger', nix_wiredtiger),
   ('wireguard-exporter', nix_wireguard_exporter),
+  ('wireguard-go', nix_wireguard_go),
+  ('wireguard-tools', nix_wireguard_tools),
+  ('wireguard-ui', nix_wireguard_ui),
+  ('wireguard-vanity-keygen', nix_wireguard_vanity_keygen),
+  ('wireless-regdb', nix_wireless_regdb),
   ('wireless-tools', nix_wireless_tools),
+  ('wiremix', nix_wiremix),
+  ('wiremock', nix_wiremock),
   ('wireplumber', nix_wireplumber),
+  ('wireproxy', nix_wireproxy),
   ('wireshark-cli', nix_wireshark_cli),
+  ('wireshark-qt', nix_wireshark_qt),
+  ('wireviz', nix_wireviz),
+  ('wireworld', nix_wireworld),
+  ('wiringpi', nix_wiringpi),
+  ('wiseunpacker', nix_wiseunpacker),
+  ('wishbone-tool', nix_wishbone_tool),
+  ('wishlist', nix_wishlist),
+  ('wit-bindgen', nix_wit_bindgen),
   ('witch', nix_witch),
+  ('with', nix_with),
   ('with-utf8', nix_with_utf8),
   ('witherable', nix_witherable),
+  ('within', nix_within),
+  ('witness', nix_witness),
+  ('witnessme', nix_witnessme),
   ('wizards', nix_wizards),
   ('wl-clipboard', nix_wl_clipboard),
   ('wl-freeze', nix_wl_freeze),
