@@ -4,6 +4,32 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_requests_oauthlib import nix_requests_oauthlib
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_paho_mqtt import nix_paho_mqtt
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_apprise = package(
   name='apprise',
@@ -16,6 +42,34 @@ nix_apprise = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pytest_mock,
+    nix_packaging,
+    nix_markdown,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_oauthlib,
+    nix_pyyaml,
+    nix_installer,
+    nix_requests_oauthlib,
+    nix_urllib3,
+    nix_cffi,
+    nix_paho_mqtt,
+    nix_babel,
+    nix_requests,
+    nix_python3,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Push Notifications that work with just about every platform',
   home_page='https://appriseit.com/',

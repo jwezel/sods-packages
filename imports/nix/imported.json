@@ -172380,11 +172380,33 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcl"
   },
+  "tcl2048": {
+    "attr": "tcl2048",
+    "module": "nix_tcl2048",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcl2048"
+  },
   "tclap": {
-    "attr": "dependency:/nix/store/9a8rb9jznnnvbbh5p8x045ikhdb0avfw-tclap-1.4-3feeb7b.drv",
+    "aliases": [
+      "tclap_1_2",
+      "tclap_1_4"
+    ],
+    "attr": "tclap",
     "module": "nix_tclap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tclap"
+  },
+  "tcld": {
+    "attr": "tcld",
+    "module": "nix_tcld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcld"
+  },
+  "tclint": {
+    "attr": "tclint",
+    "module": "nix_tclint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tclint"
   },
   "tcllib": {
     "attr": "dependency:/nix/store/w3r2zl0hqqy7jdlwmkhjqbqmhb2nwrh6-tcllib-2.0.drv",
@@ -172393,7 +172415,7 @@
     "variable": "nix_tcllib"
   },
   "tclreadline": {
-    "attr": "dependency:/nix/store/6l2pwb7fbh2251jw44zfcibdphzc5861-tclreadline-2.5.0.drv",
+    "attr": "tclreadline",
     "module": "nix_tclreadline",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tclreadline"
@@ -172404,17 +172426,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tclx"
   },
+  "tcount": {
+    "attr": "tcount",
+    "module": "nix_tcount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcount"
+  },
   "tcp-wrappers": {
+    "aliases": [
+      "tcp_wrappers"
+    ],
     "attr": "dependency:/nix/store/1gj5siiwanbw2qdaph904psmhfvlr5xk-tcp-wrappers-7.6.q-36.drv",
     "module": "nix_tcp_wrappers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcp_wrappers"
   },
+  "tcpcrypt": {
+    "attr": "tcpcrypt",
+    "module": "nix_tcpcrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcpcrypt"
+  },
+  "tcpdirect": {
+    "attr": "tcpdirect",
+    "module": "nix_tcpdirect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcpdirect"
+  },
   "tcpdump": {
-    "attr": "dependency:/nix/store/bzvidfmdhccfb8ijc5bkvcfwfxaq0cq9-tcpdump-4.99.7.drv",
+    "attr": "tcpdump",
     "module": "nix_tcpdump",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcpdump"
+  },
+  "tcpflow": {
+    "attr": "tcpflow",
+    "module": "nix_tcpflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcpflow"
+  },
+  "tcping-go": {
+    "attr": "tcping-go",
+    "module": "nix_tcping_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcping_go"
+  },
+  "tcping-rs": {
+    "attr": "tcping-rs",
+    "module": "nix_tcping_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcping_rs"
   },
   "tcpip": {
     "attr": "dependency:/nix/store/hnr08g2bwcnq6s1fhjzxk1difw7vf2m3-ocaml5.5.2-tcpip-9.0.1.drv",
@@ -172422,14 +172483,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcpip"
   },
+  "tcpreplay": {
+    "attr": "tcpreplay",
+    "module": "nix_tcpreplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcpreplay"
+  },
+  "tcptraceroute": {
+    "attr": "tcptraceroute",
+    "module": "nix_tcptraceroute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcptraceroute"
+  },
+  "tcptrack": {
+    "attr": "tcptrack",
+    "module": "nix_tcptrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcptrack"
+  },
   "tcsh": {
-    "attr": "dependency:/nix/store/jf81w66li40dx87xgcixis1nfv70dw3c-tcsh-6.24.16.drv",
+    "attr": "tcsh",
     "module": "nix_tcsh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcsh"
   },
+  "td": {
+    "attr": "td",
+    "module": "nix_td",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_td"
+  },
+  "tdarr": {
+    "attr": "tdarr",
+    "module": "nix_tdarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdarr"
+  },
+  "tdarr-node": {
+    "attr": "tdarr-node",
+    "module": "nix_tdarr_node",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdarr_node"
+  },
+  "tdarr-server": {
+    "attr": "tdarr-server",
+    "module": "nix_tdarr_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdarr_server"
+  },
   "tdb": {
-    "attr": "dependency:/nix/store/pn2l0s3xxd2iwhr40zvlqg3hhglha881-tdb-1.4.15.drv",
+    "attr": "tdb",
     "module": "nix_tdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tdb"
@@ -172439,6 +172542,12 @@
     "module": "nix_tde2e",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tde2e"
+  },
+  "tdf": {
+    "attr": "tdf",
+    "module": "nix_tdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdf"
   },
   "tdigest": {
     "attr": "dependency:/nix/store/d46piirj88i6kzpg2b65ycvm1qvca5md-ocaml5.3.0-tdigest-2.2.1.drv",

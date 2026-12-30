@@ -28086,16 +28086,33 @@ from sods_packages.imported.nix_tbump import nix_tbump
 from sods_packages.imported.nix_tcat import nix_tcat
 from sods_packages.imported.nix_tcb import nix_tcb
 from sods_packages.imported.nix_tcl import nix_tcl
+from sods_packages.imported.nix_tcl2048 import nix_tcl2048
 from sods_packages.imported.nix_tclap import nix_tclap
+from sods_packages.imported.nix_tcld import nix_tcld
+from sods_packages.imported.nix_tclint import nix_tclint
 from sods_packages.imported.nix_tcllib import nix_tcllib
 from sods_packages.imported.nix_tclreadline import nix_tclreadline
 from sods_packages.imported.nix_tclx import nix_tclx
+from sods_packages.imported.nix_tcount import nix_tcount
 from sods_packages.imported.nix_tcp_wrappers import nix_tcp_wrappers
+from sods_packages.imported.nix_tcpcrypt import nix_tcpcrypt
+from sods_packages.imported.nix_tcpdirect import nix_tcpdirect
 from sods_packages.imported.nix_tcpdump import nix_tcpdump
+from sods_packages.imported.nix_tcpflow import nix_tcpflow
+from sods_packages.imported.nix_tcping_go import nix_tcping_go
+from sods_packages.imported.nix_tcping_rs import nix_tcping_rs
 from sods_packages.imported.nix_tcpip import nix_tcpip
+from sods_packages.imported.nix_tcpreplay import nix_tcpreplay
+from sods_packages.imported.nix_tcptraceroute import nix_tcptraceroute
+from sods_packages.imported.nix_tcptrack import nix_tcptrack
 from sods_packages.imported.nix_tcsh import nix_tcsh
+from sods_packages.imported.nix_td import nix_td
+from sods_packages.imported.nix_tdarr import nix_tdarr
+from sods_packages.imported.nix_tdarr_node import nix_tdarr_node
+from sods_packages.imported.nix_tdarr_server import nix_tdarr_server
 from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_tde2e import nix_tde2e
+from sods_packages.imported.nix_tdf import nix_tdf
 from sods_packages.imported.nix_tdigest import nix_tdigest
 from sods_packages.imported.nix_tdir import nix_tdir
 from sods_packages.imported.nix_teamcity_messages import nix_teamcity_messages
@@ -57115,16 +57132,33 @@ PACKAGES: Map[str, Package] = Map([
   ('tcat', nix_tcat),
   ('tcb', nix_tcb),
   ('tcl', nix_tcl),
+  ('tcl2048', nix_tcl2048),
   ('tclap', nix_tclap),
+  ('tcld', nix_tcld),
+  ('tclint', nix_tclint),
   ('tcllib', nix_tcllib),
   ('tclreadline', nix_tclreadline),
   ('tclx', nix_tclx),
+  ('tcount', nix_tcount),
   ('tcp-wrappers', nix_tcp_wrappers),
+  ('tcpcrypt', nix_tcpcrypt),
+  ('tcpdirect', nix_tcpdirect),
   ('tcpdump', nix_tcpdump),
+  ('tcpflow', nix_tcpflow),
+  ('tcping-go', nix_tcping_go),
+  ('tcping-rs', nix_tcping_rs),
   ('tcpip', nix_tcpip),
+  ('tcpreplay', nix_tcpreplay),
+  ('tcptraceroute', nix_tcptraceroute),
+  ('tcptrack', nix_tcptrack),
   ('tcsh', nix_tcsh),
+  ('td', nix_td),
+  ('tdarr', nix_tdarr),
+  ('tdarr-node', nix_tdarr_node),
+  ('tdarr-server', nix_tdarr_server),
   ('tdb', nix_tdb),
   ('tde2e', nix_tde2e),
+  ('tdf', nix_tdf),
   ('tdigest', nix_tdigest),
   ('tdir', nix_tdir),
   ('teamcity-messages', nix_teamcity_messages),

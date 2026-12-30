@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_libmnl import nix_libmnl
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods.pkgs import which
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_openonload = package(
   name='openonload',
@@ -28,6 +29,7 @@ nix_openonload = package(
     nix_libmnl,
     nix_libpcap,
     which,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='OpenOnLoad high performance network stack from Solarflare',
