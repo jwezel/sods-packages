@@ -76984,6 +76984,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gbforth"
   },
+  "gbinder-python": {
+    "attr": "dependency:/nix/store/251y8951h8wz604izrjafvl80xlnyvjk-python3.14-gbinder-python-1.3.1.drv",
+    "module": "nix_gbinder_python",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gbinder_python"
+  },
   "gbsplay": {
     "attr": "gbsplay",
     "module": "nix_gbsplay",
@@ -151263,6 +151269,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pywalfox_native"
   },
+  "pywayland": {
+    "attr": "dependency:/nix/store/mrlz3qsyhy62k2bb8az82vcrx72xbjw7-python3.14-pywayland-0.4.19.drv",
+    "module": "nix_pywayland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pywayland"
+  },
   "pywhisker": {
     "attr": "pywhisker",
     "module": "nix_pywhisker",
@@ -189770,11 +189782,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wavegain"
   },
+  "wavelib": {
+    "attr": "wavelib",
+    "module": "nix_wavelib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wavelib"
+  },
+  "wavemon": {
+    "attr": "wavemon",
+    "module": "nix_wavemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wavemon"
+  },
+  "waves": {
+    "attr": "waves",
+    "module": "nix_waves",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waves"
+  },
   "wavpack": {
-    "attr": "dependency:/nix/store/61p04jzacx3dzdlpzx4gcs7qycdkps08-wavpack-5.9.0.drv",
+    "attr": "wavpack",
     "module": "nix_wavpack",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wavpack"
+  },
+  "wavrsocvt": {
+    "attr": "wavrsocvt",
+    "module": "nix_wavrsocvt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wavrsocvt"
+  },
+  "wawa": {
+    "attr": "wawa",
+    "module": "nix_wawa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wawa"
+  },
+  "way-displays": {
+    "attr": "way-displays",
+    "module": "nix_way_displays",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_way_displays"
+  },
+  "way-edges": {
+    "attr": "way-edges",
+    "module": "nix_way_edges",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_way_edges"
+  },
+  "wayback": {
+    "aliases": [
+      "wayback-x11"
+    ],
+    "attr": "wayback",
+    "module": "nix_wayback",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayback"
+  },
+  "wayback-machine-archiver": {
+    "attr": "wayback-machine-archiver",
+    "module": "nix_wayback_machine_archiver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayback_machine_archiver"
+  },
+  "waybackurls": {
+    "attr": "waybackurls",
+    "module": "nix_waybackurls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waybackurls"
+  },
+  "waybar": {
+    "attr": "waybar",
+    "module": "nix_waybar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waybar"
+  },
+  "waybar-lyric": {
+    "attr": "waybar-lyric",
+    "module": "nix_waybar_lyric",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waybar_lyric"
+  },
+  "waybar-mpris": {
+    "attr": "waybar-mpris",
+    "module": "nix_waybar_mpris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waybar_mpris"
+  },
+  "waybox": {
+    "attr": "waybox",
+    "module": "nix_waybox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waybox"
+  },
+  "waycheck": {
+    "attr": "waycheck",
+    "module": "nix_waycheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waycheck"
+  },
+  "wayclip": {
+    "attr": "wayclip",
+    "module": "nix_wayclip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayclip"
+  },
+  "waycorner": {
+    "attr": "waycorner",
+    "module": "nix_waycorner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waycorner"
+  },
+  "waydroid": {
+    "aliases": [
+      "waydroid-nftables"
+    ],
+    "attr": "waydroid",
+    "module": "nix_waydroid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waydroid"
+  },
+  "waydroid-helper": {
+    "attr": "waydroid-helper",
+    "module": "nix_waydroid_helper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waydroid_helper"
+  },
+  "wayfarer": {
+    "attr": "wayfarer",
+    "module": "nix_wayfarer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayfarer"
+  },
+  "wayfire": {
+    "attr": "wayfire",
+    "module": "nix_wayfire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayfire"
   },
   "wayland": {
     "attr": "dependency:/nix/store/0i6d46c824lpxr3yw74cqjhsiinmjfmf-wayland-1.26.0.drv",
@@ -189937,6 +190081,12 @@
     "module": "nix_werkzeug",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_werkzeug"
+  },
+  "wf-config": {
+    "attr": "dependency:/nix/store/dcaivkh8wivaqr7zpis0ij5plxccj501-wf-config-0.10.0.drv",
+    "module": "nix_wf_config",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wf_config"
   },
   "wget": {
     "attr": "dependency:/nix/store/grxks21cfd9iv70rj9h835mbpz1c622v-wget-1.25.0.drv",
@@ -190168,6 +190318,12 @@
     "module": "nix_wlroots",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlroots"
+  },
+  "wlroots-0.19.3": {
+    "attr": "dependency:/nix/store/c450hfjqvpan96jlyw8l4dbrfyv06lm8-wlroots-0.19.3.drv",
+    "module": "nix_wlroots_0_19_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlroots_0_19_3"
   },
   "wmctrl": {
     "attr": "dependency:/nix/store/2axrrflyqq1bx0k6j6iw01za6rlpp9p5-wmctrl-1.07.drv",

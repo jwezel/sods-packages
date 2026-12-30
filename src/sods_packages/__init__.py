@@ -12616,6 +12616,7 @@ from sods_packages.imported.nix_gb_backup import nix_gb_backup
 from sods_packages.imported.nix_gbar import nix_gbar
 from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
 from sods_packages.imported.nix_gbforth import nix_gbforth
+from sods_packages.imported.nix_gbinder_python import nix_gbinder_python
 from sods_packages.imported.nix_gbsplay import nix_gbsplay
 from sods_packages.imported.nix_gcab import nix_gcab
 from sods_packages.imported.nix_gcal import nix_gcal
@@ -24652,6 +24653,7 @@ from sods_packages.imported.nix_pyuv import nix_pyuv
 from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
 from sods_packages.imported.nix_pywal16 import nix_pywal16
 from sods_packages.imported.nix_pywalfox_native import nix_pywalfox_native
+from sods_packages.imported.nix_pywayland import nix_pywayland
 from sods_packages.imported.nix_pywhisker import nix_pywhisker
 from sods_packages.imported.nix_pyxdg import nix_pyxdg
 from sods_packages.imported.nix_pyxel import nix_pyxel
@@ -30913,7 +30915,28 @@ from sods_packages.imported.nix_watson import nix_watson
 from sods_packages.imported.nix_watt import nix_watt
 from sods_packages.imported.nix_wavefunctioncollapse import nix_wavefunctioncollapse
 from sods_packages.imported.nix_wavegain import nix_wavegain
+from sods_packages.imported.nix_wavelib import nix_wavelib
+from sods_packages.imported.nix_wavemon import nix_wavemon
+from sods_packages.imported.nix_waves import nix_waves
 from sods_packages.imported.nix_wavpack import nix_wavpack
+from sods_packages.imported.nix_wavrsocvt import nix_wavrsocvt
+from sods_packages.imported.nix_wawa import nix_wawa
+from sods_packages.imported.nix_way_displays import nix_way_displays
+from sods_packages.imported.nix_way_edges import nix_way_edges
+from sods_packages.imported.nix_wayback import nix_wayback
+from sods_packages.imported.nix_wayback_machine_archiver import nix_wayback_machine_archiver
+from sods_packages.imported.nix_waybackurls import nix_waybackurls
+from sods_packages.imported.nix_waybar import nix_waybar
+from sods_packages.imported.nix_waybar_lyric import nix_waybar_lyric
+from sods_packages.imported.nix_waybar_mpris import nix_waybar_mpris
+from sods_packages.imported.nix_waybox import nix_waybox
+from sods_packages.imported.nix_waycheck import nix_waycheck
+from sods_packages.imported.nix_wayclip import nix_wayclip
+from sods_packages.imported.nix_waycorner import nix_waycorner
+from sods_packages.imported.nix_waydroid import nix_waydroid
+from sods_packages.imported.nix_waydroid_helper import nix_waydroid_helper
+from sods_packages.imported.nix_wayfarer import nix_wayfarer
+from sods_packages.imported.nix_wayfire import nix_wayfire
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
@@ -30941,6 +30964,7 @@ from sods_packages.imported.nix_websockets_0_13_0_0 import nix_websockets_0_13_0
 from sods_packages.imported.nix_webtest import nix_webtest
 from sods_packages.imported.nix_weigh import nix_weigh
 from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_wf_config import nix_wf_config
 from sods_packages.imported.nix_wget import nix_wget
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
@@ -30979,6 +31003,7 @@ from sods_packages.imported.nix_wlcs import nix_wlcs
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
 from sods_packages.imported.nix_wlr_randr import nix_wlr_randr
 from sods_packages.imported.nix_wlroots import nix_wlroots
+from sods_packages.imported.nix_wlroots_0_19_3 import nix_wlroots_0_19_3
 from sods_packages.imported.nix_wmctrl import nix_wmctrl
 from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
@@ -43913,6 +43938,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gbar', nix_gbar),
   ('gbenchmark', nix_gbenchmark),
   ('gbforth', nix_gbforth),
+  ('gbinder-python', nix_gbinder_python),
   ('gbsplay', nix_gbsplay),
   ('gcab', nix_gcab),
   ('gcal', nix_gcal),
@@ -55949,6 +55975,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyvirtualdisplay', nix_pyvirtualdisplay),
   ('pywal16', nix_pywal16),
   ('pywalfox-native', nix_pywalfox_native),
+  ('pywayland', nix_pywayland),
   ('pywhisker', nix_pywhisker),
   ('pyxdg', nix_pyxdg),
   ('pyxel', nix_pyxel),
@@ -62210,7 +62237,28 @@ PACKAGES: Map[str, Package] = Map([
   ('watt', nix_watt),
   ('wavefunctioncollapse', nix_wavefunctioncollapse),
   ('wavegain', nix_wavegain),
+  ('wavelib', nix_wavelib),
+  ('wavemon', nix_wavemon),
+  ('waves', nix_waves),
   ('wavpack', nix_wavpack),
+  ('wavrsocvt', nix_wavrsocvt),
+  ('wawa', nix_wawa),
+  ('way-displays', nix_way_displays),
+  ('way-edges', nix_way_edges),
+  ('wayback', nix_wayback),
+  ('wayback-machine-archiver', nix_wayback_machine_archiver),
+  ('waybackurls', nix_waybackurls),
+  ('waybar', nix_waybar),
+  ('waybar-lyric', nix_waybar_lyric),
+  ('waybar-mpris', nix_waybar_mpris),
+  ('waybox', nix_waybox),
+  ('waycheck', nix_waycheck),
+  ('wayclip', nix_wayclip),
+  ('waycorner', nix_waycorner),
+  ('waydroid', nix_waydroid),
+  ('waydroid-helper', nix_waydroid_helper),
+  ('wayfarer', nix_wayfarer),
+  ('wayfire', nix_wayfire),
   ('wayland', nix_wayland),
   ('wayland-protocols', nix_wayland_protocols),
   ('wayland-scanner', nix_wayland_scanner),
@@ -62238,6 +62286,7 @@ PACKAGES: Map[str, Package] = Map([
   ('webtest', nix_webtest),
   ('weigh', nix_weigh),
   ('werkzeug', nix_werkzeug),
+  ('wf-config', nix_wf_config),
   ('wget', nix_wget),
   ('wheel', nix_wheel),
   ('wheezy.template', nix_wheezy_template),
@@ -62276,6 +62325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wlr-protocols', nix_wlr_protocols),
   ('wlr-randr', nix_wlr_randr),
   ('wlroots', nix_wlroots),
+  ('wlroots-0.19.3', nix_wlroots_0_19_3),
   ('wmctrl', nix_wmctrl),
   ('woff2', nix_woff2),
   ('word-wrap', nix_word_wrap),
