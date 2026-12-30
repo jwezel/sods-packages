@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "tetex",
   "error": "texlive: missing source metadata",
+  "last_triage_at": "2026-12-30T04:53:56Z",
+  "last_triage_error": "texlive (tetex alias) is a Nixpkg buildEnv aggregator (pkgs/tools/typesetting/tex/texlive/build-tex-env.nix) combining ~120 separate TeX Live package outputs; it has no single upstream source/URL/hash and cannot be built as one SODS package without manually packaging the full TeX Live package set",
   "metadata": {
     "attr": "texlive",
     "availableOnHost": true,
@@ -21006,5 +21009,5 @@
     "version": "2025-r78234-final-env"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
