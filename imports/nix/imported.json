@@ -156837,6 +156837,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruby_progressbar"
   },
+  "ruby-sqlite3": {
+    "attr": "ruby-sqlite3",
+    "module": "nix_ruby_sqlite3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruby_sqlite3"
+  },
   "rubyfmt": {
     "attr": "rubyfmt",
     "module": "nix_rubyfmt",
@@ -161218,6 +161224,12 @@
     "module": "nix_seqtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_seqtk"
+  },
+  "sequel": {
+    "attr": "sequel",
+    "module": "nix_sequel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sequel"
   },
   "sequin": {
     "attr": "sequin",
@@ -176325,6 +176337,12 @@
     "module": "nix_timetagger_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_timetagger_cli"
+  },
+  "timetrap": {
+    "attr": "timetrap",
+    "module": "nix_timetrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timetrap"
   },
   "timeular": {
     "attr": "timeular",

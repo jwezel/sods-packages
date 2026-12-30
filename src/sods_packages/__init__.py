@@ -25556,6 +25556,7 @@ from sods_packages.imported.nix_ruby_lsp import nix_ruby_lsp
 from sods_packages.imported.nix_ruby_matrix import nix_ruby_matrix
 from sods_packages.imported.nix_ruby_mine import nix_ruby_mine
 from sods_packages.imported.nix_ruby_progressbar import nix_ruby_progressbar
+from sods_packages.imported.nix_ruby_sqlite3 import nix_ruby_sqlite3
 from sods_packages.imported.nix_rubyfmt import nix_rubyfmt
 from sods_packages.imported.nix_rubyripper import nix_rubyripper
 from sods_packages.imported.nix_rucio import nix_rucio
@@ -26269,6 +26270,7 @@ from sods_packages.imported.nix_seq66 import nix_seq66
 from sods_packages.imported.nix_seqdiag import nix_seqdiag
 from sods_packages.imported.nix_seqkit import nix_seqkit
 from sods_packages.imported.nix_seqtk import nix_seqtk
+from sods_packages.imported.nix_sequel import nix_sequel
 from sods_packages.imported.nix_sequin import nix_sequin
 from sods_packages.imported.nix_sequoia_chameleon_gnupg import nix_sequoia_chameleon_gnupg
 from sods_packages.imported.nix_sequoia_git import nix_sequoia_git
@@ -28726,6 +28728,7 @@ from sods_packages.imported.nix_timescaledb_tune import nix_timescaledb_tune
 from sods_packages.imported.nix_timeshift import nix_timeshift
 from sods_packages.imported.nix_timetagger import nix_timetagger
 from sods_packages.imported.nix_timetagger_cli import nix_timetagger_cli
+from sods_packages.imported.nix_timetrap import nix_timetrap
 from sods_packages.imported.nix_timeular import nix_timeular
 from sods_packages.imported.nix_timew_sync_client import nix_timew_sync_client
 from sods_packages.imported.nix_timew_sync_server import nix_timew_sync_server
@@ -55191,6 +55194,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ruby-matrix', nix_ruby_matrix),
   ('ruby-mine', nix_ruby_mine),
   ('ruby-progressbar', nix_ruby_progressbar),
+  ('ruby-sqlite3', nix_ruby_sqlite3),
   ('rubyfmt', nix_rubyfmt),
   ('rubyripper', nix_rubyripper),
   ('rucio', nix_rucio),
@@ -55904,6 +55908,7 @@ PACKAGES: Map[str, Package] = Map([
   ('seqdiag', nix_seqdiag),
   ('seqkit', nix_seqkit),
   ('seqtk', nix_seqtk),
+  ('sequel', nix_sequel),
   ('sequin', nix_sequin),
   ('sequoia-chameleon-gnupg', nix_sequoia_chameleon_gnupg),
   ('sequoia-git', nix_sequoia_git),
@@ -58361,6 +58366,7 @@ PACKAGES: Map[str, Package] = Map([
   ('timeshift', nix_timeshift),
   ('timetagger', nix_timetagger),
   ('timetagger_cli', nix_timetagger_cli),
+  ('timetrap', nix_timetrap),
   ('timeular', nix_timeular),
   ('timew-sync-client', nix_timew_sync_client),
   ('timew-sync-server', nix_timew_sync_server),
