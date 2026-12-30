@@ -27666,6 +27666,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_TMDbLib"
   },
+  "TPTP": {
+    "attr": "tptp",
+    "module": "nix_TPTP",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_TPTP"
+  },
   "TagLibSharp": {
     "attr": "dependency:/nix/store/mk04rv88jjijxfnf6cy5ahrrr39m15fj-TagLibSharp-2.3.0.drv",
     "module": "nix_TagLibSharp",
@@ -178331,22 +178337,73 @@
     "variable": "nix_tpm2_pkcs11"
   },
   "tpm2-tools": {
-    "attr": "dependency:/nix/store/8plk1wqvjz9x9avdm7zw3929wyi5b3m6-tpm2-tools-5.8.drv",
+    "attr": "tpm2-tools",
     "module": "nix_tpm2_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tpm2_tools"
   },
+  "tpm2-totp": {
+    "aliases": [
+      "tpm2-totp-with-plymouth"
+    ],
+    "attr": "tpm2-totp",
+    "module": "nix_tpm2_totp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tpm2_totp"
+  },
   "tpm2-tss": {
-    "attr": "dependency:/nix/store/x6d26bvnmx5hjy4z5117r4nn1crnji05-tpm2-tss-4.2.2.drv",
+    "attr": "tpm2-tss",
     "module": "nix_tpm2_tss",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tpm2_tss"
+  },
+  "tpmmanager": {
+    "attr": "tpmmanager",
+    "module": "nix_tpmmanager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tpmmanager"
+  },
+  "tpnote": {
+    "attr": "tpnote",
+    "module": "nix_tpnote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tpnote"
+  },
+  "tproxy": {
+    "attr": "tproxy",
+    "module": "nix_tproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tproxy"
+  },
+  "tpsecore": {
+    "attr": "tpsecore",
+    "module": "nix_tpsecore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tpsecore"
   },
   "tqdm": {
     "attr": "dependency:/nix/store/s7vawbc9135z2173qpzf41vc818gikig-python3.14-tqdm-4.70.0.drv",
     "module": "nix_tqdm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tqdm"
+  },
+  "tqsl": {
+    "attr": "tqsl",
+    "module": "nix_tqsl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tqsl"
+  },
+  "tr-patcher": {
+    "attr": "tr-patcher",
+    "module": "nix_tr_patcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tr_patcher"
+  },
+  "traccar": {
+    "attr": "traccar",
+    "module": "nix_traccar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traccar"
   },
   "trace": {
     "attr": "dependency:/nix/store/03fsgm61icsbiacxv9dpi54j270jcs9h-ocaml4.14.5-trace-0.12.drv",
@@ -178355,7 +178412,7 @@
     "variable": "nix_trace"
   },
   "trace-cmd": {
-    "attr": "dependency:/nix/store/3j0q7zrnrcddkpy89p18hkrccrncm7j2-trace-cmd-3.4.drv",
+    "attr": "trace-cmd",
     "module": "nix_trace_cmd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trace_cmd"
@@ -178366,11 +178423,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trace_tef"
   },
+  "tracebox": {
+    "attr": "tracebox",
+    "module": "nix_tracebox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracebox"
+  },
+  "tracecompass": {
+    "attr": "tracecompass",
+    "module": "nix_tracecompass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracecompass"
+  },
+  "tracee": {
+    "attr": "tracee",
+    "module": "nix_tracee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracee"
+  },
+  "tracefilegen": {
+    "attr": "tracefilegen",
+    "module": "nix_tracefilegen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracefilegen"
+  },
+  "tracefilesim": {
+    "attr": "tracefilesim",
+    "module": "nix_tracefilesim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracefilesim"
+  },
   "tracel-cli": {
-    "attr": "burn-central-cli",
+    "attr": "tracel-cli",
     "module": "nix_tracel_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tracel_cli"
+  },
+  "tracelinks": {
+    "attr": "tracelinks",
+    "module": "nix_tracelinks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracelinks"
   },
   "tracerite": {
     "attr": "dependency:/nix/store/9cwdhfknsvyx1pyvnj1xgigqffgbk58y-python3.14-tracerite-2.3.1.drv",
@@ -178379,10 +178472,28 @@
     "variable": "nix_tracerite"
   },
   "traceroute": {
-    "attr": "dependency:/nix/store/jfa6xj0jzal4xwvclxnwwc509skfxb5f-traceroute-2.1.6.drv",
+    "attr": "traceroute",
     "module": "nix_traceroute",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_traceroute"
+  },
+  "tracexec": {
+    "attr": "tracexec",
+    "module": "nix_tracexec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracexec"
+  },
+  "trackballs": {
+    "attr": "trackballs",
+    "module": "nix_trackballs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trackballs"
+  },
+  "trackma": {
+    "attr": "trackma",
+    "module": "nix_trackma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trackma"
   },
   "tractor": {
     "attr": "dependency:/nix/store/i1q6q90d3v5x2s9mgpqf450hf6zyxa9p-tractor-5.2.0.drv",

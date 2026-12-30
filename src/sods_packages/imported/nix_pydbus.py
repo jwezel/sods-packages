@@ -7,6 +7,14 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_pydbus = package(
   name='pydbus',
@@ -24,6 +32,14 @@ nix_pydbus = package(
     nix_setuptools,
     nix_pygobject,
     nix_python3,
+    nix_packaging,
+    nix_gobject_introspection_wrapped,
+    nix_gettext,
+    nix_wheel,
+    nix_installer,
+    nix_pycairo,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Pythonic DBus library',

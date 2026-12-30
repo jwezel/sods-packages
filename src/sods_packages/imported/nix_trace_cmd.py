@@ -13,6 +13,7 @@ from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
 from sods.pkgs import zstd
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_trace_cmd = package(
   name='trace-cmd',
@@ -37,6 +38,7 @@ nix_trace_cmd = package(
     nix_libtracefs,
     zstd,
     nix_docbook_xsl_nons,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='User-space tools for the Linux kernel ftrace subsystem',

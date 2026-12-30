@@ -4606,6 +4606,7 @@ from sods_packages.imported.nix_System_Xml_XmlSerializer import nix_System_Xml_X
 from sods_packages.imported.nix_SystemTextJson_JsonDiffPatch import nix_SystemTextJson_JsonDiffPatch
 from sods_packages.imported.nix_SystemdJournal2Gelf import nix_SystemdJournal2Gelf
 from sods_packages.imported.nix_TMDbLib import nix_TMDbLib
+from sods_packages.imported.nix_TPTP import nix_TPTP
 from sods_packages.imported.nix_TagLibSharp import nix_TagLibSharp
 from sods_packages.imported.nix_TagLibSharp_Lidarr import nix_TagLibSharp_Lidarr
 from sods_packages.imported.nix_Tambura import nix_Tambura
@@ -29055,14 +29056,31 @@ from sods_packages.imported.nix_tpm2_abrmd import nix_tpm2_abrmd
 from sods_packages.imported.nix_tpm2_openssl import nix_tpm2_openssl
 from sods_packages.imported.nix_tpm2_pkcs11 import nix_tpm2_pkcs11
 from sods_packages.imported.nix_tpm2_tools import nix_tpm2_tools
+from sods_packages.imported.nix_tpm2_totp import nix_tpm2_totp
 from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
+from sods_packages.imported.nix_tpmmanager import nix_tpmmanager
+from sods_packages.imported.nix_tpnote import nix_tpnote
+from sods_packages.imported.nix_tproxy import nix_tproxy
+from sods_packages.imported.nix_tpsecore import nix_tpsecore
 from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_tqsl import nix_tqsl
+from sods_packages.imported.nix_tr_patcher import nix_tr_patcher
+from sods_packages.imported.nix_traccar import nix_traccar
 from sods_packages.imported.nix_trace import nix_trace
 from sods_packages.imported.nix_trace_cmd import nix_trace_cmd
 from sods_packages.imported.nix_trace_tef import nix_trace_tef
+from sods_packages.imported.nix_tracebox import nix_tracebox
+from sods_packages.imported.nix_tracecompass import nix_tracecompass
+from sods_packages.imported.nix_tracee import nix_tracee
+from sods_packages.imported.nix_tracefilegen import nix_tracefilegen
+from sods_packages.imported.nix_tracefilesim import nix_tracefilesim
 from sods_packages.imported.nix_tracel_cli import nix_tracel_cli
+from sods_packages.imported.nix_tracelinks import nix_tracelinks
 from sods_packages.imported.nix_tracerite import nix_tracerite
 from sods_packages.imported.nix_traceroute import nix_traceroute
+from sods_packages.imported.nix_tracexec import nix_tracexec
+from sods_packages.imported.nix_trackballs import nix_trackballs
+from sods_packages.imported.nix_trackma import nix_trackma
 from sods_packages.imported.nix_tractor import nix_tractor
 from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
@@ -34414,6 +34432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SystemTextJson.JsonDiffPatch', nix_SystemTextJson_JsonDiffPatch),
   ('SystemdJournal2Gelf', nix_SystemdJournal2Gelf),
   ('TMDbLib', nix_TMDbLib),
+  ('TPTP', nix_TPTP),
   ('TagLibSharp', nix_TagLibSharp),
   ('TagLibSharp-Lidarr', nix_TagLibSharp_Lidarr),
   ('Tambura', nix_Tambura),
@@ -58863,14 +58882,31 @@ PACKAGES: Map[str, Package] = Map([
   ('tpm2-openssl', nix_tpm2_openssl),
   ('tpm2-pkcs11', nix_tpm2_pkcs11),
   ('tpm2-tools', nix_tpm2_tools),
+  ('tpm2-totp', nix_tpm2_totp),
   ('tpm2-tss', nix_tpm2_tss),
+  ('tpmmanager', nix_tpmmanager),
+  ('tpnote', nix_tpnote),
+  ('tproxy', nix_tproxy),
+  ('tpsecore', nix_tpsecore),
   ('tqdm', nix_tqdm),
+  ('tqsl', nix_tqsl),
+  ('tr-patcher', nix_tr_patcher),
+  ('traccar', nix_traccar),
   ('trace', nix_trace),
   ('trace-cmd', nix_trace_cmd),
   ('trace-tef', nix_trace_tef),
+  ('tracebox', nix_tracebox),
+  ('tracecompass', nix_tracecompass),
+  ('tracee', nix_tracee),
+  ('tracefilegen', nix_tracefilegen),
+  ('tracefilesim', nix_tracefilesim),
   ('tracel-cli', nix_tracel_cli),
+  ('tracelinks', nix_tracelinks),
   ('tracerite', nix_tracerite),
   ('traceroute', nix_traceroute),
+  ('tracexec', nix_tracexec),
+  ('trackballs', nix_trackballs),
+  ('trackma', nix_trackma),
   ('tractor', nix_tractor),
   ('traitlets', nix_traitlets),
   ('transformers-base', nix_transformers_base),
