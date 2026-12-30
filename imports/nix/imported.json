@@ -183309,8 +183309,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uniplate"
   },
+  "unison": {
+    "attr": "unison",
+    "module": "nix_unison",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unison"
+  },
+  "unison-code-manager": {
+    "attr": "unison-ucm",
+    "module": "nix_unison_code_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unison_code_manager"
+  },
+  "unitree-sdk2": {
+    "attr": "unitree-sdk2",
+    "module": "nix_unitree_sdk2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unitree_sdk2"
+  },
+  "units": {
+    "attr": "units",
+    "module": "nix_units",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_units"
+  },
+  "units-llnl": {
+    "attr": "units-llnl",
+    "module": "nix_units_llnl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_units_llnl"
+  },
   "unittest-cpp": {
-    "attr": "dependency:/nix/store/jd6cqlhjjaigxxah4p8za6r9crgl2zi9-unittest-cpp-2.0.0.drv",
+    "attr": "unittest-cpp",
     "module": "nix_unittest_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unittest_cpp"
@@ -183322,13 +183352,25 @@
     "variable": "nix_unittest_xml_reporting"
   },
   "unity-test": {
-    "attr": "dependency:/nix/store/p2akg2mwba1g8iqibqszd3brrgcx7jwh-unity-test-2.7.0.drv",
+    "attr": "unity-test",
     "module": "nix_unity_test",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unity_test"
   },
+  "unityhub": {
+    "attr": "unityhub",
+    "module": "nix_unityhub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unityhub"
+  },
+  "universal-android-debloater": {
+    "attr": "universal-android-debloater",
+    "module": "nix_universal_android_debloater",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_universal_android_debloater"
+  },
   "universal-ctags": {
-    "attr": "dependency:/nix/store/rgknb81k6fb02sf9nbq96r2l64w1rahr-universal-ctags-6.2.1.drv",
+    "attr": "universal-ctags",
     "module": "nix_universal_ctags",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_universal_ctags"
@@ -183351,14 +183393,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unix_compat"
   },
+  "unix-privesc-check-unresholved": {
+    "attr": "unix-privesc-check",
+    "module": "nix_unix_privesc_check_unresholved",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unix_privesc_check_unresholved"
+  },
   "unix-time": {
     "attr": "dependency:/nix/store/b112paw6pq12pa7d2k054j255m6ygl72-unix-time-0.5.0.drv",
     "module": "nix_unix_time",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unix_time"
   },
+  "unixbench": {
+    "attr": "unixbench",
+    "module": "nix_unixbench",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unixbench"
+  },
+  "unixcw": {
+    "attr": "unixcw",
+    "module": "nix_unixcw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unixcw"
+  },
   "unixodbc": {
-    "attr": "dependency:/nix/store/ns1hrbz2avga7ns1xq9i88cnmhrp2wk8-unixodbc-2.3.14.drv",
+    "aliases": [
+      "unixODBC"
+    ],
+    "attr": "unixodbc",
     "module": "nix_unixodbc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unixodbc"
@@ -183381,6 +183444,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unliftio_core"
   },
+  "unnamed-sdvx-clone": {
+    "attr": "unnamed-sdvx-clone",
+    "module": "nix_unnamed_sdvx_clone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unnamed_sdvx_clone"
+  },
+  "unnethack": {
+    "attr": "unnethack",
+    "module": "nix_unnethack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unnethack"
+  },
+  "unnix": {
+    "attr": "unnix",
+    "module": "nix_unnix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unnix"
+  },
+  "unoconv": {
+    "attr": "unoconv",
+    "module": "nix_unoconv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unoconv"
+  },
+  "unofficial-homestuck-collection": {
+    "attr": "unofficial-homestuck-collection",
+    "module": "nix_unofficial_homestuck_collection",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unofficial_homestuck_collection"
+  },
   "unordered-containers": {
     "attr": "dependency:/nix/store/ssgjf5dzn29p5pfyrbajbgwqf0sidm2z-unordered-containers-0.2.21.drv",
     "module": "nix_unordered_containers",
@@ -183388,10 +183481,22 @@
     "variable": "nix_unordered_containers"
   },
   "unordered_dense": {
-    "attr": "dependency:/nix/store/aylj3a8cya6qhf78s6h84cx42qkkag37-unordered_dense-5.4.0.drv",
+    "attr": "unordered_dense",
     "module": "nix_unordered_dense",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unordered_dense"
+  },
+  "unp": {
+    "attr": "unp",
+    "module": "nix_unp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unp"
+  },
+  "unpackelf": {
+    "attr": "unpackelf",
+    "module": "nix_unpackelf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unpackelf"
   },
   "unpaddedbase64": {
     "attr": "dependency:/nix/store/r8vaapvq1qxhi1v1nh3xpfxp8ryjzss6-python3.14-unpaddedbase64-2.1.0.drv",

@@ -29865,20 +29865,37 @@ from sods_packages.imported.nix_unionFind import nix_unionFind
 from sods_packages.imported.nix_unionfs_fuse import nix_unionfs_fuse
 from sods_packages.imported.nix_unipicker import nix_unipicker
 from sods_packages.imported.nix_uniplate import nix_uniplate
+from sods_packages.imported.nix_unison import nix_unison
+from sods_packages.imported.nix_unison_code_manager import nix_unison_code_manager
+from sods_packages.imported.nix_unitree_sdk2 import nix_unitree_sdk2
+from sods_packages.imported.nix_units import nix_units
+from sods_packages.imported.nix_units_llnl import nix_units_llnl
 from sods_packages.imported.nix_unittest_cpp import nix_unittest_cpp
 from sods_packages.imported.nix_unittest_xml_reporting import nix_unittest_xml_reporting
 from sods_packages.imported.nix_unity_test import nix_unity_test
+from sods_packages.imported.nix_unityhub import nix_unityhub
+from sods_packages.imported.nix_universal_android_debloater import nix_universal_android_debloater
 from sods_packages.imported.nix_universal_ctags import nix_universal_ctags
 from sods_packages.imported.nix_universe_base import nix_universe_base
 from sods_packages.imported.nix_universe_reverse_instances import nix_universe_reverse_instances
 from sods_packages.imported.nix_unix_compat import nix_unix_compat
+from sods_packages.imported.nix_unix_privesc_check_unresholved import nix_unix_privesc_check_unresholved
 from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_unixbench import nix_unixbench
+from sods_packages.imported.nix_unixcw import nix_unixcw
 from sods_packages.imported.nix_unixodbc import nix_unixodbc
 from sods_packages.imported.nix_unlambda import nix_unlambda
 from sods_packages.imported.nix_unliftio import nix_unliftio
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_unnamed_sdvx_clone import nix_unnamed_sdvx_clone
+from sods_packages.imported.nix_unnethack import nix_unnethack
+from sods_packages.imported.nix_unnix import nix_unnix
+from sods_packages.imported.nix_unoconv import nix_unoconv
+from sods_packages.imported.nix_unofficial_homestuck_collection import nix_unofficial_homestuck_collection
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 from sods_packages.imported.nix_unordered_dense import nix_unordered_dense
+from sods_packages.imported.nix_unp import nix_unp
+from sods_packages.imported.nix_unpackelf import nix_unpackelf
 from sods_packages.imported.nix_unpaddedbase64 import nix_unpaddedbase64
 from sods_packages.imported.nix_unrar import nix_unrar
 from sods_packages.imported.nix_unshield import nix_unshield
@@ -60322,20 +60339,37 @@ PACKAGES: Map[str, Package] = Map([
   ('unionfs-fuse', nix_unionfs_fuse),
   ('unipicker', nix_unipicker),
   ('uniplate', nix_uniplate),
+  ('unison', nix_unison),
+  ('unison-code-manager', nix_unison_code_manager),
+  ('unitree-sdk2', nix_unitree_sdk2),
+  ('units', nix_units),
+  ('units-llnl', nix_units_llnl),
   ('unittest-cpp', nix_unittest_cpp),
   ('unittest-xml-reporting', nix_unittest_xml_reporting),
   ('unity-test', nix_unity_test),
+  ('unityhub', nix_unityhub),
+  ('universal-android-debloater', nix_universal_android_debloater),
   ('universal-ctags', nix_universal_ctags),
   ('universe-base', nix_universe_base),
   ('universe-reverse-instances', nix_universe_reverse_instances),
   ('unix-compat', nix_unix_compat),
+  ('unix-privesc-check-unresholved', nix_unix_privesc_check_unresholved),
   ('unix-time', nix_unix_time),
+  ('unixbench', nix_unixbench),
+  ('unixcw', nix_unixcw),
   ('unixodbc', nix_unixodbc),
   ('unlambda', nix_unlambda),
   ('unliftio', nix_unliftio),
   ('unliftio-core', nix_unliftio_core),
+  ('unnamed-sdvx-clone', nix_unnamed_sdvx_clone),
+  ('unnethack', nix_unnethack),
+  ('unnix', nix_unnix),
+  ('unoconv', nix_unoconv),
+  ('unofficial-homestuck-collection', nix_unofficial_homestuck_collection),
   ('unordered-containers', nix_unordered_containers),
   ('unordered_dense', nix_unordered_dense),
+  ('unp', nix_unp),
+  ('unpackelf', nix_unpackelf),
   ('unpaddedbase64', nix_unpaddedbase64),
   ('unrar', nix_unrar),
   ('unshield', nix_unshield),
