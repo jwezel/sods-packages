@@ -29432,6 +29432,7 @@ from sods_packages.imported.nix_turso import nix_turso
 from sods_packages.imported.nix_turso_cli import nix_turso_cli
 from sods_packages.imported.nix_turtle import nix_turtle
 from sods_packages.imported.nix_turtle_build import nix_turtle_build
+from sods_packages.imported.nix_tusc import nix_tusc
 from sods_packages.imported.nix_tusd import nix_tusd
 from sods_packages.imported.nix_tusk import nix_tusk
 from sods_packages.imported.nix_tut import nix_tut
@@ -59693,6 +59694,7 @@ PACKAGES: Map[str, Package] = Map([
   ('turso-cli', nix_turso_cli),
   ('turtle', nix_turtle),
   ('turtle-build', nix_turtle_build),
+  ('tusc', nix_tusc),
   ('tusd', nix_tusd),
   ('tusk', nix_tusk),
   ('tut', nix_tut),

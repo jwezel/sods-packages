@@ -180670,6 +180670,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_turtle_build"
   },
+  "tusc": {
+    "attr": "tusc-sh",
+    "module": "nix_tusc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tusc"
+  },
   "tusd": {
     "attr": "tusd",
     "module": "nix_tusd",
