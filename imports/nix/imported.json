@@ -190676,6 +190676,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayback_machine_archiver"
   },
+  "wayback_machine_downloader": {
+    "attr": "wayback_machine_downloader",
+    "module": "nix_wayback_machine_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayback_machine_downloader"
+  },
   "waybackurls": {
     "attr": "waybackurls",
     "module": "nix_waybackurls",

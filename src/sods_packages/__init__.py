@@ -31063,6 +31063,7 @@ from sods_packages.imported.nix_way_displays import nix_way_displays
 from sods_packages.imported.nix_way_edges import nix_way_edges
 from sods_packages.imported.nix_wayback import nix_wayback
 from sods_packages.imported.nix_wayback_machine_archiver import nix_wayback_machine_archiver
+from sods_packages.imported.nix_wayback_machine_downloader import nix_wayback_machine_downloader
 from sods_packages.imported.nix_waybackurls import nix_waybackurls
 from sods_packages.imported.nix_waybar import nix_waybar
 from sods_packages.imported.nix_waybar_lyric import nix_waybar_lyric
@@ -62751,6 +62752,7 @@ PACKAGES: Map[str, Package] = Map([
   ('way-edges', nix_way_edges),
   ('wayback', nix_wayback),
   ('wayback-machine-archiver', nix_wayback_machine_archiver),
+  ('wayback_machine_downloader', nix_wayback_machine_downloader),
   ('waybackurls', nix_waybackurls),
   ('waybar', nix_waybar),
   ('waybar-lyric', nix_waybar_lyric),
