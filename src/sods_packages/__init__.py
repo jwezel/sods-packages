@@ -31009,12 +31009,37 @@ from sods_packages.imported.nix_wealthfolio import nix_wealthfolio
 from sods_packages.imported.nix_wealthfolio_server import nix_wealthfolio_server
 from sods_packages.imported.nix_weasis import nix_weasis
 from sods_packages.imported.nix_weather import nix_weather
+from sods_packages.imported.nix_weather_icons import nix_weather_icons
+from sods_packages.imported.nix_weathr import nix_weathr
+from sods_packages.imported.nix_weave import nix_weave
+from sods_packages.imported.nix_weave_gitops import nix_weave_gitops
+from sods_packages.imported.nix_weaver import nix_weaver
+from sods_packages.imported.nix_weaviate import nix_weaviate
+from sods_packages.imported.nix_web_archives import nix_web_archives
+from sods_packages.imported.nix_web_eid_app import nix_web_eid_app
+from sods_packages.imported.nix_web_ext import nix_web_ext
 from sods_packages.imported.nix_webadmin import nix_webadmin
+from sods_packages.imported.nix_webalizer import nix_webalizer
+from sods_packages.imported.nix_webanalyze import nix_webanalyze
+from sods_packages.imported.nix_webassemblyjs_cli import nix_webassemblyjs_cli
+from sods_packages.imported.nix_webassemblyjs_repl import nix_webassemblyjs_repl
 from sods_packages.imported.nix_webassets import nix_webassets
 from sods_packages.imported.nix_webauthn import nix_webauthn
+from sods_packages.imported.nix_webcamize import nix_webcamize
+from sods_packages.imported.nix_webcamoid import nix_webcamoid
+from sods_packages.imported.nix_webcat import nix_webcat
 from sods_packages.imported.nix_webcolors import nix_webcolors
+from sods_packages.imported.nix_webcord import nix_webcord
+from sods_packages.imported.nix_webcord_vencord import nix_webcord_vencord
+from sods_packages.imported.nix_webdav import nix_webdav
+from sods_packages.imported.nix_webdav_server_rs import nix_webdav_server_rs
 from sods_packages.imported.nix_webdavclient3 import nix_webdavclient3
+from sods_packages.imported.nix_webdev import nix_webdev
+from sods_packages.imported.nix_webdis import nix_webdis
+from sods_packages.imported.nix_webdump import nix_webdump
+from sods_packages.imported.nix_webeep_sync import nix_webeep_sync
 from sods_packages.imported.nix_webencodings import nix_webencodings
+from sods_packages.imported.nix_webex import nix_webex
 from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_webob import nix_webob
 from sods_packages.imported.nix_webrtc_audio_processing import nix_webrtc_audio_processing
@@ -62394,12 +62419,37 @@ PACKAGES: Map[str, Package] = Map([
   ('wealthfolio-server', nix_wealthfolio_server),
   ('weasis', nix_weasis),
   ('weather', nix_weather),
+  ('weather-icons', nix_weather_icons),
+  ('weathr', nix_weathr),
+  ('weave', nix_weave),
+  ('weave-gitops', nix_weave_gitops),
+  ('weaver', nix_weaver),
+  ('weaviate', nix_weaviate),
+  ('web-archives', nix_web_archives),
+  ('web-eid-app', nix_web_eid_app),
+  ('web-ext', nix_web_ext),
   ('webadmin', nix_webadmin),
+  ('webalizer', nix_webalizer),
+  ('webanalyze', nix_webanalyze),
+  ('webassemblyjs-cli', nix_webassemblyjs_cli),
+  ('webassemblyjs-repl', nix_webassemblyjs_repl),
   ('webassets', nix_webassets),
   ('webauthn', nix_webauthn),
+  ('webcamize', nix_webcamize),
+  ('webcamoid', nix_webcamoid),
+  ('webcat', nix_webcat),
   ('webcolors', nix_webcolors),
+  ('webcord', nix_webcord),
+  ('webcord-vencord', nix_webcord_vencord),
+  ('webdav', nix_webdav),
+  ('webdav-server-rs', nix_webdav_server_rs),
   ('webdavclient3', nix_webdavclient3),
+  ('webdev', nix_webdev),
+  ('webdis', nix_webdis),
+  ('webdump', nix_webdump),
+  ('webeep-sync', nix_webeep_sync),
   ('webencodings', nix_webencodings),
+  ('webex', nix_webex),
   ('webkitgtk', nix_webkitgtk),
   ('webob', nix_webob),
   ('webrtc-audio-processing', nix_webrtc_audio_processing),

@@ -8,6 +8,12 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_libzim import nix_libzim
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_xapian import nix_xapian
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libzim_glib = package(
   name='libzim-glib',
@@ -26,6 +32,12 @@ nix_libzim_glib = package(
     nix_libzim,
     nix_glib,
     nix_vala,
+    nix_gettext,
+    nix_xapian,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Partial GObject/C bindings for libzim',

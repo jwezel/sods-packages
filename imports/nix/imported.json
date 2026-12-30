@@ -190355,11 +190355,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_weather"
   },
+  "weather-icons": {
+    "attr": "weather-icons",
+    "module": "nix_weather_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weather_icons"
+  },
+  "weathr": {
+    "attr": "weathr",
+    "module": "nix_weathr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weathr"
+  },
+  "weave": {
+    "attr": "weave",
+    "module": "nix_weave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weave"
+  },
+  "weave-gitops": {
+    "attr": "weave-gitops",
+    "module": "nix_weave_gitops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weave_gitops"
+  },
+  "weaver": {
+    "attr": "weaver",
+    "module": "nix_weaver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weaver"
+  },
+  "weaviate": {
+    "attr": "weaviate",
+    "module": "nix_weaviate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weaviate"
+  },
+  "web-archives": {
+    "attr": "web-archives",
+    "module": "nix_web_archives",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_web_archives"
+  },
+  "web-eid-app": {
+    "attr": "web-eid-app",
+    "module": "nix_web_eid_app",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_web_eid_app"
+  },
+  "web-ext": {
+    "attr": "web-ext",
+    "module": "nix_web_ext",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_web_ext"
+  },
   "webadmin": {
     "attr": "stalwart-webadmin",
     "module": "nix_webadmin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webadmin"
+  },
+  "webalizer": {
+    "attr": "webalizer",
+    "module": "nix_webalizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webalizer"
+  },
+  "webanalyze": {
+    "attr": "webanalyze",
+    "module": "nix_webanalyze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webanalyze"
+  },
+  "webassemblyjs-cli": {
+    "attr": "webassemblyjs-cli",
+    "module": "nix_webassemblyjs_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webassemblyjs_cli"
+  },
+  "webassemblyjs-repl": {
+    "attr": "webassemblyjs-repl",
+    "module": "nix_webassemblyjs_repl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webassemblyjs_repl"
   },
   "webassets": {
     "attr": "dependency:/nix/store/06jp96mf21q807jc5s351jb25k1yhqjw-python3.14-webassets-3.0.0.drv",
@@ -190373,11 +190451,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webauthn"
   },
+  "webcamize": {
+    "attr": "webcamize",
+    "module": "nix_webcamize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webcamize"
+  },
+  "webcamoid": {
+    "attr": "webcamoid",
+    "module": "nix_webcamoid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webcamoid"
+  },
+  "webcat": {
+    "attr": "webcat",
+    "module": "nix_webcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webcat"
+  },
   "webcolors": {
     "attr": "dependency:/nix/store/w0mknrq63hgnngslf84kjvk1rmzr8wp1-python3.14-webcolors-25.10.0.drv",
     "module": "nix_webcolors",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webcolors"
+  },
+  "webcord": {
+    "attr": "webcord",
+    "module": "nix_webcord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webcord"
+  },
+  "webcord-vencord": {
+    "attr": "webcord-vencord",
+    "module": "nix_webcord_vencord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webcord_vencord"
+  },
+  "webdav": {
+    "attr": "webdav",
+    "module": "nix_webdav",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webdav"
+  },
+  "webdav-server-rs": {
+    "attr": "webdav-server-rs",
+    "module": "nix_webdav_server_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webdav_server_rs"
   },
   "webdavclient3": {
     "attr": "dependency:/nix/store/v6j4lp6rb15pv1n1xq8d2n3p5aq8qhsw-python3.14-webdavclient3-3.14.7.drv",
@@ -190385,11 +190505,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webdavclient3"
   },
+  "webdev": {
+    "attr": "webdev",
+    "module": "nix_webdev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webdev"
+  },
+  "webdis": {
+    "attr": "webdis",
+    "module": "nix_webdis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webdis"
+  },
+  "webdump": {
+    "attr": "webdump",
+    "module": "nix_webdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webdump"
+  },
+  "webeep-sync": {
+    "attr": "webeep-sync",
+    "module": "nix_webeep_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webeep_sync"
+  },
   "webencodings": {
     "attr": "dependency:/nix/store/ymmsi3m7dq4yyhf9xhabdwbl4y6l0yc1-python3.14-webencodings-0.6.1.drv",
     "module": "nix_webencodings",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webencodings"
+  },
+  "webex": {
+    "attr": "webex",
+    "module": "nix_webex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webex"
   },
   "webkitgtk": {
     "attr": "dependency:/nix/store/q3yqmi2vfkm6lrsgzjhicnnp5bzpi5i4-webkitgtk-2.54.3+abi=6.0.drv",
