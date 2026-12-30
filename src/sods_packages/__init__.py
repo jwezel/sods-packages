@@ -31522,6 +31522,7 @@ from sods_packages.imported.nix_wrangler import nix_wrangler
 from sods_packages.imported.nix_wrap import nix_wrap
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
+from sods_packages.imported.nix_write_darwin_bundle import nix_write_darwin_bundle
 from sods_packages.imported.nix_write_good import nix_write_good
 from sods_packages.imported.nix_writedisk import nix_writedisk
 from sods_packages.imported.nix_writefreely import nix_writefreely
@@ -63573,6 +63574,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wrap', nix_wrap),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),
+  ('write-darwin-bundle', nix_write_darwin_bundle),
   ('write-good', nix_write_good),
   ('writedisk', nix_writedisk),
   ('writefreely', nix_writefreely),

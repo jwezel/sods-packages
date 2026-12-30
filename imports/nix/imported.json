@@ -193511,6 +193511,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wreq"
   },
+  "write-darwin-bundle": {
+    "attr": "writeDarwinBundle",
+    "module": "nix_write_darwin_bundle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_write_darwin_bundle"
+  },
   "write-good": {
     "attr": "write-good",
     "module": "nix_write_good",
