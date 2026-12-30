@@ -181836,28 +181836,145 @@
     "variable": "nix_udig"
   },
   "udis86": {
-    "attr": "dependency:/nix/store/43kmhrb02dlwrkv95pgysgn8kw941j58-udis86-1.7.2-unstable-2022-10-13.drv",
+    "attr": "udis86",
     "module": "nix_udis86",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_udis86"
   },
+  "udiskie": {
+    "attr": "udiskie",
+    "module": "nix_udiskie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udiskie"
+  },
   "udisks": {
-    "attr": "dependency:/nix/store/gs2fa992qf0355hig454xr8xpxjn4byd-udisks-2.11.2.drv",
+    "aliases": [
+      "udisks2"
+    ],
+    "attr": "udisks",
     "module": "nix_udisks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_udisks"
   },
   "udns": {
-    "attr": "dependency:/nix/store/h4iqd4y8089yam1c8vxm3725k54pc4qc-udns-0.6.drv",
+    "attr": "udns",
     "module": "nix_udns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_udns"
   },
+  "udocker": {
+    "attr": "udocker",
+    "module": "nix_udocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udocker"
+  },
+  "udp-over-tcp": {
+    "attr": "udp-over-tcp",
+    "module": "nix_udp_over_tcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udp_over_tcp"
+  },
+  "udp2raw": {
+    "attr": "udp2raw",
+    "module": "nix_udp2raw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udp2raw"
+  },
+  "udp514-journal": {
+    "attr": "udp514-journal",
+    "module": "nix_udp514_journal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udp514_journal"
+  },
+  "udpipe1": {
+    "attr": "udpipe1",
+    "module": "nix_udpipe1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udpipe1"
+  },
+  "udpspeeder": {
+    "attr": "udpspeeder",
+    "module": "nix_udpspeeder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udpspeeder"
+  },
+  "udpt": {
+    "attr": "udpt",
+    "module": "nix_udpt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udpt"
+  },
+  "udptunnel": {
+    "attr": "udptunnel",
+    "module": "nix_udptunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udptunnel"
+  },
+  "udpx": {
+    "attr": "udpx",
+    "module": "nix_udpx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udpx"
+  },
   "udunits": {
-    "attr": "dependency:/nix/store/xqw9lng1k074gc3b4lr0c7sfni03gind-udunits-unstable-2021-03-17.drv",
+    "attr": "udunits",
     "module": "nix_udunits",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_udunits"
+  },
+  "ueberzug": {
+    "attr": "ueberzug",
+    "module": "nix_ueberzug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ueberzug"
+  },
+  "ueberzugpp": {
+    "attr": "ueberzugpp",
+    "module": "nix_ueberzugpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ueberzugpp"
+  },
+  "uefi-firmware-parser": {
+    "attr": "uefi-firmware-parser",
+    "module": "nix_uefi_firmware_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uefi_firmware_parser"
+  },
+  "uefi-run": {
+    "attr": "uefi-run",
+    "module": "nix_uefi_run",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uefi_run"
+  },
+  "uefisettings": {
+    "attr": "uefisettings",
+    "module": "nix_uefisettings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uefisettings"
+  },
+  "uefitool": {
+    "attr": "uefitool",
+    "module": "nix_uefitool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uefitool"
+  },
+  "uemacs": {
+    "attr": "uemacs",
+    "module": "nix_uemacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uemacs"
+  },
+  "ueransim": {
+    "attr": "ueransim",
+    "module": "nix_ueransim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ueransim"
+  },
+  "uesave": {
+    "attr": "uesave",
+    "module": "nix_uesave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uesave"
   },
   "ufo2ft": {
     "attr": "dependency:/nix/store/rxf1hyhbx18q3031088hzhrij4kvnj56-python3.14-ufo2ft-3.11.0.drv",
@@ -182272,6 +182389,12 @@
     "module": "nix_updfparser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_updfparser"
+  },
+  "updreplay": {
+    "attr": "udpreplay",
+    "module": "nix_updreplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_updreplay"
   },
   "uplink.NET": {
     "attr": "dependency:/nix/store/1x4q2aa97cf0pccqh5019qhc3971js5y-uplink.NET-2.14.3623.drv",

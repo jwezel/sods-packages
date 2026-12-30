@@ -29624,9 +29624,28 @@ from sods_packages.imported.nix_udftools import nix_udftools
 from sods_packages.imported.nix_udict import nix_udict
 from sods_packages.imported.nix_udig import nix_udig
 from sods_packages.imported.nix_udis86 import nix_udis86
+from sods_packages.imported.nix_udiskie import nix_udiskie
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
+from sods_packages.imported.nix_udocker import nix_udocker
+from sods_packages.imported.nix_udp_over_tcp import nix_udp_over_tcp
+from sods_packages.imported.nix_udp2raw import nix_udp2raw
+from sods_packages.imported.nix_udp514_journal import nix_udp514_journal
+from sods_packages.imported.nix_udpipe1 import nix_udpipe1
+from sods_packages.imported.nix_udpspeeder import nix_udpspeeder
+from sods_packages.imported.nix_udpt import nix_udpt
+from sods_packages.imported.nix_udptunnel import nix_udptunnel
+from sods_packages.imported.nix_udpx import nix_udpx
 from sods_packages.imported.nix_udunits import nix_udunits
+from sods_packages.imported.nix_ueberzug import nix_ueberzug
+from sods_packages.imported.nix_ueberzugpp import nix_ueberzugpp
+from sods_packages.imported.nix_uefi_firmware_parser import nix_uefi_firmware_parser
+from sods_packages.imported.nix_uefi_run import nix_uefi_run
+from sods_packages.imported.nix_uefisettings import nix_uefisettings
+from sods_packages.imported.nix_uefitool import nix_uefitool
+from sods_packages.imported.nix_uemacs import nix_uemacs
+from sods_packages.imported.nix_ueransim import nix_ueransim
+from sods_packages.imported.nix_uesave import nix_uesave
 from sods_packages.imported.nix_ufo2ft import nix_ufo2ft
 from sods_packages.imported.nix_ufolib2 import nix_ufolib2
 from sods_packages.imported.nix_ufomerge import nix_ufomerge
@@ -29696,6 +29715,7 @@ from sods_packages.imported.nix_uopt import nix_uopt
 from sods_packages.imported.nix_update_checker import nix_update_checker
 from sods_packages.imported.nix_update_dotdee import nix_update_dotdee
 from sods_packages.imported.nix_updfparser import nix_updfparser
+from sods_packages.imported.nix_updreplay import nix_updreplay
 from sods_packages.imported.nix_uplink_NET import nix_uplink_NET
 from sods_packages.imported.nix_uplink_NET_Linux import nix_uplink_NET_Linux
 from sods_packages.imported.nix_uplink_NET_Mac import nix_uplink_NET_Mac
@@ -59886,9 +59906,28 @@ PACKAGES: Map[str, Package] = Map([
   ('udict', nix_udict),
   ('udig', nix_udig),
   ('udis86', nix_udis86),
+  ('udiskie', nix_udiskie),
   ('udisks', nix_udisks),
   ('udns', nix_udns),
+  ('udocker', nix_udocker),
+  ('udp-over-tcp', nix_udp_over_tcp),
+  ('udp2raw', nix_udp2raw),
+  ('udp514-journal', nix_udp514_journal),
+  ('udpipe1', nix_udpipe1),
+  ('udpspeeder', nix_udpspeeder),
+  ('udpt', nix_udpt),
+  ('udptunnel', nix_udptunnel),
+  ('udpx', nix_udpx),
   ('udunits', nix_udunits),
+  ('ueberzug', nix_ueberzug),
+  ('ueberzugpp', nix_ueberzugpp),
+  ('uefi-firmware-parser', nix_uefi_firmware_parser),
+  ('uefi-run', nix_uefi_run),
+  ('uefisettings', nix_uefisettings),
+  ('uefitool', nix_uefitool),
+  ('uemacs', nix_uemacs),
+  ('ueransim', nix_ueransim),
+  ('uesave', nix_uesave),
   ('ufo2ft', nix_ufo2ft),
   ('ufolib2', nix_ufolib2),
   ('ufomerge', nix_ufomerge),
@@ -59958,6 +59997,7 @@ PACKAGES: Map[str, Package] = Map([
   ('update-checker', nix_update_checker),
   ('update-dotdee', nix_update_dotdee),
   ('updfparser', nix_updfparser),
+  ('updreplay', nix_updreplay),
   ('uplink.NET', nix_uplink_NET),
   ('uplink.NET.Linux', nix_uplink_NET_Linux),
   ('uplink.NET.Mac', nix_uplink_NET_Mac),

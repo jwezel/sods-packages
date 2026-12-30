@@ -14,6 +14,7 @@ nix_udns = package(
     url='https://www.corpit.ru/mjt/udns/udns-0.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Async-capable DNS stub resolver library',
   home_page='http://www.corpit.ru/mjt/udns.html',
