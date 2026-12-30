@@ -6,6 +6,18 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
+from sods_packages.imported.nix_libtatsu import nix_libtatsu
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libusbmuxd import nix_libusbmuxd
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libplist import nix_libplist
+from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 
 nix_usbmuxd = package(
   name='usbmuxd',
@@ -22,6 +34,18 @@ nix_usbmuxd = package(
   inputs=(
     nix_libusb,
     nix_libimobiledevice,
+    nix_libtatsu,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libusbmuxd,
+    nix_autoconf,
+    nix_systemd_minimal_libs,
+    nix_libimobiledevice_glue,
+    nix_automake,
+    nix_openssl,
+    nix_libplist,
+    nix_libtasn1,
   ),
   impure_host_toolchain=True,
   synopsis='Socket daemon to multiplex connections from and to iOS devices',

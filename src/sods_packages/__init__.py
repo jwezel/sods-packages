@@ -30013,11 +30013,32 @@ from sods_packages.imported.nix_urx import nix_urx
 from sods_packages.imported.nix_usacloud import nix_usacloud
 from sods_packages.imported.nix_usage import nix_usage
 from sods_packages.imported.nix_usb_modeswitch import nix_usb_modeswitch
+from sods_packages.imported.nix_usb_modeswitch_data import nix_usb_modeswitch_data
 from sods_packages.imported.nix_usb_monitor import nix_usb_monitor
+from sods_packages.imported.nix_usb_reset import nix_usb_reset
+from sods_packages.imported.nix_usbeehive import nix_usbeehive
+from sods_packages.imported.nix_usbfluxd import nix_usbfluxd
+from sods_packages.imported.nix_usbguard import nix_usbguard
+from sods_packages.imported.nix_usbguard_notifier import nix_usbguard_notifier
+from sods_packages.imported.nix_usbimager import nix_usbimager
+from sods_packages.imported.nix_usbip_ssh import nix_usbip_ssh
+from sods_packages.imported.nix_usbkvm import nix_usbkvm
+from sods_packages.imported.nix_usblog import nix_usblog
 from sods_packages.imported.nix_usbmuxd import nix_usbmuxd
+from sods_packages.imported.nix_usbmuxd2 import nix_usbmuxd2
 from sods_packages.imported.nix_usbredir import nix_usbredir
+from sods_packages.imported.nix_usbrelay import nix_usbrelay
+from sods_packages.imported.nix_usbrelayd import nix_usbrelayd
+from sods_packages.imported.nix_usbrip import nix_usbrip
+from sods_packages.imported.nix_usbsdmux import nix_usbsdmux
+from sods_packages.imported.nix_usbtop import nix_usbtop
+from sods_packages.imported.nix_usbtree import nix_usbtree
 from sods_packages.imported.nix_usbutils import nix_usbutils
+from sods_packages.imported.nix_usbvfiod import nix_usbvfiod
+from sods_packages.imported.nix_usbview import nix_usbview
+from sods_packages.imported.nix_usearch import nix_usearch
 from sods_packages.imported.nix_user_agents import nix_user_agents
+from sods_packages.imported.nix_user_scanner import nix_user_scanner
 from sods_packages.imported.nix_usrsctp import nix_usrsctp
 from sods_packages.imported.nix_ustream_ssl import nix_ustream_ssl
 from sods_packages.imported.nix_utcp import nix_utcp
@@ -60570,11 +60591,32 @@ PACKAGES: Map[str, Package] = Map([
   ('usacloud', nix_usacloud),
   ('usage', nix_usage),
   ('usb-modeswitch', nix_usb_modeswitch),
+  ('usb-modeswitch-data', nix_usb_modeswitch_data),
   ('usb-monitor', nix_usb_monitor),
+  ('usb-reset', nix_usb_reset),
+  ('usbeehive', nix_usbeehive),
+  ('usbfluxd', nix_usbfluxd),
+  ('usbguard', nix_usbguard),
+  ('usbguard-notifier', nix_usbguard_notifier),
+  ('usbimager', nix_usbimager),
+  ('usbip-ssh', nix_usbip_ssh),
+  ('usbkvm', nix_usbkvm),
+  ('usblog', nix_usblog),
   ('usbmuxd', nix_usbmuxd),
+  ('usbmuxd2', nix_usbmuxd2),
   ('usbredir', nix_usbredir),
+  ('usbrelay', nix_usbrelay),
+  ('usbrelayd', nix_usbrelayd),
+  ('usbrip', nix_usbrip),
+  ('usbsdmux', nix_usbsdmux),
+  ('usbtop', nix_usbtop),
+  ('usbtree', nix_usbtree),
   ('usbutils', nix_usbutils),
+  ('usbvfiod', nix_usbvfiod),
+  ('usbview', nix_usbview),
+  ('usearch', nix_usearch),
   ('user-agents', nix_user_agents),
+  ('user-scanner', nix_user_scanner),
   ('usrsctp', nix_usrsctp),
   ('ustream-ssl', nix_ustream_ssl),
   ('utcp', nix_utcp),

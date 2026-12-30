@@ -1,0 +1,55 @@
+{
+  "attr": "useOldCXXAbi",
+  "error": "use-old-cxx-abi-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "use-old-cxx-abi-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/br11kivg9pmm40inb8ygz2jydfb6rnl0-use-old-cxx-abi-hook.drv": {
+        "attr": "use-old-cxx-abi-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/br11kivg9pmm40inb8ygz2jydfb6rnl0-use-old-cxx-abi-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "use-old-cxx-abi-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "use-old-cxx-abi-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/br11kivg9pmm40inb8ygz2jydfb6rnl0-use-old-cxx-abi-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "use-old-cxx-abi-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "use-old-cxx-abi-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

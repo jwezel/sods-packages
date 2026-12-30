@@ -184210,35 +184210,161 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_usb_modeswitch"
   },
+  "usb-modeswitch-data": {
+    "attr": "usb-modeswitch-data",
+    "module": "nix_usb_modeswitch_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usb_modeswitch_data"
+  },
   "usb-monitor": {
     "attr": "dependency:/nix/store/yqic34sybjd6hlailcmajvy6ivfcq1k2-python3.14-usb-monitor-1.23.drv",
     "module": "nix_usb_monitor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_usb_monitor"
   },
+  "usb-reset": {
+    "attr": "usb-reset",
+    "module": "nix_usb_reset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usb_reset"
+  },
+  "usbeehive": {
+    "attr": "usbeehive",
+    "module": "nix_usbeehive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbeehive"
+  },
+  "usbfluxd": {
+    "attr": "usbfluxd",
+    "module": "nix_usbfluxd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbfluxd"
+  },
+  "usbguard": {
+    "attr": "usbguard",
+    "module": "nix_usbguard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbguard"
+  },
+  "usbguard-notifier": {
+    "attr": "usbguard-notifier",
+    "module": "nix_usbguard_notifier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbguard_notifier"
+  },
+  "usbimager": {
+    "attr": "usbimager",
+    "module": "nix_usbimager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbimager"
+  },
+  "usbip-ssh": {
+    "attr": "usbip-ssh",
+    "module": "nix_usbip_ssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbip_ssh"
+  },
+  "usbkvm": {
+    "attr": "usbkvm",
+    "module": "nix_usbkvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbkvm"
+  },
+  "usblog": {
+    "attr": "usblog",
+    "module": "nix_usblog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usblog"
+  },
   "usbmuxd": {
-    "attr": "dependency:/nix/store/rshjpblybyfz43pdz39ip5n7h8ibzgxf-usbmuxd-1.1.1+date=2025-12-06.drv",
+    "attr": "usbmuxd",
     "module": "nix_usbmuxd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_usbmuxd"
   },
+  "usbmuxd2": {
+    "attr": "usbmuxd2",
+    "module": "nix_usbmuxd2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbmuxd2"
+  },
   "usbredir": {
-    "attr": "dependency:/nix/store/z4k21d21zv67yz7g492ra6df6fx1jvrg-usbredir-0.15.0.drv",
+    "attr": "usbredir",
     "module": "nix_usbredir",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_usbredir"
   },
+  "usbrelay": {
+    "attr": "usbrelay",
+    "module": "nix_usbrelay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbrelay"
+  },
+  "usbrelayd": {
+    "attr": "usbrelayd",
+    "module": "nix_usbrelayd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbrelayd"
+  },
+  "usbrip": {
+    "attr": "usbrip",
+    "module": "nix_usbrip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbrip"
+  },
+  "usbsdmux": {
+    "attr": "usbsdmux",
+    "module": "nix_usbsdmux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbsdmux"
+  },
+  "usbtop": {
+    "attr": "usbtop",
+    "module": "nix_usbtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbtop"
+  },
+  "usbtree": {
+    "attr": "usbtree",
+    "module": "nix_usbtree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbtree"
+  },
   "usbutils": {
-    "attr": "dependency:/nix/store/wmxxii66zw29nxjq8lf1yrak1iz8fs8l-usbutils-019.drv",
+    "attr": "usbutils",
     "module": "nix_usbutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_usbutils"
+  },
+  "usbvfiod": {
+    "attr": "usbvfiod",
+    "module": "nix_usbvfiod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbvfiod"
+  },
+  "usbview": {
+    "attr": "usbview",
+    "module": "nix_usbview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usbview"
+  },
+  "usearch": {
+    "attr": "usearch",
+    "module": "nix_usearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_usearch"
   },
   "user-agents": {
     "attr": "dependency:/nix/store/2fiygbw7vs30qx1ki9qpaj2pp1l0l35l-python3.14-user-agents-2.2.0.drv",
     "module": "nix_user_agents",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_user_agents"
+  },
+  "user-scanner": {
+    "attr": "user-scanner",
+    "module": "nix_user_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_user_scanner"
   },
   "usrsctp": {
     "attr": "dependency:/nix/store/721wf1qig65zsj8xqm0ncgc7hrhsavzc-usrsctp-0.9.5.0.drv",
