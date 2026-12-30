@@ -18,6 +18,9 @@ from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libnbd = package(
   name='libnbd',
@@ -44,6 +47,9 @@ nix_libnbd = package(
     nix_nettle,
     nix_automake,
     nix_libxml2,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Network Block Device client library in userspace',

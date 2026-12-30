@@ -30493,9 +30493,29 @@ from sods_packages.imported.nix_vimiv_qt import nix_vimiv_qt
 from sods_packages.imported.nix_vimix_cursors import nix_vimix_cursors
 from sods_packages.imported.nix_vimix_icon_theme import nix_vimix_icon_theme
 from sods_packages.imported.nix_vimpager import nix_vimpager
+from sods_packages.imported.nix_vimv import nix_vimv
+from sods_packages.imported.nix_vimv_rs import nix_vimv_rs
+from sods_packages.imported.nix_vimwiki_markdown import nix_vimwiki_markdown
 from sods_packages.imported.nix_vine import nix_vine
+from sods_packages.imported.nix_vinegar import nix_vinegar
+from sods_packages.imported.nix_vintagestory import nix_vintagestory
+from sods_packages.imported.nix_vinyl_cache import nix_vinyl_cache
+from sods_packages.imported.nix_violet import nix_violet
 from sods_packages.imported.nix_vips import nix_vips
+from sods_packages.imported.nix_vipsdisp import nix_vipsdisp
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
+from sods_packages.imported.nix_virt_manager import nix_virt_manager
+from sods_packages.imported.nix_virt_top import nix_virt_top
+from sods_packages.imported.nix_virt_v2v import nix_virt_v2v
+from sods_packages.imported.nix_virt_viewer import nix_virt_viewer
+from sods_packages.imported.nix_virt_what import nix_virt_what
+from sods_packages.imported.nix_virter import nix_virter
+from sods_packages.imported.nix_virtio_win import nix_virtio_win
+from sods_packages.imported.nix_virtiofsd import nix_virtiofsd
+from sods_packages.imported.nix_virtnbdbackup import nix_virtnbdbackup
+from sods_packages.imported.nix_virtual_ans import nix_virtual_ans
+from sods_packages.imported.nix_virtualbox import nix_virtualbox
+from sods_packages.imported.nix_virtualbox_extpack import nix_virtualbox_extpack
 from sods_packages.imported.nix_virtualenv import nix_virtualenv
 from sods_packages.imported.nix_virtualpg import nix_virtualpg
 from sods_packages.imported.nix_visitors import nix_visitors
@@ -30615,6 +30635,8 @@ from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
+from sods_packages.imported.nix_wine64 import nix_wine64
+from sods_packages.imported.nix_winetricks import nix_winetricks
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
 from sods_packages.imported.nix_wingpanel_indicator_sound import nix_wingpanel_indicator_sound
 from sods_packages.imported.nix_wire import nix_wire
@@ -61445,9 +61467,29 @@ PACKAGES: Map[str, Package] = Map([
   ('vimix-cursors', nix_vimix_cursors),
   ('vimix-icon-theme', nix_vimix_icon_theme),
   ('vimpager', nix_vimpager),
+  ('vimv', nix_vimv),
+  ('vimv-rs', nix_vimv_rs),
+  ('vimwiki-markdown', nix_vimwiki_markdown),
   ('vine', nix_vine),
+  ('vinegar', nix_vinegar),
+  ('vintagestory', nix_vintagestory),
+  ('vinyl-cache', nix_vinyl_cache),
+  ('violet', nix_violet),
   ('vips', nix_vips),
+  ('vipsdisp', nix_vipsdisp),
   ('virglrenderer', nix_virglrenderer),
+  ('virt-manager', nix_virt_manager),
+  ('virt-top', nix_virt_top),
+  ('virt-v2v', nix_virt_v2v),
+  ('virt-viewer', nix_virt_viewer),
+  ('virt-what', nix_virt_what),
+  ('virter', nix_virter),
+  ('virtio-win', nix_virtio_win),
+  ('virtiofsd', nix_virtiofsd),
+  ('virtnbdbackup', nix_virtnbdbackup),
+  ('virtual-ans', nix_virtual_ans),
+  ('virtualbox', nix_virtualbox),
+  ('virtualbox-extpack', nix_virtualbox_extpack),
   ('virtualenv', nix_virtualenv),
   ('virtualpg', nix_virtualpg),
   ('visitors', nix_visitors),
@@ -61567,6 +61609,8 @@ PACKAGES: Map[str, Package] = Map([
   ('wimlib', nix_wimlib),
   ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),
+  ('wine64', nix_wine64),
+  ('winetricks', nix_winetricks),
   ('wingpanel', nix_wingpanel),
   ('wingpanel-indicator-sound', nix_wingpanel_indicator_sound),
   ('wire', nix_wire),

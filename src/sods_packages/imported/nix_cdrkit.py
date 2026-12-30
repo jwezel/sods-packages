@@ -10,6 +10,8 @@ from sods_packages.imported.nix_quilt import nix_quilt
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods.pkgs import bash
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cdrkit = package(
   name='cdrkit',
@@ -29,6 +31,8 @@ nix_cdrkit = package(
     zlib,
     nix_libcap,
     bash,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Portable command-line CD/DVD recorder software, mostly compatible with cdrtools',

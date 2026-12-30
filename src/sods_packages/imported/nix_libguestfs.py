@@ -42,6 +42,13 @@ from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libguestfs = package(
   name='libguestfs',
@@ -93,6 +100,13 @@ nix_libguestfs = package(
     nix_python3,
     nix_libxml2_2_15_4,
     nix_acl,
+    nix_krb5,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for accessing and modifying virtual machine disk images',

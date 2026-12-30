@@ -8,6 +8,12 @@ from sods_packages.imported.nix_augeas import nix_augeas
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_ocaml_augeas = package(
   name='ocaml-augeas',
@@ -24,6 +30,12 @@ nix_ocaml_augeas = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_libxml2_2_15_4,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml bindings for Augeas',

@@ -8,6 +8,13 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libvirt import nix_libvirt
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_ocaml_libvirt = package(
   name='ocaml-libvirt',
@@ -26,6 +33,13 @@ nix_ocaml_libvirt = package(
     nix_libvirt,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml bindings for libvirt',

@@ -12,6 +12,11 @@ from sods_packages.imported.nix_libepoxy import nix_libepoxy
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_virglrenderer = package(
   name='virglrenderer',
@@ -34,6 +39,11 @@ nix_virglrenderer = package(
     nix_vulkan_loader,
     nix_libva,
     nix_mesa_libgbm,
+    nix_libglvnd,
+    nix_xorgproto,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Virtual 3D GPU for use inside QEMU virtual machines',

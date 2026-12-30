@@ -8,6 +8,7 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_calendar = package(
   name='calendar',
@@ -27,6 +28,7 @@ nix_calendar = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_re,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Library for handling dates and times',

@@ -9,6 +9,8 @@ from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_ocaml import nix_ocaml
 
 nix_curses = package(
   name='curses',
@@ -29,6 +31,8 @@ nix_curses = package(
     ncurses,
     nix_dune_configurator,
     nix_ocaml4_14_5_findlib,
+    nix_csexp,
+    nix_ocaml,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml Bindings to curses/ncurses',
