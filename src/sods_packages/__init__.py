@@ -27822,10 +27822,34 @@ from sods_packages.imported.nix_systeroid import nix_systeroid
 from sods_packages.imported.nix_systrayhelper import nix_systrayhelper
 from sods_packages.imported.nix_sysvinit import nix_sysvinit
 from sods_packages.imported.nix_sysvtools import nix_sysvtools
+from sods_packages.imported.nix_syswatch import nix_syswatch
+from sods_packages.imported.nix_sysz import nix_sysz
+from sods_packages.imported.nix_syzkaller import nix_syzkaller
+from sods_packages.imported.nix_szip import nix_szip
+from sods_packages.imported.nix_szyszka import nix_szyszka
+from sods_packages.imported.nix_t import nix_t
+from sods_packages.imported.nix_t_lang import nix_t_lang
+from sods_packages.imported.nix_t_rec import nix_t_rec
 from sods_packages.imported.nix_t1utils import nix_t1utils
+from sods_packages.imported.nix_t3 import nix_t3
+from sods_packages.imported.nix_t3code_unwrapped import nix_t3code_unwrapped
+from sods_packages.imported.nix_t4kcommon import nix_t4kcommon
+from sods_packages.imported.nix_ta_lib import nix_ta_lib
+from sods_packages.imported.nix_tab import nix_tab
+from sods_packages.imported.nix_tab_rs import nix_tab_rs
+from sods_packages.imported.nix_tab_window_manager import nix_tab_window_manager
+from sods_packages.imported.nix_tabbed import nix_tabbed
+from sods_packages.imported.nix_tabby import nix_tabby
+from sods_packages.imported.nix_tabby_agent import nix_tabby_agent
+from sods_packages.imported.nix_tabbyapi import nix_tabbyapi
+from sods_packages.imported.nix_tabiew import nix_tabiew
+from sods_packages.imported.nix_tableplus import nix_tableplus
 from sods_packages.imported.nix_tablib import nix_tablib
+from sods_packages.imported.nix_tabula_java import nix_tabula_java
 from sods_packages.imported.nix_tabular import nix_tabular
+from sods_packages.imported.nix_tabularis import nix_tabularis
 from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_tabview import nix_tabview
 from sods_packages.imported.nix_tag_expressions import nix_tag_expressions
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_taglib import nix_taglib
@@ -56626,10 +56650,34 @@ PACKAGES: Map[str, Package] = Map([
   ('systrayhelper', nix_systrayhelper),
   ('sysvinit', nix_sysvinit),
   ('sysvtools', nix_sysvtools),
+  ('syswatch', nix_syswatch),
+  ('sysz', nix_sysz),
+  ('syzkaller', nix_syzkaller),
+  ('szip', nix_szip),
+  ('szyszka', nix_szyszka),
+  ('t', nix_t),
+  ('t-lang', nix_t_lang),
+  ('t-rec', nix_t_rec),
   ('t1utils', nix_t1utils),
+  ('t3', nix_t3),
+  ('t3code-unwrapped', nix_t3code_unwrapped),
+  ('t4kcommon', nix_t4kcommon),
+  ('ta-lib', nix_ta_lib),
+  ('tab', nix_tab),
+  ('tab-rs', nix_tab_rs),
+  ('tab-window-manager', nix_tab_window_manager),
+  ('tabbed', nix_tabbed),
+  ('tabby', nix_tabby),
+  ('tabby-agent', nix_tabby_agent),
+  ('tabbyapi', nix_tabbyapi),
+  ('tabiew', nix_tabiew),
+  ('tableplus', nix_tableplus),
   ('tablib', nix_tablib),
+  ('tabula-java', nix_tabula_java),
   ('tabular', nix_tabular),
+  ('tabularis', nix_tabularis),
   ('tabulate', nix_tabulate),
+  ('tabview', nix_tabview),
   ('tag-expressions', nix_tag_expressions),
   ('tagged', nix_tagged),
   ('taglib', nix_taglib),

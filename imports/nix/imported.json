@@ -170769,11 +170769,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sysvtools"
   },
+  "syswatch": {
+    "attr": "syswatch",
+    "module": "nix_syswatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syswatch"
+  },
+  "sysz": {
+    "attr": "sysz",
+    "module": "nix_sysz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysz"
+  },
+  "syzkaller": {
+    "attr": "syzkaller",
+    "module": "nix_syzkaller",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syzkaller"
+  },
+  "szip": {
+    "attr": "szip",
+    "module": "nix_szip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_szip"
+  },
+  "szyszka": {
+    "attr": "szyszka",
+    "module": "nix_szyszka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_szyszka"
+  },
+  "t": {
+    "attr": "t",
+    "module": "nix_t",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t"
+  },
+  "t-lang": {
+    "attr": "t-lang",
+    "module": "nix_t_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t_lang"
+  },
+  "t-rec": {
+    "attr": "t-rec",
+    "module": "nix_t_rec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t_rec"
+  },
   "t1utils": {
-    "attr": "dependency:/nix/store/7w14y5n0h7l47vfylh57hq6s4sm3ylcy-t1utils-1.42.drv",
+    "attr": "t1utils",
     "module": "nix_t1utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_t1utils"
+  },
+  "t3": {
+    "attr": "t3",
+    "module": "nix_t3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t3"
+  },
+  "t3code-unwrapped": {
+    "attr": "t3code",
+    "module": "nix_t3code_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t3code_unwrapped"
+  },
+  "t4kcommon": {
+    "attr": "t4kcommon",
+    "module": "nix_t4kcommon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_t4kcommon"
+  },
+  "ta-lib": {
+    "attr": "ta-lib",
+    "module": "nix_ta_lib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ta_lib"
+  },
+  "tab": {
+    "attr": "tab",
+    "module": "nix_tab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tab"
+  },
+  "tab-rs": {
+    "attr": "tab-rs",
+    "module": "nix_tab_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tab_rs"
+  },
+  "tab-window-manager": {
+    "attr": "tab-window-manager",
+    "module": "nix_tab_window_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tab_window_manager"
+  },
+  "tabbed": {
+    "attr": "tabbed",
+    "module": "nix_tabbed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabbed"
+  },
+  "tabby": {
+    "attr": "tabby",
+    "module": "nix_tabby",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabby"
+  },
+  "tabby-agent": {
+    "attr": "tabby-agent",
+    "module": "nix_tabby_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabby_agent"
+  },
+  "tabbyapi": {
+    "attr": "tabbyapi",
+    "module": "nix_tabbyapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabbyapi"
+  },
+  "tabiew": {
+    "attr": "tabiew",
+    "module": "nix_tabiew",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabiew"
+  },
+  "tableplus": {
+    "attr": "tableplus",
+    "module": "nix_tableplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tableplus"
   },
   "tablib": {
     "attr": "dependency:/nix/store/rcvv0xvrdxrffqgglvhwjr0idrgv85fj-python3.14-tablib-3.10.0.drv",
@@ -170781,17 +170907,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tablib"
   },
+  "tabula-java": {
+    "attr": "tabula-java",
+    "module": "nix_tabula_java",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabula_java"
+  },
   "tabular": {
     "attr": "dependency:/nix/store/j200bk52v3rj1adfkyvr6r4d82ffww9m-tabular-0.2.2.8.drv",
     "module": "nix_tabular",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tabular"
   },
+  "tabularis": {
+    "attr": "tabularis",
+    "module": "nix_tabularis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabularis"
+  },
   "tabulate": {
     "attr": "dependency:/nix/store/pb2yjj478dgigh95pl3s2fmxx4wsgvps-python3.14-tabulate-0.10.0.drv",
     "module": "nix_tabulate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tabulate"
+  },
+  "tabview": {
+    "attr": "tabview",
+    "module": "nix_tabview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tabview"
   },
   "tag-expressions": {
     "attr": "dependency:/nix/store/w0803s2ffl8a22si6j8cfr01ipqxkh92-python3.14-tag-expressions-2.0.1.drv",
