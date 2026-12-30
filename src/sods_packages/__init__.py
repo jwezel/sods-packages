@@ -26113,6 +26113,7 @@ from sods_packages.imported.nix_rumno import nix_rumno
 from sods_packages.imported.nix_rumqttd import nix_rumqttd
 from sods_packages.imported.nix_run import nix_run
 from sods_packages.imported.nix_run_npush import nix_run_npush
+from sods_packages.imported.nix_run_x16 import nix_run_x16
 from sods_packages.imported.nix_run0_sudo_shim import nix_run0_sudo_shim
 from sods_packages.imported.nix_runapp import nix_runapp
 from sods_packages.imported.nix_runc import nix_runc
@@ -31578,17 +31579,35 @@ from sods_packages.imported.nix_x11docker import nix_x11docker
 from sods_packages.imported.nix_x11perf import nix_x11perf
 from sods_packages.imported.nix_x11spice import nix_x11spice
 from sods_packages.imported.nix_x11vnc import nix_x11vnc
+from sods_packages.imported.nix_x16_emulator import nix_x16_emulator
+from sods_packages.imported.nix_x16_rom import nix_x16_rom
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
+from sods_packages.imported.nix_x2goclient import nix_x2goclient
+from sods_packages.imported.nix_x2gokdriveclient import nix_x2gokdriveclient
+from sods_packages.imported.nix_x2goserver import nix_x2goserver
+from sods_packages.imported.nix_x2vnc import nix_x2vnc
+from sods_packages.imported.nix_x2x import nix_x2x
+from sods_packages.imported.nix_x32_edit import nix_x32_edit
+from sods_packages.imported.nix_x3270 import nix_x3270
+from sods_packages.imported.nix_x4 import nix_x4
+from sods_packages.imported.nix_x42_avldrums import nix_x42_avldrums
+from sods_packages.imported.nix_x42_gmsynth import nix_x42_gmsynth
 from sods_packages.imported.nix_x42_plugins import nix_x42_plugins
 from sods_packages.imported.nix_x509 import nix_x509
 from sods_packages.imported.nix_x509_1_7_7 import nix_x509_1_7_7
 from sods_packages.imported.nix_x509_store import nix_x509_store
 from sods_packages.imported.nix_x509_validation import nix_x509_validation
 from sods_packages.imported.nix_x86_64_unknown_linux_gnu_nim_wrapper import nix_x86_64_unknown_linux_gnu_nim_wrapper
+from sods_packages.imported.nix_x86_energy_perf_policy import nix_x86_energy_perf_policy
+from sods_packages.imported.nix_x86info import nix_x86info
 from sods_packages.imported.nix_xBRZNet import nix_xBRZNet
 from sods_packages.imported.nix_xa import nix_xa
+from sods_packages.imported.nix_xacro import nix_xacro
+from sods_packages.imported.nix_xacrodoc import nix_xacrodoc
+from sods_packages.imported.nix_xadrian import nix_xadrian
 from sods_packages.imported.nix_xalan_c import nix_xalan_c
+from sods_packages.imported.nix_xan import nix_xan
 from sods_packages.imported.nix_xandikos import nix_xandikos
 from sods_packages.imported.nix_xapian import nix_xapian
 from sods_packages.imported.nix_xapp import nix_xapp
@@ -57983,6 +58002,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rumqttd', nix_rumqttd),
   ('run', nix_run),
   ('run-npush', nix_run_npush),
+  ('run-x16', nix_run_x16),
   ('run0-sudo-shim', nix_run0_sudo_shim),
   ('runapp', nix_runapp),
   ('runc', nix_runc),
@@ -63448,17 +63468,35 @@ PACKAGES: Map[str, Package] = Map([
   ('x11perf', nix_x11perf),
   ('x11spice', nix_x11spice),
   ('x11vnc', nix_x11vnc),
+  ('x16-emulator', nix_x16_emulator),
+  ('x16-rom', nix_x16_rom),
   ('x264', nix_x264),
   ('x265', nix_x265),
+  ('x2goclient', nix_x2goclient),
+  ('x2gokdriveclient', nix_x2gokdriveclient),
+  ('x2goserver', nix_x2goserver),
+  ('x2vnc', nix_x2vnc),
+  ('x2x', nix_x2x),
+  ('x32-edit', nix_x32_edit),
+  ('x3270', nix_x3270),
+  ('x4', nix_x4),
+  ('x42-avldrums', nix_x42_avldrums),
+  ('x42-gmsynth', nix_x42_gmsynth),
   ('x42-plugins', nix_x42_plugins),
   ('x509', nix_x509),
   ('x509-1.7.7', nix_x509_1_7_7),
   ('x509-store', nix_x509_store),
   ('x509-validation', nix_x509_validation),
   ('x86_64-unknown-linux-gnu-nim-wrapper', nix_x86_64_unknown_linux_gnu_nim_wrapper),
+  ('x86_energy_perf_policy', nix_x86_energy_perf_policy),
+  ('x86info', nix_x86info),
   ('xBRZNet', nix_xBRZNet),
   ('xa', nix_xa),
+  ('xacro', nix_xacro),
+  ('xacrodoc', nix_xacrodoc),
+  ('xadrian', nix_xadrian),
   ('xalan-c', nix_xalan_c),
+  ('xan', nix_xan),
   ('xandikos', nix_xandikos),
   ('xapian', nix_xapian),
   ('xapp', nix_xapp),

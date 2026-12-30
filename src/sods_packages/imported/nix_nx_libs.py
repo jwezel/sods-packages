@@ -27,6 +27,13 @@ from sods.pkgs import which
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_font_util import nix_font_util
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_nx_libs = package(
   name='nx-libs',
@@ -64,6 +71,13 @@ nix_nx_libs = package(
     nix_libjpeg_turbo,
     nix_libxinerama,
     nix_font_util,
+    nix_krb5,
+    nix_gnum4,
+    nix_libx11,
+    nix_libxau,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='NX X server based on Xnest',
