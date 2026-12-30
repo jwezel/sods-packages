@@ -58,6 +58,113 @@ from sods_packages.imported.nix_kwayland import nix_kwayland
 from sods_packages.imported.nix_ki18n import nix_ki18n
 from sods_packages.imported.nix_kdoctools import nix_kdoctools
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
+from sods_packages.imported.nix_libselinux import nix_libselinux
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_kirigami import nix_kirigami
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_libkscreen import nix_libkscreen
+from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_util_linux import nix_util_linux
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_qtlanguageserver import nix_qtlanguageserver
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_kdbusaddons import nix_kdbusaddons
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_kio import nix_kio
+from sods_packages.imported.nix_solid import nix_solid
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_kbookmarks import nix_kbookmarks
+from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
+from sods_packages.imported.nix_syndication import nix_syndication
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxtst import nix_libxtst
+from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
+from sods_packages.imported.nix_sonnet import nix_sonnet
+from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_oxygen_icons import nix_oxygen_icons
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_kcodecs import nix_kcodecs
+from sods_packages.imported.nix_kitemmodels import nix_kitemmodels
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_kwallet import nix_kwallet
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libdatrie import nix_libdatrie
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_qt5compat import nix_qt5compat
+from sods_packages.imported.nix_kconfigwidgets import nix_kconfigwidgets
+from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_frameworkintegration import nix_frameworkintegration
+from sods_packages.imported.nix_karchive import nix_karchive
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_kholidays import nix_kholidays
+from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libproxy import nix_libproxy
+from sods_packages.imported.nix_libthai import nix_libthai
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_attica import nix_attica
+from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
+from sods_packages.imported.nix_libxcb_cursor import nix_libxcb_cursor
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_kauth import nix_kauth
+from sods_packages.imported.nix_mtdev import nix_mtdev
+from sods_packages.imported.nix_threadweaver import nix_threadweaver
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libsepol import nix_libsepol
+from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
+from sods_packages.imported.nix_hunspell import nix_hunspell
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_kguiaddons import nix_kguiaddons
+from sods_packages.imported.nix_kparts import nix_kparts
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libb2 import nix_libb2
+from sods_packages.imported.nix_unixodbc import nix_unixodbc
+from sods_packages.imported.nix_appstream_qt import nix_appstream_qt
+from sods_packages.imported.nix_kitemviews import nix_kitemviews
+from sods_packages.imported.nix_qca import nix_qca
+from sods_packages.imported.nix_kcompletion import nix_kcompletion
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_qttools import nix_qttools
+from sods_packages.imported.nix_md4c import nix_md4c
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_kjobwidgets import nix_kjobwidgets
+from sods_packages.imported.nix_kiconthemes import nix_kiconthemes
+from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_kwin = package(
   name='kwin',
@@ -124,6 +231,113 @@ nix_kwin = package(
     nix_ki18n,
     nix_kdoctools,
     nix_mesa_libgbm,
+    nix_libxcb_wm,
+    nix_sqlite_connector_odbc,
+    nix_libselinux,
+    nix_pcre2,
+    nix_kirigami,
+    nix_libxcb_keysyms,
+    nix_perl,
+    nix_libxslt,
+    nix_libkscreen,
+    nix_ktextwidgets,
+    nix_libxcrypt,
+    nix_expat,
+    nix_util_linux,
+    nix_libxdmcp,
+    nix_qtlanguageserver,
+    nix_libxcb_render_util,
+    nix_kdbusaddons,
+    nix_libxcb_image,
+    nix_kio,
+    nix_solid,
+    nix_brotli,
+    nix_wayland_scanner,
+    nix_lttng_ust,
+    nix_kbookmarks,
+    nix_psqlodbc,
+    nix_syndication,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxtst,
+    nix_qqc2_desktop_style,
+    nix_sonnet,
+    nix_vulkan_headers,
+    nix_oxygen_icons,
+    nix_cups,
+    nix_kcodecs,
+    nix_kitemmodels,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_freetype,
+    nix_kwallet,
+    nix_qtdeclarative,
+    nix_libx11,
+    nix_libdatrie,
+    nix_icu4c,
+    nix_qt5compat,
+    nix_kconfigwidgets,
+    nix_mariadb_connector_odbc,
+    nix_libglvnd,
+    nix_dbus,
+    nix_frameworkintegration,
+    nix_karchive,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_kholidays,
+    nix_libepoxy,
+    nix_qtsvg,
+    nix_graphite2,
+    nix_libproxy,
+    nix_libthai,
+    nix_lndir,
+    nix_qtbase,
+    nix_attica,
+    nix_lksctp_tools,
+    nix_libxcb_cursor,
+    nix_systemd_minimal_libs,
+    nix_kauth,
+    nix_mtdev,
+    nix_threadweaver,
+    nix_libxau,
+    nix_libsepol,
+    nix_polkit_qt_1,
+    nix_hunspell,
+    nix_fontconfig,
+    nix_liburcu,
+    nix_kguiaddons,
+    nix_kparts,
+    nix_MIME_Base32,
+    nix_libxrender,
+    nix_libb2,
+    nix_unixodbc,
+    nix_appstream_qt,
+    nix_kitemviews,
+    nix_qca,
+    nix_kcompletion,
+    nix_openssl,
+    nix_cmake,
+    nix_URI,
+    nix_qtshadertools,
+    nix_vulkan_loader,
+    nix_layer_shell_qt,
+    nix_glib,
+    nix_xorgproto,
+    nix_qttools,
+    nix_md4c,
+    nix_libxi,
+    nix_libxfixes,
+    nix_kjobwidgets,
+    nix_kiconthemes,
+    nix_double_conversion,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_ninja,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Easy to use, but flexible, Wayland Compositor',

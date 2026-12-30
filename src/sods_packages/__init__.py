@@ -15155,6 +15155,7 @@ from sods_packages.imported.nix_imagelib import nix_imagelib
 from sods_packages.imported.nix_imagelol import nix_imagelol
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
 from sods_packages.imported.nix_imager import nix_imager
+from sods_packages.imported.nix_imagescan_plugin_networkscan import nix_imagescan_plugin_networkscan
 from sods_packages.imported.nix_imagesize import nix_imagesize
 from sods_packages.imported.nix_imageworsener import nix_imageworsener
 from sods_packages.imported.nix_imaginary import nix_imaginary
@@ -30076,16 +30077,37 @@ from sods_packages.imported.nix_util_linux import nix_util_linux
 from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods_packages.imported.nix_util_macros import nix_util_macros
 from sods_packages.imported.nix_utility_ht import nix_utility_ht
+from sods_packages.imported.nix_utmps import nix_utmps
 from sods_packages.imported.nix_utop import nix_utop
+from sods_packages.imported.nix_utox import nix_utox
+from sods_packages.imported.nix_utpm import nix_utpm
+from sods_packages.imported.nix_utterly_nord_plasma import nix_utterly_nord_plasma
+from sods_packages.imported.nix_utterly_round_plasma_style import nix_utterly_round_plasma_style
+from sods_packages.imported.nix_uuagc import nix_uuagc
+from sods_packages.imported.nix_uuagc_cabal import nix_uuagc_cabal
 from sods_packages.imported.nix_uucp import nix_uucp
+from sods_packages.imported.nix_uudeview import nix_uudeview
 from sods_packages.imported.nix_uuid import nix_uuid
 from sods_packages.imported.nix_uuid_types import nix_uuid_types
 from sods_packages.imported.nix_uuid_utils import nix_uuid_utils
 from sods_packages.imported.nix_uuid6 import nix_uuid6
 from sods_packages.imported.nix_uuidm import nix_uuidm
+from sods_packages.imported.nix_uulib import nix_uulib
 from sods_packages.imported.nix_uunf import nix_uunf
 from sods_packages.imported.nix_uuseg import nix_uuseg
+from sods_packages.imported.nix_uusi import nix_uusi
 from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_uutils_acl import nix_uutils_acl
+from sods_packages.imported.nix_uutils_coreutils import nix_uutils_coreutils
+from sods_packages.imported.nix_uutils_diffutils import nix_uutils_diffutils
+from sods_packages.imported.nix_uutils_findutils import nix_uutils_findutils
+from sods_packages.imported.nix_uutils_hostname import nix_uutils_hostname
+from sods_packages.imported.nix_uutils_login import nix_uutils_login
+from sods_packages.imported.nix_uutils_procps import nix_uutils_procps
+from sods_packages.imported.nix_uutils_sed import nix_uutils_sed
+from sods_packages.imported.nix_uutils_tar import nix_uutils_tar
+from sods_packages.imported.nix_uutils_util_linux import nix_uutils_util_linux
+from sods_packages.imported.nix_uuu import nix_uuu
 from sods_packages.imported.nix_uv import nix_uv
 from sods_packages.imported.nix_uv_build import nix_uv_build
 from sods_packages.imported.nix_uv_dynamic_versioning import nix_uv_dynamic_versioning
@@ -45758,6 +45780,7 @@ PACKAGES: Map[str, Package] = Map([
   ('imagelol', nix_imagelol),
   ('imagemagick', nix_imagemagick),
   ('imager', nix_imager),
+  ('imagescan-plugin-networkscan', nix_imagescan_plugin_networkscan),
   ('imagesize', nix_imagesize),
   ('imageworsener', nix_imageworsener),
   ('imaginary', nix_imaginary),
@@ -60679,16 +60702,37 @@ PACKAGES: Map[str, Package] = Map([
   ('util-linux-minimal', nix_util_linux_minimal),
   ('util-macros', nix_util_macros),
   ('utility-ht', nix_utility_ht),
+  ('utmps', nix_utmps),
   ('utop', nix_utop),
+  ('utox', nix_utox),
+  ('utpm', nix_utpm),
+  ('utterly-nord-plasma', nix_utterly_nord_plasma),
+  ('utterly-round-plasma-style', nix_utterly_round_plasma_style),
+  ('uuagc', nix_uuagc),
+  ('uuagc-cabal', nix_uuagc_cabal),
   ('uucp', nix_uucp),
+  ('uudeview', nix_uudeview),
   ('uuid', nix_uuid),
   ('uuid-types', nix_uuid_types),
   ('uuid-utils', nix_uuid_utils),
   ('uuid6', nix_uuid6),
   ('uuidm', nix_uuidm),
+  ('uulib', nix_uulib),
   ('uunf', nix_uunf),
   ('uuseg', nix_uuseg),
+  ('uusi', nix_uusi),
   ('uutf', nix_uutf),
+  ('uutils-acl', nix_uutils_acl),
+  ('uutils-coreutils', nix_uutils_coreutils),
+  ('uutils-diffutils', nix_uutils_diffutils),
+  ('uutils-findutils', nix_uutils_findutils),
+  ('uutils-hostname', nix_uutils_hostname),
+  ('uutils-login', nix_uutils_login),
+  ('uutils-procps', nix_uutils_procps),
+  ('uutils-sed', nix_uutils_sed),
+  ('uutils-tar', nix_uutils_tar),
+  ('uutils-util-linux', nix_uutils_util_linux),
+  ('uuu', nix_uuu),
   ('uv', nix_uv),
   ('uv-build', nix_uv_build),
   ('uv-dynamic-versioning', nix_uv_dynamic_versioning),
