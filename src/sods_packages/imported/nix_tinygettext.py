@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_tinygettext = package(
   name='tinygettext',
@@ -19,6 +20,7 @@ nix_tinygettext = package(
   build_system=cmake_build_system,
   inputs=(
     nix_tinycmmc,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='A simple gettext replacement that works directly on .po files',

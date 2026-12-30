@@ -227,6 +227,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_7zz_rar"
   },
+  "8086tiny": {
+    "attr": "tiny8086",
+    "module": "nix_pkg_8086tiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_8086tiny"
+  },
   "81voltd": {
     "attr": "_81voltd",
     "module": "nix_pkg_81voltd",
@@ -172619,6 +172625,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tcb"
   },
+  "tcc": {
+    "attr": "tinycc",
+    "module": "nix_tcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tcc"
+  },
   "tcl": {
     "aliases": [
       "tcl-8_6",
@@ -175705,11 +175717,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiny_cuda_nn"
   },
+  "tiny-dfr": {
+    "attr": "tiny-dfr",
+    "module": "nix_tiny_dfr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiny_dfr"
+  },
   "tiny-proxy": {
     "attr": "dependency:/nix/store/9cs436lpsh1v6w0hkwwj79sam0apv3c5-python3.14-tiny-proxy-0.2.1.drv",
     "module": "nix_tiny_proxy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiny_proxy"
+  },
+  "tiny-rdm": {
+    "attr": "tiny-rdm",
+    "module": "nix_tiny_rdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiny_rdm"
+  },
+  "tiny-wii-backup-manager": {
+    "attr": "tiny-wii-backup-manager",
+    "module": "nix_tiny_wii_backup_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiny_wii_backup_manager"
+  },
+  "tinyMediaManager": {
+    "attr": "tinymediamanager",
+    "module": "nix_tinyMediaManager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyMediaManager"
   },
   "tiny_httpd": {
     "attr": "dependency:/nix/store/jvvcq8b2536b25m71kwaxkaifzq4jcsi-ocaml5.5.2-tiny_httpd-0.16.drv",
@@ -175717,23 +175753,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiny_httpd"
   },
+  "tinyalsa": {
+    "attr": "tinyalsa",
+    "module": "nix_tinyalsa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyalsa"
+  },
   "tinyasr": {
-    "attr": "dependency:/nix/store/4wwbmzpxry8n2v5p4klw35ibp9xsm2aa-tinyasr-0-unstable-2026-11-25.drv",
+    "attr": "tinyasr",
     "module": "nix_tinyasr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinyasr"
   },
+  "tinyauth": {
+    "attr": "tinyauth",
+    "module": "nix_tinyauth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyauth"
+  },
+  "tinycbor": {
+    "attr": "tinycbor",
+    "module": "nix_tinycbor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinycbor"
+  },
   "tinycdb": {
-    "attr": "dependency:/nix/store/jwx1fc2hgr653a4l5mgfssn2pdcsjzv5-tinycdb-0.81.drv",
+    "attr": "tinycdb",
     "module": "nix_tinycdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinycdb"
   },
   "tinycmmc": {
-    "attr": "dependency:/nix/store/ykbjknapr5x5f0r2y8a4vln82zf37bjy-tinycmmc-0.1.0-unstable-2025-07-21.drv",
+    "attr": "tinycmmc",
     "module": "nix_tinycmmc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinycmmc"
+  },
+  "tinycompress": {
+    "attr": "tinycompress",
+    "module": "nix_tinycompress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinycompress"
   },
   "tinycss2": {
     "attr": "dependency:/nix/store/imwiiwfnzw02ipaahbmv99ylw597am8y-python3.14-tinycss2-1.5.1.drv",
@@ -175741,29 +175801,68 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinycss2"
   },
+  "tinyemu": {
+    "attr": "tinyemu",
+    "module": "nix_tinyemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyemu"
+  },
+  "tinyfecvpn": {
+    "attr": "tinyfecvpn",
+    "module": "nix_tinyfecvpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyfecvpn"
+  },
+  "tinyfetch": {
+    "attr": "tinyfetch",
+    "module": "nix_tinyfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyfetch"
+  },
+  "tinyfugue": {
+    "attr": "tinyfugue",
+    "module": "nix_tinyfugue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyfugue"
+  },
   "tinygettext": {
-    "attr": "dependency:/nix/store/ym4cl9xx9xhas5l3rz3rx8d8kpp95wgm-tinygettext-0.1.0-unstable-2025-05-07.drv",
+    "attr": "tinygettext",
     "module": "nix_tinygettext",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinygettext"
   },
   "tinygltf": {
-    "attr": "dependency:/nix/store/jrz5k5bydg0szxs4p9jsrmrzz4lay4yf-tinygltf-2.8.7.drv",
+    "aliases": [
+      "tinygltf_2"
+    ],
+    "attr": "tinygltf",
     "module": "nix_tinygltf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinygltf"
   },
   "tinygo": {
-    "attr": "dependency:/nix/store/0mmfkn53ipqxnw2gzg38anzabvid1lrp-tinygo-0.45.0.drv",
+    "attr": "tinygo",
     "module": "nix_tinygo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinygo"
   },
   "tinylid": {
-    "attr": "dependency:/nix/store/bvl0vj85hn5mfw249zzhqv59p9jswdhj-tinylid-0-unstable-2026-12-07.drv",
+    "attr": "tinylid",
     "module": "nix_tinylid",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinylid"
+  },
+  "tinymembench": {
+    "attr": "tinymembench",
+    "module": "nix_tinymembench",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinymembench"
+  },
+  "tinymist": {
+    "attr": "tinymist",
+    "module": "nix_tinymist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinymist"
   },
   "tinysparql": {
     "attr": "dependency:/nix/store/qp8qncv13fgrb7di3gv67xqka69dzax5-tinysparql-3.12.0.drv",

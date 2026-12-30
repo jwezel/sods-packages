@@ -43,6 +43,7 @@ from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
 from sods_packages.imported.nix_pkg_7zip_zstd_rar import nix_pkg_7zip_zstd_rar
 from sods_packages.imported.nix_pkg_7zz import nix_pkg_7zz
 from sods_packages.imported.nix_pkg_7zz_rar import nix_pkg_7zz_rar
+from sods_packages.imported.nix_pkg_8086tiny import nix_pkg_8086tiny
 from sods_packages.imported.nix_pkg_81voltd import nix_pkg_81voltd
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_86box_with_roms import nix_pkg_86box_with_roms
@@ -28123,6 +28124,7 @@ from sods_packages.imported.nix_tbtools import nix_tbtools
 from sods_packages.imported.nix_tbump import nix_tbump
 from sods_packages.imported.nix_tcat import nix_tcat
 from sods_packages.imported.nix_tcb import nix_tcb
+from sods_packages.imported.nix_tcc import nix_tcc
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_tcl2048 import nix_tcl2048
 from sods_packages.imported.nix_tclap import nix_tclap
@@ -28622,16 +28624,30 @@ from sods_packages.imported.nix_tintin import nix_tintin
 from sods_packages.imported.nix_tinty import nix_tinty
 from sods_packages.imported.nix_tiny import nix_tiny
 from sods_packages.imported.nix_tiny_cuda_nn import nix_tiny_cuda_nn
+from sods_packages.imported.nix_tiny_dfr import nix_tiny_dfr
 from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
+from sods_packages.imported.nix_tiny_rdm import nix_tiny_rdm
+from sods_packages.imported.nix_tiny_wii_backup_manager import nix_tiny_wii_backup_manager
+from sods_packages.imported.nix_tinyMediaManager import nix_tinyMediaManager
 from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
+from sods_packages.imported.nix_tinyalsa import nix_tinyalsa
 from sods_packages.imported.nix_tinyasr import nix_tinyasr
+from sods_packages.imported.nix_tinyauth import nix_tinyauth
+from sods_packages.imported.nix_tinycbor import nix_tinycbor
 from sods_packages.imported.nix_tinycdb import nix_tinycdb
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
+from sods_packages.imported.nix_tinycompress import nix_tinycompress
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
+from sods_packages.imported.nix_tinyemu import nix_tinyemu
+from sods_packages.imported.nix_tinyfecvpn import nix_tinyfecvpn
+from sods_packages.imported.nix_tinyfetch import nix_tinyfetch
+from sods_packages.imported.nix_tinyfugue import nix_tinyfugue
 from sods_packages.imported.nix_tinygettext import nix_tinygettext
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
 from sods_packages.imported.nix_tinygo import nix_tinygo
 from sods_packages.imported.nix_tinylid import nix_tinylid
+from sods_packages.imported.nix_tinymembench import nix_tinymembench
+from sods_packages.imported.nix_tinymist import nix_tinymist
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
 from sods_packages.imported.nix_tinytag import nix_tinytag
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
@@ -29480,6 +29496,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7zip-zstd-rar', nix_pkg_7zip_zstd_rar),
   ('7zz', nix_pkg_7zz),
   ('7zz-rar', nix_pkg_7zz_rar),
+  ('8086tiny', nix_pkg_8086tiny),
   ('81voltd', nix_pkg_81voltd),
   ('86box', nix_pkg_86box),
   ('86box-with-roms', nix_pkg_86box_with_roms),
@@ -57560,6 +57577,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tbump', nix_tbump),
   ('tcat', nix_tcat),
   ('tcb', nix_tcb),
+  ('tcc', nix_tcc),
   ('tcl', nix_tcl),
   ('tcl2048', nix_tcl2048),
   ('tclap', nix_tclap),
@@ -58059,16 +58077,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tinty', nix_tinty),
   ('tiny', nix_tiny),
   ('tiny-cuda-nn', nix_tiny_cuda_nn),
+  ('tiny-dfr', nix_tiny_dfr),
   ('tiny-proxy', nix_tiny_proxy),
+  ('tiny-rdm', nix_tiny_rdm),
+  ('tiny-wii-backup-manager', nix_tiny_wii_backup_manager),
+  ('tinyMediaManager', nix_tinyMediaManager),
   ('tiny_httpd', nix_tiny_httpd),
+  ('tinyalsa', nix_tinyalsa),
   ('tinyasr', nix_tinyasr),
+  ('tinyauth', nix_tinyauth),
+  ('tinycbor', nix_tinycbor),
   ('tinycdb', nix_tinycdb),
   ('tinycmmc', nix_tinycmmc),
+  ('tinycompress', nix_tinycompress),
   ('tinycss2', nix_tinycss2),
+  ('tinyemu', nix_tinyemu),
+  ('tinyfecvpn', nix_tinyfecvpn),
+  ('tinyfetch', nix_tinyfetch),
+  ('tinyfugue', nix_tinyfugue),
   ('tinygettext', nix_tinygettext),
   ('tinygltf', nix_tinygltf),
   ('tinygo', nix_tinygo),
   ('tinylid', nix_tinylid),
+  ('tinymembench', nix_tinymembench),
+  ('tinymist', nix_tinymist),
   ('tinysparql', nix_tinysparql),
   ('tinytag', nix_tinytag),
   ('tinyxml', nix_tinyxml),

@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_binaryen import nix_binaryen
 from sods_packages.imported.nix_go import nix_go
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_lld import nix_lld
+from sods_packages.imported.nix_clang import nix_clang
 
 nix_tinygo = package(
   name='tinygo',
@@ -24,6 +27,9 @@ nix_tinygo = package(
   inputs=(
     nix_binaryen,
     nix_go,
+    nix_llvm,
+    nix_lld,
+    nix_clang,
   ),
   impure_host_toolchain=True,
   synopsis='Go compiler for small places',
