@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "vpsfree-client",
   "error": "vpsfree-client: missing source metadata",
+  "last_triage_at": "2026-12-30T17:03:03Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "vpsfree-client",
     "availableOnHost": true,
