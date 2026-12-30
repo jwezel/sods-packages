@@ -173543,6 +173543,153 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_termsyn"
   },
+  "termtekst": {
+    "attr": "termtekst",
+    "module": "nix_termtekst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termtekst"
+  },
+  "termtosvg": {
+    "attr": "termtosvg",
+    "module": "nix_termtosvg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termtosvg"
+  },
+  "termusic": {
+    "attr": "termusic",
+    "module": "nix_termusic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termusic"
+  },
+  "tern": {
+    "attr": "tern",
+    "module": "nix_tern",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tern"
+  },
+  "ternimal": {
+    "attr": "ternimal",
+    "module": "nix_ternimal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ternimal"
+  },
+  "terra": {
+    "attr": "terra",
+    "module": "nix_terra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terra"
+  },
+  "terra-station": {
+    "attr": "terra-station",
+    "module": "nix_terra_station",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terra_station"
+  },
+  "terracognita": {
+    "attr": "terracognita",
+    "module": "nix_terracognita",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terracognita"
+  },
+  "terracotta": {
+    "attr": "terracotta",
+    "module": "nix_terracotta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terracotta"
+  },
+  "terraform": {
+    "aliases": [
+      "terraform_1"
+    ],
+    "attr": "terraform",
+    "module": "nix_terraform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform"
+  },
+  "terraform-backend": {
+    "attr": "terraform-backend",
+    "module": "nix_terraform_backend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_backend"
+  },
+  "terraform-backend-git": {
+    "attr": "terraform-backend-git",
+    "module": "nix_terraform_backend_git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_backend_git"
+  },
+  "terraform-compliance": {
+    "attr": "terraform-compliance",
+    "module": "nix_terraform_compliance",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_compliance"
+  },
+  "terraform-config-inspect": {
+    "attr": "terraform-config-inspect",
+    "module": "nix_terraform_config_inspect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_config_inspect"
+  },
+  "terraform-docs": {
+    "attr": "terraform-docs",
+    "module": "nix_terraform_docs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_docs"
+  },
+  "terraform-iam-policy-validator": {
+    "attr": "terraform-iam-policy-validator",
+    "module": "nix_terraform_iam_policy_validator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_iam_policy_validator"
+  },
+  "terraform-inventory": {
+    "attr": "terraform-inventory",
+    "module": "nix_terraform_inventory",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_inventory"
+  },
+  "terraform-ls": {
+    "attr": "terraform-ls",
+    "module": "nix_terraform_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_ls"
+  },
+  "terraform-lsp": {
+    "attr": "terraform-lsp",
+    "module": "nix_terraform_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_lsp"
+  },
+  "terraform-mcp-server": {
+    "attr": "terraform-mcp-server",
+    "module": "nix_terraform_mcp_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_mcp_server"
+  },
+  "terraform-plugin-docs": {
+    "attr": "terraform-plugin-docs",
+    "module": "nix_terraform_plugin_docs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_plugin_docs"
+  },
+  "terraform_landscape": {
+    "attr": "terraform-landscape",
+    "module": "nix_terraform_landscape",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_landscape"
+  },
+  "terraform_local": {
+    "attr": "terraform-local",
+    "module": "nix_terraform_local",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraform_local"
+  },
+  "terraformer": {
+    "attr": "terraformer",
+    "module": "nix_terraformer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terraformer"
+  },
   "tesseract": {
     "attr": "dependency:/nix/store/4485y6v0dbkyn27hxnv1i2g98c6kg7y1-tesseract-5.5.5.drv",
     "module": "nix_tesseract",

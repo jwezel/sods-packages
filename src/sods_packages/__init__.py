@@ -28269,6 +28269,30 @@ from sods_packages.imported.nix_termsnap import nix_termsnap
 from sods_packages.imported.nix_termsonic import nix_termsonic
 from sods_packages.imported.nix_termsvg import nix_termsvg
 from sods_packages.imported.nix_termsyn import nix_termsyn
+from sods_packages.imported.nix_termtekst import nix_termtekst
+from sods_packages.imported.nix_termtosvg import nix_termtosvg
+from sods_packages.imported.nix_termusic import nix_termusic
+from sods_packages.imported.nix_tern import nix_tern
+from sods_packages.imported.nix_ternimal import nix_ternimal
+from sods_packages.imported.nix_terra import nix_terra
+from sods_packages.imported.nix_terra_station import nix_terra_station
+from sods_packages.imported.nix_terracognita import nix_terracognita
+from sods_packages.imported.nix_terracotta import nix_terracotta
+from sods_packages.imported.nix_terraform import nix_terraform
+from sods_packages.imported.nix_terraform_backend import nix_terraform_backend
+from sods_packages.imported.nix_terraform_backend_git import nix_terraform_backend_git
+from sods_packages.imported.nix_terraform_compliance import nix_terraform_compliance
+from sods_packages.imported.nix_terraform_config_inspect import nix_terraform_config_inspect
+from sods_packages.imported.nix_terraform_docs import nix_terraform_docs
+from sods_packages.imported.nix_terraform_iam_policy_validator import nix_terraform_iam_policy_validator
+from sods_packages.imported.nix_terraform_inventory import nix_terraform_inventory
+from sods_packages.imported.nix_terraform_ls import nix_terraform_ls
+from sods_packages.imported.nix_terraform_lsp import nix_terraform_lsp
+from sods_packages.imported.nix_terraform_mcp_server import nix_terraform_mcp_server
+from sods_packages.imported.nix_terraform_plugin_docs import nix_terraform_plugin_docs
+from sods_packages.imported.nix_terraform_landscape import nix_terraform_landscape
+from sods_packages.imported.nix_terraform_local import nix_terraform_local
+from sods_packages.imported.nix_terraformer import nix_terraformer
 from sods_packages.imported.nix_tesseract import nix_tesseract
 from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
@@ -57447,6 +57471,30 @@ PACKAGES: Map[str, Package] = Map([
   ('termsonic', nix_termsonic),
   ('termsvg', nix_termsvg),
   ('termsyn', nix_termsyn),
+  ('termtekst', nix_termtekst),
+  ('termtosvg', nix_termtosvg),
+  ('termusic', nix_termusic),
+  ('tern', nix_tern),
+  ('ternimal', nix_ternimal),
+  ('terra', nix_terra),
+  ('terra-station', nix_terra_station),
+  ('terracognita', nix_terracognita),
+  ('terracotta', nix_terracotta),
+  ('terraform', nix_terraform),
+  ('terraform-backend', nix_terraform_backend),
+  ('terraform-backend-git', nix_terraform_backend_git),
+  ('terraform-compliance', nix_terraform_compliance),
+  ('terraform-config-inspect', nix_terraform_config_inspect),
+  ('terraform-docs', nix_terraform_docs),
+  ('terraform-iam-policy-validator', nix_terraform_iam_policy_validator),
+  ('terraform-inventory', nix_terraform_inventory),
+  ('terraform-ls', nix_terraform_ls),
+  ('terraform-lsp', nix_terraform_lsp),
+  ('terraform-mcp-server', nix_terraform_mcp_server),
+  ('terraform-plugin-docs', nix_terraform_plugin_docs),
+  ('terraform_landscape', nix_terraform_landscape),
+  ('terraform_local', nix_terraform_local),
+  ('terraformer', nix_terraformer),
   ('tesseract', nix_tesseract),
   ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),
