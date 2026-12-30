@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "wolfram-notebook",
   "error": "wolfram-notebook: missing source metadata",
+  "last_triage_at": "2026-12-30T21:11:22Z",
+  "last_triage_error": "wolfram-notebook is a source-less Nixpkgs writeScriptBin shell wrapper (no upstream URL/hash); its script only invokes jupyter-notebook from a jupyter override whose wolfram-for-jupyter-kernel definition requires the proprietary wolfram-engine (WolframEngine_14.1.0_LIN.sh, no fetchable URL, already queued as source-unavailable)",
   "metadata": {
     "attr": "wolfram-notebook",
     "availableOnHost": true,
@@ -51,5 +54,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
