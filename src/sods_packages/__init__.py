@@ -31654,7 +31654,17 @@ from sods_packages.imported.nix_xcat import nix_xcat
 from sods_packages.imported.nix_xcb_imdkit import nix_xcb_imdkit
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
 from sods_packages.imported.nix_xcb_util_xrm import nix_xcb_util_xrm
+from sods_packages.imported.nix_xcbuild import nix_xcbuild
+from sods_packages.imported.nix_xcd import nix_xcd
+from sods_packages.imported.nix_xcftools import nix_xcftools
+from sods_packages.imported.nix_xcfun import nix_xcfun
+from sods_packages.imported.nix_xchainkeys import nix_xchainkeys
+from sods_packages.imported.nix_xchm import nix_xchm
+from sods_packages.imported.nix_xcircuit import nix_xcircuit
+from sods_packages.imported.nix_xclicker import nix_xclicker
 from sods_packages.imported.nix_xclip import nix_xclip
+from sods_packages.imported.nix_xclock import nix_xclock
+from sods_packages.imported.nix_xcmsdb import nix_xcmsdb
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
 from sods_packages.imported.nix_xdelta import nix_xdelta
@@ -63576,7 +63586,17 @@ PACKAGES: Map[str, Package] = Map([
   ('xcb-imdkit', nix_xcb_imdkit),
   ('xcb-proto', nix_xcb_proto),
   ('xcb-util-xrm', nix_xcb_util_xrm),
+  ('xcbuild', nix_xcbuild),
+  ('xcd', nix_xcd),
+  ('xcftools', nix_xcftools),
+  ('xcfun', nix_xcfun),
+  ('xchainkeys', nix_xchainkeys),
+  ('xchm', nix_xchm),
+  ('xcircuit', nix_xcircuit),
+  ('xclicker', nix_xclicker),
   ('xclip', nix_xclip),
+  ('xclock', nix_xclock),
+  ('xcmsdb', nix_xcmsdb),
   ('xcur2png', nix_xcur2png),
   ('xcursorgen', nix_xcursorgen),
   ('xdelta', nix_xdelta),
