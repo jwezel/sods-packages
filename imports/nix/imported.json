@@ -192498,23 +192498,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_witnessme"
   },
+  "witr": {
+    "attr": "witr",
+    "module": "nix_witr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_witr"
+  },
+  "witx-codegen": {
+    "attr": "witx-codegen",
+    "module": "nix_witx_codegen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_witx_codegen"
+  },
+  "wivrn": {
+    "attr": "wivrn",
+    "module": "nix_wivrn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wivrn"
+  },
   "wizards": {
     "attr": "dependency:/nix/store/6m9z8h2c29ng7c2yqkwlc8b5z2hmkc4h-wizards-1.0.3.drv",
     "module": "nix_wizards",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wizards"
   },
+  "wizer": {
+    "attr": "wizer",
+    "module": "nix_wizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wizer"
+  },
+  "wkg": {
+    "attr": "wkg",
+    "module": "nix_wkg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wkg"
+  },
+  "wkhtmltopdf": {
+    "attr": "wkhtmltopdf",
+    "module": "nix_wkhtmltopdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wkhtmltopdf"
+  },
+  "wl-clicker": {
+    "attr": "wl-clicker",
+    "module": "nix_wl_clicker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_clicker"
+  },
+  "wl-clip-persist": {
+    "attr": "wl-clip-persist",
+    "module": "nix_wl_clip_persist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_clip_persist"
+  },
   "wl-clipboard": {
-    "attr": "dependency:/nix/store/qg3bcm67xfdm93i19inkm2ip0dbp35pa-wl-clipboard-2.3.0.drv",
+    "attr": "wl-clipboard",
     "module": "nix_wl_clipboard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wl_clipboard"
   },
+  "wl-clipboard-rs": {
+    "attr": "wl-clipboard-rs",
+    "module": "nix_wl_clipboard_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_clipboard_rs"
+  },
+  "wl-clipboard-x11": {
+    "attr": "wl-clipboard-x11",
+    "module": "nix_wl_clipboard_x11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_clipboard_x11"
+  },
+  "wl-color-picker": {
+    "attr": "wl-color-picker",
+    "module": "nix_wl_color_picker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_color_picker"
+  },
+  "wl-crosshair": {
+    "attr": "wl-crosshair",
+    "module": "nix_wl_crosshair",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_crosshair"
+  },
+  "wl-find-cursor": {
+    "attr": "wl-find-cursor",
+    "module": "nix_wl_find_cursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_find_cursor"
+  },
   "wl-freeze": {
-    "attr": "hyprfreeze",
+    "attr": "wl-freeze",
     "module": "nix_wl_freeze",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wl_freeze"
+  },
+  "wl-gammactl": {
+    "attr": "wl-gammactl",
+    "module": "nix_wl_gammactl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_gammactl"
+  },
+  "wl-gammarelay-applet": {
+    "attr": "wl-gammarelay-applet",
+    "module": "nix_wl_gammarelay_applet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_gammarelay_applet"
+  },
+  "wl-gammarelay-rs": {
+    "attr": "wl-gammarelay-rs",
+    "module": "nix_wl_gammarelay_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_gammarelay_rs"
+  },
+  "wl-kbptr": {
+    "attr": "wl-kbptr",
+    "module": "nix_wl_kbptr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_kbptr"
+  },
+  "wl-mirror": {
+    "attr": "wl-mirror",
+    "module": "nix_wl_mirror",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_mirror"
   },
   "wl-pprint": {
     "attr": "dependency:/nix/store/ad6iqxf1i6ma2as2xa9h0hcwh943c0cx-wl-pprint-1.2.1.drv",
@@ -192533,6 +192641,36 @@
     "module": "nix_wl_pprint_text",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wl_pprint_text"
+  },
+  "wl-proxy": {
+    "attr": "wl-proxy",
+    "module": "nix_wl_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_proxy"
+  },
+  "wl-restart": {
+    "attr": "wl-restart",
+    "module": "nix_wl_restart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_restart"
+  },
+  "wl-screenrec": {
+    "attr": "wl-screenrec",
+    "module": "nix_wl_screenrec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_screenrec"
+  },
+  "wl-tray-bridge": {
+    "attr": "wl-tray-bridge",
+    "module": "nix_wl_tray_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wl_tray_bridge"
+  },
+  "wla-dx": {
+    "attr": "wla-dx",
+    "module": "nix_wla_dx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wla_dx"
   },
   "wlcs": {
     "attr": "dependency:/nix/store/kgb0gybab0sc81v9arbz27ns7zhf913z-wlcs-1.8.1.drv",

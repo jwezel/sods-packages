@@ -31359,12 +31359,35 @@ from sods_packages.imported.nix_witherable import nix_witherable
 from sods_packages.imported.nix_within import nix_within
 from sods_packages.imported.nix_witness import nix_witness
 from sods_packages.imported.nix_witnessme import nix_witnessme
+from sods_packages.imported.nix_witr import nix_witr
+from sods_packages.imported.nix_witx_codegen import nix_witx_codegen
+from sods_packages.imported.nix_wivrn import nix_wivrn
 from sods_packages.imported.nix_wizards import nix_wizards
+from sods_packages.imported.nix_wizer import nix_wizer
+from sods_packages.imported.nix_wkg import nix_wkg
+from sods_packages.imported.nix_wkhtmltopdf import nix_wkhtmltopdf
+from sods_packages.imported.nix_wl_clicker import nix_wl_clicker
+from sods_packages.imported.nix_wl_clip_persist import nix_wl_clip_persist
 from sods_packages.imported.nix_wl_clipboard import nix_wl_clipboard
+from sods_packages.imported.nix_wl_clipboard_rs import nix_wl_clipboard_rs
+from sods_packages.imported.nix_wl_clipboard_x11 import nix_wl_clipboard_x11
+from sods_packages.imported.nix_wl_color_picker import nix_wl_color_picker
+from sods_packages.imported.nix_wl_crosshair import nix_wl_crosshair
+from sods_packages.imported.nix_wl_find_cursor import nix_wl_find_cursor
 from sods_packages.imported.nix_wl_freeze import nix_wl_freeze
+from sods_packages.imported.nix_wl_gammactl import nix_wl_gammactl
+from sods_packages.imported.nix_wl_gammarelay_applet import nix_wl_gammarelay_applet
+from sods_packages.imported.nix_wl_gammarelay_rs import nix_wl_gammarelay_rs
+from sods_packages.imported.nix_wl_kbptr import nix_wl_kbptr
+from sods_packages.imported.nix_wl_mirror import nix_wl_mirror
 from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
 from sods_packages.imported.nix_wl_pprint_text import nix_wl_pprint_text
+from sods_packages.imported.nix_wl_proxy import nix_wl_proxy
+from sods_packages.imported.nix_wl_restart import nix_wl_restart
+from sods_packages.imported.nix_wl_screenrec import nix_wl_screenrec
+from sods_packages.imported.nix_wl_tray_bridge import nix_wl_tray_bridge
+from sods_packages.imported.nix_wla_dx import nix_wla_dx
 from sods_packages.imported.nix_wlcs import nix_wlcs
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
 from sods_packages.imported.nix_wlr_randr import nix_wlr_randr
@@ -63048,12 +63071,35 @@ PACKAGES: Map[str, Package] = Map([
   ('within', nix_within),
   ('witness', nix_witness),
   ('witnessme', nix_witnessme),
+  ('witr', nix_witr),
+  ('witx-codegen', nix_witx_codegen),
+  ('wivrn', nix_wivrn),
   ('wizards', nix_wizards),
+  ('wizer', nix_wizer),
+  ('wkg', nix_wkg),
+  ('wkhtmltopdf', nix_wkhtmltopdf),
+  ('wl-clicker', nix_wl_clicker),
+  ('wl-clip-persist', nix_wl_clip_persist),
   ('wl-clipboard', nix_wl_clipboard),
+  ('wl-clipboard-rs', nix_wl_clipboard_rs),
+  ('wl-clipboard-x11', nix_wl_clipboard_x11),
+  ('wl-color-picker', nix_wl_color_picker),
+  ('wl-crosshair', nix_wl_crosshair),
+  ('wl-find-cursor', nix_wl_find_cursor),
   ('wl-freeze', nix_wl_freeze),
+  ('wl-gammactl', nix_wl_gammactl),
+  ('wl-gammarelay-applet', nix_wl_gammarelay_applet),
+  ('wl-gammarelay-rs', nix_wl_gammarelay_rs),
+  ('wl-kbptr', nix_wl_kbptr),
+  ('wl-mirror', nix_wl_mirror),
   ('wl-pprint', nix_wl_pprint),
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
   ('wl-pprint-text', nix_wl_pprint_text),
+  ('wl-proxy', nix_wl_proxy),
+  ('wl-restart', nix_wl_restart),
+  ('wl-screenrec', nix_wl_screenrec),
+  ('wl-tray-bridge', nix_wl_tray_bridge),
+  ('wla-dx', nix_wla_dx),
   ('wlcs', nix_wlcs),
   ('wlr-protocols', nix_wlr_protocols),
   ('wlr-randr', nix_wlr_randr),
