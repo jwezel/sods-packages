@@ -31704,12 +31704,31 @@ from sods_packages.imported.nix_xdg_6_0_0 import nix_xdg_6_0_0
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_dbus_proxy import nix_xdg_dbus_proxy
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
+from sods_packages.imported.nix_xdg_desktop_portal_cosmic import nix_xdg_desktop_portal_cosmic
+from sods_packages.imported.nix_xdg_desktop_portal_generic import nix_xdg_desktop_portal_generic
+from sods_packages.imported.nix_xdg_desktop_portal_gnome import nix_xdg_desktop_portal_gnome
 from sods_packages.imported.nix_xdg_desktop_portal_gtk import nix_xdg_desktop_portal_gtk
+from sods_packages.imported.nix_xdg_desktop_portal_hyprland import nix_xdg_desktop_portal_hyprland
+from sods_packages.imported.nix_xdg_desktop_portal_luminous import nix_xdg_desktop_portal_luminous
+from sods_packages.imported.nix_xdg_desktop_portal_phosh import nix_xdg_desktop_portal_phosh
+from sods_packages.imported.nix_xdg_desktop_portal_shana import nix_xdg_desktop_portal_shana
+from sods_packages.imported.nix_xdg_desktop_portal_termfilechooser import nix_xdg_desktop_portal_termfilechooser
+from sods_packages.imported.nix_xdg_desktop_portal_umbriel import nix_xdg_desktop_portal_umbriel
+from sods_packages.imported.nix_xdg_desktop_portal_wlr import nix_xdg_desktop_portal_wlr
+from sods_packages.imported.nix_xdg_desktop_portal_wormhole import nix_xdg_desktop_portal_wormhole
+from sods_packages.imported.nix_xdg_desktop_portal_xapp import nix_xdg_desktop_portal_xapp
+from sods_packages.imported.nix_xdg_launch import nix_xdg_launch
+from sods_packages.imported.nix_xdg_ninja import nix_xdg_ninja
+from sods_packages.imported.nix_xdg_terminal_exec import nix_xdg_terminal_exec
 from sods_packages.imported.nix_xdg_user_dirs import nix_xdg_user_dirs
+from sods_packages.imported.nix_xdg_user_dirs_gtk import nix_xdg_user_dirs_gtk
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
 from sods_packages.imported.nix_xdg_utils_cxx import nix_xdg_utils_cxx
 from sods_packages.imported.nix_xdg_directories import nix_xdg_directories
 from sods_packages.imported.nix_xdgcpp import nix_xdgcpp
+from sods_packages.imported.nix_xdgmenumaker import nix_xdgmenumaker
+from sods_packages.imported.nix_xdiskusage import nix_xdiskusage
+from sods_packages.imported.nix_xdm import nix_xdm
 from sods_packages.imported.nix_xdotool import nix_xdotool
 from sods_packages.imported.nix_xdp_tools import nix_xdp_tools
 from sods_packages.imported.nix_xdpyinfo import nix_xdpyinfo
@@ -63669,12 +63688,31 @@ PACKAGES: Map[str, Package] = Map([
   ('xdg-basedir', nix_xdg_basedir),
   ('xdg-dbus-proxy', nix_xdg_dbus_proxy),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
+  ('xdg-desktop-portal-cosmic', nix_xdg_desktop_portal_cosmic),
+  ('xdg-desktop-portal-generic', nix_xdg_desktop_portal_generic),
+  ('xdg-desktop-portal-gnome', nix_xdg_desktop_portal_gnome),
   ('xdg-desktop-portal-gtk', nix_xdg_desktop_portal_gtk),
+  ('xdg-desktop-portal-hyprland', nix_xdg_desktop_portal_hyprland),
+  ('xdg-desktop-portal-luminous', nix_xdg_desktop_portal_luminous),
+  ('xdg-desktop-portal-phosh', nix_xdg_desktop_portal_phosh),
+  ('xdg-desktop-portal-shana', nix_xdg_desktop_portal_shana),
+  ('xdg-desktop-portal-termfilechooser', nix_xdg_desktop_portal_termfilechooser),
+  ('xdg-desktop-portal-umbriel', nix_xdg_desktop_portal_umbriel),
+  ('xdg-desktop-portal-wlr', nix_xdg_desktop_portal_wlr),
+  ('xdg-desktop-portal-wormhole', nix_xdg_desktop_portal_wormhole),
+  ('xdg-desktop-portal-xapp', nix_xdg_desktop_portal_xapp),
+  ('xdg-launch', nix_xdg_launch),
+  ('xdg-ninja', nix_xdg_ninja),
+  ('xdg-terminal-exec', nix_xdg_terminal_exec),
   ('xdg-user-dirs', nix_xdg_user_dirs),
+  ('xdg-user-dirs-gtk', nix_xdg_user_dirs_gtk),
   ('xdg-utils', nix_xdg_utils),
   ('xdg-utils-cxx', nix_xdg_utils_cxx),
   ('xdg_directories', nix_xdg_directories),
   ('xdgcpp', nix_xdgcpp),
+  ('xdgmenumaker', nix_xdgmenumaker),
+  ('xdiskusage', nix_xdiskusage),
+  ('xdm', nix_xdm),
   ('xdotool', nix_xdotool),
   ('xdp-tools', nix_xdp_tools),
   ('xdpyinfo', nix_xdpyinfo),

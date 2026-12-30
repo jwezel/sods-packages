@@ -57,6 +57,8 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_xdg_desktop_portal_gtk = package(
   name='xdg-desktop-portal-gtk',
@@ -123,6 +125,8 @@ nix_xdg_desktop_portal_gtk = package(
     nix_libjpeg_turbo,
     xz,
     nix_libxinerama,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Desktop integration portals for sandboxed apps',

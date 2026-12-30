@@ -16,6 +16,30 @@ from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_hyprlang import nix_hyprlang
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_hyprtoolkit = package(
   name='hyprtoolkit',
@@ -41,6 +65,30 @@ nix_hyprtoolkit = package(
     nix_hyprlang,
     nix_wayland_protocols,
     nix_mesa_libgbm,
+    nix_wayland,
+    nix_expat,
+    nix_pango,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_libglvnd,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_cmake,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='A modern C++ Wayland-native GUI toolkit',
