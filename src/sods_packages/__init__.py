@@ -19664,6 +19664,7 @@ from sods_packages.imported.nix_mousepad import nix_mousepad
 from sods_packages.imported.nix_mouser import nix_mouser
 from sods_packages.imported.nix_mousetweaks import nix_mousetweaks
 from sods_packages.imported.nix_mov_cli import nix_mov_cli
+from sods_packages.imported.nix_moviepy import nix_moviepy
 from sods_packages.imported.nix_movim import nix_movim
 from sods_packages.imported.nix_movine import nix_movine
 from sods_packages.imported.nix_movit import nix_movit
@@ -22808,6 +22809,7 @@ from sods_packages.imported.nix_playdate_sdk import nix_playdate_sdk
 from sods_packages.imported.nix_playerctl import nix_playerctl
 from sods_packages.imported.nix_playit import nix_playit
 from sods_packages.imported.nix_playonlinux import nix_playonlinux
+from sods_packages.imported.nix_playsound import nix_playsound
 from sods_packages.imported.nix_playwright import nix_playwright
 from sods_packages.imported.nix_playwright_core import nix_playwright_core
 from sods_packages.imported.nix_playwright_mcp import nix_playwright_mcp
@@ -28019,7 +28021,26 @@ from sods_packages.imported.nix_tarsnapper import nix_tarsnapper
 from sods_packages.imported.nix_tarssh import nix_tarssh
 from sods_packages.imported.nix_tartan import nix_tartan
 from sods_packages.imported.nix_tarts import nix_tarts
+from sods_packages.imported.nix_tartube import nix_tartube
+from sods_packages.imported.nix_tartufo import nix_tartufo
+from sods_packages.imported.nix_taschenrechner import nix_taschenrechner
+from sods_packages.imported.nix_task_keeper import nix_task_keeper
+from sods_packages.imported.nix_task_master_ai import nix_task_master_ai
+from sods_packages.imported.nix_taskbook import nix_taskbook
+from sods_packages.imported.nix_taskchampion_sync_server import nix_taskchampion_sync_server
 from sods_packages.imported.nix_taskflow import nix_taskflow
+from sods_packages.imported.nix_taskhound import nix_taskhound
+from sods_packages.imported.nix_taskim import nix_taskim
+from sods_packages.imported.nix_taskjuggler import nix_taskjuggler
+from sods_packages.imported.nix_tasknc import nix_tasknc
+from sods_packages.imported.nix_taskopen import nix_taskopen
+from sods_packages.imported.nix_tasks import nix_tasks
+from sods_packages.imported.nix_taskserver import nix_taskserver
+from sods_packages.imported.nix_tasksh import nix_tasksh
+from sods_packages.imported.nix_taskspooler import nix_taskspooler
+from sods_packages.imported.nix_tasktimer import nix_tasktimer
+from sods_packages.imported.nix_taskwarrior import nix_taskwarrior
+from sods_packages.imported.nix_taskwarrior_tui import nix_taskwarrior_tui
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_tasty_ant_xml import nix_tasty_ant_xml
 from sods_packages.imported.nix_tasty_discover import nix_tasty_discover
@@ -28037,6 +28058,9 @@ from sods_packages.imported.nix_tasty_rerun import nix_tasty_rerun
 from sods_packages.imported.nix_tasty_silver import nix_tasty_silver
 from sods_packages.imported.nix_tasty_smallcheck import nix_tasty_smallcheck
 from sods_packages.imported.nix_tasty_th import nix_tasty_th
+from sods_packages.imported.nix_taterclient_ddnet import nix_taterclient_ddnet
+from sods_packages.imported.nix_tatl import nix_tatl
+from sods_packages.imported.nix_tattoy import nix_tattoy
 from sods_packages.imported.nix_tauri import nix_tauri
 from sods_packages.imported.nix_tblib import nix_tblib
 from sods_packages.imported.nix_tblite import nix_tblite
@@ -48649,6 +48673,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mouser', nix_mouser),
   ('mousetweaks', nix_mousetweaks),
   ('mov-cli', nix_mov_cli),
+  ('moviepy', nix_moviepy),
   ('movim', nix_movim),
   ('movine', nix_movine),
   ('movit', nix_movit),
@@ -51793,6 +51818,7 @@ PACKAGES: Map[str, Package] = Map([
   ('playerctl', nix_playerctl),
   ('playit', nix_playit),
   ('playonlinux', nix_playonlinux),
+  ('playsound', nix_playsound),
   ('playwright', nix_playwright),
   ('playwright-core', nix_playwright_core),
   ('playwright-mcp', nix_playwright_mcp),
@@ -57004,7 +57030,26 @@ PACKAGES: Map[str, Package] = Map([
   ('tarssh', nix_tarssh),
   ('tartan', nix_tartan),
   ('tarts', nix_tarts),
+  ('tartube', nix_tartube),
+  ('tartufo', nix_tartufo),
+  ('taschenrechner', nix_taschenrechner),
+  ('task-keeper', nix_task_keeper),
+  ('task-master-ai', nix_task_master_ai),
+  ('taskbook', nix_taskbook),
+  ('taskchampion-sync-server', nix_taskchampion_sync_server),
   ('taskflow', nix_taskflow),
+  ('taskhound', nix_taskhound),
+  ('taskim', nix_taskim),
+  ('taskjuggler', nix_taskjuggler),
+  ('tasknc', nix_tasknc),
+  ('taskopen', nix_taskopen),
+  ('tasks', nix_tasks),
+  ('taskserver', nix_taskserver),
+  ('tasksh', nix_tasksh),
+  ('taskspooler', nix_taskspooler),
+  ('tasktimer', nix_tasktimer),
+  ('taskwarrior', nix_taskwarrior),
+  ('taskwarrior-tui', nix_taskwarrior_tui),
   ('tasty', nix_tasty),
   ('tasty-ant-xml', nix_tasty_ant_xml),
   ('tasty-discover', nix_tasty_discover),
@@ -57022,6 +57067,9 @@ PACKAGES: Map[str, Package] = Map([
   ('tasty-silver', nix_tasty_silver),
   ('tasty-smallcheck', nix_tasty_smallcheck),
   ('tasty-th', nix_tasty_th),
+  ('taterclient-ddnet', nix_taterclient_ddnet),
+  ('tatl', nix_tatl),
+  ('tattoy', nix_tattoy),
   ('tauri', nix_tauri),
   ('tblib', nix_tblib),
   ('tblite', nix_tblite),

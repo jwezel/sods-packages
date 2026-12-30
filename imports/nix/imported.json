@@ -120633,6 +120633,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mov_cli"
   },
+  "moviepy": {
+    "attr": "dependency:/nix/store/f8n9y3c4k1vwk3dkkk9qms65lijrfgb3-python3.14-moviepy-2.2.1.drv",
+    "module": "nix_moviepy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moviepy"
+  },
   "movim": {
     "attr": "movim",
     "module": "nix_movim",
@@ -140005,6 +140011,12 @@
     "module": "nix_playonlinux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_playonlinux"
+  },
+  "playsound": {
+    "attr": "dependency:/nix/store/s08ap24lnvsdfb3hca16npn6hw1gh1m8-python3.14-playsound-1.3.0.drv",
+    "module": "nix_playsound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_playsound"
   },
   "playwright": {
     "attr": "dependency:/nix/store/67gxb94hvr66p195b4jzmjin0babyr6i-python3.14-playwright-1.65.3.drv",
@@ -171960,11 +171972,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tarts"
   },
+  "tartube": {
+    "aliases": [
+      "tartube-yt-dlp"
+    ],
+    "attr": "tartube",
+    "module": "nix_tartube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tartube"
+  },
+  "tartufo": {
+    "attr": "tartufo",
+    "module": "nix_tartufo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tartufo"
+  },
+  "taschenrechner": {
+    "attr": "taschenrechner",
+    "module": "nix_taschenrechner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taschenrechner"
+  },
+  "task-keeper": {
+    "attr": "task-keeper",
+    "module": "nix_task_keeper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_task_keeper"
+  },
+  "task-master-ai": {
+    "attr": "task-master-ai",
+    "module": "nix_task_master_ai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_task_master_ai"
+  },
+  "taskbook": {
+    "attr": "taskbook",
+    "module": "nix_taskbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskbook"
+  },
+  "taskchampion-sync-server": {
+    "attr": "taskchampion-sync-server",
+    "module": "nix_taskchampion_sync_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskchampion_sync_server"
+  },
   "taskflow": {
-    "attr": "dependency:/nix/store/i08qkxgpvhpv1p5rg87cxwihjrpmpfcw-taskflow-4.1.0.drv",
+    "attr": "taskflow",
     "module": "nix_taskflow",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_taskflow"
+  },
+  "taskhound": {
+    "attr": "taskhound",
+    "module": "nix_taskhound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskhound"
+  },
+  "taskim": {
+    "attr": "taskim",
+    "module": "nix_taskim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskim"
+  },
+  "taskjuggler": {
+    "attr": "taskjuggler",
+    "module": "nix_taskjuggler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskjuggler"
+  },
+  "tasknc": {
+    "attr": "tasknc",
+    "module": "nix_tasknc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tasknc"
+  },
+  "taskopen": {
+    "attr": "taskopen",
+    "module": "nix_taskopen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskopen"
+  },
+  "tasks": {
+    "attr": "tasks",
+    "module": "nix_tasks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tasks"
+  },
+  "taskserver": {
+    "attr": "taskserver",
+    "module": "nix_taskserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskserver"
+  },
+  "tasksh": {
+    "attr": "tasksh",
+    "module": "nix_tasksh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tasksh"
+  },
+  "taskspooler": {
+    "attr": "taskspooler",
+    "module": "nix_taskspooler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskspooler"
+  },
+  "tasktimer": {
+    "attr": "tasktimer",
+    "module": "nix_tasktimer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tasktimer"
+  },
+  "taskwarrior": {
+    "aliases": [
+      "taskwarrior3"
+    ],
+    "attr": "taskwarrior2",
+    "module": "nix_taskwarrior",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskwarrior"
+  },
+  "taskwarrior-tui": {
+    "attr": "taskwarrior-tui",
+    "module": "nix_taskwarrior_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taskwarrior_tui"
   },
   "tasty": {
     "attr": "dependency:/nix/store/y40r0cjvpsgqrjl3mmamla428mk2w514-tasty-1.5.4.drv",
@@ -172067,6 +172199,24 @@
     "module": "nix_tasty_th",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tasty_th"
+  },
+  "taterclient-ddnet": {
+    "attr": "taterclient-ddnet",
+    "module": "nix_taterclient_ddnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taterclient_ddnet"
+  },
+  "tatl": {
+    "attr": "tatl",
+    "module": "nix_tatl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tatl"
+  },
+  "tattoy": {
+    "attr": "tattoy",
+    "module": "nix_tattoy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tattoy"
   },
   "tauri": {
     "attr": "cargo-tauri",

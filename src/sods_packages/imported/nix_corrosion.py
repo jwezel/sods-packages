@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_corrosion = package(
   name='corrosion',
@@ -21,6 +22,7 @@ nix_corrosion = package(
   inputs=(
     nix_rustc,
     nix_cargo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool for integrating Rust into an existing CMake project',
