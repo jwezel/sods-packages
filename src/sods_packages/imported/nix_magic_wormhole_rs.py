@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_magic_wormhole_rs = package(
   name='magic-wormhole-rs',
@@ -16,6 +19,11 @@ nix_magic_wormhole_rs = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_libxcb,
+    nix_rustc,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Rust implementation of Magic Wormhole, with new features and enhancements',
   home_page='https://github.com/magic-wormhole/magic-wormhole.rs',

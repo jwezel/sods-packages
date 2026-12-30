@@ -31460,6 +31460,26 @@ from sods_packages.imported.nix_wordcraft import nix_wordcraft
 from sods_packages.imported.nix_wordgrinder import nix_wordgrinder
 from sods_packages.imported.nix_wordnet import nix_wordnet
 from sods_packages.imported.nix_wordpress import nix_wordpress
+from sods_packages.imported.nix_wordwarvi import nix_wordwarvi
+from sods_packages.imported.nix_work_sans import nix_work_sans
+from sods_packages.imported.nix_workcraft import nix_workcraft
+from sods_packages.imported.nix_worker import nix_worker
+from sods_packages.imported.nix_worker_build import nix_worker_build
+from sods_packages.imported.nix_workout_tracker import nix_workout_tracker
+from sods_packages.imported.nix_workrave import nix_workrave
+from sods_packages.imported.nix_workset import nix_workset
+from sods_packages.imported.nix_workshop_runner import nix_workshop_runner
+from sods_packages.imported.nix_workstyle import nix_workstyle
+from sods_packages.imported.nix_worktrunk import nix_worktrunk
+from sods_packages.imported.nix_worktrunk_sync import nix_worktrunk_sync
+from sods_packages.imported.nix_world_serpant_search import nix_world_serpant_search
+from sods_packages.imported.nix_world_wall_clock import nix_world_wall_clock
+from sods_packages.imported.nix_worldpainter import nix_worldpainter
+from sods_packages.imported.nix_wormhole_william import nix_wormhole_william
+from sods_packages.imported.nix_wownero import nix_wownero
+from sods_packages.imported.nix_wowup_cf import nix_wowup_cf
+from sods_packages.imported.nix_wox import nix_wox
+from sods_packages.imported.nix_woxi import nix_woxi
 from sods_packages.imported.nix_wpebackend_fdo import nix_wpebackend_fdo
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
@@ -63235,6 +63255,26 @@ PACKAGES: Map[str, Package] = Map([
   ('wordgrinder', nix_wordgrinder),
   ('wordnet', nix_wordnet),
   ('wordpress', nix_wordpress),
+  ('wordwarvi', nix_wordwarvi),
+  ('work-sans', nix_work_sans),
+  ('workcraft', nix_workcraft),
+  ('worker', nix_worker),
+  ('worker-build', nix_worker_build),
+  ('workout-tracker', nix_workout_tracker),
+  ('workrave', nix_workrave),
+  ('workset', nix_workset),
+  ('workshop-runner', nix_workshop_runner),
+  ('workstyle', nix_workstyle),
+  ('worktrunk', nix_worktrunk),
+  ('worktrunk-sync', nix_worktrunk_sync),
+  ('world-serpant-search', nix_world_serpant_search),
+  ('world-wall-clock', nix_world_wall_clock),
+  ('worldpainter', nix_worldpainter),
+  ('wormhole-william', nix_wormhole_william),
+  ('wownero', nix_wownero),
+  ('wowup-cf', nix_wowup_cf),
+  ('wox', nix_wox),
+  ('woxi', nix_woxi),
   ('wpebackend-fdo', nix_wpebackend_fdo),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),

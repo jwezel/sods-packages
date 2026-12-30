@@ -116871,6 +116871,9 @@
     "variable": "nix_magic_wormhole_mailbox_server"
   },
   "magic-wormhole-rs": {
+    "aliases": [
+      "wormhole-rs"
+    ],
     "attr": "magic-wormhole-rs",
     "module": "nix_magic_wormhole_rs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -193103,10 +193106,135 @@
     "variable": "nix_wordnet"
   },
   "wordpress": {
+    "aliases": [
+      "wordpress_6_9",
+      "wordpress_7_0",
+      "wordpress_7_1"
+    ],
     "attr": "wordpress",
     "module": "nix_wordpress",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wordpress"
+  },
+  "wordwarvi": {
+    "attr": "wordwarvi",
+    "module": "nix_wordwarvi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wordwarvi"
+  },
+  "work-sans": {
+    "attr": "work-sans",
+    "module": "nix_work_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_work_sans"
+  },
+  "workcraft": {
+    "attr": "workcraft",
+    "module": "nix_workcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workcraft"
+  },
+  "worker": {
+    "attr": "worker",
+    "module": "nix_worker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_worker"
+  },
+  "worker-build": {
+    "attr": "worker-build",
+    "module": "nix_worker_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_worker_build"
+  },
+  "workout-tracker": {
+    "attr": "workout-tracker",
+    "module": "nix_workout_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workout_tracker"
+  },
+  "workrave": {
+    "attr": "workrave",
+    "module": "nix_workrave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workrave"
+  },
+  "workset": {
+    "attr": "workset",
+    "module": "nix_workset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workset"
+  },
+  "workshop-runner": {
+    "attr": "workshop-runner",
+    "module": "nix_workshop_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workshop_runner"
+  },
+  "workstyle": {
+    "attr": "workstyle",
+    "module": "nix_workstyle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_workstyle"
+  },
+  "worktrunk": {
+    "attr": "worktrunk",
+    "module": "nix_worktrunk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_worktrunk"
+  },
+  "worktrunk-sync": {
+    "attr": "worktrunk-sync",
+    "module": "nix_worktrunk_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_worktrunk_sync"
+  },
+  "world-serpant-search": {
+    "attr": "world-serpant-search",
+    "module": "nix_world_serpant_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_world_serpant_search"
+  },
+  "world-wall-clock": {
+    "attr": "world-wall-clock",
+    "module": "nix_world_wall_clock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_world_wall_clock"
+  },
+  "worldpainter": {
+    "attr": "worldpainter",
+    "module": "nix_worldpainter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_worldpainter"
+  },
+  "wormhole-william": {
+    "attr": "wormhole-william",
+    "module": "nix_wormhole_william",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wormhole_william"
+  },
+  "wownero": {
+    "attr": "wownero",
+    "module": "nix_wownero",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wownero"
+  },
+  "wowup-cf": {
+    "attr": "wowup-cf",
+    "module": "nix_wowup_cf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wowup_cf"
+  },
+  "wox": {
+    "attr": "wox",
+    "module": "nix_wox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wox"
+  },
+  "woxi": {
+    "attr": "woxi",
+    "module": "nix_woxi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_woxi"
   },
   "wpebackend-fdo": {
     "attr": "libwpe-fdo",
