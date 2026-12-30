@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "vapoursynth-editor",
   "error": "vapoursynth-editor: missing source metadata",
+  "last_triage_at": "2026-12-30T15:29:49Z",
+  "last_triage_error": "Session budget ran out while the Qt 6 dependency chain was still building (glibc-locales/qtbase deps), before vapoursynth-editor itself could be built. Applied fixes: (1) main repo src/sods/pkgs/buildsystems.py cmake build phase now passes --parallel \"${SODS_JOBS:-1}\" and tests/lang/test_buildsystems.py asserts it (targeted test passed); (2) sods-packages nix_publicsuffix_list.py now skips its network-cloning Makefile and installs the two data files like the Nixpkgs recipe; (3) fixed Qt 6 version collisions in generated modules nix_qtwebsockets.py, nix_qt5compat.py, nix_qtshadertools.py and nix_qtlanguageserver.py to use nix_qtbase_6_12_1 / nix_qtdeclarative_6_12_1 / nix_qtsvg_6_12_1 instead of Qt 5.15 modules; (4) added manual package nix_vapoursynth_editor.py (source https://github.com/YomikoR/vapoursynth-editor/archive/refs/tags/R19-mod-6.8.tar.gz, hash sha256-eSdyhKRNsZeSRqkn5SzbB5YRuKehgCJD03PYiD5zQ/Y=, qmake build with merged Qt 6 prefix and install of built binaries) and registered it in imports/nix/imported.json and src/sods_packages/__init__.py. Remaining: finish building qtbase-6.12.1 (started, still compiling dependencies), build qtdeclarative/qtsvg/qtshader/qtsvg/qtwebsockets/qt5compat and vapoursynth, then run `sods build vapoursynth-editor`; run the full offline pytest suite (full suite was launched but not yet confirmed); remove imports/queue/nix/vapoursynth_editor.json once built.",
   "metadata": {
     "attr": "vapoursynth-editor",
     "availableOnHost": true,
