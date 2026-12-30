@@ -5,6 +5,20 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hspec import nix_hspec
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_lens_family_th = package(
   name='lens-family-th',
@@ -18,6 +32,20 @@ nix_lens_family_th = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_hspec,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_quickcheck_io,
+    nix_hspec_core,
+    nix_splitmix,
+    nix_call_stack,
+    nix_haskell_lexer,
+    nix_random,
+    nix_QuickCheck,
+    nix_hspec_discover,
+    nix_hspec_expectations,
+    nix_ansi_terminal_types,
+    nix_HUnit,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Generate lens-family style lenses',

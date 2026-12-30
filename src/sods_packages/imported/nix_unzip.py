@@ -8,6 +8,7 @@ from sods.pkgs.package import package
 from sods.pkgs.phases import Shell
 from sods.pkgs import bzip2
 from sods.pkgs import bash
+from sods_packages.imported.nix_libnatspec import nix_libnatspec
 
 _UNZIP_PHASES = (
   gnu_build_system.phases.skip('check')
@@ -34,6 +35,7 @@ nix_unzip = package(
   inputs=(
     bzip2,
     bash,
+    nix_libnatspec,
   ),
   impure_host_toolchain=True,
   synopsis='Extraction utility for archives compressed in .zip format',

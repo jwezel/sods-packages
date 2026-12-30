@@ -5230,6 +5230,7 @@ from sods_packages.imported.nix_aeson_better_errors import nix_aeson_better_erro
 from sods_packages.imported.nix_aeson_jsonpath import nix_aeson_jsonpath
 from sods_packages.imported.nix_aeson_optics import nix_aeson_optics
 from sods_packages.imported.nix_aeson_pretty import nix_aeson_pretty
+from sods_packages.imported.nix_aeson_qq import nix_aeson_qq
 from sods_packages.imported.nix_aeson_warning_parser import nix_aeson_warning_parser
 from sods_packages.imported.nix_aeson_yaml import nix_aeson_yaml
 from sods_packages.imported.nix_aespipe import nix_aespipe
@@ -12965,6 +12966,7 @@ from sods_packages.imported.nix_github_linguist import nix_github_linguist
 from sods_packages.imported.nix_github_markdown_toc_go import nix_github_markdown_toc_go
 from sods_packages.imported.nix_github_mcp_server import nix_github_mcp_server
 from sods_packages.imported.nix_github_release import nix_github_release
+from sods_packages.imported.nix_github_rest import nix_github_rest
 from sods_packages.imported.nix_github_runner import nix_github_runner
 from sods_packages.imported.nix_github_to_sops import nix_github_to_sops
 from sods_packages.imported.nix_github_to_sqlite import nix_github_to_sqlite
@@ -19857,6 +19859,7 @@ from sods_packages.imported.nix_monad_par import nix_monad_par
 from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
 from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
 from sods_packages.imported.nix_monad_time import nix_monad_time
+from sods_packages.imported.nix_monad_validate import nix_monad_validate
 from sods_packages.imported.nix_monadlist import nix_monadlist
 from sods_packages.imported.nix_monado import nix_monado
 from sods_packages.imported.nix_monado_vulkan_layers import nix_monado_vulkan_layers
@@ -29921,12 +29924,29 @@ from sods_packages.imported.nix_untangle import nix_untangle
 from sods_packages.imported.nix_untex import nix_untex
 from sods_packages.imported.nix_untie import nix_untie
 from sods_packages.imported.nix_untrunc_anthwlock import nix_untrunc_anthwlock
+from sods_packages.imported.nix_unused import nix_unused
+from sods_packages.imported.nix_unvanquished import nix_unvanquished
+from sods_packages.imported.nix_unwaf import nix_unwaf
+from sods_packages.imported.nix_unxip import nix_unxip
+from sods_packages.imported.nix_unyaffs import nix_unyaffs
 from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_unzrip import nix_unzrip
 from sods_packages.imported.nix_uopt import nix_uopt
+from sods_packages.imported.nix_up import nix_up
+from sods_packages.imported.nix_upbound import nix_upbound
+from sods_packages.imported.nix_upbound_main import nix_upbound_main
+from sods_packages.imported.nix_upbrr import nix_upbrr
+from sods_packages.imported.nix_upcloud_cli import nix_upcloud_cli
 from sods_packages.imported.nix_update_checker import nix_update_checker
 from sods_packages.imported.nix_update_dotdee import nix_update_dotdee
+from sods_packages.imported.nix_update_nix_fetchgit import nix_update_nix_fetchgit
+from sods_packages.imported.nix_update_resolv_conf import nix_update_resolv_conf
+from sods_packages.imported.nix_update_systemd_resolved import nix_update_systemd_resolved
+from sods_packages.imported.nix_updatecli import nix_updatecli
 from sods_packages.imported.nix_updfparser import nix_updfparser
+from sods_packages.imported.nix_updog import nix_updog
 from sods_packages.imported.nix_updreplay import nix_updreplay
+from sods_packages.imported.nix_upiano import nix_upiano
 from sods_packages.imported.nix_uplink_NET import nix_uplink_NET
 from sods_packages.imported.nix_uplink_NET_Linux import nix_uplink_NET_Linux
 from sods_packages.imported.nix_uplink_NET_Mac import nix_uplink_NET_Mac
@@ -35723,6 +35743,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aeson-jsonpath', nix_aeson_jsonpath),
   ('aeson-optics', nix_aeson_optics),
   ('aeson-pretty', nix_aeson_pretty),
+  ('aeson-qq', nix_aeson_qq),
   ('aeson-warning-parser', nix_aeson_warning_parser),
   ('aeson-yaml', nix_aeson_yaml),
   ('aespipe', nix_aespipe),
@@ -43458,6 +43479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('github-markdown-toc-go', nix_github_markdown_toc_go),
   ('github-mcp-server', nix_github_mcp_server),
   ('github-release', nix_github_release),
+  ('github-rest', nix_github_rest),
   ('github-runner', nix_github_runner),
   ('github-to-sops', nix_github_to_sops),
   ('github-to-sqlite', nix_github_to_sqlite),
@@ -50350,6 +50372,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-par-extras', nix_monad_par_extras),
   ('monad-parallel', nix_monad_parallel),
   ('monad-time', nix_monad_time),
+  ('monad-validate', nix_monad_validate),
   ('monadlist', nix_monadlist),
   ('monado', nix_monado),
   ('monado-vulkan-layers', nix_monado_vulkan_layers),
@@ -60414,12 +60437,29 @@ PACKAGES: Map[str, Package] = Map([
   ('untex', nix_untex),
   ('untie', nix_untie),
   ('untrunc-anthwlock', nix_untrunc_anthwlock),
+  ('unused', nix_unused),
+  ('unvanquished', nix_unvanquished),
+  ('unwaf', nix_unwaf),
+  ('unxip', nix_unxip),
+  ('unyaffs', nix_unyaffs),
   ('unzip', nix_unzip),
+  ('unzrip', nix_unzrip),
   ('uopt', nix_uopt),
+  ('up', nix_up),
+  ('upbound', nix_upbound),
+  ('upbound-main', nix_upbound_main),
+  ('upbrr', nix_upbrr),
+  ('upcloud-cli', nix_upcloud_cli),
   ('update-checker', nix_update_checker),
   ('update-dotdee', nix_update_dotdee),
+  ('update-nix-fetchgit', nix_update_nix_fetchgit),
+  ('update-resolv-conf', nix_update_resolv_conf),
+  ('update-systemd-resolved', nix_update_systemd_resolved),
+  ('updatecli', nix_updatecli),
   ('updfparser', nix_updfparser),
+  ('updog', nix_updog),
   ('updreplay', nix_updreplay),
+  ('upiano', nix_upiano),
   ('uplink.NET', nix_uplink_NET),
   ('uplink.NET.Linux', nix_uplink_NET_Linux),
   ('uplink.NET.Mac', nix_uplink_NET_Mac),

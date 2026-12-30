@@ -6,6 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_cryptonite import nix_cryptonite
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_basement import nix_basement
 
 nix_hashing = package(
   name='hashing',
@@ -20,6 +25,11 @@ nix_hashing = package(
   inputs=(
     nix_cryptonite,
     nix_QuickCheck,
+    nix_ghc,
+    nix_splitmix,
+    nix_memory,
+    nix_random,
+    nix_basement,
   ),
   impure_host_toolchain=True,
   synopsis='A pure haskell library implements several hash algorithms',

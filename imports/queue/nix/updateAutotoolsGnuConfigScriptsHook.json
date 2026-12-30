@@ -1,0 +1,55 @@
+{
+  "attr": "updateAutotoolsGnuConfigScriptsHook",
+  "error": "update-autotools-gnu-config-scripts-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "update-autotools-gnu-config-scripts-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/8yg4chiq8wc1jfgf4l7931qgic5bawmk-update-autotools-gnu-config-scripts-hook.drv": {
+        "attr": "update-autotools-gnu-config-scripts-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/8yg4chiq8wc1jfgf4l7931qgic5bawmk-update-autotools-gnu-config-scripts-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "update-autotools-gnu-config-scripts-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "update-autotools-gnu-config-scripts-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/8yg4chiq8wc1jfgf4l7931qgic5bawmk-update-autotools-gnu-config-scripts-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "update-autotools-gnu-config-scripts-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "update-autotools-gnu-config-scripts-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -12,6 +12,15 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
 from sods_packages.imported.nix_naturalsort import nix_naturalsort
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_verboselogs import nix_verboselogs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_fasteners import nix_fasteners
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_update_dotdee = package(
   name='update-dotdee',
@@ -34,6 +43,15 @@ nix_update_dotdee = package(
     nix_humanfriendly,
     nix_naturalsort,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_verboselogs,
+    nix_installer,
+    nix_fasteners,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Generic modularized configuration file manager',

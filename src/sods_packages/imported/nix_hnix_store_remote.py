@@ -11,6 +11,46 @@ from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_relude import nix_relude
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_algebraic_graphs import nix_algebraic_graphs
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_pretty_show import nix_pretty_show
+from sods_packages.imported.nix_lifted_base import nix_lifted_base
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_monad_control import nix_monad_control
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_saltine import nix_saltine
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_basement import nix_basement
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_hnix_store_remote = package(
   name='hnix-store-remote',
@@ -30,6 +70,46 @@ nix_hnix_store_remote = package(
     nix_relude,
     nix_unordered_containers,
     nix_attoparsec,
+    nix_algebraic_graphs,
+    nix_prettyprinter_ansi_terminal,
+    nix_profunctors,
+    nix_primitive,
+    nix_distributive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_assoc,
+    nix_tagged,
+    nix_pretty_show,
+    nix_lifted_base,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_contravariant,
+    nix_scientific,
+    nix_base64_bytestring,
+    nix_hashable,
+    nix_splitmix,
+    nix_monad_control,
+    nix_indexed_traversable,
+    nix_memory,
+    nix_optparse_applicative,
+    nix_haskell_lexer,
+    nix_random,
+    nix_transformers_base,
+    nix_vector,
+    nix_saltine,
+    nix_prettyprinter,
+    nix_cereal,
+    nix_basement,
+    nix_vector_stream,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_base16_bytestring,
+    nix_tasty,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Remote hnix store',

@@ -4,6 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_property_manager import nix_property_manager
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_verboselogs import nix_verboselogs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_mock import nix_mock
+from sods_packages.imported.nix_fasteners import nix_fasteners
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_filelock import nix_filelock
 
 nix_executor = package(
   name='executor',
@@ -17,6 +38,29 @@ nix_executor = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_coloredlogs,
+    nix_packaging,
+    nix_six,
+    nix_python_discovery,
+    nix_property_manager,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_virtualenv,
+    nix_humanfriendly,
+    nix_wheel,
+    nix_iniconfig,
+    nix_verboselogs,
+    nix_installer,
+    nix_mock,
+    nix_fasteners,
+    nix_python3,
+    nix_pytest,
+    nix_distlib,
+    nix_filelock,
+  ),
   impure_host_toolchain=True,
   synopsis='Programmer friendly subprocess wrapper',
   home_page='https://github.com/xolox/python-executor',

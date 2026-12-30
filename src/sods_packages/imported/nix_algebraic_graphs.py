@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_clock import nix_clock
 
 nix_algebraic_graphs = package(
   name='algebraic-graphs',
@@ -22,6 +26,10 @@ nix_algebraic_graphs = package(
     nix_inspection_testing,
     nix_extra,
     nix_QuickCheck,
+    nix_ghc,
+    nix_splitmix,
+    nix_random,
+    nix_clock,
   ),
   impure_host_toolchain=True,
   synopsis='A library for algebraic graph construction and transformation',
