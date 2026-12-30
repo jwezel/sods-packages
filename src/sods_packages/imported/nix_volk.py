@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_volk = package(
   name='volk',
@@ -19,6 +20,7 @@ nix_volk = package(
   build_system=cmake_build_system,
   inputs=(
     nix_vulkan_headers,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Meta loader for Vulkan API',

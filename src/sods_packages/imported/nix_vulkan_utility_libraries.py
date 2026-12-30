@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_vulkan_utility_libraries = package(
   name='vulkan-utility-libraries',
@@ -21,6 +22,7 @@ nix_vulkan_utility_libraries = package(
   inputs=(
     nix_vulkan_headers,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Set of utility libraries for Vulkan',

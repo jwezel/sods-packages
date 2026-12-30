@@ -18,6 +18,11 @@ from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 
 nix_vulkan_tools = package(
   name='vulkan-tools',
@@ -45,6 +50,11 @@ nix_vulkan_tools = package(
     nix_python3,
     nix_wayland_protocols,
     nix_libffi,
+    nix_spirv_tools,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
+    nix_spirv_headers,
   ),
   impure_host_toolchain=True,
   synopsis='Khronos official Vulkan Tools and Utilities',

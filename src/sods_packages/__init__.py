@@ -30542,7 +30542,28 @@ from sods_packages.imported.nix_vitejs import nix_vitejs
 from sods_packages.imported.nix_vitess import nix_vitess
 from sods_packages.imported.nix_vitetris import nix_vitetris
 from sods_packages.imported.nix_viu import nix_viu
+from sods_packages.imported.nix_vivaldi import nix_vivaldi
+from sods_packages.imported.nix_vivid import nix_vivid
+from sods_packages.imported.nix_vivify import nix_vivify
+from sods_packages.imported.nix_vivisect import nix_vivisect
+from sods_packages.imported.nix_vivliostyle import nix_vivliostyle
+from sods_packages.imported.nix_viw import nix_viw
+from sods_packages.imported.nix_vix import nix_vix
+from sods_packages.imported.nix_vixl import nix_vixl
+from sods_packages.imported.nix_vja import nix_vja
+from sods_packages.imported.nix_vk_bootstrap import nix_vk_bootstrap
+from sods_packages.imported.nix_vk_cli import nix_vk_cli
+from sods_packages.imported.nix_vk_messenger import nix_vk_messenger
+from sods_packages.imported.nix_vkbasalt import nix_vkbasalt
 from sods_packages.imported.nix_vkbasalt_cli import nix_vkbasalt_cli
+from sods_packages.imported.nix_vkd3d import nix_vkd3d
+from sods_packages.imported.nix_vkd3d_proton import nix_vkd3d_proton
+from sods_packages.imported.nix_vkdevicechooser import nix_vkdevicechooser
+from sods_packages.imported.nix_vkdisplayinfo import nix_vkdisplayinfo
+from sods_packages.imported.nix_vkdt import nix_vkdt
+from sods_packages.imported.nix_vkeybd import nix_vkeybd
+from sods_packages.imported.nix_vkmark import nix_vkmark
+from sods_packages.imported.nix_vkquake import nix_vkquake
 from sods_packages.imported.nix_vl_convert_python import nix_vl_convert_python
 from sods_packages.imported.nix_vlc import nix_vlc
 from sods_packages.imported.nix_vmtouch import nix_vmtouch
@@ -30653,6 +30674,7 @@ from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
 from sods_packages.imported.nix_wiiuse import nix_wiiuse
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
+from sods_packages.imported.nix_wine import nix_wine
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wine64 import nix_wine64
@@ -61536,7 +61558,28 @@ PACKAGES: Map[str, Package] = Map([
   ('vitess', nix_vitess),
   ('vitetris', nix_vitetris),
   ('viu', nix_viu),
+  ('vivaldi', nix_vivaldi),
+  ('vivid', nix_vivid),
+  ('vivify', nix_vivify),
+  ('vivisect', nix_vivisect),
+  ('vivliostyle', nix_vivliostyle),
+  ('viw', nix_viw),
+  ('vix', nix_vix),
+  ('vixl', nix_vixl),
+  ('vja', nix_vja),
+  ('vk-bootstrap', nix_vk_bootstrap),
+  ('vk-cli', nix_vk_cli),
+  ('vk-messenger', nix_vk_messenger),
+  ('vkbasalt', nix_vkbasalt),
   ('vkbasalt-cli', nix_vkbasalt_cli),
+  ('vkd3d', nix_vkd3d),
+  ('vkd3d-proton', nix_vkd3d_proton),
+  ('vkdevicechooser', nix_vkdevicechooser),
+  ('vkdisplayinfo', nix_vkdisplayinfo),
+  ('vkdt', nix_vkdt),
+  ('vkeybd', nix_vkeybd),
+  ('vkmark', nix_vkmark),
+  ('vkquake', nix_vkquake),
   ('vl-convert-python', nix_vl_convert_python),
   ('vlc', nix_vlc),
   ('vmtouch', nix_vmtouch),
@@ -61647,6 +61690,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wiiuse', nix_wiiuse),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
+  ('wine', nix_wine),
   ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),
   ('wine64', nix_wine64),
