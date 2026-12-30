@@ -50,6 +50,23 @@ from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_freerdp = package(
   name='freerdp',
@@ -109,6 +126,23 @@ nix_freerdp = package(
     nix_libxinerama,
     nix_ffmpeg,
     nix_docbook_xsl_nons,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_freetype,
+    nix_gmp_with_cxx,
+    nix_libcap,
+    nix_systemd_minimal_libs,
+    nix_libxau,
+    nix_fontconfig,
+    nix_cmake,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxfixes,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Remote Desktop Protocol Client',

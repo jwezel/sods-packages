@@ -9673,6 +9673,7 @@ from sods_packages.imported.nix_datefmt import nix_datefmt
 from sods_packages.imported.nix_datefudge import nix_datefudge
 from sods_packages.imported.nix_dateparser import nix_dateparser
 from sods_packages.imported.nix_dateutils import nix_dateutils
+from sods_packages.imported.nix_dateutils_0_6_12 import nix_dateutils_0_6_12
 from sods_packages.imported.nix_datovka import nix_datovka
 from sods_packages.imported.nix_datree import nix_datree
 from sods_packages.imported.nix_dav1d import nix_dav1d
@@ -17434,6 +17435,7 @@ from sods_packages.imported.nix_libdigidocpp import nix_libdigidocpp
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdislocator import nix_libdislocator
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
+from sods_packages.imported.nix_libdisplay_info_0_3_0 import nix_libdisplay_info_0_3_0
 from sods_packages.imported.nix_libdivecomputer import nix_libdivecomputer
 from sods_packages.imported.nix_libdivecomputer_ssrf import nix_libdivecomputer_ssrf
 from sods_packages.imported.nix_libdivsufsort import nix_libdivsufsort
@@ -31094,8 +31096,32 @@ from sods_packages.imported.nix_webtorrent_desktop import nix_webtorrent_desktop
 from sods_packages.imported.nix_webtunnel import nix_webtunnel
 from sods_packages.imported.nix_webull_desktop import nix_webull_desktop
 from sods_packages.imported.nix_webview import nix_webview
+from sods_packages.imported.nix_webwormhole import nix_webwormhole
+from sods_packages.imported.nix_wechat import nix_wechat
+from sods_packages.imported.nix_wechat_uos import nix_wechat_uos
+from sods_packages.imported.nix_weechat import nix_weechat
+from sods_packages.imported.nix_weechat_bin_env import nix_weechat_bin_env
+from sods_packages.imported.nix_weechat_matrix_rs import nix_weechat_matrix_rs
+from sods_packages.imported.nix_weevely import nix_weevely
+from sods_packages.imported.nix_weggli import nix_weggli
+from sods_packages.imported.nix_wego import nix_wego
+from sods_packages.imported.nix_weidu import nix_weidu
 from sods_packages.imported.nix_weigh import nix_weigh
+from sods_packages.imported.nix_weka import nix_weka
+from sods_packages.imported.nix_welle_io import nix_welle_io
+from sods_packages.imported.nix_wemeet import nix_wemeet
+from sods_packages.imported.nix_wemux import nix_wemux
+from sods_packages.imported.nix_wepwolf import nix_wepwolf
+from sods_packages.imported.nix_werf import nix_werf
+from sods_packages.imported.nix_werf_bin import nix_werf_bin
 from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_wesher import nix_wesher
+from sods_packages.imported.nix_wesnoth import nix_wesnoth
+from sods_packages.imported.nix_wesnoth_devel import nix_wesnoth_devel
+from sods_packages.imported.nix_weston import nix_weston
+from sods_packages.imported.nix_wev import nix_wev
+from sods_packages.imported.nix_weylus import nix_weylus
+from sods_packages.imported.nix_wezterm import nix_wezterm
 from sods_packages.imported.nix_wf_config import nix_wf_config
 from sods_packages.imported.nix_wget import nix_wget
 from sods_packages.imported.nix_wheel import nix_wheel
@@ -41127,6 +41153,7 @@ PACKAGES: Map[str, Package] = Map([
   ('datefudge', nix_datefudge),
   ('dateparser', nix_dateparser),
   ('dateutils', nix_dateutils),
+  ('dateutils-0.6.12', nix_dateutils_0_6_12),
   ('datovka', nix_datovka),
   ('datree', nix_datree),
   ('dav1d', nix_dav1d),
@@ -48888,6 +48915,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdiscid', nix_libdiscid),
   ('libdislocator', nix_libdislocator),
   ('libdisplay-info', nix_libdisplay_info),
+  ('libdisplay-info-0.3.0', nix_libdisplay_info_0_3_0),
   ('libdivecomputer', nix_libdivecomputer),
   ('libdivecomputer-ssrf', nix_libdivecomputer_ssrf),
   ('libdivsufsort', nix_libdivsufsort),
@@ -62548,8 +62576,32 @@ PACKAGES: Map[str, Package] = Map([
   ('webtunnel', nix_webtunnel),
   ('webull-desktop', nix_webull_desktop),
   ('webview', nix_webview),
+  ('webwormhole', nix_webwormhole),
+  ('wechat', nix_wechat),
+  ('wechat-uos', nix_wechat_uos),
+  ('weechat', nix_weechat),
+  ('weechat-bin-env', nix_weechat_bin_env),
+  ('weechat-matrix-rs', nix_weechat_matrix_rs),
+  ('weevely', nix_weevely),
+  ('weggli', nix_weggli),
+  ('wego', nix_wego),
+  ('weidu', nix_weidu),
   ('weigh', nix_weigh),
+  ('weka', nix_weka),
+  ('welle-io', nix_welle_io),
+  ('wemeet', nix_wemeet),
+  ('wemux', nix_wemux),
+  ('wepwolf', nix_wepwolf),
+  ('werf', nix_werf),
+  ('werf-bin', nix_werf_bin),
   ('werkzeug', nix_werkzeug),
+  ('wesher', nix_wesher),
+  ('wesnoth', nix_wesnoth),
+  ('wesnoth-devel', nix_wesnoth_devel),
+  ('weston', nix_weston),
+  ('wev', nix_wev),
+  ('weylus', nix_weylus),
+  ('wezterm', nix_wezterm),
   ('wf-config', nix_wf_config),
   ('wget', nix_wget),
   ('wheel', nix_wheel),

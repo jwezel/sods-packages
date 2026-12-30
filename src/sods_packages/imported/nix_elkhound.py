@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_elkhound = package(
   name='elkhound',
@@ -23,6 +26,9 @@ nix_elkhound = package(
     nix_perl,
     flex,
     bison,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Parser generator which emits GLR parsers, either in OCaml or C++',

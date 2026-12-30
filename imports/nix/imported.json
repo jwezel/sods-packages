@@ -58677,6 +58677,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dateutils"
   },
+  "dateutils-0.6.12": {
+    "attr": "dependency:/nix/store/d4995c41kqlaamg47w3yn1dhwgjv6mvi-python3.14-dateutils-0.6.12.drv",
+    "module": "nix_dateutils_0_6_12",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dateutils_0_6_12"
+  },
   "datovka": {
     "attr": "datovka",
     "module": "nix_datovka",
@@ -106605,6 +106611,12 @@
     "module": "nix_libdisplay_info",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdisplay_info"
+  },
+  "libdisplay-info-0.3.0": {
+    "attr": "dependency:/nix/store/bwjxdng1rz0lwn4qd2x4x8yrd3sflhjw-libdisplay-info-0.3.0.drv",
+    "module": "nix_libdisplay_info_0_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdisplay_info_0_3_0"
   },
   "libdivecomputer": {
     "attr": "libdivecomputer",
@@ -190729,17 +190741,164 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webview"
   },
+  "webwormhole": {
+    "attr": "webwormhole",
+    "module": "nix_webwormhole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webwormhole"
+  },
+  "wechat": {
+    "attr": "wechat",
+    "module": "nix_wechat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wechat"
+  },
+  "wechat-uos": {
+    "attr": "wechat-uos",
+    "module": "nix_wechat_uos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wechat_uos"
+  },
+  "weechat": {
+    "attr": "weechat-unwrapped",
+    "module": "nix_weechat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weechat"
+  },
+  "weechat-bin-env": {
+    "attr": "weechat",
+    "module": "nix_weechat_bin_env",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weechat_bin_env"
+  },
+  "weechat-matrix-rs": {
+    "attr": "weechat-matrix-rs",
+    "module": "nix_weechat_matrix_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weechat_matrix_rs"
+  },
+  "weevely": {
+    "attr": "weevely",
+    "module": "nix_weevely",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weevely"
+  },
+  "weggli": {
+    "attr": "weggli",
+    "module": "nix_weggli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weggli"
+  },
+  "wego": {
+    "attr": "wego",
+    "module": "nix_wego",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wego"
+  },
+  "weidu": {
+    "attr": "weidu",
+    "module": "nix_weidu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weidu"
+  },
   "weigh": {
     "attr": "dependency:/nix/store/057kk7h1gkfs8v20vqmr68pq0vw2m8az-weigh-0.0.18.drv",
     "module": "nix_weigh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_weigh"
   },
+  "weka": {
+    "attr": "weka",
+    "module": "nix_weka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weka"
+  },
+  "welle-io": {
+    "attr": "welle-io",
+    "module": "nix_welle_io",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_welle_io"
+  },
+  "wemeet": {
+    "attr": "wemeet",
+    "module": "nix_wemeet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wemeet"
+  },
+  "wemux": {
+    "attr": "wemux",
+    "module": "nix_wemux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wemux"
+  },
+  "wepwolf": {
+    "attr": "wepwolf",
+    "module": "nix_wepwolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wepwolf"
+  },
+  "werf": {
+    "attr": "werf",
+    "module": "nix_werf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_werf"
+  },
+  "werf-bin": {
+    "attr": "werf-bin",
+    "module": "nix_werf_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_werf_bin"
+  },
   "werkzeug": {
     "attr": "dependency:/nix/store/85qba3924g6gfbzrrsyfxbdbsdf0dmw3-python3.14-werkzeug-3.1.9.drv",
     "module": "nix_werkzeug",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_werkzeug"
+  },
+  "wesher": {
+    "attr": "wesher",
+    "module": "nix_wesher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wesher"
+  },
+  "wesnoth": {
+    "attr": "wesnoth",
+    "module": "nix_wesnoth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wesnoth"
+  },
+  "wesnoth-devel": {
+    "attr": "wesnoth-devel",
+    "module": "nix_wesnoth_devel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wesnoth_devel"
+  },
+  "weston": {
+    "aliases": [
+      "westonLite"
+    ],
+    "attr": "weston",
+    "module": "nix_weston",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weston"
+  },
+  "wev": {
+    "attr": "wev",
+    "module": "nix_wev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wev"
+  },
+  "weylus": {
+    "attr": "weylus",
+    "module": "nix_weylus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weylus"
+  },
+  "wezterm": {
+    "attr": "wezterm",
+    "module": "nix_wezterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wezterm"
   },
   "wf-config": {
     "attr": "dependency:/nix/store/dcaivkh8wivaqr7zpis0ij5plxccj501-wf-config-0.10.0.drv",

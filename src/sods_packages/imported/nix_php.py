@@ -16,6 +16,8 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_php = package(
   name='php',
@@ -41,6 +43,8 @@ nix_php = package(
     nix_automake,
     nix_libxml2_2_15_4,
     nix_acl,
+    nix_gnum4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='HTML-embedded scripting language',
