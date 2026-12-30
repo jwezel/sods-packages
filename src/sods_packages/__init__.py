@@ -31832,7 +31832,31 @@ from sods_packages.imported.nix_xfce4_notes_plugin import nix_xfce4_notes_plugin
 from sods_packages.imported.nix_xfce4_notifyd import nix_xfce4_notifyd
 from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
 from sods_packages.imported.nix_xfce4_panel_profiles import nix_xfce4_panel_profiles
+from sods_packages.imported.nix_xfce4_power_manager import nix_xfce4_power_manager
+from sods_packages.imported.nix_xfce4_pulseaudio_plugin import nix_xfce4_pulseaudio_plugin
+from sods_packages.imported.nix_xfce4_screensaver import nix_xfce4_screensaver
+from sods_packages.imported.nix_xfce4_screenshooter import nix_xfce4_screenshooter
+from sods_packages.imported.nix_xfce4_sensors_plugin import nix_xfce4_sensors_plugin
+from sods_packages.imported.nix_xfce4_session import nix_xfce4_session
+from sods_packages.imported.nix_xfce4_settings import nix_xfce4_settings
+from sods_packages.imported.nix_xfce4_systemload_plugin import nix_xfce4_systemload_plugin
+from sods_packages.imported.nix_xfce4_taskmanager import nix_xfce4_taskmanager
+from sods_packages.imported.nix_xfce4_terminal import nix_xfce4_terminal
+from sods_packages.imported.nix_xfce4_time_out_plugin import nix_xfce4_time_out_plugin
+from sods_packages.imported.nix_xfce4_timer_plugin import nix_xfce4_timer_plugin
+from sods_packages.imported.nix_xfce4_verve_plugin import nix_xfce4_verve_plugin
+from sods_packages.imported.nix_xfce4_volumed_pulse import nix_xfce4_volumed_pulse
+from sods_packages.imported.nix_xfce4_weather_plugin import nix_xfce4_weather_plugin
+from sods_packages.imported.nix_xfce4_whiskermenu_plugin import nix_xfce4_whiskermenu_plugin
+from sods_packages.imported.nix_xfce4_windowck_plugin import nix_xfce4_windowck_plugin
+from sods_packages.imported.nix_xfce4_xkb_plugin import nix_xfce4_xkb_plugin
 from sods_packages.imported.nix_xfconf import nix_xfconf
+from sods_packages.imported.nix_xfd import nix_xfd
+from sods_packages.imported.nix_xfdashboard import nix_xfdashboard
+from sods_packages.imported.nix_xfdesktop import nix_xfdesktop
+from sods_packages.imported.nix_xfe import nix_xfe
+from sods_packages.imported.nix_xfel import nix_xfel
+from sods_packages.imported.nix_xfig import nix_xfig
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
 from sods_packages.imported.nix_xgandalf import nix_xgandalf
 from sods_packages.imported.nix_xgrammar import nix_xgrammar
@@ -63910,7 +63934,31 @@ PACKAGES: Map[str, Package] = Map([
   ('xfce4-notifyd', nix_xfce4_notifyd),
   ('xfce4-panel', nix_xfce4_panel),
   ('xfce4-panel-profiles', nix_xfce4_panel_profiles),
+  ('xfce4-power-manager', nix_xfce4_power_manager),
+  ('xfce4-pulseaudio-plugin', nix_xfce4_pulseaudio_plugin),
+  ('xfce4-screensaver', nix_xfce4_screensaver),
+  ('xfce4-screenshooter', nix_xfce4_screenshooter),
+  ('xfce4-sensors-plugin', nix_xfce4_sensors_plugin),
+  ('xfce4-session', nix_xfce4_session),
+  ('xfce4-settings', nix_xfce4_settings),
+  ('xfce4-systemload-plugin', nix_xfce4_systemload_plugin),
+  ('xfce4-taskmanager', nix_xfce4_taskmanager),
+  ('xfce4-terminal', nix_xfce4_terminal),
+  ('xfce4-time-out-plugin', nix_xfce4_time_out_plugin),
+  ('xfce4-timer-plugin', nix_xfce4_timer_plugin),
+  ('xfce4-verve-plugin', nix_xfce4_verve_plugin),
+  ('xfce4-volumed-pulse', nix_xfce4_volumed_pulse),
+  ('xfce4-weather-plugin', nix_xfce4_weather_plugin),
+  ('xfce4-whiskermenu-plugin', nix_xfce4_whiskermenu_plugin),
+  ('xfce4-windowck-plugin', nix_xfce4_windowck_plugin),
+  ('xfce4-xkb-plugin', nix_xfce4_xkb_plugin),
   ('xfconf', nix_xfconf),
+  ('xfd', nix_xfd),
+  ('xfdashboard', nix_xfdashboard),
+  ('xfdesktop', nix_xfdesktop),
+  ('xfe', nix_xfe),
+  ('xfel', nix_xfel),
+  ('xfig', nix_xfig),
   ('xfsprogs', nix_xfsprogs),
   ('xgandalf', nix_xgandalf),
   ('xgrammar', nix_xgrammar),

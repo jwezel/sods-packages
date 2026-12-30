@@ -195544,11 +195544,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xfce4_panel_profiles"
   },
+  "xfce4-power-manager": {
+    "attr": "xfce4-power-manager",
+    "module": "nix_xfce4_power_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_power_manager"
+  },
+  "xfce4-pulseaudio-plugin": {
+    "attr": "xfce4-pulseaudio-plugin",
+    "module": "nix_xfce4_pulseaudio_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_pulseaudio_plugin"
+  },
+  "xfce4-screensaver": {
+    "attr": "xfce4-screensaver",
+    "module": "nix_xfce4_screensaver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_screensaver"
+  },
+  "xfce4-screenshooter": {
+    "attr": "xfce4-screenshooter",
+    "module": "nix_xfce4_screenshooter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_screenshooter"
+  },
+  "xfce4-sensors-plugin": {
+    "attr": "xfce4-sensors-plugin",
+    "module": "nix_xfce4_sensors_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_sensors_plugin"
+  },
+  "xfce4-session": {
+    "attr": "xfce4-session",
+    "module": "nix_xfce4_session",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_session"
+  },
+  "xfce4-settings": {
+    "attr": "xfce4-settings",
+    "module": "nix_xfce4_settings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_settings"
+  },
+  "xfce4-systemload-plugin": {
+    "attr": "xfce4-systemload-plugin",
+    "module": "nix_xfce4_systemload_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_systemload_plugin"
+  },
+  "xfce4-taskmanager": {
+    "attr": "xfce4-taskmanager",
+    "module": "nix_xfce4_taskmanager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_taskmanager"
+  },
+  "xfce4-terminal": {
+    "attr": "xfce4-terminal",
+    "module": "nix_xfce4_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_terminal"
+  },
+  "xfce4-time-out-plugin": {
+    "attr": "xfce4-time-out-plugin",
+    "module": "nix_xfce4_time_out_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_time_out_plugin"
+  },
+  "xfce4-timer-plugin": {
+    "attr": "xfce4-timer-plugin",
+    "module": "nix_xfce4_timer_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_timer_plugin"
+  },
+  "xfce4-verve-plugin": {
+    "attr": "xfce4-verve-plugin",
+    "module": "nix_xfce4_verve_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_verve_plugin"
+  },
+  "xfce4-volumed-pulse": {
+    "attr": "xfce4-volumed-pulse",
+    "module": "nix_xfce4_volumed_pulse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_volumed_pulse"
+  },
+  "xfce4-weather-plugin": {
+    "attr": "xfce4-weather-plugin",
+    "module": "nix_xfce4_weather_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_weather_plugin"
+  },
+  "xfce4-whiskermenu-plugin": {
+    "attr": "xfce4-whiskermenu-plugin",
+    "module": "nix_xfce4_whiskermenu_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_whiskermenu_plugin"
+  },
+  "xfce4-windowck-plugin": {
+    "attr": "xfce4-windowck-plugin",
+    "module": "nix_xfce4_windowck_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_windowck_plugin"
+  },
+  "xfce4-xkb-plugin": {
+    "attr": "xfce4-xkb-plugin",
+    "module": "nix_xfce4_xkb_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_xkb_plugin"
+  },
   "xfconf": {
-    "attr": "dependency:/nix/store/12kl9h5mzzgl8jamkxk19z3ghpcvmjfp-xfconf-4.20.0.drv",
+    "attr": "xfconf",
     "module": "nix_xfconf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xfconf"
+  },
+  "xfd": {
+    "attr": "xfd",
+    "module": "nix_xfd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfd"
+  },
+  "xfdashboard": {
+    "attr": "xfdashboard",
+    "module": "nix_xfdashboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfdashboard"
+  },
+  "xfdesktop": {
+    "attr": "xfdesktop",
+    "module": "nix_xfdesktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfdesktop"
+  },
+  "xfe": {
+    "attr": "xfe",
+    "module": "nix_xfe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfe"
+  },
+  "xfel": {
+    "attr": "xfel",
+    "module": "nix_xfel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfel"
+  },
+  "xfig": {
+    "attr": "xfig",
+    "module": "nix_xfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfig"
   },
   "xfsprogs": {
     "aliases": [
