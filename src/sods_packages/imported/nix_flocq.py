@@ -11,6 +11,9 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_coq import nix_coq
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods.pkgs import which
+from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_flocq = package(
   name='flocq',
@@ -32,6 +35,9 @@ nix_flocq = package(
     nix_coq,
     nix_bash_interactive,
     which,
+    nix_ocaml4_14_5_zarith,
+    nix_gmp_with_cxx,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Floating-point formalization for the Rocq system',

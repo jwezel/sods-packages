@@ -1,0 +1,32 @@
+{
+  "attr": "wibo",
+  "error": "wibo: not available on the import host platform (Nixpkgs platforms: i686-linux)",
+  "metadata": {
+    "attr": "wibo",
+    "availableOnHost": false,
+    "buildSystem": "unknown",
+    "dependencyGraph": {},
+    "description": "Quick-and-dirty wrapper to run 32-bit windows EXEs on linux",
+    "doCheck": true,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "",
+    "homepage": "https://github.com/decompals/WiBo",
+    "license": "",
+    "name": "wibo-0.7.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-linux"
+    ],
+    "pname": "wibo",
+    "source": null,
+    "sourceReason": null,
+    "sourceRoot": null,
+    "version": "0.7.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

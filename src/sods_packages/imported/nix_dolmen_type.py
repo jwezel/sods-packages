@@ -10,6 +10,11 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_dolmen import nix_dolmen
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_spelll import nix_spelll
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_hmap import nix_hmap
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_menhirLib import nix_menhirLib
 
 nix_dolmen_type = package(
   name='dolmen_type',
@@ -29,6 +34,11 @@ nix_dolmen_type = package(
     nix_dolmen,
     nix_ocaml5_5_2_findlib,
     nix_spelll,
+    nix_ocaml5_5_2_uchar,
+    nix_hmap,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_menhirLib,
   ),
   impure_host_toolchain=True,
   synopsis='Typechecker for automated deduction languages',

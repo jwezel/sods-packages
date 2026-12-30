@@ -31233,6 +31233,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Whisper_net_Runtime_Metal"
   },
+  "Whitesur-icon-theme": {
+    "attr": "whitesur-icon-theme",
+    "module": "nix_Whitesur_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Whitesur_icon_theme"
+  },
   "WindowsShortcutFactory": {
     "attr": "dependency:/nix/store/63ydzv0q2ic90zmq7v34fa9lv77ssnlh-WindowsShortcutFactory-1.2.0.drv",
     "module": "nix_WindowsShortcutFactory",
@@ -177619,6 +177625,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_terminal_typeracer"
   },
+  "terminal_size": {
+    "attr": "dependency:/nix/store/xir4aqjsbv7j3adj4z55k6lkqkijlh5a-ocaml5.5.2-terminal_size-0.2.0.drv",
+    "module": "nix_terminal_size_2bfc40c2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_size_2bfc40c2"
+  },
   "terminalmap": {
     "attr": "terminalmap",
     "module": "nix_terminalmap",
@@ -191873,29 +191885,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_whistle"
   },
+  "whitebophir": {
+    "attr": "whitebophir",
+    "module": "nix_whitebophir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whitebophir"
+  },
+  "whitebox_tools": {
+    "attr": "whitebox-tools",
+    "module": "nix_whitebox_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whitebox_tools"
+  },
   "whitenoise": {
     "attr": "dependency:/nix/store/ks6ray5xl86arps5pik03xfmanp3spci-python3.14-whitenoise-6.12.0.drv",
     "module": "nix_whitenoise",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_whitenoise"
   },
+  "whitesur-cursors": {
+    "attr": "whitesur-cursors",
+    "module": "nix_whitesur_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whitesur_cursors"
+  },
+  "whitesur-gtk-theme": {
+    "attr": "whitesur-gtk-theme",
+    "module": "nix_whitesur_gtk_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whitesur_gtk_theme"
+  },
+  "whitesur-kde": {
+    "attr": "whitesur-kde",
+    "module": "nix_whitesur_kde",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whitesur_kde"
+  },
+  "whoami": {
+    "attr": "whoami",
+    "module": "nix_whoami",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whoami"
+  },
   "whois": {
-    "attr": "dependency:/nix/store/b9iydkrghwi06ci0j2ypvk75b5bw1p40-whois-5.6.6.drv",
+    "attr": "whois",
     "module": "nix_whois",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_whois"
   },
+  "whoogle-search": {
+    "attr": "whoogle-search",
+    "module": "nix_whoogle_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whoogle_search"
+  },
+  "whosthere": {
+    "attr": "whosthere",
+    "module": "nix_whosthere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whosthere"
+  },
+  "whsniff": {
+    "attr": "whsniff",
+    "module": "nix_whsniff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whsniff"
+  },
   "why3": {
-    "attr": "dependency:/nix/store/0sknzmsm091h8i77bqpyahn85216qbsf-why3-1.8.2.drv",
+    "attr": "why3",
     "module": "nix_why3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_why3"
+  },
+  "why3find": {
+    "attr": "why3find",
+    "module": "nix_why3find",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_why3find"
+  },
+  "widelands-unwrapped": {
+    "attr": "widelands-unwrapped",
+    "module": "nix_widelands_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_widelands_unwrapped"
+  },
+  "wideriver": {
+    "attr": "wideriver",
+    "module": "nix_wideriver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wideriver"
+  },
+  "widevine-cdm": {
+    "attr": "widevine-cdm",
+    "module": "nix_widevine_cdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_widevine_cdm"
   },
   "widgetsnbextension": {
     "attr": "dependency:/nix/store/zfcpkmqx5xcik9fbkasdbjbf61y4vz6p-python3.14-widgetsnbextension-4.0.16.drv",
     "module": "nix_widgetsnbextension",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_widgetsnbextension"
+  },
+  "wifi-qr": {
+    "attr": "wifi-qr",
+    "module": "nix_wifi_qr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wifi_qr"
+  },
+  "wifish": {
+    "attr": "wifish",
+    "module": "nix_wifish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wifish"
+  },
+  "wifite2": {
+    "attr": "wifite2",
+    "module": "nix_wifite2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wifite2"
+  },
+  "wifitui": {
+    "attr": "wifitui",
+    "module": "nix_wifitui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wifitui"
+  },
+  "wiggle": {
+    "attr": "wiggle",
+    "module": "nix_wiggle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiggle"
+  },
+  "wiiload": {
+    "attr": "wiiload",
+    "module": "nix_wiiload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiiload"
+  },
+  "wiimms-iso-tools": {
+    "attr": "wiimms-iso-tools",
+    "module": "nix_wiimms_iso_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiimms_iso_tools"
   },
   "wiiuse": {
     "attr": "dependency:/nix/store/281p7g1x0bjnz3vxrcxr0q8gfaf3k0qw-wiiuse-0.16.0.drv",

@@ -9,6 +9,8 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_czmq import nix_czmq
+from sods_packages.imported.nix_zeromq import nix_zeromq
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_zmq = package(
   name='zmq',
@@ -27,6 +29,8 @@ nix_zmq = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_czmq,
+    nix_zeromq,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='ZeroMQ bindings for OCaml',

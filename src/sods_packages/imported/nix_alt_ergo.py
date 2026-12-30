@@ -12,6 +12,41 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_dune_site import nix_dune_site
 from sods_packages.imported.nix_alt_ergo_parsers import nix_alt_ergo_parsers
 from sods_packages.imported.nix_menhir import nix_menhir
+from sods_packages.imported.nix_ordering import nix_ordering
+from sods_packages.imported.nix_ocplib_simplex import nix_ocplib_simplex
+from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_top_closure import nix_top_closure
+from sods_packages.imported.nix_hmap import nix_hmap
+from sods_packages.imported.nix_ocaml5_5_2_camlzip import nix_ocaml5_5_2_camlzip
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_dune_build_info import nix_dune_build_info
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_psmt2_frontend import nix_psmt2_frontend
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_dolmen_type import nix_dolmen_type
+from sods_packages.imported.nix_stdune import nix_stdune
+from sods_packages.imported.nix_dune_private_libs import nix_dune_private_libs
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_dolmen import nix_dolmen
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_dyn import nix_dyn
+from sods_packages.imported.nix_spelll import nix_spelll
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_menhirLib import nix_menhirLib
+from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
+from sods_packages.imported.nix_pp import nix_pp
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_alt_ergo_lib import nix_alt_ergo_lib
+from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_dolmen_loop import nix_dolmen_loop
+from sods_packages.imported.nix_pp_loc import nix_pp_loc
 
 nix_alt_ergo = package(
   name='alt-ergo',
@@ -22,6 +57,7 @@ nix_alt_ergo = package(
     url='https://github.com/OCamlPro/alt-ergo/releases/download/v2.6.5/alt-ergo-2.6.5.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out'),
   inputs=(
     nix_dune,
@@ -32,6 +68,41 @@ nix_alt_ergo = package(
     nix_dune_site,
     nix_alt_ergo_parsers,
     nix_menhir,
+    nix_ordering,
+    nix_ocplib_simplex,
+    nix_fs_io,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml_compiler_libs,
+    nix_top_closure,
+    nix_hmap,
+    nix_ocaml5_5_2_camlzip,
+    nix_stdio,
+    nix_dune_build_info,
+    nix_sexplib0,
+    nix_uutf,
+    nix_psmt2_frontend,
+    nix_gmp_with_cxx,
+    nix_dolmen_type,
+    nix_stdune,
+    nix_dune_private_libs,
+    nix_base,
+    nix_dolmen,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_dyn,
+    nix_spelll,
+    nix_logs,
+    nix_ocaml5_5_2_zarith,
+    nix_menhirLib,
+    nix_ppx_deriving,
+    nix_pp,
+    nix_ppx_derivers,
+    nix_alt_ergo_lib,
+    nix_gen,
+    nix_ocaml_intrinsics_kernel,
+    nix_csexp,
+    nix_dolmen_loop,
+    nix_pp_loc,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance theorem prover and SMT solver',

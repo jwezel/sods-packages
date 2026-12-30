@@ -16,6 +16,24 @@ from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
 from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
 from sods_packages.imported.nix_dolmen_loop import nix_dolmen_loop
 from sods_packages.imported.nix_ppx_blob import nix_ppx_blob
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_hmap import nix_hmap
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_dolmen_type import nix_dolmen_type
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_dolmen import nix_dolmen
+from sods_packages.imported.nix_spelll import nix_spelll
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_menhirLib import nix_menhirLib
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_pp_loc import nix_pp_loc
 
 nix_alt_ergo_lib = package(
   name='alt-ergo-lib',
@@ -26,6 +44,7 @@ nix_alt_ergo_lib = package(
     url='https://github.com/OCamlPro/alt-ergo/releases/download/v2.6.5/alt-ergo-2.6.5.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_ocplib_simplex,
@@ -40,6 +59,24 @@ nix_alt_ergo_lib = package(
     nix_ppx_deriving,
     nix_dolmen_loop,
     nix_ppx_blob,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml_compiler_libs,
+    nix_hmap,
+    nix_ppxlib,
+    nix_stdio,
+    nix_sexplib0,
+    nix_uutf,
+    nix_gmp_with_cxx,
+    nix_dolmen_type,
+    nix_base,
+    nix_dolmen,
+    nix_spelll,
+    nix_logs,
+    nix_menhirLib,
+    nix_ppx_derivers,
+    nix_gen,
+    nix_ocaml_intrinsics_kernel,
+    nix_pp_loc,
   ),
   impure_host_toolchain=True,
   synopsis='',

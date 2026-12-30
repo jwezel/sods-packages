@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libtool import nix_libtool
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_dialog = package(
   name='dialog',
@@ -20,6 +21,7 @@ nix_dialog = package(
   inputs=(
     nix_libtool,
     ncurses,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Display dialog boxes from shell',

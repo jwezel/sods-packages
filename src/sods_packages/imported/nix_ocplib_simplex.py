@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_ocplib_simplex = package(
   name='ocplib-simplex',
@@ -28,6 +29,7 @@ nix_ocplib_simplex = package(
     nix_ocaml5_5_2_findlib,
     nix_logs,
     nix_ocaml5_5_2_zarith,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml library implementing a simplex algorithm, in a functional style, for solving systems of linear inequalities',

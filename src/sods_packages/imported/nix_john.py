@@ -25,6 +25,10 @@ from sods_packages.imported.nix_Digest_SHA1 import nix_Digest_SHA1
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods_packages.imported.nix_Digest_MD4 import nix_Digest_MD4
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_Convert_ASN1 import nix_Convert_ASN1
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_john = package(
   name='john',
@@ -60,6 +64,10 @@ nix_john = package(
     nix_Getopt_Long,
     nix_libxcrypt,
     nix_Digest_MD4,
+    nix_icu4c,
+    nix_abseil_cpp,
+    nix_Convert_ASN1,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='John the Ripper password cracker',

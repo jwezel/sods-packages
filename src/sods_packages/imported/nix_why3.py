@@ -17,6 +17,74 @@ from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_sexplib import nix_sexplib
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_js_of_ocaml_compiler import nix_js_of_ocaml_compiler
+from sods_packages.imported.nix_parsexp import nix_parsexp
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_lablgtk3_sourceview3 import nix_lablgtk3_sourceview3
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_stdlib import nix_stdlib
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_flocq import nix_flocq
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_lablgtk3 import nix_lablgtk3
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_cairo2 import nix_cairo2
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_yojson import nix_yojson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_sedlex import nix_sedlex
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_coq import nix_coq
 
 nix_why3 = package(
   name='why3',
@@ -43,6 +111,74 @@ nix_why3 = package(
     nix_ppx_deriving,
     nix_re,
     nix_sexplib,
+    nix_wayland,
+    nix_libxdamage,
+    nix_expat,
+    nix_libice,
+    nix_js_of_ocaml_compiler,
+    nix_parsexp,
+    nix_ocaml_compiler_libs,
+    nix_libsm,
+    nix_pango,
+    nix_librsvg,
+    nix_brotli,
+    nix_gettext,
+    nix_libxrandr,
+    nix_lablgtk3_sourceview3,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_ppxlib,
+    nix_gtk_3,
+    nix_stdio,
+    nix_libx11,
+    nix_lerc,
+    nix_sexplib0,
+    nix_ocaml4_14_5_zarith,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_stdlib,
+    nix_base,
+    nix_graphite2,
+    nix_ocaml5_5_2_num,
+    nix_libxau,
+    nix_flocq,
+    nix_stdlib_shims,
+    nix_lablgtk3,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_fribidi,
+    nix_ppxlib_jane,
+    nix_libtiff,
+    nix_gsettings_desktop_schemas,
+    nix_ppx_derivers,
+    nix_glib,
+    nix_cairo2,
+    nix_xorgproto,
+    nix_pixman,
+    nix_gen,
+    nix_libxi,
+    nix_libxfixes,
+    nix_ocaml_intrinsics_kernel,
+    nix_yojson,
+    nix_cairo,
+    nix_sedlex,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
+    nix_gdk_pixbuf,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
+    nix_coq,
   ),
   impure_host_toolchain=True,
   synopsis='Platform for deductive program verification',

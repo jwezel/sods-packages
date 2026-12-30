@@ -9,6 +9,7 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
 from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_minizip import nix_minizip
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_hashcat = package(
   name='hashcat',
@@ -26,6 +27,7 @@ nix_hashcat = package(
     nix_opencl_headers,
     nix_xxhash,
     nix_minizip,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Fast password cracker',

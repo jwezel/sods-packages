@@ -5199,6 +5199,7 @@ from sods_packages.imported.nix_Websocket_Client import nix_Websocket_Client
 from sods_packages.imported.nix_Whisper_net import nix_Whisper_net
 from sods_packages.imported.nix_Whisper_net_Runtime import nix_Whisper_net_Runtime
 from sods_packages.imported.nix_Whisper_net_Runtime_Metal import nix_Whisper_net_Runtime_Metal
+from sods_packages.imported.nix_Whitesur_icon_theme import nix_Whitesur_icon_theme
 from sods_packages.imported.nix_WindowsShortcutFactory import nix_WindowsShortcutFactory
 from sods_packages.imported.nix_WiseUnpacker import nix_WiseUnpacker
 from sods_packages.imported.nix_WmiLight import nix_WmiLight
@@ -28943,6 +28944,7 @@ from sods_packages.imported.nix_terminal_space_program import nix_terminal_space
 from sods_packages.imported.nix_terminal_stocks import nix_terminal_stocks
 from sods_packages.imported.nix_terminal_toys import nix_terminal_toys
 from sods_packages.imported.nix_terminal_typeracer import nix_terminal_typeracer
+from sods_packages.imported.nix_terminal_size_2bfc40c2 import nix_terminal_size_2bfc40c2
 from sods_packages.imported.nix_terminalmap import nix_terminalmap
 from sods_packages.imported.nix_terminaltexteffects import nix_terminaltexteffects
 from sods_packages.imported.nix_terminator import nix_terminator
@@ -31258,10 +31260,30 @@ from sods_packages.imported.nix_whispers import nix_whispers
 from sods_packages.imported.nix_whisperx import nix_whisperx
 from sods_packages.imported.nix_whisrs import nix_whisrs
 from sods_packages.imported.nix_whistle import nix_whistle
+from sods_packages.imported.nix_whitebophir import nix_whitebophir
+from sods_packages.imported.nix_whitebox_tools import nix_whitebox_tools
 from sods_packages.imported.nix_whitenoise import nix_whitenoise
+from sods_packages.imported.nix_whitesur_cursors import nix_whitesur_cursors
+from sods_packages.imported.nix_whitesur_gtk_theme import nix_whitesur_gtk_theme
+from sods_packages.imported.nix_whitesur_kde import nix_whitesur_kde
+from sods_packages.imported.nix_whoami import nix_whoami
 from sods_packages.imported.nix_whois import nix_whois
+from sods_packages.imported.nix_whoogle_search import nix_whoogle_search
+from sods_packages.imported.nix_whosthere import nix_whosthere
+from sods_packages.imported.nix_whsniff import nix_whsniff
 from sods_packages.imported.nix_why3 import nix_why3
+from sods_packages.imported.nix_why3find import nix_why3find
+from sods_packages.imported.nix_widelands_unwrapped import nix_widelands_unwrapped
+from sods_packages.imported.nix_wideriver import nix_wideriver
+from sods_packages.imported.nix_widevine_cdm import nix_widevine_cdm
 from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
+from sods_packages.imported.nix_wifi_qr import nix_wifi_qr
+from sods_packages.imported.nix_wifish import nix_wifish
+from sods_packages.imported.nix_wifite2 import nix_wifite2
+from sods_packages.imported.nix_wifitui import nix_wifitui
+from sods_packages.imported.nix_wiggle import nix_wiggle
+from sods_packages.imported.nix_wiiload import nix_wiiload
+from sods_packages.imported.nix_wiimms_iso_tools import nix_wiimms_iso_tools
 from sods_packages.imported.nix_wiiuse import nix_wiiuse
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
@@ -36808,6 +36830,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Whisper.net', nix_Whisper_net),
   ('Whisper.net.Runtime', nix_Whisper_net_Runtime),
   ('Whisper.net.Runtime.Metal', nix_Whisper_net_Runtime_Metal),
+  ('Whitesur-icon-theme', nix_Whitesur_icon_theme),
   ('WindowsShortcutFactory', nix_WindowsShortcutFactory),
   ('WiseUnpacker', nix_WiseUnpacker),
   ('WmiLight', nix_WmiLight),
@@ -60552,6 +60575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('terminal-stocks', nix_terminal_stocks),
   ('terminal-toys', nix_terminal_toys),
   ('terminal-typeracer', nix_terminal_typeracer),
+  ('terminal_size', nix_terminal_size_2bfc40c2),
   ('terminalmap', nix_terminalmap),
   ('terminaltexteffects', nix_terminaltexteffects),
   ('terminator', nix_terminator),
@@ -62867,10 +62891,30 @@ PACKAGES: Map[str, Package] = Map([
   ('whisperx', nix_whisperx),
   ('whisrs', nix_whisrs),
   ('whistle', nix_whistle),
+  ('whitebophir', nix_whitebophir),
+  ('whitebox_tools', nix_whitebox_tools),
   ('whitenoise', nix_whitenoise),
+  ('whitesur-cursors', nix_whitesur_cursors),
+  ('whitesur-gtk-theme', nix_whitesur_gtk_theme),
+  ('whitesur-kde', nix_whitesur_kde),
+  ('whoami', nix_whoami),
   ('whois', nix_whois),
+  ('whoogle-search', nix_whoogle_search),
+  ('whosthere', nix_whosthere),
+  ('whsniff', nix_whsniff),
   ('why3', nix_why3),
+  ('why3find', nix_why3find),
+  ('widelands-unwrapped', nix_widelands_unwrapped),
+  ('wideriver', nix_wideriver),
+  ('widevine-cdm', nix_widevine_cdm),
   ('widgetsnbextension', nix_widgetsnbextension),
+  ('wifi-qr', nix_wifi_qr),
+  ('wifish', nix_wifish),
+  ('wifite2', nix_wifite2),
+  ('wifitui', nix_wifitui),
+  ('wiggle', nix_wiggle),
+  ('wiiload', nix_wiiload),
+  ('wiimms-iso-tools', nix_wiimms_iso_tools),
   ('wiiuse', nix_wiiuse),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
