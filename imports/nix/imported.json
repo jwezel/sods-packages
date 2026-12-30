@@ -142966,7 +142966,8 @@
   "procps": {
     "aliases": [
       "procps-ng",
-      "ps"
+      "ps",
+      "sysctl"
     ],
     "attr": "procps",
     "module": "nix_procps",
@@ -170437,29 +170438,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_syntax_highlighting"
   },
+  "syntex": {
+    "attr": "syntex",
+    "module": "nix_syntex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syntex"
+  },
+  "synthesia": {
+    "attr": "synthesia",
+    "module": "nix_synthesia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synthesia"
+  },
+  "synthv1": {
+    "attr": "synthv1",
+    "module": "nix_synthv1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synthv1"
+  },
   "syrupy": {
     "attr": "dependency:/nix/store/r53l1yzxwpjw75km356pz0rlvdry96g1-python3.14-syrupy-6.1.1.drv",
     "module": "nix_syrupy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_syrupy"
   },
+  "sysbench": {
+    "attr": "sysbench",
+    "module": "nix_sysbench",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysbench"
+  },
+  "syscall_limiter": {
+    "attr": "syscall_limiter",
+    "module": "nix_syscall_limiter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syscall_limiter"
+  },
+  "sysdig": {
+    "attr": "sysdig",
+    "module": "nix_sysdig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysdig"
+  },
+  "sysdig-cli-scanner": {
+    "attr": "sysdig-cli-scanner",
+    "module": "nix_sysdig_cli_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysdig_cli_scanner"
+  },
   "sysfsutils": {
-    "attr": "dependency:/nix/store/i999damn6z31xd0fgz9f7jnvlkgkxnf1-sysfsutils-2.1.0.drv",
+    "attr": "sysfsutils",
     "module": "nix_sysfsutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sysfsutils"
   },
+  "syshud": {
+    "attr": "syshud",
+    "module": "nix_syshud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syshud"
+  },
+  "sysklogd": {
+    "attr": "sysklogd",
+    "module": "nix_sysklogd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysklogd"
+  },
   "syslinux": {
-    "attr": "dependency:/nix/store/x8k04v6xiyh22yxyn2xh5p9x479ybrjs-syslinux-6.04-pre2-unstable-2019-02-07.drv",
+    "attr": "syslinux",
     "module": "nix_syslinux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_syslinux"
   },
+  "syslog-ng": {
+    "attr": "syslogng",
+    "module": "nix_syslog_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syslog_ng"
+  },
+  "sysmenu": {
+    "attr": "sysmenu",
+    "module": "nix_sysmenu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysmenu"
+  },
+  "syspower": {
+    "attr": "syspower",
+    "module": "nix_syspower",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syspower"
+  },
   "sysprof": {
-    "attr": "dependency:/nix/store/ahmxwzwblpp8cmhsyxd4hf5jxba3q15d-sysprof-51.0.drv",
+    "attr": "sysprof",
     "module": "nix_sysprof",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sysprof"
+  },
+  "sysstat": {
+    "attr": "sysstat",
+    "module": "nix_sysstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sysstat"
+  },
+  "system-config-printer": {
+    "attr": "system-config-printer",
+    "module": "nix_system_config_printer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system_config_printer"
   },
   "system-fileio": {
     "attr": "dependency:/nix/store/c2622lwr414339rk9qzpf967wn78bdh5-system-fileio-0.3.16.7.drv",
@@ -170473,11 +170558,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_system_filepath"
   },
+  "system-manager": {
+    "attr": "system-manager",
+    "module": "nix_system_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system_manager"
+  },
   "system-preferences": {
     "attr": "gnustep-systempreferences",
     "module": "nix_system_preferences",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_system_preferences"
+  },
+  "system-syzygy": {
+    "attr": "system-syzygy",
+    "module": "nix_system_syzygy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system_syzygy"
+  },
+  "system76-firmware": {
+    "attr": "system76-firmware",
+    "module": "nix_system76_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system76_firmware"
+  },
+  "system76-keyboard-configurator": {
+    "attr": "system76-keyboard-configurator",
+    "module": "nix_system76_keyboard_configurator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system76_keyboard_configurator"
+  },
+  "system76-power": {
+    "attr": "system76-power",
+    "module": "nix_system76_power",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system76_power"
+  },
+  "system76-scheduler": {
+    "attr": "system76-scheduler",
+    "module": "nix_system76_scheduler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system76_scheduler"
   },
   "systemc": {
     "attr": "dependency:/nix/store/7rdcibsf32wjgd56hhd5nr7dnykqjjkc-systemc-3.0.3.drv",

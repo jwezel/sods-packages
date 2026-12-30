@@ -15,6 +15,7 @@ from sods_packages.imported.nix_nix_main_c import nix_nix_main_c
 from sods_packages.imported.nix_nix_fetchers_c import nix_nix_fetchers_c
 from sods_packages.imported.nix_nix_flake_c import nix_nix_flake_c
 from sods_packages.imported.nix_nix_expr import nix_nix_expr
+from sods_packages.imported.nix_lndir import nix_lndir
 
 nix_nix = package(
   name='nix',
@@ -40,6 +41,7 @@ nix_nix = package(
     nix_nix_fetchers_c,
     nix_nix_flake_c,
     nix_nix_expr,
+    nix_lndir,
   ),
   impure_host_toolchain=True,
   synopsis='',

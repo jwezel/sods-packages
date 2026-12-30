@@ -9,6 +9,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_syslinux = package(
   name='syslinux',
@@ -29,6 +30,7 @@ nix_syslinux = package(
     nix_nasm,
     nix_gnu_efi,
     nix_python3,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight bootloader',

@@ -11,6 +11,11 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_wireplumber = package(
   name='wireplumber',
@@ -32,6 +37,11 @@ nix_wireplumber = package(
     nix_graphviz,
     nix_pipewire,
     nix_glib,
+    nix_gettext,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Modular session / policy manager for PipeWire',

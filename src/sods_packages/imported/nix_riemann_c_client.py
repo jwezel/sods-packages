@@ -8,6 +8,11 @@ from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
 from sods.pkgs import file
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_riemann_c_client = package(
   name='riemann-c-client',
@@ -26,6 +31,11 @@ nix_riemann_c_client = package(
     nix_protobuf_c,
     file,
     nix_check,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='C client library for the Riemann monitoring system',

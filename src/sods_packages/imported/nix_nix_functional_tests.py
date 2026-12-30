@@ -12,6 +12,19 @@ from sods_packages.imported.nix_nix_store import nix_nix_store
 from sods_packages.imported.nix_busybox import nix_busybox
 from sods_packages.imported.nix_nix import nix_nix
 from sods_packages.imported.nix_nix_expr import nix_nix_expr
+from sods_packages.imported.nix_libarchive import nix_libarchive
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
+from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
+from sods_packages.imported.nix_nix_util import nix_nix_util
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_nix_fetchers import nix_nix_fetchers
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_google_re2 import nix_google_re2
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_nix_functional_tests = package(
   name='nix-functional-tests',
@@ -33,6 +46,19 @@ nix_nix_functional_tests = package(
     nix_busybox,
     nix_nix,
     nix_nix_expr,
+    nix_libarchive,
+    nix_attr,
+    nix_boehm_gc,
+    nix_nlohmann_json,
+    nix_nix_util,
+    nix_boost,
+    nix_pybind11,
+    nix_nix_fetchers,
+    nix_meson,
+    nix_google_re2,
+    nix_python3,
+    nix_acl,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='',

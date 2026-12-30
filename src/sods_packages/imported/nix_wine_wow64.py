@@ -45,6 +45,19 @@ from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_wine_wow64 = package(
   name='wine-wow64',
@@ -98,6 +111,19 @@ nix_wine_wow64 = package(
     nix_wayland_protocols,
     nix_libxinerama,
     nix_mesa_libgbm,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_libxcb,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_libxau,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source implementation of the Windows API on top of X, OpenGL, and Unix',

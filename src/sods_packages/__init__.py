@@ -27769,13 +27769,33 @@ from sods_packages.imported.nix_synology_drive_client import nix_synology_drive_
 from sods_packages.imported.nix_syntaqlite import nix_syntaqlite
 from sods_packages.imported.nix_syntax import nix_syntax
 from sods_packages.imported.nix_syntax_highlighting import nix_syntax_highlighting
+from sods_packages.imported.nix_syntex import nix_syntex
+from sods_packages.imported.nix_synthesia import nix_synthesia
+from sods_packages.imported.nix_synthv1 import nix_synthv1
 from sods_packages.imported.nix_syrupy import nix_syrupy
+from sods_packages.imported.nix_sysbench import nix_sysbench
+from sods_packages.imported.nix_syscall_limiter import nix_syscall_limiter
+from sods_packages.imported.nix_sysdig import nix_sysdig
+from sods_packages.imported.nix_sysdig_cli_scanner import nix_sysdig_cli_scanner
 from sods_packages.imported.nix_sysfsutils import nix_sysfsutils
+from sods_packages.imported.nix_syshud import nix_syshud
+from sods_packages.imported.nix_sysklogd import nix_sysklogd
 from sods_packages.imported.nix_syslinux import nix_syslinux
+from sods_packages.imported.nix_syslog_ng import nix_syslog_ng
+from sods_packages.imported.nix_sysmenu import nix_sysmenu
+from sods_packages.imported.nix_syspower import nix_syspower
 from sods_packages.imported.nix_sysprof import nix_sysprof
+from sods_packages.imported.nix_sysstat import nix_sysstat
+from sods_packages.imported.nix_system_config_printer import nix_system_config_printer
 from sods_packages.imported.nix_system_fileio import nix_system_fileio
 from sods_packages.imported.nix_system_filepath import nix_system_filepath
+from sods_packages.imported.nix_system_manager import nix_system_manager
 from sods_packages.imported.nix_system_preferences import nix_system_preferences
+from sods_packages.imported.nix_system_syzygy import nix_system_syzygy
+from sods_packages.imported.nix_system76_firmware import nix_system76_firmware
+from sods_packages.imported.nix_system76_keyboard_configurator import nix_system76_keyboard_configurator
+from sods_packages.imported.nix_system76_power import nix_system76_power
+from sods_packages.imported.nix_system76_scheduler import nix_system76_scheduler
 from sods_packages.imported.nix_systemc import nix_systemc
 from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_2_4_0 import nix_systemd_2_4_0
@@ -56535,13 +56555,33 @@ PACKAGES: Map[str, Package] = Map([
   ('syntaqlite', nix_syntaqlite),
   ('syntax', nix_syntax),
   ('syntax-highlighting', nix_syntax_highlighting),
+  ('syntex', nix_syntex),
+  ('synthesia', nix_synthesia),
+  ('synthv1', nix_synthv1),
   ('syrupy', nix_syrupy),
+  ('sysbench', nix_sysbench),
+  ('syscall_limiter', nix_syscall_limiter),
+  ('sysdig', nix_sysdig),
+  ('sysdig-cli-scanner', nix_sysdig_cli_scanner),
   ('sysfsutils', nix_sysfsutils),
+  ('syshud', nix_syshud),
+  ('sysklogd', nix_sysklogd),
   ('syslinux', nix_syslinux),
+  ('syslog-ng', nix_syslog_ng),
+  ('sysmenu', nix_sysmenu),
+  ('syspower', nix_syspower),
   ('sysprof', nix_sysprof),
+  ('sysstat', nix_sysstat),
+  ('system-config-printer', nix_system_config_printer),
   ('system-fileio', nix_system_fileio),
   ('system-filepath', nix_system_filepath),
+  ('system-manager', nix_system_manager),
   ('system-preferences', nix_system_preferences),
+  ('system-syzygy', nix_system_syzygy),
+  ('system76-firmware', nix_system76_firmware),
+  ('system76-keyboard-configurator', nix_system76_keyboard_configurator),
+  ('system76-power', nix_system76_power),
+  ('system76-scheduler', nix_system76_scheduler),
   ('systemc', nix_systemc),
   ('systemd', nix_systemd),
   ('systemd-2.4.0', nix_systemd_2_4_0),
