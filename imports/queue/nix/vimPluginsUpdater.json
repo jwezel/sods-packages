@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "vimPluginsUpdater",
   "error": "vim-plugins-updater: missing source metadata",
+  "last_triage_at": "2026-12-30T15:30:46Z",
+  "last_triage_error": "vim-plugins-updater copies in-tree Nixpkgs scripts (update.py, get-plugins.nix) in installPhase; there is no fetchable upstream source",
   "metadata": {
     "attr": "vim-plugins-updater",
     "availableOnHost": true,
@@ -7154,5 +7157,5 @@
     "version": "0.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
