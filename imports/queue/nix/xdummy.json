@@ -1,0 +1,55 @@
+{
+  "attr": "xdummy",
+  "error": "xdummy: missing source metadata",
+  "metadata": {
+    "attr": "xdummy",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/l0ldrfzbsjbnlybhgda33vvzsawxhqig-xdummy.drv": {
+        "attr": "xdummy",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/l0ldrfzbsjbnlybhgda33vvzsawxhqig-xdummy.drv",
+        "homepage": "",
+        "license": "",
+        "name": "xdummy",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/l0ldrfzbsjbnlybhgda33vvzsawxhqig-xdummy.drv",
+    "homepage": "",
+    "license": "",
+    "name": "xdummy",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

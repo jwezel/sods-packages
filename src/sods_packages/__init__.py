@@ -5,12 +5,6 @@ from __future__ import annotations
 from sods.core.values import Map
 from sods.pkgs.package import Package
 
-from sods_packages.imported.nix_addressable import nix_addressable
-from sods_packages.imported.nix_bigdecimal import nix_bigdecimal
-from sods_packages.imported.nix_ethon import nix_ethon
-from sods_packages.imported.nix_ferrum_0_18_0 import nix_ferrum_0_18_0
-from sods_packages.imported.nix_fiddle import nix_fiddle
-from sods_packages.imported.nix_get_process_mem import nix_get_process_mem
 from sods_packages.imported.nix_pkg_010editor import nix_pkg_010editor
 from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
@@ -3847,7 +3841,6 @@ from sods_packages.imported.nix_Ryujinx_LibHac_0_20_0 import nix_Ryujinx_LibHac_
 from sods_packages.imported.nix_Ryujinx_SDL2_CS import nix_Ryujinx_SDL2_CS
 from sods_packages.imported.nix_Ryujinx_Systems_Update_Common import nix_Ryujinx_Systems_Update_Common
 from sods_packages.imported.nix_Ryujinx_UpdateClient import nix_Ryujinx_UpdateClient
-from sods_packages.imported.nix_public_suffix import nix_public_suffix
 from sods_packages.imported.nix_sdl2 import nix_sdl2
 from sods_packages.imported.nix_SDL2_gfx import nix_SDL2_gfx
 from sods_packages.imported.nix_SDL2_image import nix_SDL2_image
@@ -5413,6 +5406,7 @@ from sods_packages.imported.nix_addchain import nix_addchain
 from sods_packages.imported.nix_addic7ed_cli import nix_addic7ed_cli
 from sods_packages.imported.nix_addlicense import nix_addlicense
 from sods_packages.imported.nix_addr_book_combine import nix_addr_book_combine
+from sods_packages.imported.nix_addressable import nix_addressable
 from sods_packages.imported.nix_addwater import nix_addwater
 from sods_packages.imported.nix_adementary_theme import nix_adementary_theme
 from sods_packages.imported.nix_adenum import nix_adenum
@@ -6994,6 +6988,7 @@ from sods_packages.imported.nix_bidict import nix_bidict
 from sods_packages.imported.nix_bifrost import nix_bifrost
 from sods_packages.imported.nix_bifunctors import nix_bifunctors
 from sods_packages.imported.nix_bigarray_compat import nix_bigarray_compat
+from sods_packages.imported.nix_bigdecimal import nix_bigdecimal
 from sods_packages.imported.nix_bigloo import nix_bigloo
 from sods_packages.imported.nix_biglybt import nix_biglybt
 from sods_packages.imported.nix_bign_handheld_thumbnailer import nix_bign_handheld_thumbnailer
@@ -10673,6 +10668,7 @@ from sods_packages.imported.nix_dsf2flac import nix_dsf2flac
 from sods_packages.imported.nix_dsinternals import nix_dsinternals
 from sods_packages.imported.nix_dsnet import nix_dsnet
 from sods_packages.imported.nix_dsp import nix_dsp
+from sods_packages.imported.nix_dsp56300 import nix_dsp56300
 from sods_packages.imported.nix_dsq import nix_dsq
 from sods_packages.imported.nix_dsremote import nix_dsremote
 from sods_packages.imported.nix_dssat import nix_dssat
@@ -11335,6 +11331,7 @@ from sods_packages.imported.nix_ethercat import nix_ethercat
 from sods_packages.imported.nix_etherguard import nix_etherguard
 from sods_packages.imported.nix_ethernet import nix_ethernet
 from sods_packages.imported.nix_etherpad_lite import nix_etherpad_lite
+from sods_packages.imported.nix_ethon import nix_ethon
 from sods_packages.imported.nix_ethq import nix_ethq
 from sods_packages.imported.nix_ethr import nix_ethr
 from sods_packages.imported.nix_ethtool import nix_ethtool
@@ -11774,6 +11771,7 @@ from sods_packages.imported.nix_ferretdb import nix_ferretdb
 from sods_packages.imported.nix_ferrishot import nix_ferrishot
 from sods_packages.imported.nix_ferron import nix_ferron
 from sods_packages.imported.nix_ferrum import nix_ferrum
+from sods_packages.imported.nix_ferrum_0_18_0 import nix_ferrum_0_18_0
 from sods_packages.imported.nix_fertilizer import nix_fertilizer
 from sods_packages.imported.nix_fet_sh import nix_fet_sh
 from sods_packages.imported.nix_fetch import nix_fetch
@@ -11841,6 +11839,7 @@ from sods_packages.imported.nix_fiano import nix_fiano
 from sods_packages.imported.nix_fiche import nix_fiche
 from sods_packages.imported.nix_fichub_cli import nix_fichub_cli
 from sods_packages.imported.nix_ficsit_cli import nix_ficsit_cli
+from sods_packages.imported.nix_fiddle import nix_fiddle
 from sods_packages.imported.nix_fiddler_everywhere import nix_fiddler_everywhere
 from sods_packages.imported.nix_fider import nix_fider
 from sods_packages.imported.nix_fido2 import nix_fido2
@@ -12892,6 +12891,7 @@ from sods_packages.imported.nix_get_google_fonts import nix_get_google_fonts
 from sods_packages.imported.nix_get_graphql_schema import nix_get_graphql_schema
 from sods_packages.imported.nix_get_video_properties import nix_get_video_properties
 from sods_packages.imported.nix_get_iplayer import nix_get_iplayer
+from sods_packages.imported.nix_get_process_mem import nix_get_process_mem
 from sods_packages.imported.nix_getdata import nix_getdata
 from sods_packages.imported.nix_getdns import nix_getdns
 from sods_packages.imported.nix_getdp import nix_getdp
@@ -18657,6 +18657,7 @@ from sods_packages.imported.nix_llama_index_vector_stores_faiss import nix_llama
 from sods_packages.imported.nix_llama_index_workflows import nix_llama_index_workflows
 from sods_packages.imported.nix_llama_swap import nix_llama_swap
 from sods_packages.imported.nix_lld import nix_lld
+from sods_packages.imported.nix_lld_20_1_8 import nix_lld_20_1_8
 from sods_packages.imported.nix_lld_22_0_0_rocm import nix_lld_22_0_0_rocm
 from sods_packages.imported.nix_lldap import nix_lldap
 from sods_packages.imported.nix_lldap_cli import nix_lldap_cli
@@ -24312,6 +24313,7 @@ from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
 from sods_packages.imported.nix_ptyxis import nix_ptyxis
 from sods_packages.imported.nix_public_inbox import nix_public_inbox
 from sods_packages.imported.nix_public_sans import nix_public_sans
+from sods_packages.imported.nix_public_suffix import nix_public_suffix
 from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
 from sods_packages.imported.nix_publii import nix_publii
 from sods_packages.imported.nix_pubs import nix_pubs
@@ -31729,10 +31731,30 @@ from sods_packages.imported.nix_xdgcpp import nix_xdgcpp
 from sods_packages.imported.nix_xdgmenumaker import nix_xdgmenumaker
 from sods_packages.imported.nix_xdiskusage import nix_xdiskusage
 from sods_packages.imported.nix_xdm import nix_xdm
+from sods_packages.imported.nix_xdo import nix_xdo
+from sods_packages.imported.nix_xdot import nix_xdot
 from sods_packages.imported.nix_xdotool import nix_xdotool
 from sods_packages.imported.nix_xdp_tools import nix_xdp_tools
 from sods_packages.imported.nix_xdpyinfo import nix_xdpyinfo
+from sods_packages.imported.nix_xdriinfo import nix_xdriinfo
+from sods_packages.imported.nix_xdvdfs_cli import nix_xdvdfs_cli
+from sods_packages.imported.nix_xdxf2slob import nix_xdxf2slob
+from sods_packages.imported.nix_xe import nix_xe
+from sods_packages.imported.nix_xe_guest_utilities import nix_xe_guest_utilities
+from sods_packages.imported.nix_xearth import nix_xearth
+from sods_packages.imported.nix_xed import nix_xed
+from sods_packages.imported.nix_xed_editor import nix_xed_editor
+from sods_packages.imported.nix_xedit import nix_xedit
+from sods_packages.imported.nix_xee import nix_xee
+from sods_packages.imported.nix_xemu import nix_xemu
 from sods_packages.imported.nix_xen import nix_xen
+from sods_packages.imported.nix_xen_guest_agent import nix_xen_guest_agent
+from sods_packages.imported.nix_xenia_canary import nix_xenia_canary
+from sods_packages.imported.nix_xenity import nix_xenity
+from sods_packages.imported.nix_xenomapper import nix_xenomapper
+from sods_packages.imported.nix_xenon import nix_xenon
+from sods_packages.imported.nix_xeol import nix_xeol
+from sods_packages.imported.nix_xephem import nix_xephem
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
 from sods_packages.imported.nix_xevd import nix_xevd
 from sods_packages.imported.nix_xeve import nix_xeve
@@ -42652,6 +42674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dsinternals', nix_dsinternals),
   ('dsnet', nix_dsnet),
   ('dsp', nix_dsp),
+  ('dsp56300', nix_dsp56300),
   ('dsq', nix_dsq),
   ('dsremote', nix_dsremote),
   ('dssat', nix_dssat),
@@ -50640,6 +50663,7 @@ PACKAGES: Map[str, Package] = Map([
   ('llama-index-workflows', nix_llama_index_workflows),
   ('llama-swap', nix_llama_swap),
   ('lld', nix_lld),
+  ('lld-20.1.8', nix_lld_20_1_8),
   ('lld-22.0.0-rocm', nix_lld_22_0_0_rocm),
   ('lldap', nix_lldap),
   ('lldap-cli', nix_lldap_cli),
@@ -63713,10 +63737,30 @@ PACKAGES: Map[str, Package] = Map([
   ('xdgmenumaker', nix_xdgmenumaker),
   ('xdiskusage', nix_xdiskusage),
   ('xdm', nix_xdm),
+  ('xdo', nix_xdo),
+  ('xdot', nix_xdot),
   ('xdotool', nix_xdotool),
   ('xdp-tools', nix_xdp_tools),
   ('xdpyinfo', nix_xdpyinfo),
+  ('xdriinfo', nix_xdriinfo),
+  ('xdvdfs-cli', nix_xdvdfs_cli),
+  ('xdxf2slob', nix_xdxf2slob),
+  ('xe', nix_xe),
+  ('xe-guest-utilities', nix_xe_guest_utilities),
+  ('xearth', nix_xearth),
+  ('xed', nix_xed),
+  ('xed-editor', nix_xed_editor),
+  ('xedit', nix_xedit),
+  ('xee', nix_xee),
+  ('xemu', nix_xemu),
   ('xen', nix_xen),
+  ('xen-guest-agent', nix_xen_guest_agent),
+  ('xenia-canary', nix_xenia_canary),
+  ('xenity', nix_xenity),
+  ('xenomapper', nix_xenomapper),
+  ('xenon', nix_xenon),
+  ('xeol', nix_xeol),
+  ('xephem', nix_xephem),
   ('xerces-c', nix_xerces_c),
   ('xevd', nix_xevd),
   ('xeve', nix_xeve),

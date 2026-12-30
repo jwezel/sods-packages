@@ -64800,6 +64800,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dsp"
   },
+  "dsp56300": {
+    "attr": "dependency:/nix/store/i4y995m69pj0m97x4mgkvywrif71pail-dsp56300-0.1.3.drv",
+    "module": "nix_dsp56300",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dsp56300"
+  },
   "dsq": {
     "attr": "dsq",
     "module": "nix_dsq",
@@ -114379,6 +114385,12 @@
     "module": "nix_lld",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lld"
+  },
+  "lld-20.1.8": {
+    "attr": "dependency:/nix/store/rzlrxxzz0jpgdrbyg11k9pzzp9yy3jci-lld-20.1.8.drv",
+    "module": "nix_lld_20_1_8",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lld_20_1_8"
   },
   "lld-22.0.0-rocm": {
     "attr": "dependency:/nix/store/2kvwsdsxk8azyd1ivxvankz1qbiq76i6-lld-22.0.0-rocm.drv",
@@ -194788,29 +194800,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdm"
   },
+  "xdo": {
+    "attr": "xdo",
+    "module": "nix_xdo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdo"
+  },
+  "xdot": {
+    "attr": "xdot",
+    "module": "nix_xdot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdot"
+  },
   "xdotool": {
-    "attr": "dependency:/nix/store/klivscr0gl9q9z5z0d8n2psvyswa24af-xdotool-4.20260303.1.drv",
+    "attr": "xdotool",
     "module": "nix_xdotool",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdotool"
   },
   "xdp-tools": {
-    "attr": "dependency:/nix/store/syfwcd5dwaiarpz91wch8xd640x72gif-xdp-tools-1.6.3.drv",
+    "attr": "xdp-tools",
     "module": "nix_xdp_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdp_tools"
   },
   "xdpyinfo": {
-    "attr": "dependency:/nix/store/fyrih8dwfmz07vc25k1x2c15b4nhh4k6-xdpyinfo-1.4.0.drv",
+    "attr": "xdpyinfo",
     "module": "nix_xdpyinfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdpyinfo"
   },
+  "xdriinfo": {
+    "attr": "xdriinfo",
+    "module": "nix_xdriinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdriinfo"
+  },
+  "xdvdfs-cli": {
+    "attr": "xdvdfs-cli",
+    "module": "nix_xdvdfs_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdvdfs_cli"
+  },
+  "xdxf2slob": {
+    "attr": "xdxf2slob",
+    "module": "nix_xdxf2slob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdxf2slob"
+  },
+  "xe": {
+    "attr": "xe",
+    "module": "nix_xe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xe"
+  },
+  "xe-guest-utilities": {
+    "attr": "xe-guest-utilities",
+    "module": "nix_xe_guest_utilities",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xe_guest_utilities"
+  },
+  "xearth": {
+    "attr": "xearth",
+    "module": "nix_xearth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xearth"
+  },
+  "xed": {
+    "attr": "xed",
+    "module": "nix_xed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xed"
+  },
+  "xed-editor": {
+    "attr": "xed-editor",
+    "module": "nix_xed_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xed_editor"
+  },
+  "xedit": {
+    "attr": "xedit",
+    "module": "nix_xedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xedit"
+  },
+  "xee": {
+    "attr": "xee",
+    "module": "nix_xee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xee"
+  },
+  "xemu": {
+    "attr": "xemu",
+    "module": "nix_xemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xemu"
+  },
   "xen": {
-    "attr": "dependency:/nix/store/czkp03x6rcpa24yxhq45079iv99dbrh0-xen-4.22.1.drv",
+    "attr": "xen",
     "module": "nix_xen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xen"
+  },
+  "xen-guest-agent": {
+    "attr": "xen-guest-agent",
+    "module": "nix_xen_guest_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xen_guest_agent"
+  },
+  "xenia-canary": {
+    "attr": "xenia-canary",
+    "module": "nix_xenia_canary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xenia_canary"
+  },
+  "xenity": {
+    "attr": "xenity",
+    "module": "nix_xenity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xenity"
+  },
+  "xenomapper": {
+    "attr": "xenomapper",
+    "module": "nix_xenomapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xenomapper"
+  },
+  "xenon": {
+    "attr": "xenon",
+    "module": "nix_xenon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xenon"
+  },
+  "xeol": {
+    "attr": "xeol",
+    "module": "nix_xeol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xeol"
+  },
+  "xephem": {
+    "attr": "xephem",
+    "module": "nix_xephem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xephem"
   },
   "xerces-c": {
     "attr": "dependency:/nix/store/kr1k5a1mrzgfbrwz8mwqn1mnqv0p9rxg-xerces-c-3.3.0.drv",
