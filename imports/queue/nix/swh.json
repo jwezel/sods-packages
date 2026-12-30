@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "swh",
   "error": "swh: missing source metadata",
+  "last_triage_at": "2026-12-30T00:14:26Z",
+  "last_triage_error": "swh (Nixpkgs writeShellApplication wrapper around a python.withPackages env; source-less) was converted to a manual package from the swh-core v5.1.2 release source with pyproject_build_system and runtime/build inputs. Main-repo python build-system fixes applied: (1) skip setup.py sdist dist-output when setuptools is not importable (flit/hatchling packages shipping a legacy setup.py shim), and (2) export SETUPTOOLS_SCM_PRETEND_VERSION from SODS_VERSION so setuptools-scm/hatch-vcs can build from GitHub/GitLab tarballs without VCS metadata; tests updated in tests/lang/test_buildsystems.py. Generated-package fixes applied: trimmed test/doc-only inputs from nix_deprecated, nix_wrapt, nix_requests, nix_sentry_sdk, nix_pyyaml, nix_python_magic, nix_certifi, nix_charset_normalizer, nix_tenacity to avoid the failing pystemmer network-fetch build; added manual package src/sods_packages/imported/nix_swh.py (manifest + registry updated). tenacity 9.2.0 now builds successfully. Remaining work: build swh (`sods build ... swh`) and its remaining dependency chain (requests, sentry-sdk, pyyaml, python-magic, deprecated, certifi, charset-normalizer, idna, urllib3, nss-cacert, and hatchling/hatch-vcs build inputs, many already cached in the store), then run the offline test suite and remove imports/queue/nix/swh.json if successful.",
   "metadata": {
     "attr": "swh",
     "availableOnHost": true,
