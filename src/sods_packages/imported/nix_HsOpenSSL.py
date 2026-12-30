@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_HsOpenSSL = package(
   name='HsOpenSSL',
@@ -20,6 +21,7 @@ nix_HsOpenSSL = package(
   inputs=(
     nix_network,
     nix_openssl,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Partial OpenSSL binding for Haskell',

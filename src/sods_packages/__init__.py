@@ -5028,6 +5028,7 @@ from sods_packages.imported.nix_Vanara_Core import nix_Vanara_Core
 from sods_packages.imported.nix_Vanara_PInvoke_Kernel32 import nix_Vanara_PInvoke_Kernel32
 from sods_packages.imported.nix_Vanara_PInvoke_Shared import nix_Vanara_PInvoke_Shared
 from sods_packages.imported.nix_VaultSharp import nix_VaultSharp
+from sods_packages.imported.nix_Vc import nix_Vc
 from sods_packages.imported.nix_Velopack import nix_Velopack
 from sods_packages.imported.nix_Vezel_Cathode import nix_Vezel_Cathode
 from sods_packages.imported.nix_Vezel_Cathode_Common import nix_Vezel_Cathode_Common
@@ -10363,6 +10364,7 @@ from sods_packages.imported.nix_dotagents import nix_dotagents
 from sods_packages.imported.nix_dotbot import nix_dotbot
 from sods_packages.imported.nix_dotcolon_fonts import nix_dotcolon_fonts
 from sods_packages.imported.nix_dotconf import nix_dotconf
+from sods_packages.imported.nix_dotenv import nix_dotenv
 from sods_packages.imported.nix_dotenv_cli import nix_dotenv_cli
 from sods_packages.imported.nix_dotenv_linter import nix_dotenv_linter
 from sods_packages.imported.nix_dotenvx import nix_dotenvx
@@ -11842,6 +11844,7 @@ from sods_packages.imported.nix_flashmq import nix_flashmq
 from sods_packages.imported.nix_flashprint import nix_flashprint
 from sods_packages.imported.nix_flashprog import nix_flashprog
 from sods_packages.imported.nix_flashrom import nix_flashrom
+from sods_packages.imported.nix_flashrom_1_8_0 import nix_flashrom_1_8_0
 from sods_packages.imported.nix_flask import nix_flask
 from sods_packages.imported.nix_flask_assets import nix_flask_assets
 from sods_packages.imported.nix_flask_babel import nix_flask_babel
@@ -14853,6 +14856,7 @@ from sods_packages.imported.nix_http import nix_http
 from sods_packages.imported.nix_http_0_4_0 import nix_http_0_4_0
 from sods_packages.imported.nix_http_api_data import nix_http_api_data
 from sods_packages.imported.nix_http_client import nix_http_client
+from sods_packages.imported.nix_http_client_openssl import nix_http_client_openssl
 from sods_packages.imported.nix_http_client_restricted import nix_http_client_restricted
 from sods_packages.imported.nix_http_client_tls import nix_http_client_tls
 from sods_packages.imported.nix_http_conduit import nix_http_conduit
@@ -26741,6 +26745,7 @@ from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_shellnoob import nix_shellnoob
 from sods_packages.imported.nix_shellshot import nix_shellshot
 from sods_packages.imported.nix_shellspec import nix_shellspec
+from sods_packages.imported.nix_shellwords import nix_shellwords
 from sods_packages.imported.nix_shelly_exporter import nix_shelly_exporter
 from sods_packages.imported.nix_shellz import nix_shellz
 from sods_packages.imported.nix_shelter import nix_shelter
@@ -30288,7 +30293,25 @@ from sods_packages.imported.nix_variantslib_0_16_0 import nix_variantslib_0_16_0
 from sods_packages.imported.nix_variety import nix_variety
 from sods_packages.imported.nix_varscan import nix_varscan
 from sods_packages.imported.nix_varunastra import nix_varunastra
+from sods_packages.imported.nix_vastai import nix_vastai
+from sods_packages.imported.nix_vatprism import nix_vatprism
 from sods_packages.imported.nix_vault import nix_vault
+from sods_packages.imported.nix_vault_bin import nix_vault_bin
+from sods_packages.imported.nix_vault_medusa import nix_vault_medusa
+from sods_packages.imported.nix_vault_ssh_plus import nix_vault_ssh_plus
+from sods_packages.imported.nix_vault_tasks import nix_vault_tasks
+from sods_packages.imported.nix_vault_unseal import nix_vault_unseal
+from sods_packages.imported.nix_vaultenv import nix_vaultenv
+from sods_packages.imported.nix_vaultwarden import nix_vaultwarden
+from sods_packages.imported.nix_vaultwarden_webvault import nix_vaultwarden_webvault
+from sods_packages.imported.nix_vazir_code_font import nix_vazir_code_font
+from sods_packages.imported.nix_vazirmatn import nix_vazirmatn
+from sods_packages.imported.nix_vbindiff import nix_vbindiff
+from sods_packages.imported.nix_vboot_utils import nix_vboot_utils
+from sods_packages.imported.nix_vc4_newlib import nix_vc4_newlib
+from sods_packages.imported.nix_vcal import nix_vcal
+from sods_packages.imported.nix_vcard import nix_vcard
+from sods_packages.imported.nix_vcard_viewer import nix_vcard_viewer
 from sods_packages.imported.nix_vcd_parser import nix_vcd_parser
 from sods_packages.imported.nix_vcdimager import nix_vcdimager
 from sods_packages.imported.nix_vcg import nix_vcg
@@ -30332,6 +30355,7 @@ from sods_packages.imported.nix_virtualpg import nix_virtualpg
 from sods_packages.imported.nix_visitors import nix_visitors
 from sods_packages.imported.nix_visitors_20251010 import nix_visitors_20251010
 from sods_packages.imported.nix_viskores import nix_viskores
+from sods_packages.imported.nix_visualboyadvance_m import nix_visualboyadvance_m
 from sods_packages.imported.nix_vkbasalt_cli import nix_vkbasalt_cli
 from sods_packages.imported.nix_vl_convert_python import nix_vl_convert_python
 from sods_packages.imported.nix_vlc import nix_vlc
@@ -35810,6 +35834,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Vanara.PInvoke.Kernel32', nix_Vanara_PInvoke_Kernel32),
   ('Vanara.PInvoke.Shared', nix_Vanara_PInvoke_Shared),
   ('VaultSharp', nix_VaultSharp),
+  ('Vc', nix_Vc),
   ('Velopack', nix_Velopack),
   ('Vezel.Cathode', nix_Vezel_Cathode),
   ('Vezel.Cathode.Common', nix_Vezel_Cathode_Common),
@@ -41145,6 +41170,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotbot', nix_dotbot),
   ('dotcolon-fonts', nix_dotcolon_fonts),
   ('dotconf', nix_dotconf),
+  ('dotenv', nix_dotenv),
   ('dotenv-cli', nix_dotenv_cli),
   ('dotenv-linter', nix_dotenv_linter),
   ('dotenvx', nix_dotenvx),
@@ -42624,6 +42650,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flashprint', nix_flashprint),
   ('flashprog', nix_flashprog),
   ('flashrom', nix_flashrom),
+  ('flashrom-1.8.0', nix_flashrom_1_8_0),
   ('flask', nix_flask),
   ('flask-assets', nix_flask_assets),
   ('flask-babel', nix_flask_babel),
@@ -45635,6 +45662,7 @@ PACKAGES: Map[str, Package] = Map([
   ('http-0.4-0', nix_http_0_4_0),
   ('http-api-data', nix_http_api_data),
   ('http-client', nix_http_client),
+  ('http-client-openssl', nix_http_client_openssl),
   ('http-client-restricted', nix_http_client_restricted),
   ('http-client-tls', nix_http_client_tls),
   ('http-conduit', nix_http_conduit),
@@ -57523,6 +57551,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shellnoob', nix_shellnoob),
   ('shellshot', nix_shellshot),
   ('shellspec', nix_shellspec),
+  ('shellwords', nix_shellwords),
   ('shelly_exporter', nix_shelly_exporter),
   ('shellz', nix_shellz),
   ('shelter', nix_shelter),
@@ -61070,7 +61099,25 @@ PACKAGES: Map[str, Package] = Map([
   ('variety', nix_variety),
   ('varscan', nix_varscan),
   ('varunastra', nix_varunastra),
+  ('vastai', nix_vastai),
+  ('vatprism', nix_vatprism),
   ('vault', nix_vault),
+  ('vault-bin', nix_vault_bin),
+  ('vault-medusa', nix_vault_medusa),
+  ('vault-ssh-plus', nix_vault_ssh_plus),
+  ('vault-tasks', nix_vault_tasks),
+  ('vault-unseal', nix_vault_unseal),
+  ('vaultenv', nix_vaultenv),
+  ('vaultwarden', nix_vaultwarden),
+  ('vaultwarden-webvault', nix_vaultwarden_webvault),
+  ('vazir-code-font', nix_vazir_code_font),
+  ('vazirmatn', nix_vazirmatn),
+  ('vbindiff', nix_vbindiff),
+  ('vboot-utils', nix_vboot_utils),
+  ('vc4-newlib', nix_vc4_newlib),
+  ('vcal', nix_vcal),
+  ('vcard', nix_vcard),
+  ('vcard-viewer', nix_vcard_viewer),
   ('vcd_parser', nix_vcd_parser),
   ('vcdimager', nix_vcdimager),
   ('vcg', nix_vcg),
@@ -61114,6 +61161,7 @@ PACKAGES: Map[str, Package] = Map([
   ('visitors', nix_visitors),
   ('visitors-20251010', nix_visitors_20251010),
   ('viskores', nix_viskores),
+  ('visualboyadvance-m', nix_visualboyadvance_m),
   ('vkbasalt-cli', nix_vkbasalt_cli),
   ('vl-convert-python', nix_vl_convert_python),
   ('vlc', nix_vlc),

@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_HsOpenSSL import nix_HsOpenSSL
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_network import nix_network
 
 nix_HsOpenSSL_x509_system = package(
   name='HsOpenSSL-x509-system',
@@ -18,6 +20,8 @@ nix_HsOpenSSL_x509_system = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_HsOpenSSL,
+    nix_ghc,
+    nix_network,
   ),
   impure_host_toolchain=True,
   synopsis="Use the system's native CA certificate store with HsOpenSSL",
