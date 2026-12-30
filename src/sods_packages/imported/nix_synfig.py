@@ -20,6 +20,61 @@ from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_mlt import nix_mlt
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_HTTP_Cookies import nix_HTTP_Cookies
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_synfig = package(
   name='synfig',
@@ -51,6 +106,61 @@ nix_synfig = package(
     nix_mlt,
     nix_ffmpeg,
     nix_imagemagick,
+    nix_krb5,
+    nix_perl,
+    nix_libtool,
+    nix_WWW_RobotRules,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_libice,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_Net_HTTP,
+    nix_curl,
+    nix_LWP_MediaTypes,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_HTTP_Cookies,
+    nix_brotli,
+    nix_Compress_Raw_Zlib,
+    nix_IO_HTML,
+    nix_imath,
+    nix_libx11,
+    nix_libxt,
+    nix_libssh2,
+    nix_HTTP_Negotiate,
+    nix_libpsl,
+    nix_Try_Tiny,
+    nix_libwww_perl,
+    nix_graphite2,
+    nix_autoconf,
+    nix_libwebp,
+    nix_Encode_Locale,
+    nix_File_Listing,
+    nix_IO_Compress,
+    nix_nghttp2,
+    nix_MIME_Base32,
+    nix_TimeDate,
+    nix_Clone,
+    nix_ngtcp2,
+    nix_XML_Parser,
+    nix_lcms2,
+    nix_automake,
+    nix_openssl,
+    nix_URI,
+    nix_glib,
+    nix_xorgproto,
+    nix_HTML_Parser,
+    nix_nghttp3,
+    nix_HTTP_Date,
+    nix_HTTP_CookieJar,
+    nix_HTML_Tagset,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='',

@@ -88792,6 +88792,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hyperlink"
   },
+  "hyperlink-21.0.0": {
+    "attr": "dependency:/nix/store/m6df9w1n01njpbwphfdiv6908cs21wpc-python3.14-hyperlink-21.0.0.drv",
+    "module": "nix_hyperlink_21_0_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hyperlink_21_0_0"
+  },
   "hyperpotamus": {
     "attr": "hyperpotamus",
     "module": "nix_hyperpotamus",
@@ -136945,6 +136951,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pem"
   },
+  "pem-26.1.0": {
+    "attr": "dependency:/nix/store/c5xchpjxmdl2vx0zsggw9yqgkgsrlci8-python3.14-pem-26.1.0.drv",
+    "module": "nix_pem_26_1_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pem_26_1_0"
+  },
   "pencil": {
     "attr": "pencil",
     "module": "nix_pencil",
@@ -148622,6 +148634,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtfeedback"
   },
+  "qtforkawesome": {
+    "attr": "dependency:/nix/store/5hrs3c5x4c5sc48m1gkdsh7y34zzr2fv-qtforkawesome-0.3.4.drv",
+    "module": "nix_qtforkawesome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtforkawesome"
+  },
   "qtgraphicaleffects": {
     "attr": "dependency:/nix/store/cwl1jp213mrka5yapavn85pn8x33idh6-qtgraphicaleffects-5.15.19.drv",
     "module": "nix_qtgraphicaleffects",
@@ -148897,6 +148915,12 @@
     "module": "nix_qttranslations",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qttranslations"
+  },
+  "qtutilities": {
+    "attr": "dependency:/nix/store/cc66sllk08frh8lrby4c52p3wypp4z26-qtutilities-6.24.0.drv",
+    "module": "nix_qtutilities",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtutilities"
   },
   "qtvirtualkeyboard": {
     "attr": "dependency:/nix/store/rdgh3zgrqad3191zxlx29gc3y6b8b4gh-qtvirtualkeyboard-6.12.1.drv",
@@ -170274,6 +170298,82 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_synchrony"
   },
+  "syncpack": {
+    "attr": "syncpack",
+    "module": "nix_syncpack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncpack"
+  },
+  "syncplay": {
+    "aliases": [
+      "syncplay-nogui"
+    ],
+    "attr": "syncplay",
+    "module": "nix_syncplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncplay"
+  },
+  "syncrclone": {
+    "attr": "syncrclone",
+    "module": "nix_syncrclone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncrclone"
+  },
+  "syncstorage-rs": {
+    "aliases": [
+      "syncstorage-rs-mysql",
+      "syncstorage-rs-pgsql"
+    ],
+    "attr": "syncstorage-rs",
+    "module": "nix_syncstorage_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncstorage_rs"
+  },
+  "syncterm": {
+    "attr": "syncterm",
+    "module": "nix_syncterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncterm"
+  },
+  "syncthing": {
+    "attr": "syncthing",
+    "module": "nix_syncthing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncthing"
+  },
+  "syncthing-discovery": {
+    "attr": "syncthing-discovery",
+    "module": "nix_syncthing_discovery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncthing_discovery"
+  },
+  "syncthing-relay": {
+    "attr": "syncthing-relay",
+    "module": "nix_syncthing_relay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncthing_relay"
+  },
+  "syncthingtray": {
+    "aliases": [
+      "syncthingtray-minimal"
+    ],
+    "attr": "syncthingtray",
+    "module": "nix_syncthingtray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncthingtray"
+  },
+  "syncyomi": {
+    "attr": "syncyomi",
+    "module": "nix_syncyomi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syncyomi"
+  },
+  "syndicate-server": {
+    "attr": "syndicate-server",
+    "module": "nix_syndicate_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syndicate_server"
+  },
   "syndication": {
     "attr": "dependency:/nix/store/72nw2f2g0r45yvxg2xcljgfkbny28zni-syndication-6.33.0.drv",
     "module": "nix_syndication",
@@ -170281,16 +170381,55 @@
     "variable": "nix_syndication"
   },
   "syndication-domination": {
-    "attr": "dependency:/nix/store/01920jpyih5nrmqy4m9hd6ddlc9nqnk2-syndication-domination-1.0-unstable-2023-03-25.drv",
+    "attr": "syndication-domination",
     "module": "nix_syndication_domination",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_syndication_domination"
+  },
+  "synergy": {
+    "aliases": [
+      "synergyWithoutGUI"
+    ],
+    "attr": "synergy",
+    "module": "nix_synergy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synergy"
   },
   "synfig": {
     "attr": "dependency:/nix/store/80ma4rqnlnlzd2i61l1040chp9lr2075-synfig-1.5.5.drv",
     "module": "nix_synfig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_synfig"
+  },
+  "synfigstudio": {
+    "attr": "synfigstudio",
+    "module": "nix_synfigstudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synfigstudio"
+  },
+  "synology-cloud-sync-decryption-tool": {
+    "attr": "synology-cloud-sync-decryption-tool",
+    "module": "nix_synology_cloud_sync_decryption_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synology_cloud_sync_decryption_tool"
+  },
+  "synology-drive-client": {
+    "attr": "synology-drive-client",
+    "module": "nix_synology_drive_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synology_drive_client"
+  },
+  "syntaqlite": {
+    "attr": "syntaqlite",
+    "module": "nix_syntaqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syntaqlite"
+  },
+  "syntax": {
+    "attr": "syntax",
+    "module": "nix_syntax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syntax"
   },
   "syntax-highlighting": {
     "attr": "dependency:/nix/store/8c285nwm82wi57awdm3z85vbsxfy6yl6-syntax-highlighting-6.33.0.drv",

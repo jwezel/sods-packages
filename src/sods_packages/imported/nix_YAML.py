@@ -8,6 +8,8 @@ from sods_packages.imported.nix_Test_Base import nix_Test_Base
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_YAML import nix_Test_YAML
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Spiffy import nix_Spiffy
 
 nix_YAML = package(
   name='YAML',
@@ -25,6 +27,8 @@ nix_YAML = package(
     nix_perl,
     nix_Test_YAML,
     nix_Test_Deep,
+    nix_libxcrypt,
+    nix_Spiffy,
   ),
   impure_host_toolchain=True,
   synopsis="YAML Ain't Markup Language (tm)",

@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_Test_Base import nix_Test_Base
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Spiffy import nix_Spiffy
 
 nix_Test_YAML = package(
   name='Test-YAML',
@@ -21,6 +23,8 @@ nix_Test_YAML = package(
   inputs=(
     nix_Test_Base,
     nix_perl,
+    nix_libxcrypt,
+    nix_Spiffy,
   ),
   impure_host_toolchain=True,
   synopsis='Testing Module for YAML Implementations',

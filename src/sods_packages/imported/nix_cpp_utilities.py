@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_cppunit import nix_cppunit
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cpp_utilities = package(
   name='cpp-utilities',
@@ -19,6 +20,7 @@ nix_cpp_utilities = package(
   build_system=cmake_build_system,
   inputs=(
     nix_cppunit,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Common C++ classes and routines used by @Martchus' applications featuring argument parser, IO and conversion utilities",

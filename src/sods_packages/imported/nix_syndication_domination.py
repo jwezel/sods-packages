@@ -9,6 +9,8 @@ from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_html_tidy import nix_html_tidy
 from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_syndication_domination = package(
   name='syndication-domination',
@@ -27,6 +29,8 @@ nix_syndication_domination = package(
     nix_html_tidy,
     nix_pybind11,
     nix_python3,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='RSS/Atom parser written in C++ with Python binding',

@@ -14520,6 +14520,7 @@ from sods_packages.imported.nix_hyperhdr import nix_hyperhdr
 from sods_packages.imported.nix_hyperion_ng import nix_hyperion_ng
 from sods_packages.imported.nix_hyperledger_fabric import nix_hyperledger_fabric
 from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_hyperlink_21_0_0 import nix_hyperlink_21_0_0
 from sods_packages.imported.nix_hyperpotamus import nix_hyperpotamus
 from sods_packages.imported.nix_hyperrogue import nix_hyperrogue
 from sods_packages.imported.nix_hyperscrypt import nix_hyperscrypt
@@ -22308,6 +22309,7 @@ from sods_packages.imported.nix_pekwm import nix_pekwm
 from sods_packages.imported.nix_pelican_panel import nix_pelican_panel
 from sods_packages.imported.nix_pelican_wings import nix_pelican_wings
 from sods_packages.imported.nix_pem import nix_pem
+from sods_packages.imported.nix_pem_26_1_0 import nix_pem_26_1_0
 from sods_packages.imported.nix_pencil import nix_pencil
 from sods_packages.imported.nix_pencil2d import nix_pencil2d
 from sods_packages.imported.nix_pendulum import nix_pendulum
@@ -24214,6 +24216,7 @@ from sods_packages.imported.nix_qtemu import nix_qtemu
 from sods_packages.imported.nix_qtengine import nix_qtengine
 from sods_packages.imported.nix_qtest import nix_qtest
 from sods_packages.imported.nix_qtfeedback import nix_qtfeedback
+from sods_packages.imported.nix_qtforkawesome import nix_qtforkawesome
 from sods_packages.imported.nix_qtgraphicaleffects import nix_qtgraphicaleffects
 from sods_packages.imported.nix_qtgraphs import nix_qtgraphs
 from sods_packages.imported.nix_qtgreet import nix_qtgreet
@@ -24260,6 +24263,7 @@ from sods_packages.imported.nix_qtsvg_6_12_1 import nix_qtsvg_6_12_1
 from sods_packages.imported.nix_qttools import nix_qttools
 from sods_packages.imported.nix_qttools_6_12_1 import nix_qttools_6_12_1
 from sods_packages.imported.nix_qttranslations import nix_qttranslations
+from sods_packages.imported.nix_qtutilities import nix_qtutilities
 from sods_packages.imported.nix_qtvirtualkeyboard import nix_qtvirtualkeyboard
 from sods_packages.imported.nix_qtwayland import nix_qtwayland
 from sods_packages.imported.nix_qtwayland_5_15_19 import nix_qtwayland_5_15_19
@@ -27744,9 +27748,26 @@ from sods_packages.imported.nix_synapse_admin import nix_synapse_admin
 from sods_packages.imported.nix_synapse_bt import nix_synapse_bt
 from sods_packages.imported.nix_synchronizer import nix_synchronizer
 from sods_packages.imported.nix_synchrony import nix_synchrony
+from sods_packages.imported.nix_syncpack import nix_syncpack
+from sods_packages.imported.nix_syncplay import nix_syncplay
+from sods_packages.imported.nix_syncrclone import nix_syncrclone
+from sods_packages.imported.nix_syncstorage_rs import nix_syncstorage_rs
+from sods_packages.imported.nix_syncterm import nix_syncterm
+from sods_packages.imported.nix_syncthing import nix_syncthing
+from sods_packages.imported.nix_syncthing_discovery import nix_syncthing_discovery
+from sods_packages.imported.nix_syncthing_relay import nix_syncthing_relay
+from sods_packages.imported.nix_syncthingtray import nix_syncthingtray
+from sods_packages.imported.nix_syncyomi import nix_syncyomi
+from sods_packages.imported.nix_syndicate_server import nix_syndicate_server
 from sods_packages.imported.nix_syndication import nix_syndication
 from sods_packages.imported.nix_syndication_domination import nix_syndication_domination
+from sods_packages.imported.nix_synergy import nix_synergy
 from sods_packages.imported.nix_synfig import nix_synfig
+from sods_packages.imported.nix_synfigstudio import nix_synfigstudio
+from sods_packages.imported.nix_synology_cloud_sync_decryption_tool import nix_synology_cloud_sync_decryption_tool
+from sods_packages.imported.nix_synology_drive_client import nix_synology_drive_client
+from sods_packages.imported.nix_syntaqlite import nix_syntaqlite
+from sods_packages.imported.nix_syntax import nix_syntax
 from sods_packages.imported.nix_syntax_highlighting import nix_syntax_highlighting
 from sods_packages.imported.nix_syrupy import nix_syrupy
 from sods_packages.imported.nix_sysfsutils import nix_sysfsutils
@@ -43265,6 +43286,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hyperion.ng', nix_hyperion_ng),
   ('hyperledger-fabric', nix_hyperledger_fabric),
   ('hyperlink', nix_hyperlink),
+  ('hyperlink-21.0.0', nix_hyperlink_21_0_0),
   ('hyperpotamus', nix_hyperpotamus),
   ('hyperrogue', nix_hyperrogue),
   ('hyperscrypt', nix_hyperscrypt),
@@ -51053,6 +51075,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pelican-panel', nix_pelican_panel),
   ('pelican-wings', nix_pelican_wings),
   ('pem', nix_pem),
+  ('pem-26.1.0', nix_pem_26_1_0),
   ('pencil', nix_pencil),
   ('pencil2d', nix_pencil2d),
   ('pendulum', nix_pendulum),
@@ -52959,6 +52982,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtengine', nix_qtengine),
   ('qtest', nix_qtest),
   ('qtfeedback', nix_qtfeedback),
+  ('qtforkawesome', nix_qtforkawesome),
   ('qtgraphicaleffects', nix_qtgraphicaleffects),
   ('qtgraphs', nix_qtgraphs),
   ('qtgreet', nix_qtgreet),
@@ -53005,6 +53029,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qttools', nix_qttools),
   ('qttools-6.12.1', nix_qttools_6_12_1),
   ('qttranslations', nix_qttranslations),
+  ('qtutilities', nix_qtutilities),
   ('qtvirtualkeyboard', nix_qtvirtualkeyboard),
   ('qtwayland', nix_qtwayland),
   ('qtwayland-5.15.19', nix_qtwayland_5_15_19),
@@ -56489,9 +56514,26 @@ PACKAGES: Map[str, Package] = Map([
   ('synapse-bt', nix_synapse_bt),
   ('synchronizer', nix_synchronizer),
   ('synchrony', nix_synchrony),
+  ('syncpack', nix_syncpack),
+  ('syncplay', nix_syncplay),
+  ('syncrclone', nix_syncrclone),
+  ('syncstorage-rs', nix_syncstorage_rs),
+  ('syncterm', nix_syncterm),
+  ('syncthing', nix_syncthing),
+  ('syncthing-discovery', nix_syncthing_discovery),
+  ('syncthing-relay', nix_syncthing_relay),
+  ('syncthingtray', nix_syncthingtray),
+  ('syncyomi', nix_syncyomi),
+  ('syndicate-server', nix_syndicate_server),
   ('syndication', nix_syndication),
   ('syndication-domination', nix_syndication_domination),
+  ('synergy', nix_synergy),
   ('synfig', nix_synfig),
+  ('synfigstudio', nix_synfigstudio),
+  ('synology-cloud-sync-decryption-tool', nix_synology_cloud_sync_decryption_tool),
+  ('synology-drive-client', nix_synology_drive_client),
+  ('syntaqlite', nix_syntaqlite),
+  ('syntax', nix_syntax),
   ('syntax-highlighting', nix_syntax_highlighting),
   ('syrupy', nix_syrupy),
   ('sysfsutils', nix_sysfsutils),
