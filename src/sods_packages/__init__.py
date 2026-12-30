@@ -5,6 +5,12 @@ from __future__ import annotations
 from sods.core.values import Map
 from sods.pkgs.package import Package
 
+from sods_packages.imported.nix_addressable import nix_addressable
+from sods_packages.imported.nix_bigdecimal import nix_bigdecimal
+from sods_packages.imported.nix_ethon import nix_ethon
+from sods_packages.imported.nix_ferrum_0_18_0 import nix_ferrum_0_18_0
+from sods_packages.imported.nix_fiddle import nix_fiddle
+from sods_packages.imported.nix_get_process_mem import nix_get_process_mem
 from sods_packages.imported.nix_pkg_010editor import nix_pkg_010editor
 from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
@@ -3841,6 +3847,7 @@ from sods_packages.imported.nix_Ryujinx_LibHac_0_20_0 import nix_Ryujinx_LibHac_
 from sods_packages.imported.nix_Ryujinx_SDL2_CS import nix_Ryujinx_SDL2_CS
 from sods_packages.imported.nix_Ryujinx_Systems_Update_Common import nix_Ryujinx_Systems_Update_Common
 from sods_packages.imported.nix_Ryujinx_UpdateClient import nix_Ryujinx_UpdateClient
+from sods_packages.imported.nix_public_suffix import nix_public_suffix
 from sods_packages.imported.nix_sdl2 import nix_sdl2
 from sods_packages.imported.nix_SDL2_gfx import nix_SDL2_gfx
 from sods_packages.imported.nix_SDL2_image import nix_SDL2_image
@@ -28567,6 +28574,7 @@ from sods_packages.imported.nix_syntex import nix_syntex
 from sods_packages.imported.nix_synthesia import nix_synthesia
 from sods_packages.imported.nix_synthv1 import nix_synthv1
 from sods_packages.imported.nix_syrupy import nix_syrupy
+from sods_packages.imported.nix_sys_proctable import nix_sys_proctable
 from sods_packages.imported.nix_sysbench import nix_sysbench
 from sods_packages.imported.nix_syscall_limiter import nix_syscall_limiter
 from sods_packages.imported.nix_sysdig import nix_sysdig
@@ -29957,6 +29965,7 @@ from sods_packages.imported.nix_typeshare import nix_typeshare
 from sods_packages.imported.nix_typeshed_client import nix_typeshed_client
 from sods_packages.imported.nix_typespec import nix_typespec
 from sods_packages.imported.nix_typespeed import nix_typespeed
+from sods_packages.imported.nix_typhoeus import nix_typhoeus
 from sods_packages.imported.nix_typical import nix_typical
 from sods_packages.imported.nix_typing import nix_typing
 from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
@@ -31175,6 +31184,7 @@ from sods_packages.imported.nix_webmesh import nix_webmesh
 from sods_packages.imported.nix_webob import nix_webob
 from sods_packages.imported.nix_webp_pixbuf_loader import nix_webp_pixbuf_loader
 from sods_packages.imported.nix_webpack_cli import nix_webpack_cli
+from sods_packages.imported.nix_webrick import nix_webrick
 from sods_packages.imported.nix_webrtc_audio_processing import nix_webrtc_audio_processing
 from sods_packages.imported.nix_webrtc_audio_processing_0_3_1 import nix_webrtc_audio_processing_0_3_1
 from sods_packages.imported.nix_webrtcvad import nix_webrtcvad
@@ -31182,6 +31192,8 @@ from sods_packages.imported.nix_websecprobe import nix_websecprobe
 from sods_packages.imported.nix_websocat import nix_websocat
 from sods_packages.imported.nix_websocket import nix_websocket
 from sods_packages.imported.nix_websocket_client import nix_websocket_client
+from sods_packages.imported.nix_websocket_driver import nix_websocket_driver
+from sods_packages.imported.nix_websocket_extensions import nix_websocket_extensions
 from sods_packages.imported.nix_websocketd import nix_websocketd
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_websockets_0_13_0_0 import nix_websockets_0_13_0_0
@@ -31500,6 +31512,7 @@ from sods_packages.imported.nix_wpm import nix_wpm
 from sods_packages.imported.nix_wpprobe import nix_wpprobe
 from sods_packages.imported.nix_wprecon import nix_wprecon
 from sods_packages.imported.nix_wprs import nix_wprs
+from sods_packages.imported.nix_wpscan import nix_wpscan
 from sods_packages.imported.nix_wqy_microhei import nix_wqy_microhei
 from sods_packages.imported.nix_wqy_zenhei import nix_wqy_zenhei
 from sods_packages.imported.nix_wraith import nix_wraith
@@ -31734,6 +31747,7 @@ from sods_packages.imported.nix_xmldiff import nix_xmldiff
 from sods_packages.imported.nix_xmlgen import nix_xmlgen
 from sods_packages.imported.nix_xmlm import nix_xmlm
 from sods_packages.imported.nix_xmlplaylist import nix_xmlplaylist
+from sods_packages.imported.nix_xmlrpc import nix_xmlrpc
 from sods_packages.imported.nix_xmlrpc_c import nix_xmlrpc_c
 from sods_packages.imported.nix_xmlschema import nix_xmlschema
 from sods_packages.imported.nix_xmlsec import nix_xmlsec
@@ -31827,6 +31841,7 @@ from sods_packages.imported.nix_xxhash_3_8_1 import nix_xxhash_3_8_1
 from sods_packages.imported.nix_xylib import nix_xylib
 from sods_packages.imported.nix_xyzservices import nix_xyzservices
 from sods_packages.imported.nix_yajl import nix_yajl
+from sods_packages.imported.nix_yajl_ruby import nix_yajl_ruby
 from sods_packages.imported.nix_yaml import nix_yaml
 from sods_packages.imported.nix_yaml_3_2_0 import nix_yaml_3_2_0
 from sods_packages.imported.nix_yaml_cpp import nix_yaml_cpp
@@ -37356,6 +37371,7 @@ PACKAGES: Map[str, Package] = Map([
   ('addic7ed-cli', nix_addic7ed_cli),
   ('addlicense', nix_addlicense),
   ('addr-book-combine', nix_addr_book_combine),
+  ('addressable', nix_addressable),
   ('addwater', nix_addwater),
   ('adementary-theme', nix_adementary_theme),
   ('adenum', nix_adenum),
@@ -38937,6 +38953,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bifrost', nix_bifrost),
   ('bifunctors', nix_bifunctors),
   ('bigarray-compat', nix_bigarray_compat),
+  ('bigdecimal', nix_bigdecimal),
   ('bigloo', nix_bigloo),
   ('biglybt', nix_biglybt),
   ('bign-handheld-thumbnailer', nix_bign_handheld_thumbnailer),
@@ -43278,6 +43295,7 @@ PACKAGES: Map[str, Package] = Map([
   ('etherguard', nix_etherguard),
   ('ethernet', nix_ethernet),
   ('etherpad-lite', nix_etherpad_lite),
+  ('ethon', nix_ethon),
   ('ethq', nix_ethq),
   ('ethr', nix_ethr),
   ('ethtool', nix_ethtool),
@@ -43717,6 +43735,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ferrishot', nix_ferrishot),
   ('ferron', nix_ferron),
   ('ferrum', nix_ferrum),
+  ('ferrum-0.18.0', nix_ferrum_0_18_0),
   ('fertilizer', nix_fertilizer),
   ('fet-sh', nix_fet_sh),
   ('fetch', nix_fetch),
@@ -43784,6 +43803,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fiche', nix_fiche),
   ('fichub-cli', nix_fichub_cli),
   ('ficsit-cli', nix_ficsit_cli),
+  ('fiddle', nix_fiddle),
   ('fiddler-everywhere', nix_fiddler_everywhere),
   ('fider', nix_fider),
   ('fido2', nix_fido2),
@@ -44835,6 +44855,7 @@ PACKAGES: Map[str, Package] = Map([
   ('get-graphql-schema', nix_get_graphql_schema),
   ('get-video-properties', nix_get_video_properties),
   ('get_iplayer', nix_get_iplayer),
+  ('get_process_mem', nix_get_process_mem),
   ('getdata', nix_getdata),
   ('getdns', nix_getdns),
   ('getdp', nix_getdp),
@@ -56255,6 +56276,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ptyxis', nix_ptyxis),
   ('public-inbox', nix_public_inbox),
   ('public-sans', nix_public_sans),
+  ('public_suffix', nix_public_suffix),
   ('publicsuffix-list', nix_publicsuffix_list),
   ('publii', nix_publii),
   ('pubs', nix_pubs),
@@ -60517,6 +60539,7 @@ PACKAGES: Map[str, Package] = Map([
   ('synthesia', nix_synthesia),
   ('synthv1', nix_synthv1),
   ('syrupy', nix_syrupy),
+  ('sys-proctable', nix_sys_proctable),
   ('sysbench', nix_sysbench),
   ('syscall_limiter', nix_syscall_limiter),
   ('sysdig', nix_sysdig),
@@ -61907,6 +61930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('typeshed-client', nix_typeshed_client),
   ('typespec', nix_typespec),
   ('typespeed', nix_typespeed),
+  ('typhoeus', nix_typhoeus),
   ('typical', nix_typical),
   ('typing', nix_typing),
   ('typing-extensions', nix_typing_extensions),
@@ -63125,6 +63149,7 @@ PACKAGES: Map[str, Package] = Map([
   ('webob', nix_webob),
   ('webp-pixbuf-loader', nix_webp_pixbuf_loader),
   ('webpack-cli', nix_webpack_cli),
+  ('webrick', nix_webrick),
   ('webrtc-audio-processing', nix_webrtc_audio_processing),
   ('webrtc-audio-processing-0.3.1', nix_webrtc_audio_processing_0_3_1),
   ('webrtcvad', nix_webrtcvad),
@@ -63132,6 +63157,8 @@ PACKAGES: Map[str, Package] = Map([
   ('websocat', nix_websocat),
   ('websocket++', nix_websocket),
   ('websocket-client', nix_websocket_client),
+  ('websocket-driver', nix_websocket_driver),
+  ('websocket-extensions', nix_websocket_extensions),
   ('websocketd', nix_websocketd),
   ('websockets', nix_websockets),
   ('websockets-0.13.0.0', nix_websockets_0_13_0_0),
@@ -63450,6 +63477,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wpprobe', nix_wpprobe),
   ('wprecon', nix_wprecon),
   ('wprs', nix_wprs),
+  ('wpscan', nix_wpscan),
   ('wqy-microhei', nix_wqy_microhei),
   ('wqy-zenhei', nix_wqy_zenhei),
   ('wraith', nix_wraith),
@@ -63684,6 +63712,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xmlgen', nix_xmlgen),
   ('xmlm', nix_xmlm),
   ('xmlplaylist', nix_xmlplaylist),
+  ('xmlrpc', nix_xmlrpc),
   ('xmlrpc-c', nix_xmlrpc_c),
   ('xmlschema', nix_xmlschema),
   ('xmlsec', nix_xmlsec),
@@ -63777,6 +63806,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xylib', nix_xylib),
   ('xyzservices', nix_xyzservices),
   ('yajl', nix_yajl),
+  ('yajl-ruby', nix_yajl_ruby),
   ('yaml', nix_yaml),
   ('yaml-3.2.0', nix_yaml_3_2_0),
   ('yaml-cpp', nix_yaml_cpp),
