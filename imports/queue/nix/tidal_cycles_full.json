@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "tidal-cycles-full",
   "error": "tidal-cycles-full: missing source metadata",
+  "last_triage_at": "2026-12-30T05:09:16Z",
+  "last_triage_error": "tidal-cycles-full is a source-less symlinkJoin meta-package that only aggregates shell wrappers around haskellPackages.ghcWithPackages(tidal), SuperDirt quarks, and supercollider-with-sc3-plugins; it has no upstream source/URL of its own. The importer retry still reports 'missing source metadata', and there is no unwrapped/originalSrc sibling with a fetchable source. Building it would require importing and building the haskellPackages tidal (ghcWithTidal) environment and supercollider dependency chain, plus the dirt-samples/vowel/superdirt quarks, rather than a compact manual package.",
   "metadata": {
     "attr": "tidal-cycles-full",
     "availableOnHost": true,
@@ -97,5 +100,5 @@
     "version": "1.10.3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
