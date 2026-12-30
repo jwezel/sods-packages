@@ -28383,11 +28383,36 @@ from sods_packages.imported.nix_textlint_plugin_org import nix_textlint_plugin_o
 from sods_packages.imported.nix_textlint_rule_abbr_within_parentheses import nix_textlint_rule_abbr_within_parentheses
 from sods_packages.imported.nix_textlint_rule_alex import nix_textlint_rule_alex
 from sods_packages.imported.nix_textlint_rule_common_misspellings import nix_textlint_rule_common_misspellings
+from sods_packages.imported.nix_textlint_rule_diacritics import nix_textlint_rule_diacritics
+from sods_packages.imported.nix_textlint_rule_en_max_word_count import nix_textlint_rule_en_max_word_count
 from sods_packages.imported.nix_textlint_rule_helper import nix_textlint_rule_helper
+from sods_packages.imported.nix_textlint_rule_max_comma import nix_textlint_rule_max_comma
+from sods_packages.imported.nix_textlint_rule_no_start_duplicated_conjunction import nix_textlint_rule_no_start_duplicated_conjunction
+from sods_packages.imported.nix_textlint_rule_period_in_list_item import nix_textlint_rule_period_in_list_item
+from sods_packages.imported.nix_textlint_rule_preset_ai_words_ja import nix_textlint_rule_preset_ai_words_ja
+from sods_packages.imported.nix_textlint_rule_preset_ja_spacing import nix_textlint_rule_preset_ja_spacing
+from sods_packages.imported.nix_textlint_rule_preset_ja_technical_writing import nix_textlint_rule_preset_ja_technical_writing
+from sods_packages.imported.nix_textlint_rule_prh import nix_textlint_rule_prh
+from sods_packages.imported.nix_textlint_rule_stop_words import nix_textlint_rule_stop_words
+from sods_packages.imported.nix_textlint_rule_terminology import nix_textlint_rule_terminology
+from sods_packages.imported.nix_textlint_rule_unexpanded_acronym import nix_textlint_rule_unexpanded_acronym
+from sods_packages.imported.nix_textlint_rule_write_good import nix_textlint_rule_write_good
+from sods_packages.imported.nix_textlsp import nix_textlsp
+from sods_packages.imported.nix_textpieces import nix_textpieces
+from sods_packages.imported.nix_textplots import nix_textplots
+from sods_packages.imported.nix_textql import nix_textql
+from sods_packages.imported.nix_textsnatcher import nix_textsnatcher
 from sods_packages.imported.nix_textstat import nix_textstat
 from sods_packages.imported.nix_textual import nix_textual
+from sods_packages.imported.nix_texture_synthesis import nix_texture_synthesis
+from sods_packages.imported.nix_texturepacker import nix_texturepacker
 from sods_packages.imported.nix_textutils import nix_textutils
 from sods_packages.imported.nix_textutils_kernel import nix_textutils_kernel
+from sods_packages.imported.nix_texworks import nix_texworks
+from sods_packages.imported.nix_teyjus import nix_teyjus
+from sods_packages.imported.nix_tf import nix_tf
+from sods_packages.imported.nix_tf_summarize import nix_tf_summarize
+from sods_packages.imported.nix_tfautomv import nix_tfautomv
 from sods_packages.imported.nix_tftpy import nix_tftpy
 from sods_packages.imported.nix_tg_owt import nix_tg_owt
 from sods_packages.imported.nix_tg_owt_0_unstable_2026_12_09 import nix_tg_owt_0_unstable_2026_12_09
@@ -57640,11 +57665,36 @@ PACKAGES: Map[str, Package] = Map([
   ('textlint-rule-abbr-within-parentheses', nix_textlint_rule_abbr_within_parentheses),
   ('textlint-rule-alex', nix_textlint_rule_alex),
   ('textlint-rule-common-misspellings', nix_textlint_rule_common_misspellings),
+  ('textlint-rule-diacritics', nix_textlint_rule_diacritics),
+  ('textlint-rule-en-max-word-count', nix_textlint_rule_en_max_word_count),
   ('textlint-rule-helper', nix_textlint_rule_helper),
+  ('textlint-rule-max-comma', nix_textlint_rule_max_comma),
+  ('textlint-rule-no-start-duplicated-conjunction', nix_textlint_rule_no_start_duplicated_conjunction),
+  ('textlint-rule-period-in-list-item', nix_textlint_rule_period_in_list_item),
+  ('textlint-rule-preset-ai-words-ja', nix_textlint_rule_preset_ai_words_ja),
+  ('textlint-rule-preset-ja-spacing', nix_textlint_rule_preset_ja_spacing),
+  ('textlint-rule-preset-ja-technical-writing', nix_textlint_rule_preset_ja_technical_writing),
+  ('textlint-rule-prh', nix_textlint_rule_prh),
+  ('textlint-rule-stop-words', nix_textlint_rule_stop_words),
+  ('textlint-rule-terminology', nix_textlint_rule_terminology),
+  ('textlint-rule-unexpanded-acronym', nix_textlint_rule_unexpanded_acronym),
+  ('textlint-rule-write-good', nix_textlint_rule_write_good),
+  ('textlsp', nix_textlsp),
+  ('textpieces', nix_textpieces),
+  ('textplots', nix_textplots),
+  ('textql', nix_textql),
+  ('textsnatcher', nix_textsnatcher),
   ('textstat', nix_textstat),
   ('textual', nix_textual),
+  ('texture-synthesis', nix_texture_synthesis),
+  ('texturepacker', nix_texturepacker),
   ('textutils', nix_textutils),
   ('textutils_kernel', nix_textutils_kernel),
+  ('texworks', nix_texworks),
+  ('teyjus', nix_teyjus),
+  ('tf', nix_tf),
+  ('tf-summarize', nix_tf_summarize),
+  ('tfautomv', nix_tfautomv),
   ('tftpy', nix_tftpy),
   ('tg_owt', nix_tg_owt),
   ('tg_owt-0-unstable-2026-12-09', nix_tg_owt_0_unstable_2026_12_09),

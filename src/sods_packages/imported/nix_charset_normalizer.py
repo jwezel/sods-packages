@@ -11,6 +11,15 @@ from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_librt import nix_librt
+from sods_packages.imported.nix_ast_serialize import nix_ast_serialize
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mypy import nix_mypy
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_charset_normalizer = package(
   name='charset-normalizer',
@@ -32,6 +41,15 @@ nix_charset_normalizer = package(
     nix_wheel,
     nix_installer,
     nix_flit_core,
+    nix_pygments,
+    nix_pluggy,
+    nix_mypy_extensions,
+    nix_librt,
+    nix_ast_serialize,
+    nix_iniconfig,
+    nix_mypy,
+    nix_pathspec,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Python module for encoding and language detection',

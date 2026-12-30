@@ -174255,11 +174255,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textlint_rule_common_misspellings"
   },
+  "textlint-rule-diacritics": {
+    "attr": "textlint-rule-diacritics",
+    "module": "nix_textlint_rule_diacritics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_diacritics"
+  },
+  "textlint-rule-en-max-word-count": {
+    "attr": "textlint-rule-en-max-word-count",
+    "module": "nix_textlint_rule_en_max_word_count",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_en_max_word_count"
+  },
   "textlint-rule-helper": {
     "attr": "dependency:/nix/store/v8m7kr2z3q6p053i3n7zgy0hb8q64xrp-textlint-rule-helper-2.3.1.drv",
     "module": "nix_textlint_rule_helper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textlint_rule_helper"
+  },
+  "textlint-rule-max-comma": {
+    "attr": "textlint-rule-max-comma",
+    "module": "nix_textlint_rule_max_comma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_max_comma"
+  },
+  "textlint-rule-no-start-duplicated-conjunction": {
+    "attr": "textlint-rule-no-start-duplicated-conjunction",
+    "module": "nix_textlint_rule_no_start_duplicated_conjunction",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_no_start_duplicated_conjunction"
+  },
+  "textlint-rule-period-in-list-item": {
+    "attr": "textlint-rule-period-in-list-item",
+    "module": "nix_textlint_rule_period_in_list_item",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_period_in_list_item"
+  },
+  "textlint-rule-preset-ai-words-ja": {
+    "attr": "textlint-rule-preset-ai-words-ja",
+    "module": "nix_textlint_rule_preset_ai_words_ja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_preset_ai_words_ja"
+  },
+  "textlint-rule-preset-ja-spacing": {
+    "attr": "textlint-rule-preset-ja-spacing",
+    "module": "nix_textlint_rule_preset_ja_spacing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_preset_ja_spacing"
+  },
+  "textlint-rule-preset-ja-technical-writing": {
+    "attr": "textlint-rule-preset-ja-technical-writing",
+    "module": "nix_textlint_rule_preset_ja_technical_writing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_preset_ja_technical_writing"
+  },
+  "textlint-rule-prh": {
+    "attr": "textlint-rule-prh",
+    "module": "nix_textlint_rule_prh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_prh"
+  },
+  "textlint-rule-stop-words": {
+    "attr": "textlint-rule-stop-words",
+    "module": "nix_textlint_rule_stop_words",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_stop_words"
+  },
+  "textlint-rule-terminology": {
+    "attr": "textlint-rule-terminology",
+    "module": "nix_textlint_rule_terminology",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_terminology"
+  },
+  "textlint-rule-unexpanded-acronym": {
+    "attr": "textlint-rule-unexpanded-acronym",
+    "module": "nix_textlint_rule_unexpanded_acronym",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_unexpanded_acronym"
+  },
+  "textlint-rule-write-good": {
+    "attr": "textlint-rule-write-good",
+    "module": "nix_textlint_rule_write_good",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_write_good"
+  },
+  "textlsp": {
+    "attr": "textlsp",
+    "module": "nix_textlsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlsp"
+  },
+  "textpieces": {
+    "attr": "textpieces",
+    "module": "nix_textpieces",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textpieces"
+  },
+  "textplots": {
+    "attr": "textplots",
+    "module": "nix_textplots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textplots"
+  },
+  "textql": {
+    "attr": "textql",
+    "module": "nix_textql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textql"
+  },
+  "textsnatcher": {
+    "attr": "textsnatcher",
+    "module": "nix_textsnatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textsnatcher"
   },
   "textstat": {
     "attr": "dependency:/nix/store/9v7ka715i25gj0v71zgwzgaa2y6q7bh4-python3.14-textstat-0.7.13.drv",
@@ -174273,6 +174381,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textual"
   },
+  "texture-synthesis": {
+    "attr": "texture-synthesis",
+    "module": "nix_texture_synthesis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texture_synthesis"
+  },
+  "texturepacker": {
+    "attr": "texturepacker",
+    "module": "nix_texturepacker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texturepacker"
+  },
   "textutils": {
     "attr": "dependency:/nix/store/b8wyd8vlnwhmn576pcfy48hkj1shasbg-ocaml5.5.2-textutils-0.17.0.drv",
     "module": "nix_textutils",
@@ -174284,6 +174404,36 @@
     "module": "nix_textutils_kernel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textutils_kernel"
+  },
+  "texworks": {
+    "attr": "texworks",
+    "module": "nix_texworks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texworks"
+  },
+  "teyjus": {
+    "attr": "teyjus",
+    "module": "nix_teyjus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teyjus"
+  },
+  "tf": {
+    "attr": "tf",
+    "module": "nix_tf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tf"
+  },
+  "tf-summarize": {
+    "attr": "tf-summarize",
+    "module": "nix_tf_summarize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tf_summarize"
+  },
+  "tfautomv": {
+    "attr": "tfautomv",
+    "module": "nix_tfautomv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tfautomv"
   },
   "tftpy": {
     "attr": "dependency:/nix/store/2s5jyhx192jdb7h2vwwz3x2xl3472h3z-python3.14-tftpy-0.8.7.drv",

@@ -14,6 +14,14 @@ from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pysocks import nix_pysocks
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_requests = package(
   name='requests',
@@ -38,6 +46,14 @@ nix_requests = package(
     nix_nss_cacert,
     nix_wheel,
     nix_installer,
+    nix_pytest_mock,
+    nix_execnet,
+    nix_pygments,
+    nix_pluggy,
+    nix_pytest_xdist,
+    nix_iniconfig,
+    nix_pysocks,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP library for Python',
