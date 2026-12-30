@@ -30422,7 +30422,29 @@ from sods_packages.imported.nix_versitygw import nix_versitygw
 from sods_packages.imported.nix_verspec import nix_verspec
 from sods_packages.imported.nix_versus import nix_versus
 from sods_packages.imported.nix_vertcoin import nix_vertcoin
+from sods_packages.imported.nix_veryfasttree import nix_veryfasttree
+from sods_packages.imported.nix_veryl import nix_veryl
+from sods_packages.imported.nix_vesktop import nix_vesktop
+from sods_packages.imported.nix_vespa_cli import nix_vespa_cli
+from sods_packages.imported.nix_vesta import nix_vesta
+from sods_packages.imported.nix_vesta_viewer import nix_vesta_viewer
+from sods_packages.imported.nix_veusz import nix_veusz
+from sods_packages.imported.nix_vex_tui import nix_vex_tui
+from sods_packages.imported.nix_vexctl import nix_vexctl
+from sods_packages.imported.nix_vfox import nix_vfox
+from sods_packages.imported.nix_vg import nix_vg
+from sods_packages.imported.nix_vgm2x import nix_vgm2x
+from sods_packages.imported.nix_vgmplay_libvgm import nix_vgmplay_libvgm
+from sods_packages.imported.nix_vgmstream import nix_vgmstream
+from sods_packages.imported.nix_vgmtools import nix_vgmtools
+from sods_packages.imported.nix_vgmtrans import nix_vgmtrans
+from sods_packages.imported.nix_vgrep import nix_vgrep
 from sods_packages.imported.nix_vharfbuzz import nix_vharfbuzz
+from sods_packages.imported.nix_vhd2vl import nix_vhd2vl
+from sods_packages.imported.nix_vhdl_ls import nix_vhdl_ls
+from sods_packages.imported.nix_vhost_device_sound import nix_vhost_device_sound
+from sods_packages.imported.nix_vhost_device_vsock import nix_vhost_device_vsock
+from sods_packages.imported.nix_vhs import nix_vhs
 from sods_packages.imported.nix_vid_stab import nix_vid_stab
 from sods_packages.imported.nix_vigra import nix_vigra
 from sods_packages.imported.nix_vim import nix_vim
@@ -61308,7 +61330,29 @@ PACKAGES: Map[str, Package] = Map([
   ('verspec', nix_verspec),
   ('versus', nix_versus),
   ('vertcoin', nix_vertcoin),
+  ('veryfasttree', nix_veryfasttree),
+  ('veryl', nix_veryl),
+  ('vesktop', nix_vesktop),
+  ('vespa-cli', nix_vespa_cli),
+  ('vesta', nix_vesta),
+  ('vesta-viewer', nix_vesta_viewer),
+  ('veusz', nix_veusz),
+  ('vex-tui', nix_vex_tui),
+  ('vexctl', nix_vexctl),
+  ('vfox', nix_vfox),
+  ('vg', nix_vg),
+  ('vgm2x', nix_vgm2x),
+  ('vgmplay-libvgm', nix_vgmplay_libvgm),
+  ('vgmstream', nix_vgmstream),
+  ('vgmtools', nix_vgmtools),
+  ('vgmtrans', nix_vgmtrans),
+  ('vgrep', nix_vgrep),
   ('vharfbuzz', nix_vharfbuzz),
+  ('vhd2vl', nix_vhd2vl),
+  ('vhdl-ls', nix_vhdl_ls),
+  ('vhost-device-sound', nix_vhost_device_sound),
+  ('vhost-device-vsock', nix_vhost_device_vsock),
+  ('vhs', nix_vhs),
   ('vid.stab', nix_vid_stab),
   ('vigra', nix_vigra),
   ('vim', nix_vim),

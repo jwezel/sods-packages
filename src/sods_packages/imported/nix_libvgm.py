@@ -8,6 +8,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libao import nix_libao
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libvgm = package(
   name='libvgm',
@@ -26,6 +28,8 @@ nix_libvgm = package(
     nix_libao,
     nix_libpulseaudio,
     nix_alsa_lib,
+    nix_libcap,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='More modular rewrite of most components from VGMPlay',

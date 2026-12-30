@@ -186723,16 +186723,151 @@
     "variable": "nix_versus"
   },
   "vertcoin": {
+    "aliases": [
+      "vertcoind"
+    ],
     "attr": "vertcoin",
     "module": "nix_vertcoin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vertcoin"
+  },
+  "veryfasttree": {
+    "attr": "veryfasttree",
+    "module": "nix_veryfasttree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veryfasttree"
+  },
+  "veryl": {
+    "attr": "veryl",
+    "module": "nix_veryl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veryl"
+  },
+  "vesktop": {
+    "attr": "vesktop",
+    "module": "nix_vesktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vesktop"
+  },
+  "vespa-cli": {
+    "attr": "vespa-cli",
+    "module": "nix_vespa_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vespa_cli"
+  },
+  "vesta": {
+    "attr": "vesta",
+    "module": "nix_vesta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vesta"
+  },
+  "vesta-viewer": {
+    "attr": "vesta-viewer",
+    "module": "nix_vesta_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vesta_viewer"
+  },
+  "veusz": {
+    "attr": "veusz",
+    "module": "nix_veusz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_veusz"
+  },
+  "vex-tui": {
+    "attr": "vex-tui",
+    "module": "nix_vex_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vex_tui"
+  },
+  "vexctl": {
+    "attr": "vexctl",
+    "module": "nix_vexctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vexctl"
+  },
+  "vfox": {
+    "attr": "vfox",
+    "module": "nix_vfox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vfox"
+  },
+  "vg": {
+    "attr": "vg",
+    "module": "nix_vg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vg"
+  },
+  "vgm2x": {
+    "attr": "vgm2x",
+    "module": "nix_vgm2x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgm2x"
+  },
+  "vgmplay-libvgm": {
+    "attr": "vgmplay-libvgm",
+    "module": "nix_vgmplay_libvgm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgmplay_libvgm"
+  },
+  "vgmstream": {
+    "attr": "vgmstream",
+    "module": "nix_vgmstream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgmstream"
+  },
+  "vgmtools": {
+    "attr": "vgmtools",
+    "module": "nix_vgmtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgmtools"
+  },
+  "vgmtrans": {
+    "attr": "vgmtrans",
+    "module": "nix_vgmtrans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgmtrans"
+  },
+  "vgrep": {
+    "attr": "vgrep",
+    "module": "nix_vgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vgrep"
   },
   "vharfbuzz": {
     "attr": "dependency:/nix/store/r2afpszif3r7mpw6493i3cznfaynb3c3-python3.14-vharfbuzz-0.3.1.drv",
     "module": "nix_vharfbuzz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vharfbuzz"
+  },
+  "vhd2vl": {
+    "attr": "vhd2vl",
+    "module": "nix_vhd2vl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vhd2vl"
+  },
+  "vhdl-ls": {
+    "attr": "vhdl-ls",
+    "module": "nix_vhdl_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vhdl_ls"
+  },
+  "vhost-device-sound": {
+    "attr": "vhost-device-sound",
+    "module": "nix_vhost_device_sound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vhost_device_sound"
+  },
+  "vhost-device-vsock": {
+    "attr": "vhost-device-vsock",
+    "module": "nix_vhost_device_vsock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vhost_device_vsock"
+  },
+  "vhs": {
+    "attr": "vhs",
+    "module": "nix_vhs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vhs"
   },
   "vid.stab": {
     "attr": "dependency:/nix/store/rzhv65j4n4dkqwx3hzj28jdxwb2ycqg3-vid.stab-1.1.2.drv",
