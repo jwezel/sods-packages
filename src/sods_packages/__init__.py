@@ -29700,8 +29700,29 @@ from sods_packages.imported.nix_ulfius import nix_ulfius
 from sods_packages.imported.nix_ulid import nix_ulid
 from sods_packages.imported.nix_ulogd import nix_ulogd
 from sods_packages.imported.nix_ultimate_doom_builder import nix_ultimate_doom_builder
+from sods_packages.imported.nix_ultimate_oldschool_pc_font_pack import nix_ultimate_oldschool_pc_font_pack
+from sods_packages.imported.nix_ultimate_stunts import nix_ultimate_stunts
+from sods_packages.imported.nix_ultrablue_server import nix_ultrablue_server
+from sods_packages.imported.nix_ultralist import nix_ultralist
+from sods_packages.imported.nix_ultralytics import nix_ultralytics
+from sods_packages.imported.nix_ultrastar_creator import nix_ultrastar_creator
+from sods_packages.imported.nix_ultrastar_manager import nix_ultrastar_manager
+from sods_packages.imported.nix_ultrastardx import nix_ultrastardx
+from sods_packages.imported.nix_umami import nix_umami
+from sods_packages.imported.nix_umap import nix_umap
+from sods_packages.imported.nix_umbriel import nix_umbriel
+from sods_packages.imported.nix_umka_lang import nix_umka_lang
+from sods_packages.imported.nix_umlet import nix_umlet
+from sods_packages.imported.nix_umoci import nix_umoci
 from sods_packages.imported.nix_umockdev import nix_umockdev
+from sods_packages.imported.nix_umoria import nix_umoria
 from sods_packages.imported.nix_umpire import nix_umpire
+from sods_packages.imported.nix_umple import nix_umple
+from sods_packages.imported.nix_umple_lsp import nix_umple_lsp
+from sods_packages.imported.nix_umr import nix_umr
+from sods_packages.imported.nix_ums import nix_ums
+from sods_packages.imported.nix_umu_launcher_unwrapped import nix_umu_launcher_unwrapped
+from sods_packages.imported.nix_umurmur import nix_umurmur
 from sods_packages.imported.nix_unagi_chan import nix_unagi_chan
 from sods_packages.imported.nix_unbound import nix_unbound
 from sods_packages.imported.nix_unbound_exporter import nix_unbound_exporter
@@ -60020,8 +60041,29 @@ PACKAGES: Map[str, Package] = Map([
   ('ulid', nix_ulid),
   ('ulogd', nix_ulogd),
   ('ultimate-doom-builder', nix_ultimate_doom_builder),
+  ('ultimate-oldschool-pc-font-pack', nix_ultimate_oldschool_pc_font_pack),
+  ('ultimate-stunts', nix_ultimate_stunts),
+  ('ultrablue-server', nix_ultrablue_server),
+  ('ultralist', nix_ultralist),
+  ('ultralytics', nix_ultralytics),
+  ('ultrastar-creator', nix_ultrastar_creator),
+  ('ultrastar-manager', nix_ultrastar_manager),
+  ('ultrastardx', nix_ultrastardx),
+  ('umami', nix_umami),
+  ('umap', nix_umap),
+  ('umbriel', nix_umbriel),
+  ('umka-lang', nix_umka_lang),
+  ('umlet', nix_umlet),
+  ('umoci', nix_umoci),
   ('umockdev', nix_umockdev),
+  ('umoria', nix_umoria),
   ('umpire', nix_umpire),
+  ('umple', nix_umple),
+  ('umple-lsp', nix_umple_lsp),
+  ('umr', nix_umr),
+  ('ums', nix_ums),
+  ('umu-launcher-unwrapped', nix_umu_launcher_unwrapped),
+  ('umurmur', nix_umurmur),
   ('unagi-chan', nix_unagi_chan),
   ('unbound', nix_unbound),
   ('unbound_exporter', nix_unbound_exporter),

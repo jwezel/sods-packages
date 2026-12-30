@@ -182312,17 +182312,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ultimate_doom_builder"
   },
+  "ultimate-oldschool-pc-font-pack": {
+    "attr": "ultimate-oldschool-pc-font-pack",
+    "module": "nix_ultimate_oldschool_pc_font_pack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultimate_oldschool_pc_font_pack"
+  },
+  "ultimate-stunts": {
+    "attr": "ultimatestunts",
+    "module": "nix_ultimate_stunts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultimate_stunts"
+  },
+  "ultrablue-server": {
+    "attr": "ultrablue-server",
+    "module": "nix_ultrablue_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultrablue_server"
+  },
+  "ultralist": {
+    "attr": "ultralist",
+    "module": "nix_ultralist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultralist"
+  },
+  "ultralytics": {
+    "attr": "ultralytics",
+    "module": "nix_ultralytics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultralytics"
+  },
+  "ultrastar-creator": {
+    "attr": "ultrastar-creator",
+    "module": "nix_ultrastar_creator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultrastar_creator"
+  },
+  "ultrastar-manager": {
+    "attr": "ultrastar-manager",
+    "module": "nix_ultrastar_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultrastar_manager"
+  },
+  "ultrastardx": {
+    "attr": "ultrastardx",
+    "module": "nix_ultrastardx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ultrastardx"
+  },
+  "umami": {
+    "attr": "umami",
+    "module": "nix_umami",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umami"
+  },
+  "umap": {
+    "attr": "umap",
+    "module": "nix_umap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umap"
+  },
+  "umbriel": {
+    "attr": "umbriel",
+    "module": "nix_umbriel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umbriel"
+  },
+  "umka-lang": {
+    "attr": "umka-lang",
+    "module": "nix_umka_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umka_lang"
+  },
+  "umlet": {
+    "attr": "umlet",
+    "module": "nix_umlet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umlet"
+  },
+  "umoci": {
+    "attr": "umoci",
+    "module": "nix_umoci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umoci"
+  },
   "umockdev": {
-    "attr": "dependency:/nix/store/d4npz0789jchplfaakiv7v7pya291awq-umockdev-0.19.3.drv",
+    "attr": "umockdev",
     "module": "nix_umockdev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_umockdev"
   },
+  "umoria": {
+    "attr": "umoria",
+    "module": "nix_umoria",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umoria"
+  },
   "umpire": {
-    "attr": "dependency:/nix/store/75fdrn775dkfaikx5ph77j032jw9wqq0-umpire-2026.07.2.drv",
+    "attr": "umpire",
     "module": "nix_umpire",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_umpire"
+  },
+  "umple": {
+    "attr": "umple",
+    "module": "nix_umple",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umple"
+  },
+  "umple-lsp": {
+    "attr": "umple-lsp",
+    "module": "nix_umple_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umple_lsp"
+  },
+  "umr": {
+    "attr": "umr",
+    "module": "nix_umr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umr"
+  },
+  "ums": {
+    "attr": "ums",
+    "module": "nix_ums",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ums"
+  },
+  "umu-launcher-unwrapped": {
+    "attr": "umu-launcher-unwrapped",
+    "module": "nix_umu_launcher_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umu_launcher_unwrapped"
+  },
+  "umurmur": {
+    "attr": "umurmur",
+    "module": "nix_umurmur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_umurmur"
   },
   "unagi-chan": {
     "attr": "dependency:/nix/store/1lpk71svrkvl4pk4sn31cgdssy91wmbl-unagi-chan-0.4.1.4.drv",
@@ -182858,7 +182984,8 @@
       "libsmartcols",
       "logger",
       "more",
-      "mount"
+      "mount",
+      "umount"
     ],
     "attr": "dependency:/nix/store/3bsm2pviamil9addvhgsd4f7dfpk5007-util-linux-2.42.4.drv",
     "module": "nix_util_linux",
