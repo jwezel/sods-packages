@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "win-spice",
   "error": "win-spice: missing source metadata",
+  "last_triage_at": "2026-12-30T20:22:41Z",
+  "last_triage_error": "win-spice needs a compact manual package from its five Nixpkgs fetchurl sources (UsbDk x86/x64 MSI, qxl-wddm-dod zip, vdagent x86/x64 zip) plus vioserial files from virtio-win, using an MSI-capable extractor. Applied fixes: renamed the mismatched variable in sods-packages/src/sods_packages/imported/nix_terminal_size_2bfc40c2.py so the package registry imports; fixed nix_asmc_linux.py install to copy asmc into $out/bin (built successfully); rewrote nix_virtio_win.py unpack/install to extract the ISO with bsdtar from libarchive and copy it to $out (not yet rebuilt). Remaining work: rebuild virtio-win (0.1.302-1), build 7zz after the asmc-linux fix (needed for MSI extraction since SODS p7zip only builds 7za without MSI support), then add nix_win_spice.py with the five origins and manifest/registry entries and build win-spice.",
   "metadata": {
     "attr": "win-spice",
     "availableOnHost": true,
