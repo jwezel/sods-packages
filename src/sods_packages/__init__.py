@@ -29203,6 +29203,7 @@ from sods_packages.imported.nix_trexio import nix_trexio
 from sods_packages.imported.nix_trezor import nix_trezor
 from sods_packages.imported.nix_trezor_agent import nix_trezor_agent
 from sods_packages.imported.nix_trezor_suite import nix_trezor_suite
+from sods_packages.imported.nix_trezor_udev_rules import nix_trezor_udev_rules
 from sods_packages.imported.nix_trezord_go import nix_trezord_go
 from sods_packages.imported.nix_trf import nix_trf
 from sods_packages.imported.nix_tribler import nix_tribler
@@ -59213,6 +59214,7 @@ PACKAGES: Map[str, Package] = Map([
   ('trezor', nix_trezor),
   ('trezor-agent', nix_trezor_agent),
   ('trezor-suite', nix_trezor_suite),
+  ('trezor-udev-rules', nix_trezor_udev_rules),
   ('trezord-go', nix_trezord_go),
   ('trf', nix_trf),
   ('tribler', nix_tribler),
