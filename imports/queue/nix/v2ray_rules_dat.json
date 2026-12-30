@@ -1,0 +1,55 @@
+{
+  "attr": "v2ray-rules-dat",
+  "error": "v2ray-rules-dat: missing source metadata",
+  "metadata": {
+    "attr": "v2ray-rules-dat",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/dqzyiqy4ammllxhlyqx96k161is6p9b3-v2ray-rules-dat-202612112204.drv": {
+        "attr": "v2ray-rules-dat",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Enhanced edition of V2Ray rules dat files",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/dqzyiqy4ammllxhlyqx96k161is6p9b3-v2ray-rules-dat-202612112204.drv",
+        "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+        "license": "GPL-3.0-only",
+        "name": "v2ray-rules-dat-202612112204",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "v2ray-rules-dat",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "202612112204"
+      }
+    },
+    "description": "Enhanced edition of V2Ray rules dat files",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/dqzyiqy4ammllxhlyqx96k161is6p9b3-v2ray-rules-dat-202612112204.drv",
+    "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+    "license": "GPL-3.0-only",
+    "name": "v2ray-rules-dat-202612112204",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "v2ray-rules-dat",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "202612112204"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
