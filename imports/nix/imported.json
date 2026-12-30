@@ -192155,6 +192155,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_win2xcur"
   },
+  "win-spice": {
+    "attr": "win-spice",
+    "module": "nix_win_spice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_win_spice"
+  },
   "winboat": {
     "attr": "winboat",
     "module": "nix_winboat",

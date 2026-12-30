@@ -16,7 +16,7 @@ from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_re import nix_re
 
-nix_terminal_size = package(
+nix_terminal_size_2bfc40c2 = package(
   name='terminal_size',
   version='0.2.0',
   source=origin(

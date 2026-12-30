@@ -31304,6 +31304,7 @@ from sods_packages.imported.nix_wily import nix_wily
 from sods_packages.imported.nix_wimboot import nix_wimboot
 from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_win2xcur import nix_win2xcur
+from sods_packages.imported.nix_win_spice import nix_win_spice
 from sods_packages.imported.nix_winboat import nix_winboat
 from sods_packages.imported.nix_winbox import nix_winbox
 from sods_packages.imported.nix_windmill import nix_windmill
@@ -63117,6 +63118,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wimboot', nix_wimboot),
   ('wimlib', nix_wimlib),
   ('win2xcur', nix_win2xcur),
+  ('win-spice', nix_win_spice),
   ('winboat', nix_winboat),
   ('winbox', nix_winbox),
   ('windmill', nix_windmill),
