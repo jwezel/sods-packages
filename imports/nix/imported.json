@@ -81978,6 +81978,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnuradio_wrapped"
   },
+  "gnureadline": {
+    "attr": "dependency:/nix/store/cnmvlgc5k0b89cdqm7ciwpxjdzs1f38z-python3.14-gnureadline-8.3.3.drv",
+    "module": "nix_gnureadline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnureadline"
+  },
   "gnused": {
     "attr": "gnused",
     "module": "nix_gnused",
@@ -187029,22 +187035,136 @@
     "variable": "nix_vifm_full"
   },
   "vigra": {
-    "attr": "dependency:/nix/store/46c82kicic7m51l97nq7r1q1wm4ih0q4-vigra-1.12.3.drv",
+    "attr": "vigra",
     "module": "nix_vigra",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vigra"
   },
+  "viking": {
+    "attr": "viking",
+    "module": "nix_viking",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viking"
+  },
+  "vikunja": {
+    "attr": "vikunja",
+    "module": "nix_vikunja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vikunja"
+  },
+  "vikunja-desktop-2.8.0": {
+    "attr": "vikunja-desktop",
+    "module": "nix_vikunja_desktop_2_8_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vikunja_desktop_2_8_0"
+  },
+  "vikunja-frontend": {
+    "attr": "dependency:/nix/store/6aiphcr71k0z1z7zby7b4qi4ar5x0ar8-vikunja-frontend-2.8.0.drv",
+    "module": "nix_vikunja_frontend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vikunja_frontend"
+  },
+  "villain": {
+    "attr": "villain",
+    "module": "nix_villain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_villain"
+  },
   "vim": {
-    "attr": "dependency:/nix/store/2iy1y7p8cvd0wgpdnb5s4j9hr71nggdx-vim-9.2.1252.drv",
+    "attr": "vim",
     "module": "nix_vim",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vim"
   },
+  "vim-classic": {
+    "attr": "vim-classic",
+    "module": "nix_vim_classic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vim_classic"
+  },
   "vim-full": {
-    "attr": "dependency:/nix/store/przvbpp14s1m77lp2l03pxxg14f8z3g6-vim-full-9.2.1252.drv",
+    "attr": "vim-full",
     "module": "nix_vim_full",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vim_full"
+  },
+  "vim-language-server": {
+    "attr": "vim-language-server",
+    "module": "nix_vim_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vim_language_server"
+  },
+  "vim-startuptime": {
+    "attr": "vim-startuptime",
+    "module": "nix_vim_startuptime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vim_startuptime"
+  },
+  "vim-vint": {
+    "attr": "vim-vint",
+    "module": "nix_vim_vint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vim_vint"
+  },
+  "vimb": {
+    "aliases": [
+      "vimb-unwrapped"
+    ],
+    "attr": "vimb",
+    "module": "nix_vimb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimb"
+  },
+  "vimcats": {
+    "attr": "vimcats",
+    "module": "nix_vimcats",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimcats"
+  },
+  "vimdoc-language-server": {
+    "attr": "vimdoc-language-server",
+    "module": "nix_vimdoc_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimdoc_language_server"
+  },
+  "vimer": {
+    "attr": "vimer",
+    "module": "nix_vimer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimer"
+  },
+  "vimhjkl": {
+    "attr": "vimhjkl",
+    "module": "nix_vimhjkl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimhjkl"
+  },
+  "vimiv-qt": {
+    "attr": "vimiv-qt",
+    "module": "nix_vimiv_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimiv_qt"
+  },
+  "vimix-cursors": {
+    "attr": "vimix-cursors",
+    "module": "nix_vimix_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimix_cursors"
+  },
+  "vimix-icon-theme": {
+    "attr": "vimix-icon-theme",
+    "module": "nix_vimix_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimix_icon_theme"
+  },
+  "vimpager": {
+    "aliases": [
+      "vimpager-latest"
+    ],
+    "attr": "vimpager",
+    "module": "nix_vimpager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimpager"
   },
   "vine": {
     "attr": "dependency:/nix/store/6j1qswa4013v70bnx99vp57vzvgk3dms-python3.14-vine-5.1.0.drv",

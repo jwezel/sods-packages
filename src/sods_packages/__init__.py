@@ -13418,6 +13418,7 @@ from sods_packages.imported.nix_gnupg1compat import nix_gnupg1compat
 from sods_packages.imported.nix_gnuplot import nix_gnuplot
 from sods_packages.imported.nix_gnuradio import nix_gnuradio
 from sods_packages.imported.nix_gnuradio_wrapped import nix_gnuradio_wrapped
+from sods_packages.imported.nix_gnureadline import nix_gnureadline
 from sods_packages.imported.nix_gnused import nix_gnused
 from sods_packages.imported.nix_gnushogi import nix_gnushogi
 from sods_packages.imported.nix_gnustep_back import nix_gnustep_back
@@ -30472,8 +30473,26 @@ from sods_packages.imported.nix_viewres import nix_viewres
 from sods_packages.imported.nix_vifm import nix_vifm
 from sods_packages.imported.nix_vifm_full import nix_vifm_full
 from sods_packages.imported.nix_vigra import nix_vigra
+from sods_packages.imported.nix_viking import nix_viking
+from sods_packages.imported.nix_vikunja import nix_vikunja
+from sods_packages.imported.nix_vikunja_desktop_2_8_0 import nix_vikunja_desktop_2_8_0
+from sods_packages.imported.nix_vikunja_frontend import nix_vikunja_frontend
+from sods_packages.imported.nix_villain import nix_villain
 from sods_packages.imported.nix_vim import nix_vim
+from sods_packages.imported.nix_vim_classic import nix_vim_classic
 from sods_packages.imported.nix_vim_full import nix_vim_full
+from sods_packages.imported.nix_vim_language_server import nix_vim_language_server
+from sods_packages.imported.nix_vim_startuptime import nix_vim_startuptime
+from sods_packages.imported.nix_vim_vint import nix_vim_vint
+from sods_packages.imported.nix_vimb import nix_vimb
+from sods_packages.imported.nix_vimcats import nix_vimcats
+from sods_packages.imported.nix_vimdoc_language_server import nix_vimdoc_language_server
+from sods_packages.imported.nix_vimer import nix_vimer
+from sods_packages.imported.nix_vimhjkl import nix_vimhjkl
+from sods_packages.imported.nix_vimiv_qt import nix_vimiv_qt
+from sods_packages.imported.nix_vimix_cursors import nix_vimix_cursors
+from sods_packages.imported.nix_vimix_icon_theme import nix_vimix_icon_theme
+from sods_packages.imported.nix_vimpager import nix_vimpager
 from sods_packages.imported.nix_vine import nix_vine
 from sods_packages.imported.nix_vips import nix_vips
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
@@ -44351,6 +44370,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnuplot', nix_gnuplot),
   ('gnuradio', nix_gnuradio),
   ('gnuradio-wrapped', nix_gnuradio_wrapped),
+  ('gnureadline', nix_gnureadline),
   ('gnused', nix_gnused),
   ('gnushogi', nix_gnushogi),
   ('gnustep-back', nix_gnustep_back),
@@ -61405,8 +61425,26 @@ PACKAGES: Map[str, Package] = Map([
   ('vifm', nix_vifm),
   ('vifm-full', nix_vifm_full),
   ('vigra', nix_vigra),
+  ('viking', nix_viking),
+  ('vikunja', nix_vikunja),
+  ('vikunja-desktop-2.8.0', nix_vikunja_desktop_2_8_0),
+  ('vikunja-frontend', nix_vikunja_frontend),
+  ('villain', nix_villain),
   ('vim', nix_vim),
+  ('vim-classic', nix_vim_classic),
   ('vim-full', nix_vim_full),
+  ('vim-language-server', nix_vim_language_server),
+  ('vim-startuptime', nix_vim_startuptime),
+  ('vim-vint', nix_vim_vint),
+  ('vimb', nix_vimb),
+  ('vimcats', nix_vimcats),
+  ('vimdoc-language-server', nix_vimdoc_language_server),
+  ('vimer', nix_vimer),
+  ('vimhjkl', nix_vimhjkl),
+  ('vimiv-qt', nix_vimiv_qt),
+  ('vimix-cursors', nix_vimix_cursors),
+  ('vimix-icon-theme', nix_vimix_icon_theme),
+  ('vimpager', nix_vimpager),
   ('vine', nix_vine),
   ('vips', nix_vips),
   ('virglrenderer', nix_virglrenderer),
