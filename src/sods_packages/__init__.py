@@ -28208,18 +28208,38 @@ from sods_packages.imported.nix_tenacity import nix_tenacity
 from sods_packages.imported.nix_tendermint import nix_tendermint
 from sods_packages.imported.nix_tenderness import nix_tenderness
 from sods_packages.imported.nix_tenere import nix_tenere
+from sods_packages.imported.nix_tenki import nix_tenki
+from sods_packages.imported.nix_tennix import nix_tennix
 from sods_packages.imported.nix_tensile import nix_tensile
+from sods_packages.imported.nix_tensor import nix_tensor
 from sods_packages.imported.nix_tensorboard import nix_tensorboard
 from sods_packages.imported.nix_tensorboard_data_server import nix_tensorboard_data_server
 from sods_packages.imported.nix_tensorboardx import nix_tensorboardx
+from sods_packages.imported.nix_tensorflow_lite import nix_tensorflow_lite
+from sods_packages.imported.nix_tensorman import nix_tensorman
+from sods_packages.imported.nix_tenv import nix_tenv
+from sods_packages.imported.nix_teos import nix_teos
+from sods_packages.imported.nix_teos_watchtower_plugin import nix_teos_watchtower_plugin
+from sods_packages.imported.nix_tera_cli import nix_tera_cli
+from sods_packages.imported.nix_tere import nix_tere
+from sods_packages.imported.nix_term39 import nix_term39
 from sods_packages.imported.nix_termbench_pro import nix_termbench_pro
+from sods_packages.imported.nix_termbg import nix_termbg
 from sods_packages.imported.nix_termbox import nix_termbox
 from sods_packages.imported.nix_termcap import nix_termcap
 from sods_packages.imported.nix_termcolor import nix_termcolor
+from sods_packages.imported.nix_termdbms import nix_termdbms
+from sods_packages.imported.nix_termdown import nix_termdown
+from sods_packages.imported.nix_termimage import nix_termimage
 from sods_packages.imported.nix_terminado import nix_terminado
 from sods_packages.imported.nix_terminal import nix_terminal
+from sods_packages.imported.nix_terminal_colors import nix_terminal_colors
+from sods_packages.imported.nix_terminal_oscilloscope import nix_terminal_oscilloscope
+from sods_packages.imported.nix_terminal_parrot import nix_terminal_parrot
 from sods_packages.imported.nix_terminal_progress_bar import nix_terminal_progress_bar
+from sods_packages.imported.nix_terminal_rain_lightning import nix_terminal_rain_lightning
 from sods_packages.imported.nix_terminal_size import nix_terminal_size
+from sods_packages.imported.nix_terminal_space_program import nix_terminal_space_program
 from sods_packages.imported.nix_tesseract import nix_tesseract
 from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
@@ -57337,18 +57357,38 @@ PACKAGES: Map[str, Package] = Map([
   ('tendermint', nix_tendermint),
   ('tenderness', nix_tenderness),
   ('tenere', nix_tenere),
+  ('tenki', nix_tenki),
+  ('tennix', nix_tennix),
   ('tensile', nix_tensile),
+  ('tensor', nix_tensor),
   ('tensorboard', nix_tensorboard),
   ('tensorboard-data-server', nix_tensorboard_data_server),
   ('tensorboardx', nix_tensorboardx),
+  ('tensorflow-lite', nix_tensorflow_lite),
+  ('tensorman', nix_tensorman),
+  ('tenv', nix_tenv),
+  ('teos', nix_teos),
+  ('teos-watchtower-plugin', nix_teos_watchtower_plugin),
+  ('tera-cli', nix_tera_cli),
+  ('tere', nix_tere),
+  ('term39', nix_term39),
   ('termbench-pro', nix_termbench_pro),
+  ('termbg', nix_termbg),
   ('termbox', nix_termbox),
   ('termcap', nix_termcap),
   ('termcolor', nix_termcolor),
+  ('termdbms', nix_termdbms),
+  ('termdown', nix_termdown),
+  ('termimage', nix_termimage),
   ('terminado', nix_terminado),
   ('terminal', nix_terminal),
+  ('terminal-colors', nix_terminal_colors),
+  ('terminal-oscilloscope', nix_terminal_oscilloscope),
+  ('terminal-parrot', nix_terminal_parrot),
   ('terminal-progress-bar', nix_terminal_progress_bar),
+  ('terminal-rain-lightning', nix_terminal_rain_lightning),
   ('terminal-size', nix_terminal_size),
+  ('terminal-space-program', nix_terminal_space_program),
   ('tesseract', nix_tesseract),
   ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),

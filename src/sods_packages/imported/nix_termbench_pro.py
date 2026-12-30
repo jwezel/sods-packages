@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_glaze import nix_glaze
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_termbench_pro = package(
   name='termbench-pro',
@@ -21,6 +22,7 @@ nix_termbench_pro = package(
   inputs=(
     nix_fmt,
     nix_glaze,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Terminal Benchmarking as CLI and library',

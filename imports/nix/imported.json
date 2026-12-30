@@ -173177,11 +173177,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tenere"
   },
+  "tenki": {
+    "attr": "tenki",
+    "module": "nix_tenki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tenki"
+  },
+  "tennix": {
+    "attr": "tennix",
+    "module": "nix_tennix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tennix"
+  },
   "tensile": {
     "attr": "dependency:/nix/store/y7hnkas5byxrv7hx1rxp4jds0bfm7p37-python3.14-tensile-7.2.4.drv",
     "module": "nix_tensile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tensile"
+  },
+  "tensor": {
+    "attr": "tensor",
+    "module": "nix_tensor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tensor"
   },
   "tensorboard": {
     "attr": "dependency:/nix/store/p155pvi6x7szlqqr9vf3w3im8kcxwn6c-python3.14-tensorboard-2.22.0.drv",
@@ -173201,29 +173219,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tensorboardx"
   },
+  "tensorflow-lite": {
+    "attr": "tensorflow-lite",
+    "module": "nix_tensorflow_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tensorflow_lite"
+  },
+  "tensorman": {
+    "attr": "tensorman",
+    "module": "nix_tensorman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tensorman"
+  },
+  "tenv": {
+    "attr": "tenv",
+    "module": "nix_tenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tenv"
+  },
+  "teos": {
+    "attr": "teos",
+    "module": "nix_teos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teos"
+  },
+  "teos-watchtower-plugin": {
+    "attr": "teos-watchtower-plugin",
+    "module": "nix_teos_watchtower_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teos_watchtower_plugin"
+  },
+  "tera-cli": {
+    "attr": "tera-cli",
+    "module": "nix_tera_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tera_cli"
+  },
+  "tere": {
+    "attr": "tere",
+    "module": "nix_tere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tere"
+  },
+  "term39": {
+    "attr": "term39",
+    "module": "nix_term39",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_term39"
+  },
   "termbench-pro": {
-    "attr": "dependency:/nix/store/rc2ny6k837am8m1m0a0kbisvaimm1m84-termbench-pro-unstable-2025-01-01.drv",
+    "attr": "termbench-pro",
     "module": "nix_termbench_pro",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_termbench_pro"
   },
+  "termbg": {
+    "attr": "termbg",
+    "module": "nix_termbg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termbg"
+  },
   "termbox": {
-    "attr": "dependency:/nix/store/ggk8qbip9zkzj4ih9jjkzzlv6i8f3yv5-termbox-1.1.4.drv",
+    "attr": "termbox",
     "module": "nix_termbox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_termbox"
   },
   "termcap": {
-    "attr": "dependency:/nix/store/4pas2hcscpvgbgd614xb03l833z6l4cv-termcap-1.3.1.drv",
+    "attr": "termcap",
     "module": "nix_termcap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_termcap"
   },
   "termcolor": {
-    "attr": "dependency:/nix/store/0dsqqsd6qf46kccdflkbmqbj65v6iv27-python3.14-termcolor-3.3.0.drv",
+    "attr": "termcolor",
     "module": "nix_termcolor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_termcolor"
+  },
+  "termdbms": {
+    "attr": "termdbms",
+    "module": "nix_termdbms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termdbms"
+  },
+  "termdown": {
+    "attr": "termdown",
+    "module": "nix_termdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termdown"
+  },
+  "termimage": {
+    "attr": "termimage",
+    "module": "nix_termimage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termimage"
   },
   "terminado": {
     "attr": "dependency:/nix/store/f13gs18l5m1wk6xxzqin7vhfw31cjz6c-python3.14-terminado-0.18.1.drv",
@@ -173237,17 +173327,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_terminal"
   },
+  "terminal-colors": {
+    "attr": "terminal-colors",
+    "module": "nix_terminal_colors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_colors"
+  },
+  "terminal-oscilloscope": {
+    "attr": "terminal-oscilloscope",
+    "module": "nix_terminal_oscilloscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_oscilloscope"
+  },
+  "terminal-parrot": {
+    "attr": "terminal-parrot",
+    "module": "nix_terminal_parrot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_parrot"
+  },
   "terminal-progress-bar": {
     "attr": "dependency:/nix/store/gshk4z0v46hx2q3fml2akk35gfpd53hl-terminal-progress-bar-0.4.2.drv",
     "module": "nix_terminal_progress_bar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_terminal_progress_bar"
   },
+  "terminal-rain-lightning": {
+    "attr": "terminal-rain-lightning",
+    "module": "nix_terminal_rain_lightning",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_rain_lightning"
+  },
   "terminal-size": {
     "attr": "dependency:/nix/store/svn8fjw0j7nkzhnarzizdxzpw1144j80-terminal-size-0.3.4.drv",
     "module": "nix_terminal_size",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_terminal_size"
+  },
+  "terminal-space-program": {
+    "attr": "terminal-space-program",
+    "module": "nix_terminal_space_program",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_space_program"
   },
   "tesseract": {
     "attr": "dependency:/nix/store/4485y6v0dbkyn27hxnv1i2g98c6kg7y1-tesseract-5.5.5.drv",
