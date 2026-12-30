@@ -86,6 +86,9 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_thunderbird_unwrapped = package(
   name='thunderbird-unwrapped',
@@ -182,6 +185,9 @@ nix_thunderbird_unwrapped = package(
     nix_libjpeg_turbo,
     xz,
     nix_libxinerama,
+    nix_nss,
+    nix_cargo,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Full-featured e-mail client',

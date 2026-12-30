@@ -176352,6 +176352,9 @@
     "variable": "nix_thrift_ls"
   },
   "throne": {
+    "aliases": [
+      "nekoray"
+    ],
     "attr": "throne",
     "module": "nix_throne",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -176493,6 +176496,15 @@
     "variable": "nix_thunderbird_mcp"
   },
   "thunderbird-unwrapped": {
+    "aliases": [
+      "thunderbird",
+      "thunderbird-153",
+      "thunderbird-153-unwrapped",
+      "thunderbird-esr",
+      "thunderbird-esr-unwrapped",
+      "thunderbird-latest",
+      "thunderbird-latest-unwrapped"
+    ],
     "attr": "thunderbird-unwrapped",
     "module": "nix_thunderbird_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -177972,6 +177984,9 @@
     "variable": "nix_tofi"
   },
   "tofu-ls": {
+    "aliases": [
+      "opentofu-ls"
+    ],
     "attr": "tofu-ls",
     "module": "nix_tofu_ls",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -178811,6 +178826,9 @@
     "variable": "nix_tracefilesim"
   },
   "tracel-cli": {
+    "aliases": [
+      "burn-central-cli"
+    ],
     "attr": "tracel-cli",
     "module": "nix_tracel_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -179419,6 +179437,9 @@
     "variable": "nix_trilium_desktop"
   },
   "trilium-server": {
+    "aliases": [
+      "trilium-next-server"
+    ],
     "attr": "trilium-server",
     "module": "nix_trilium_server",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -180421,6 +180442,9 @@
     "variable": "nix_turntable"
   },
   "turso": {
+    "aliases": [
+      "limbo"
+    ],
     "attr": "turso",
     "module": "nix_turso",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -180873,8 +180897,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typeguard"
   },
+  "typeinc": {
+    "attr": "typeinc",
+    "module": "nix_typeinc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typeinc"
+  },
   "typer": {
-    "attr": "dependency:/nix/store/ing64gcizmrng23ssvc62drvv8b8m7h5-python3.14-typer-0.27.2.drv",
+    "attr": "typer",
     "module": "nix_typer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typer"
@@ -180952,7 +180982,11 @@
     "variable": "nix_types_urllib3"
   },
   "typescript": {
-    "attr": "dependency:/nix/store/q036rlh9bjpqwa1nkb9gnsdypvglm66v-typescript-5.9.3.drv",
+    "aliases": [
+      "typescript_5",
+      "typescript_7"
+    ],
+    "attr": "typescript",
     "module": "nix_typescript",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typescript"
@@ -180963,8 +180997,26 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typescript_7_0_2"
   },
+  "typescript-language-server": {
+    "attr": "typescript-language-server",
+    "module": "nix_typescript_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typescript_language_server"
+  },
+  "typesense": {
+    "attr": "typesense",
+    "module": "nix_typesense",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typesense"
+  },
+  "typesetter": {
+    "attr": "typesetter",
+    "module": "nix_typesetter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typesetter"
+  },
   "typeshare": {
-    "attr": "dependency:/nix/store/k1qdankjizy71w42kkk5rxz271075fpf-typeshare-1.13.4.drv",
+    "attr": "typeshare",
     "module": "nix_typeshare",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typeshare"
@@ -180974,6 +181026,24 @@
     "module": "nix_typeshed_client",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typeshed_client"
+  },
+  "typespec": {
+    "attr": "typespec",
+    "module": "nix_typespec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typespec"
+  },
+  "typespeed": {
+    "attr": "typespeed",
+    "module": "nix_typespeed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typespeed"
+  },
+  "typical": {
+    "attr": "typical",
+    "module": "nix_typical",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typical"
   },
   "typing": {
     "attr": "dependency:/nix/store/9k0alx6w679zsq1hp6azdvspa9z01azf-python2.7-typing-3.10.0.0.drv",
@@ -180998,6 +181068,12 @@
     "module": "nix_typing_inspection",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_typing_inspection"
+  },
+  "typioca": {
+    "attr": "typioca",
+    "module": "nix_typioca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_typioca"
   },
   "typish": {
     "attr": "dependency:/nix/store/28r9dwhz50q66p5jz3r3pa2syxc5hh1b-python3.14-typish-1.9.3.drv",

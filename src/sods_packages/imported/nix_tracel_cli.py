@@ -4,6 +4,10 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_aws_lc import nix_aws_lc
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_tracel_cli = package(
   name='tracel-cli',
@@ -16,6 +20,12 @@ nix_tracel_cli = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_aws_lc,
+    nix_rustc,
+    nix_openssl,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Command-line tool for interacting with Burn Central',
   home_page='https://github.com/tracel-ai/tracel-cli',

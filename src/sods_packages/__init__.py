@@ -29469,6 +29469,7 @@ from sods_packages.imported.nix_typ2docx import nix_typ2docx
 from sods_packages.imported.nix_typed_process import nix_typed_process
 from sods_packages.imported.nix_typegist import nix_typegist
 from sods_packages.imported.nix_typeguard import nix_typeguard
+from sods_packages.imported.nix_typeinc import nix_typeinc
 from sods_packages.imported.nix_typer import nix_typer
 from sods_packages.imported.nix_typerep import nix_typerep
 from sods_packages.imported.nix_typerep_0_16_0 import nix_typerep_0_16_0
@@ -29484,12 +29485,19 @@ from sods_packages.imported.nix_types_toml import nix_types_toml
 from sods_packages.imported.nix_types_urllib3 import nix_types_urllib3
 from sods_packages.imported.nix_typescript import nix_typescript
 from sods_packages.imported.nix_typescript_7_0_2 import nix_typescript_7_0_2
+from sods_packages.imported.nix_typescript_language_server import nix_typescript_language_server
+from sods_packages.imported.nix_typesense import nix_typesense
+from sods_packages.imported.nix_typesetter import nix_typesetter
 from sods_packages.imported.nix_typeshare import nix_typeshare
 from sods_packages.imported.nix_typeshed_client import nix_typeshed_client
+from sods_packages.imported.nix_typespec import nix_typespec
+from sods_packages.imported.nix_typespeed import nix_typespeed
+from sods_packages.imported.nix_typical import nix_typical
 from sods_packages.imported.nix_typing import nix_typing
 from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 from sods_packages.imported.nix_typing_inspect import nix_typing_inspect
 from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_typioca import nix_typioca
 from sods_packages.imported.nix_typish import nix_typish
 from sods_packages.imported.nix_typogrify import nix_typogrify
 from sods_packages.imported.nix_typst import nix_typst
@@ -59623,6 +59631,7 @@ PACKAGES: Map[str, Package] = Map([
   ('typed-process', nix_typed_process),
   ('typegist', nix_typegist),
   ('typeguard', nix_typeguard),
+  ('typeinc', nix_typeinc),
   ('typer', nix_typer),
   ('typerep', nix_typerep),
   ('typerep-0.16.0', nix_typerep_0_16_0),
@@ -59638,12 +59647,19 @@ PACKAGES: Map[str, Package] = Map([
   ('types-urllib3', nix_types_urllib3),
   ('typescript', nix_typescript),
   ('typescript-7.0.2', nix_typescript_7_0_2),
+  ('typescript-language-server', nix_typescript_language_server),
+  ('typesense', nix_typesense),
+  ('typesetter', nix_typesetter),
   ('typeshare', nix_typeshare),
   ('typeshed-client', nix_typeshed_client),
+  ('typespec', nix_typespec),
+  ('typespeed', nix_typespeed),
+  ('typical', nix_typical),
   ('typing', nix_typing),
   ('typing-extensions', nix_typing_extensions),
   ('typing-inspect', nix_typing_inspect),
   ('typing-inspection', nix_typing_inspection),
+  ('typioca', nix_typioca),
   ('typish', nix_typish),
   ('typogrify', nix_typogrify),
   ('typst', nix_typst),
