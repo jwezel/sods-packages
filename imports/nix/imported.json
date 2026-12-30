@@ -127528,6 +127528,9 @@
     "variable": "nix_nexuiz"
   },
   "nexus": {
+    "aliases": [
+      "vclab-nexus"
+    ],
     "attr": "nexus",
     "module": "nix_nexus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -186054,16 +186057,55 @@
     "variable": "nix_vcd_parser"
   },
   "vcdimager": {
-    "attr": "dependency:/nix/store/pbrj4r5v2q4q0ylg5xvy5623qjadc6g7-vcdimager-2.0.1.drv",
+    "attr": "vcdimager",
     "module": "nix_vcdimager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vcdimager"
   },
+  "vcftools": {
+    "attr": "vcftools",
+    "module": "nix_vcftools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcftools"
+  },
   "vcg": {
-    "attr": "dependency:/nix/store/n2lb5y9mrm4zpcshpz74x3nzk99lrxhx-vcg-2025.07.drv",
+    "attr": "vcg",
     "module": "nix_vcg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vcg"
+  },
+  "vcluster": {
+    "attr": "vcluster",
+    "module": "nix_vcluster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcluster"
+  },
+  "vcmi": {
+    "attr": "vcmi",
+    "module": "nix_vcmi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcmi"
+  },
+  "vcpkg": {
+    "attr": "vcpkg",
+    "module": "nix_vcpkg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcpkg"
+  },
+  "vcpkg-tool": {
+    "aliases": [
+      "vcpkg-tool-unwrapped"
+    ],
+    "attr": "vcpkg-tool",
+    "module": "nix_vcpkg_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcpkg_tool"
+  },
+  "vcprompt": {
+    "attr": "vcprompt",
+    "module": "nix_vcprompt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcprompt"
   },
   "vcr": {
     "attr": "dependency:/nix/store/4icg6h9ryhwwcsvh2vyfh5qw7vh0ldac-vcr-0.1.0.drv",
@@ -186077,6 +186119,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vcrpy"
   },
+  "vcs": {
+    "attr": "vcs",
+    "module": "nix_vcs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcs"
+  },
   "vcs-revision": {
     "attr": "dependency:/nix/store/b77bxx9gdbdn87ldrv6nr49ajrc56bpa-vcs-revision-0.0.2.drv",
     "module": "nix_vcs_revision",
@@ -186089,8 +186137,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vcs_versioning"
   },
+  "vcs2l": {
+    "attr": "vcs2l",
+    "module": "nix_vcs2l",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcs2l"
+  },
+  "vcs_query": {
+    "attr": "vcs_query",
+    "module": "nix_vcs_query",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcs_query"
+  },
+  "vcsh": {
+    "attr": "vcsh",
+    "module": "nix_vcsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcsh"
+  },
+  "vcsi": {
+    "attr": "vcsi",
+    "module": "nix_vcsi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcsi"
+  },
+  "vcv-rack": {
+    "attr": "vcv-rack",
+    "module": "nix_vcv_rack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcv_rack"
+  },
+  "vcv-rtaudio": {
+    "attr": "dependency:/nix/store/xjh8lmr99v4f4qisljbkbx2sdp3wxnz8-vcv-rtaudio-5.1.0-unstable-2022-11-22.drv",
+    "module": "nix_vcv_rtaudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vcv_rtaudio"
+  },
   "vde2": {
-    "attr": "dependency:/nix/store/pcdzkjjlf4xaa3g13mfl6dz8r0vkw65r-vde2-2.3.3.drv",
+    "attr": "vde2",
     "module": "nix_vde2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vde2"
@@ -186101,11 +186185,50 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vdf"
   },
+  "vdirsyncer": {
+    "attr": "vdirsyncer",
+    "module": "nix_vdirsyncer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdirsyncer"
+  },
   "vdo": {
-    "attr": "dependency:/nix/store/iqhwwbkxb2d34sa64420hkcq7z5d8s9c-vdo-8.3.2.1.drv",
+    "attr": "vdo",
     "module": "nix_vdo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vdo"
+  },
+  "vdpauinfo": {
+    "attr": "vdpauinfo",
+    "module": "nix_vdpauinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdpauinfo"
+  },
+  "vdr": {
+    "attr": "vdr",
+    "module": "nix_vdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdr"
+  },
+  "vdrift": {
+    "aliases": [
+      "vdrift-bin"
+    ],
+    "attr": "vdrift",
+    "module": "nix_vdrift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdrift"
+  },
+  "vdrsymbols": {
+    "attr": "vdrsymbols",
+    "module": "nix_vdrsymbols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdrsymbols"
+  },
+  "vdu_controls": {
+    "attr": "vdu_controls",
+    "module": "nix_vdu_controls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdu_controls"
   },
   "vector": {
     "attr": "dependency:/nix/store/n0nzbrh9k9rgqcl6djw7s253zdk7plnv-vector-0.13.2.0.drv",

@@ -30314,14 +30314,33 @@ from sods_packages.imported.nix_vcard import nix_vcard
 from sods_packages.imported.nix_vcard_viewer import nix_vcard_viewer
 from sods_packages.imported.nix_vcd_parser import nix_vcd_parser
 from sods_packages.imported.nix_vcdimager import nix_vcdimager
+from sods_packages.imported.nix_vcftools import nix_vcftools
 from sods_packages.imported.nix_vcg import nix_vcg
+from sods_packages.imported.nix_vcluster import nix_vcluster
+from sods_packages.imported.nix_vcmi import nix_vcmi
+from sods_packages.imported.nix_vcpkg import nix_vcpkg
+from sods_packages.imported.nix_vcpkg_tool import nix_vcpkg_tool
+from sods_packages.imported.nix_vcprompt import nix_vcprompt
 from sods_packages.imported.nix_vcr import nix_vcr
 from sods_packages.imported.nix_vcrpy import nix_vcrpy
+from sods_packages.imported.nix_vcs import nix_vcs
 from sods_packages.imported.nix_vcs_revision import nix_vcs_revision
 from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_vcs2l import nix_vcs2l
+from sods_packages.imported.nix_vcs_query import nix_vcs_query
+from sods_packages.imported.nix_vcsh import nix_vcsh
+from sods_packages.imported.nix_vcsi import nix_vcsi
+from sods_packages.imported.nix_vcv_rack import nix_vcv_rack
+from sods_packages.imported.nix_vcv_rtaudio import nix_vcv_rtaudio
 from sods_packages.imported.nix_vde2 import nix_vde2
 from sods_packages.imported.nix_vdf import nix_vdf
+from sods_packages.imported.nix_vdirsyncer import nix_vdirsyncer
 from sods_packages.imported.nix_vdo import nix_vdo
+from sods_packages.imported.nix_vdpauinfo import nix_vdpauinfo
+from sods_packages.imported.nix_vdr import nix_vdr
+from sods_packages.imported.nix_vdrift import nix_vdrift
+from sods_packages.imported.nix_vdrsymbols import nix_vdrsymbols
+from sods_packages.imported.nix_vdu_controls import nix_vdu_controls
 from sods_packages.imported.nix_vector import nix_vector
 from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
 from sods_packages.imported.nix_vector_binary_instances import nix_vector_binary_instances
@@ -61120,14 +61139,33 @@ PACKAGES: Map[str, Package] = Map([
   ('vcard-viewer', nix_vcard_viewer),
   ('vcd_parser', nix_vcd_parser),
   ('vcdimager', nix_vcdimager),
+  ('vcftools', nix_vcftools),
   ('vcg', nix_vcg),
+  ('vcluster', nix_vcluster),
+  ('vcmi', nix_vcmi),
+  ('vcpkg', nix_vcpkg),
+  ('vcpkg-tool', nix_vcpkg_tool),
+  ('vcprompt', nix_vcprompt),
   ('vcr', nix_vcr),
   ('vcrpy', nix_vcrpy),
+  ('vcs', nix_vcs),
   ('vcs-revision', nix_vcs_revision),
   ('vcs-versioning', nix_vcs_versioning),
+  ('vcs2l', nix_vcs2l),
+  ('vcs_query', nix_vcs_query),
+  ('vcsh', nix_vcsh),
+  ('vcsi', nix_vcsi),
+  ('vcv-rack', nix_vcv_rack),
+  ('vcv-rtaudio', nix_vcv_rtaudio),
   ('vde2', nix_vde2),
   ('vdf', nix_vdf),
+  ('vdirsyncer', nix_vdirsyncer),
   ('vdo', nix_vdo),
+  ('vdpauinfo', nix_vdpauinfo),
+  ('vdr', nix_vdr),
+  ('vdrift', nix_vdrift),
+  ('vdrsymbols', nix_vdrsymbols),
+  ('vdu_controls', nix_vdu_controls),
   ('vector', nix_vector),
   ('vector-algorithms', nix_vector_algorithms),
   ('vector-binary-instances', nix_vector_binary_instances),

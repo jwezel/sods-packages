@@ -8,6 +8,7 @@ from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods.pkgs import zlib
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_vdo = package(
   name='vdo',
@@ -26,6 +27,7 @@ nix_vdo = package(
     zlib,
     nix_lvm2_with_dmeventd,
     nix_pyyaml,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Set of userspace tools for managing pools of deduplicated and/or compressed block storage',
