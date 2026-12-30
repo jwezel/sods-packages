@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bcunit = package(
   name='bcunit',
@@ -17,6 +18,9 @@ nix_bcunit = package(
   ),
   build_system=cmake_build_system,
   source_root='bcunit',
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Fork of the defunct project CUnit, a unit testing framework',
   home_page='https://gitlab.linphone.org/BC/public/linphone-sdk',

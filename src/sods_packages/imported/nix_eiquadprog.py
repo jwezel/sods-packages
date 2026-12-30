@@ -11,6 +11,7 @@ from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_eiquadprog = package(
   name='eiquadprog',
@@ -32,6 +33,7 @@ nix_eiquadprog = package(
     nix_boost,
     nix_graphviz,
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ reimplementation of eiquadprog',

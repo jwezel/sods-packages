@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bc_decaf = package(
   name='bc-decaf',
@@ -19,6 +20,7 @@ nix_bc_decaf = package(
   build_system=cmake_build_system,
   inputs=(
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Elliptic curve library supporting Ed448-Goldilocks and Curve25519. Belledonne Communications' fork for Linphone",

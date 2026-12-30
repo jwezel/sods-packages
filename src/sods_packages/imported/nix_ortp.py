@@ -5,6 +5,10 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_bctoolbox import nix_bctoolbox
+from sods_packages.imported.nix_bc_decaf import nix_bc_decaf
+from sods_packages.imported.nix_bcunit import nix_bcunit
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ortp = package(
   name='ortp',
@@ -20,6 +24,10 @@ nix_ortp = package(
   source_root='ortp',
   inputs=(
     nix_bctoolbox,
+    nix_bc_decaf,
+    nix_bcunit,
+    nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Real-Time Transport Protocol (RFC3550) stack. Part of the Linphone project',

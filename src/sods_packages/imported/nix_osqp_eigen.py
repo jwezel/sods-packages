@@ -8,6 +8,8 @@ from sods_packages.imported.nix_valgrind import nix_valgrind
 from sods_packages.imported.nix_catch2 import nix_catch2
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_qdldl import nix_qdldl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_osqp_eigen = package(
   name='osqp-eigen',
@@ -25,6 +27,8 @@ nix_osqp_eigen = package(
     nix_catch2,
     nix_osqp,
     nix_eigen,
+    nix_qdldl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Simple Eigen-C++ wrapper for OSQP library',

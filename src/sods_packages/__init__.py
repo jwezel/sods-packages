@@ -599,6 +599,7 @@ from sods_packages.imported.nix_Boogie_VCExpr import nix_Boogie_VCExpr
 from sods_packages.imported.nix_Boogie_VCGeneration import nix_Boogie_VCGeneration
 from sods_packages.imported.nix_Boolean import nix_Boolean
 from sods_packages.imported.nix_BouncyCastle_Cryptography import nix_BouncyCastle_Cryptography
+from sods_packages.imported.nix_BouncyCastle_Cryptography_2_3_1 import nix_BouncyCastle_Cryptography_2_3_1
 from sods_packages.imported.nix_BouncyCastle_Cryptography_2_6_1 import nix_BouncyCastle_Cryptography_2_6_1
 from sods_packages.imported.nix_BouncyCastle_Cryptography_2_7_0 import nix_BouncyCastle_Cryptography_2_7_0
 from sods_packages.imported.nix_BouncyCastle_NetCore import nix_BouncyCastle_NetCore
@@ -1089,6 +1090,7 @@ from sods_packages.imported.nix_GeoIPJava import nix_GeoIPJava
 from sods_packages.imported.nix_Geography_Countries import nix_Geography_Countries
 from sods_packages.imported.nix_Geralt import nix_Geralt
 from sods_packages.imported.nix_GetText_NET import nix_GetText_NET
+from sods_packages.imported.nix_GetText_NET_8_0_5 import nix_GetText_NET_8_0_5
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_Getopt_Long_Descriptive import nix_Getopt_Long_Descriptive
 from sods_packages.imported.nix_Getopt_Tabular import nix_Getopt_Tabular
@@ -1188,6 +1190,7 @@ from sods_packages.imported.nix_Google_Cloud_Location import nix_Google_Cloud_Lo
 from sods_packages.imported.nix_Google_Cloud_SecretManager_V1 import nix_Google_Cloud_SecretManager_V1
 from sods_packages.imported.nix_Google_Protobuf import nix_Google_Protobuf
 from sods_packages.imported.nix_Google_Protobuf_3_25_3 import nix_Google_Protobuf_3_25_3
+from sods_packages.imported.nix_Google_Protobuf_3_26_1 import nix_Google_Protobuf_3_26_1
 from sods_packages.imported.nix_Google_Protobuf_3_29_3 import nix_Google_Protobuf_3_29_3
 from sods_packages.imported.nix_Google_Protobuf_3_36_2 import nix_Google_Protobuf_3_36_2
 from sods_packages.imported.nix_GraphQL import nix_GraphQL
@@ -1590,6 +1593,7 @@ from sods_packages.imported.nix_JsonSignature import nix_JsonSignature
 from sods_packages.imported.nix_JuicyPixels import nix_JuicyPixels
 from sods_packages.imported.nix_JuliaMono_ttf import nix_JuliaMono_ttf
 from sods_packages.imported.nix_K4os_Compression_LZ4 import nix_K4os_Compression_LZ4
+from sods_packages.imported.nix_K4os_Compression_LZ4_Streams import nix_K4os_Compression_LZ4_Streams
 from sods_packages.imported.nix_K4os_Hash_xxHash import nix_K4os_Hash_xxHash
 from sods_packages.imported.nix_KDDockWidgets import nix_KDDockWidgets
 from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
@@ -2074,6 +2078,7 @@ from sods_packages.imported.nix_Microsoft_Data_Sqlite_10_0_14 import nix_Microso
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_10_0_9 import nix_Microsoft_Data_Sqlite_10_0_9
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_8_0_0 import nix_Microsoft_Data_Sqlite_8_0_0
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_8_0_1 import nix_Microsoft_Data_Sqlite_8_0_1
+from sods_packages.imported.nix_Microsoft_Data_Sqlite_9_0_0 import nix_Microsoft_Data_Sqlite_9_0_0
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core import nix_Microsoft_Data_Sqlite_Core
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_10_0_13 import nix_Microsoft_Data_Sqlite_Core_10_0_13
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_10_0_14 import nix_Microsoft_Data_Sqlite_Core_10_0_14
@@ -2083,6 +2088,7 @@ from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_7_0_4 import nix_Micr
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_8_0_0 import nix_Microsoft_Data_Sqlite_Core_8_0_0
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_8_0_1 import nix_Microsoft_Data_Sqlite_Core_8_0_1
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_8_0_22 import nix_Microsoft_Data_Sqlite_Core_8_0_22
+from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_9_0_0 import nix_Microsoft_Data_Sqlite_Core_9_0_0
 from sods_packages.imported.nix_Microsoft_DiaSymReader import nix_Microsoft_DiaSymReader
 from sods_packages.imported.nix_Microsoft_DiaSymReader_2_2_10 import nix_Microsoft_DiaSymReader_2_2_10
 from sods_packages.imported.nix_Microsoft_DiaSymReader_Converter_Xml import nix_Microsoft_DiaSymReader_Converter_Xml
@@ -2909,6 +2915,7 @@ from sods_packages.imported.nix_Minion_Backend_Redis import nix_Minion_Backend_R
 from sods_packages.imported.nix_MissingH import nix_MissingH
 from sods_packages.imported.nix_Mixin_Linewise import nix_Mixin_Linewise
 from sods_packages.imported.nix_Mock_Config import nix_Mock_Config
+from sods_packages.imported.nix_ModFramework import nix_ModFramework
 from sods_packages.imported.nix_ModelContextProtocol import nix_ModelContextProtocol
 from sods_packages.imported.nix_ModelContextProtocol_2_3_0 import nix_ModelContextProtocol_2_3_0
 from sods_packages.imported.nix_ModelContextProtocol_Core import nix_ModelContextProtocol_Core
@@ -2960,15 +2967,19 @@ from sods_packages.imported.nix_Mono_TextTemplating_2_2_1 import nix_Mono_TextTe
 from sods_packages.imported.nix_Mono_Unix import nix_Mono_Unix
 from sods_packages.imported.nix_MonoMac_Core import nix_MonoMac_Core
 from sods_packages.imported.nix_MonoMod import nix_MonoMod
+from sods_packages.imported.nix_MonoMod_22_7_31_1 import nix_MonoMod_22_7_31_1
 from sods_packages.imported.nix_MonoMod_Backports import nix_MonoMod_Backports
 from sods_packages.imported.nix_MonoMod_Core import nix_MonoMod_Core
+from sods_packages.imported.nix_MonoMod_Core_1_2_3 import nix_MonoMod_Core_1_2_3
 from sods_packages.imported.nix_MonoMod_ILHelpers import nix_MonoMod_ILHelpers
 from sods_packages.imported.nix_MonoMod_RuntimeDetour import nix_MonoMod_RuntimeDetour
 from sods_packages.imported.nix_MonoMod_RuntimeDetour_22_1_4_3 import nix_MonoMod_RuntimeDetour_22_1_4_3
+from sods_packages.imported.nix_MonoMod_RuntimeDetour_25_2_3 import nix_MonoMod_RuntimeDetour_25_2_3
 from sods_packages.imported.nix_MonoMod_RuntimeDetour_HookGen import nix_MonoMod_RuntimeDetour_HookGen
 from sods_packages.imported.nix_MonoMod_RuntimeDetour_HookGen_22_1_4_3 import nix_MonoMod_RuntimeDetour_HookGen_22_1_4_3
 from sods_packages.imported.nix_MonoMod_Utils import nix_MonoMod_Utils
 from sods_packages.imported.nix_MonoMod_Utils_22_1_4_3 import nix_MonoMod_Utils_22_1_4_3
+from sods_packages.imported.nix_MonoMod_Utils_22_7_31_1 import nix_MonoMod_Utils_22_7_31_1
 from sods_packages.imported.nix_MonoTorrent import nix_MonoTorrent
 from sods_packages.imported.nix_MonoTorrent_3_0_0_beta_rev0106 import nix_MonoTorrent_3_0_0_beta_rev0106
 from sods_packages.imported.nix_Monocypher import nix_Monocypher
@@ -2997,6 +3008,7 @@ from sods_packages.imported.nix_Msagl import nix_Msagl
 from sods_packages.imported.nix_MsgPack_Cli import nix_MsgPack_Cli
 from sods_packages.imported.nix_MultiVNC import nix_MultiVNC
 from sods_packages.imported.nix_MyCrypto import nix_MyCrypto
+from sods_packages.imported.nix_MySql_Data import nix_MySql_Data
 from sods_packages.imported.nix_N3 import nix_N3
 from sods_packages.imported.nix_NAPS2_Jpeg_Binaries import nix_NAPS2_Jpeg_Binaries
 from sods_packages.imported.nix_NAPS2_Mdns import nix_NAPS2_Mdns
@@ -3168,6 +3180,7 @@ from sods_packages.imported.nix_NoiseTorch import nix_NoiseTorch
 from sods_packages.imported.nix_NonBlocking import nix_NonBlocking
 from sods_packages.imported.nix_Npgsql import nix_Npgsql
 from sods_packages.imported.nix_Npgsql_10_0_3 import nix_Npgsql_10_0_3
+from sods_packages.imported.nix_Npgsql_9_0_3 import nix_Npgsql_9_0_3
 from sods_packages.imported.nix_Npgsql_9_0_5 import nix_Npgsql_9_0_5
 from sods_packages.imported.nix_Npgsql_EntityFrameworkCore_PostgreSQL import nix_Npgsql_EntityFrameworkCore_PostgreSQL
 from sods_packages.imported.nix_Npgsql_EntityFrameworkCore_PostgreSQL_10_0_3 import nix_Npgsql_EntityFrameworkCore_PostgreSQL_10_0_3
@@ -3179,6 +3192,8 @@ from sods_packages.imported.nix_NuGet_CommandLine_6_12_1 import nix_NuGet_Comman
 from sods_packages.imported.nix_NuGet_Commands import nix_NuGet_Commands
 from sods_packages.imported.nix_NuGet_Common import nix_NuGet_Common
 from sods_packages.imported.nix_NuGet_Common_5_9_1_rc_8 import nix_NuGet_Common_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Common_6_12_1 import nix_NuGet_Common_6_12_1
+from sods_packages.imported.nix_NuGet_Common_6_13_2 import nix_NuGet_Common_6_13_2
 from sods_packages.imported.nix_NuGet_Common_6_14_0 import nix_NuGet_Common_6_14_0
 from sods_packages.imported.nix_NuGet_Common_6_14_3 import nix_NuGet_Common_6_14_3
 from sods_packages.imported.nix_NuGet_Common_6_15_0_preview_1_86 import nix_NuGet_Common_6_15_0_preview_1_86
@@ -3186,6 +3201,8 @@ from sods_packages.imported.nix_NuGet_Common_6_3_4 import nix_NuGet_Common_6_3_4
 from sods_packages.imported.nix_NuGet_Common_7_3_0 import nix_NuGet_Common_7_3_0
 from sods_packages.imported.nix_NuGet_Configuration import nix_NuGet_Configuration
 from sods_packages.imported.nix_NuGet_Configuration_5_9_1_rc_8 import nix_NuGet_Configuration_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Configuration_6_12_1 import nix_NuGet_Configuration_6_12_1
+from sods_packages.imported.nix_NuGet_Configuration_6_13_2 import nix_NuGet_Configuration_6_13_2
 from sods_packages.imported.nix_NuGet_Configuration_6_14_0 import nix_NuGet_Configuration_6_14_0
 from sods_packages.imported.nix_NuGet_Configuration_6_14_3 import nix_NuGet_Configuration_6_14_3
 from sods_packages.imported.nix_NuGet_Configuration_6_15_0_preview_1_86 import nix_NuGet_Configuration_6_15_0_preview_1_86
@@ -3203,6 +3220,7 @@ from sods_packages.imported.nix_NuGet_Frameworks_5_0_0 import nix_NuGet_Framewor
 from sods_packages.imported.nix_NuGet_Frameworks_5_11_0 import nix_NuGet_Frameworks_5_11_0
 from sods_packages.imported.nix_NuGet_Frameworks_5_9_1_rc_8 import nix_NuGet_Frameworks_5_9_1_rc_8
 from sods_packages.imported.nix_NuGet_Frameworks_6_12_1 import nix_NuGet_Frameworks_6_12_1
+from sods_packages.imported.nix_NuGet_Frameworks_6_13_2 import nix_NuGet_Frameworks_6_13_2
 from sods_packages.imported.nix_NuGet_Frameworks_6_14_0 import nix_NuGet_Frameworks_6_14_0
 from sods_packages.imported.nix_NuGet_Frameworks_6_14_3 import nix_NuGet_Frameworks_6_14_3
 from sods_packages.imported.nix_NuGet_Frameworks_6_15_0_preview_1_86 import nix_NuGet_Frameworks_6_15_0_preview_1_86
@@ -3215,6 +3233,8 @@ from sods_packages.imported.nix_NuGet_LibraryModel_7_3_0 import nix_NuGet_Librar
 from sods_packages.imported.nix_NuGet_PackageManagement import nix_NuGet_PackageManagement
 from sods_packages.imported.nix_NuGet_Packaging import nix_NuGet_Packaging
 from sods_packages.imported.nix_NuGet_Packaging_5_9_1_rc_8 import nix_NuGet_Packaging_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Packaging_6_12_1 import nix_NuGet_Packaging_6_12_1
+from sods_packages.imported.nix_NuGet_Packaging_6_13_2 import nix_NuGet_Packaging_6_13_2
 from sods_packages.imported.nix_NuGet_Packaging_6_14_0 import nix_NuGet_Packaging_6_14_0
 from sods_packages.imported.nix_NuGet_Packaging_6_14_3 import nix_NuGet_Packaging_6_14_3
 from sods_packages.imported.nix_NuGet_Packaging_6_15_0_preview_1_86 import nix_NuGet_Packaging_6_15_0_preview_1_86
@@ -3228,6 +3248,8 @@ from sods_packages.imported.nix_NuGet_ProjectModel_6_15_0_preview_1_86 import ni
 from sods_packages.imported.nix_NuGet_ProjectModel_7_3_0 import nix_NuGet_ProjectModel_7_3_0
 from sods_packages.imported.nix_NuGet_Protocol import nix_NuGet_Protocol
 from sods_packages.imported.nix_NuGet_Protocol_5_9_1_rc_8 import nix_NuGet_Protocol_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Protocol_6_12_1 import nix_NuGet_Protocol_6_12_1
+from sods_packages.imported.nix_NuGet_Protocol_6_13_2 import nix_NuGet_Protocol_6_13_2
 from sods_packages.imported.nix_NuGet_Protocol_6_14_0 import nix_NuGet_Protocol_6_14_0
 from sods_packages.imported.nix_NuGet_Protocol_6_14_3 import nix_NuGet_Protocol_6_14_3
 from sods_packages.imported.nix_NuGet_Protocol_6_15_0_preview_1_86 import nix_NuGet_Protocol_6_15_0_preview_1_86
@@ -3236,9 +3258,12 @@ from sods_packages.imported.nix_NuGet_Protocol_7_3_0 import nix_NuGet_Protocol_7
 from sods_packages.imported.nix_NuGet_Repositories import nix_NuGet_Repositories
 from sods_packages.imported.nix_NuGet_Resolver import nix_NuGet_Resolver
 from sods_packages.imported.nix_NuGet_Resolver_5_9_1_rc_8 import nix_NuGet_Resolver_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Resolver_6_12_1 import nix_NuGet_Resolver_6_12_1
 from sods_packages.imported.nix_NuGet_RuntimeModel import nix_NuGet_RuntimeModel
 from sods_packages.imported.nix_NuGet_Versioning import nix_NuGet_Versioning
 from sods_packages.imported.nix_NuGet_Versioning_5_9_1_rc_8 import nix_NuGet_Versioning_5_9_1_rc_8
+from sods_packages.imported.nix_NuGet_Versioning_6_12_1 import nix_NuGet_Versioning_6_12_1
+from sods_packages.imported.nix_NuGet_Versioning_6_13_2 import nix_NuGet_Versioning_6_13_2
 from sods_packages.imported.nix_NuGet_Versioning_6_14_0 import nix_NuGet_Versioning_6_14_0
 from sods_packages.imported.nix_NuGet_Versioning_6_15_0_preview_1_86 import nix_NuGet_Versioning_6_15_0_preview_1_86
 from sods_packages.imported.nix_NuGet_Versioning_6_3_4 import nix_NuGet_Versioning_6_3_4
@@ -3256,6 +3281,7 @@ from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
 from sods_packages.imported.nix_NunitXml_TestLogger import nix_NunitXml_TestLogger
 from sods_packages.imported.nix_OCR_A import nix_OCR_A
 from sods_packages.imported.nix_OLE_Storage_Lite import nix_OLE_Storage_Lite
+from sods_packages.imported.nix_OTAPI_Upcoming import nix_OTAPI_Upcoming
 from sods_packages.imported.nix_OVMF import nix_OVMF
 from sods_packages.imported.nix_OVMF_amdsev import nix_OVMF_amdsev
 from sods_packages.imported.nix_OVMF_cloud_hypervisor import nix_OVMF_cloud_hypervisor
@@ -3617,6 +3643,7 @@ from sods_packages.imported.nix_SPIRV_LLVM_Translator_22_1_7 import nix_SPIRV_LL
 from sods_packages.imported.nix_SQLite import nix_SQLite
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlcipher import nix_SQLitePCLRaw_bundle_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3 import nix_SQLitePCLRaw_bundle_e_sqlite3
+from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_10 import nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_10
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_11 import nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_11
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_13
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_4 import nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_4
@@ -3626,6 +3653,7 @@ from sods_packages.imported.nix_SQLitePCLRaw_bundle_green import nix_SQLitePCLRa
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_green_2_1_11 import nix_SQLitePCLRaw_bundle_green_2_1_11
 from sods_packages.imported.nix_SQLitePCLRaw_config_e_sqlite3 import nix_SQLitePCLRaw_config_e_sqlite3
 from sods_packages.imported.nix_SQLitePCLRaw_core import nix_SQLitePCLRaw_core
+from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_10 import nix_SQLitePCLRaw_core_2_1_10
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_11 import nix_SQLitePCLRaw_core_2_1_11
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_13 import nix_SQLitePCLRaw_core_2_1_13
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_2 import nix_SQLitePCLRaw_core_2_1_2
@@ -3635,6 +3663,7 @@ from sods_packages.imported.nix_SQLitePCLRaw_core_3_0_5 import nix_SQLitePCLRaw_
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlcipher import nix_SQLitePCLRaw_lib_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6 import nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3 import nix_SQLitePCLRaw_lib_e_sqlite3
+from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_10 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_10
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_4 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_4
@@ -3642,6 +3671,7 @@ from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_6 import nix_SQLi
 from sods_packages.imported.nix_SQLitePCLRaw_provider_dynamic_cdecl import nix_SQLitePCLRaw_provider_dynamic_cdecl
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlcipher import nix_SQLitePCLRaw_provider_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3 import nix_SQLitePCLRaw_provider_e_sqlite3
+from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_10 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_10
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_4 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_4
@@ -3949,6 +3979,7 @@ from sods_packages.imported.nix_StbiSharp import nix_StbiSharp
 from sods_packages.imported.nix_Std_UriTemplate import nix_Std_UriTemplate
 from sods_packages.imported.nix_SteamKit2 import nix_SteamKit2
 from sods_packages.imported.nix_SteamKit2_3_4_0 import nix_SteamKit2_3_4_0
+from sods_packages.imported.nix_Steamworks_NET import nix_Steamworks_NET
 from sods_packages.imported.nix_Stream import nix_Stream
 from sods_packages.imported.nix_Stream_Buffered import nix_Stream_Buffered
 from sods_packages.imported.nix_StreamJsonRpc import nix_StreamJsonRpc
@@ -4183,6 +4214,7 @@ from sods_packages.imported.nix_System_Diagnostics_FileVersionInfo_4_0_0 import 
 from sods_packages.imported.nix_System_Diagnostics_PerformanceCounter import nix_System_Diagnostics_PerformanceCounter
 from sods_packages.imported.nix_System_Diagnostics_PerformanceCounter_7_0_0 import nix_System_Diagnostics_PerformanceCounter_7_0_0
 from sods_packages.imported.nix_System_Diagnostics_PerformanceCounter_8_0_0 import nix_System_Diagnostics_PerformanceCounter_8_0_0
+from sods_packages.imported.nix_System_Diagnostics_PerformanceCounter_9_0_0 import nix_System_Diagnostics_PerformanceCounter_9_0_0
 from sods_packages.imported.nix_System_Diagnostics_Process import nix_System_Diagnostics_Process
 from sods_packages.imported.nix_System_Diagnostics_Process_4_3_0 import nix_System_Diagnostics_Process_4_3_0
 from sods_packages.imported.nix_System_Diagnostics_StackTrace import nix_System_Diagnostics_StackTrace
@@ -4369,6 +4401,7 @@ from sods_packages.imported.nix_System_Reflection_Metadata_8_0_0 import nix_Syst
 from sods_packages.imported.nix_System_Reflection_Metadata_9_0_0 import nix_System_Reflection_Metadata_9_0_0
 from sods_packages.imported.nix_System_Reflection_Metadata_9_0_3 import nix_System_Reflection_Metadata_9_0_3
 from sods_packages.imported.nix_System_Reflection_MetadataLoadContext import nix_System_Reflection_MetadataLoadContext
+from sods_packages.imported.nix_System_Reflection_MetadataLoadContext_9_0_0 import nix_System_Reflection_MetadataLoadContext_9_0_0
 from sods_packages.imported.nix_System_Reflection_MetadataLoadContext_9_0_5 import nix_System_Reflection_MetadataLoadContext_9_0_5
 from sods_packages.imported.nix_System_Reflection_Primitives import nix_System_Reflection_Primitives
 from sods_packages.imported.nix_System_Reflection_Primitives_4_0_1 import nix_System_Reflection_Primitives_4_0_1
@@ -4537,6 +4570,7 @@ from sods_packages.imported.nix_System_Text_Json_7_0_2 import nix_System_Text_Js
 from sods_packages.imported.nix_System_Text_Json_8_0_0 import nix_System_Text_Json_8_0_0
 from sods_packages.imported.nix_System_Text_Json_8_0_1 import nix_System_Text_Json_8_0_1
 from sods_packages.imported.nix_System_Text_Json_8_0_3 import nix_System_Text_Json_8_0_3
+from sods_packages.imported.nix_System_Text_Json_8_0_4 import nix_System_Text_Json_8_0_4
 from sods_packages.imported.nix_System_Text_Json_8_0_5 import nix_System_Text_Json_8_0_5
 from sods_packages.imported.nix_System_Text_Json_8_0_6 import nix_System_Text_Json_8_0_6
 from sods_packages.imported.nix_System_Text_Json_9_0_0 import nix_System_Text_Json_9_0_0
@@ -4590,6 +4624,7 @@ from sods_packages.imported.nix_System_Windows_Extensions_10_0_13 import nix_Sys
 from sods_packages.imported.nix_System_Windows_Extensions_4_7_0 import nix_System_Windows_Extensions_4_7_0
 from sods_packages.imported.nix_System_Windows_Extensions_5_0_0 import nix_System_Windows_Extensions_5_0_0
 from sods_packages.imported.nix_System_Windows_Extensions_6_0_0 import nix_System_Windows_Extensions_6_0_0
+from sods_packages.imported.nix_System_Windows_Extensions_8_0_0 import nix_System_Windows_Extensions_8_0_0
 from sods_packages.imported.nix_System_Windows_Extensions_9_0_0 import nix_System_Windows_Extensions_9_0_0
 from sods_packages.imported.nix_System_Xml_ReaderWriter import nix_System_Xml_ReaderWriter
 from sods_packages.imported.nix_System_Xml_ReaderWriter_4_0_11 import nix_System_Xml_ReaderWriter_4_0_11
@@ -4910,6 +4945,7 @@ from sods_packages.imported.nix_YoutubeExplode_6_6_2 import nix_YoutubeExplode_6
 from sods_packages.imported.nix_ZXing_Net import nix_ZXing_Net
 from sods_packages.imported.nix_ZstdNet import nix_ZstdNet
 from sods_packages.imported.nix_ZstdSharp_Port import nix_ZstdSharp_Port
+from sods_packages.imported.nix_ZstdSharp_Port_0_8_0 import nix_ZstdSharp_Port_0_8_0
 from sods_packages.imported.nix_ZstdSharp_Port_0_8_4 import nix_ZstdSharp_Port_0_8_4
 from sods_packages.imported.nix_ZstdSharp_Port_0_8_7 import nix_ZstdSharp_Port_0_8_7
 from sods_packages.imported.nix_a_keys_path import nix_a_keys_path
@@ -29219,9 +29255,32 @@ from sods_packages.imported.nix_trurl import nix_trurl
 from sods_packages.imported.nix_trustedcoin import nix_trustedcoin
 from sods_packages.imported.nix_trustme import nix_trustme
 from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_trusttunnel_endpoint import nix_trusttunnel_endpoint
+from sods_packages.imported.nix_trustymail import nix_trustymail
+from sods_packages.imported.nix_truvari import nix_truvari
+from sods_packages.imported.nix_trx import nix_trx
+from sods_packages.imported.nix_try import nix_try
+from sods_packages.imported.nix_tryton import nix_tryton
+from sods_packages.imported.nix_trytond import nix_trytond
+from sods_packages.imported.nix_trzsz_ssh import nix_trzsz_ssh
+from sods_packages.imported.nix_ts import nix_ts
+from sods_packages.imported.nix_ts_warp import nix_ts_warp
+from sods_packages.imported.nix_ts_query_ls import nix_ts_query_ls
+from sods_packages.imported.nix_tscli import nix_tscli
 from sods_packages.imported.nix_tsdl_image import nix_tsdl_image
 from sods_packages.imported.nix_tsdl_ttf import nix_tsdl_ttf
+from sods_packages.imported.nix_tsduck import nix_tsduck
+from sods_packages.imported.nix_tsgolint import nix_tsgolint
+from sods_packages.imported.nix_tshock import nix_tshock
+from sods_packages.imported.nix_tsid import nix_tsid
+from sods_packages.imported.nix_tsidp import nix_tsidp
+from sods_packages.imported.nix_tslib import nix_tslib
+from sods_packages.imported.nix_tsm_client_unwrapped import nix_tsm_client_unwrapped
+from sods_packages.imported.nix_tsocks import nix_tsocks
 from sods_packages.imported.nix_tsort import nix_tsort
+from sods_packages.imported.nix_tsshd import nix_tsshd
+from sods_packages.imported.nix_tsukae import nix_tsukae
+from sods_packages.imported.nix_tsukimi import nix_tsukimi
 from sods_packages.imported.nix_tsx import nix_tsx
 from sods_packages.imported.nix_ttf_bitstream_vera import nix_ttf_bitstream_vera
 from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
@@ -30527,6 +30586,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Boogie.VCGeneration', nix_Boogie_VCGeneration),
   ('Boolean', nix_Boolean),
   ('BouncyCastle.Cryptography', nix_BouncyCastle_Cryptography),
+  ('BouncyCastle.Cryptography-2.3.1', nix_BouncyCastle_Cryptography_2_3_1),
   ('BouncyCastle.Cryptography-2.6.1', nix_BouncyCastle_Cryptography_2_6_1),
   ('BouncyCastle.Cryptography-2.7.0', nix_BouncyCastle_Cryptography_2_7_0),
   ('BouncyCastle.NetCore', nix_BouncyCastle_NetCore),
@@ -31017,6 +31077,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Geography-Countries', nix_Geography_Countries),
   ('Geralt', nix_Geralt),
   ('GetText.NET', nix_GetText_NET),
+  ('GetText.NET-8.0.5', nix_GetText_NET_8_0_5),
   ('Getopt-Long', nix_Getopt_Long),
   ('Getopt-Long-Descriptive', nix_Getopt_Long_Descriptive),
   ('Getopt-Tabular', nix_Getopt_Tabular),
@@ -31116,6 +31177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Google.Cloud.SecretManager.V1', nix_Google_Cloud_SecretManager_V1),
   ('Google.Protobuf', nix_Google_Protobuf),
   ('Google.Protobuf-3.25.3', nix_Google_Protobuf_3_25_3),
+  ('Google.Protobuf-3.26.1', nix_Google_Protobuf_3_26_1),
   ('Google.Protobuf-3.29.3', nix_Google_Protobuf_3_29_3),
   ('Google.Protobuf-3.36.2', nix_Google_Protobuf_3_36_2),
   ('GraphQL', nix_GraphQL),
@@ -31518,6 +31580,7 @@ PACKAGES: Map[str, Package] = Map([
   ('JuicyPixels', nix_JuicyPixels),
   ('JuliaMono-ttf', nix_JuliaMono_ttf),
   ('K4os.Compression.LZ4', nix_K4os_Compression_LZ4),
+  ('K4os.Compression.LZ4.Streams', nix_K4os_Compression_LZ4_Streams),
   ('K4os.Hash.xxHash', nix_K4os_Hash_xxHash),
   ('KDDockWidgets', nix_KDDockWidgets),
   ('KDSingleApplication', nix_KDSingleApplication),
@@ -32002,6 +32065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Data.Sqlite-10.0.9', nix_Microsoft_Data_Sqlite_10_0_9),
   ('Microsoft.Data.Sqlite-8.0.0', nix_Microsoft_Data_Sqlite_8_0_0),
   ('Microsoft.Data.Sqlite-8.0.1', nix_Microsoft_Data_Sqlite_8_0_1),
+  ('Microsoft.Data.Sqlite-9.0.0', nix_Microsoft_Data_Sqlite_9_0_0),
   ('Microsoft.Data.Sqlite.Core', nix_Microsoft_Data_Sqlite_Core),
   ('Microsoft.Data.Sqlite.Core-10.0.13', nix_Microsoft_Data_Sqlite_Core_10_0_13),
   ('Microsoft.Data.Sqlite.Core-10.0.14', nix_Microsoft_Data_Sqlite_Core_10_0_14),
@@ -32011,6 +32075,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Data.Sqlite.Core-8.0.0', nix_Microsoft_Data_Sqlite_Core_8_0_0),
   ('Microsoft.Data.Sqlite.Core-8.0.1', nix_Microsoft_Data_Sqlite_Core_8_0_1),
   ('Microsoft.Data.Sqlite.Core-8.0.22', nix_Microsoft_Data_Sqlite_Core_8_0_22),
+  ('Microsoft.Data.Sqlite.Core-9.0.0', nix_Microsoft_Data_Sqlite_Core_9_0_0),
   ('Microsoft.DiaSymReader', nix_Microsoft_DiaSymReader),
   ('Microsoft.DiaSymReader-2.2.10', nix_Microsoft_DiaSymReader_2_2_10),
   ('Microsoft.DiaSymReader.Converter.Xml', nix_Microsoft_DiaSymReader_Converter_Xml),
@@ -32837,6 +32902,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MissingH', nix_MissingH),
   ('Mixin-Linewise', nix_Mixin_Linewise),
   ('Mock-Config', nix_Mock_Config),
+  ('ModFramework', nix_ModFramework),
   ('ModelContextProtocol', nix_ModelContextProtocol),
   ('ModelContextProtocol-2.3.0', nix_ModelContextProtocol_2_3_0),
   ('ModelContextProtocol.Core', nix_ModelContextProtocol_Core),
@@ -32888,15 +32954,19 @@ PACKAGES: Map[str, Package] = Map([
   ('Mono.Unix', nix_Mono_Unix),
   ('MonoMac.Core', nix_MonoMac_Core),
   ('MonoMod', nix_MonoMod),
+  ('MonoMod-22.7.31.1', nix_MonoMod_22_7_31_1),
   ('MonoMod.Backports', nix_MonoMod_Backports),
   ('MonoMod.Core', nix_MonoMod_Core),
+  ('MonoMod.Core-1.2.3', nix_MonoMod_Core_1_2_3),
   ('MonoMod.ILHelpers', nix_MonoMod_ILHelpers),
   ('MonoMod.RuntimeDetour', nix_MonoMod_RuntimeDetour),
   ('MonoMod.RuntimeDetour-22.1.4.3', nix_MonoMod_RuntimeDetour_22_1_4_3),
+  ('MonoMod.RuntimeDetour-25.2.3', nix_MonoMod_RuntimeDetour_25_2_3),
   ('MonoMod.RuntimeDetour.HookGen', nix_MonoMod_RuntimeDetour_HookGen),
   ('MonoMod.RuntimeDetour.HookGen-22.1.4.3', nix_MonoMod_RuntimeDetour_HookGen_22_1_4_3),
   ('MonoMod.Utils', nix_MonoMod_Utils),
   ('MonoMod.Utils-22.1.4.3', nix_MonoMod_Utils_22_1_4_3),
+  ('MonoMod.Utils-22.7.31.1', nix_MonoMod_Utils_22_7_31_1),
   ('MonoTorrent', nix_MonoTorrent),
   ('MonoTorrent-3.0.0-beta.rev0106', nix_MonoTorrent_3_0_0_beta_rev0106),
   ('Monocypher', nix_Monocypher),
@@ -32925,6 +32995,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MsgPack.Cli', nix_MsgPack_Cli),
   ('MultiVNC', nix_MultiVNC),
   ('MyCrypto', nix_MyCrypto),
+  ('MySql.Data', nix_MySql_Data),
   ('N3', nix_N3),
   ('NAPS2.Jpeg.Binaries', nix_NAPS2_Jpeg_Binaries),
   ('NAPS2.Mdns', nix_NAPS2_Mdns),
@@ -33096,6 +33167,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NonBlocking', nix_NonBlocking),
   ('Npgsql', nix_Npgsql),
   ('Npgsql-10.0.3', nix_Npgsql_10_0_3),
+  ('Npgsql-9.0.3', nix_Npgsql_9_0_3),
   ('Npgsql-9.0.5', nix_Npgsql_9_0_5),
   ('Npgsql.EntityFrameworkCore.PostgreSQL', nix_Npgsql_EntityFrameworkCore_PostgreSQL),
   ('Npgsql.EntityFrameworkCore.PostgreSQL-10.0.3', nix_Npgsql_EntityFrameworkCore_PostgreSQL_10_0_3),
@@ -33107,6 +33179,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Commands', nix_NuGet_Commands),
   ('NuGet.Common', nix_NuGet_Common),
   ('NuGet.Common-5.9.1-rc.8', nix_NuGet_Common_5_9_1_rc_8),
+  ('NuGet.Common-6.12.1', nix_NuGet_Common_6_12_1),
+  ('NuGet.Common-6.13.2', nix_NuGet_Common_6_13_2),
   ('NuGet.Common-6.14.0', nix_NuGet_Common_6_14_0),
   ('NuGet.Common-6.14.3', nix_NuGet_Common_6_14_3),
   ('NuGet.Common-6.15.0-preview.1.86', nix_NuGet_Common_6_15_0_preview_1_86),
@@ -33114,6 +33188,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Common-7.3.0', nix_NuGet_Common_7_3_0),
   ('NuGet.Configuration', nix_NuGet_Configuration),
   ('NuGet.Configuration-5.9.1-rc.8', nix_NuGet_Configuration_5_9_1_rc_8),
+  ('NuGet.Configuration-6.12.1', nix_NuGet_Configuration_6_12_1),
+  ('NuGet.Configuration-6.13.2', nix_NuGet_Configuration_6_13_2),
   ('NuGet.Configuration-6.14.0', nix_NuGet_Configuration_6_14_0),
   ('NuGet.Configuration-6.14.3', nix_NuGet_Configuration_6_14_3),
   ('NuGet.Configuration-6.15.0-preview.1.86', nix_NuGet_Configuration_6_15_0_preview_1_86),
@@ -33131,6 +33207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Frameworks-5.11.0', nix_NuGet_Frameworks_5_11_0),
   ('NuGet.Frameworks-5.9.1-rc.8', nix_NuGet_Frameworks_5_9_1_rc_8),
   ('NuGet.Frameworks-6.12.1', nix_NuGet_Frameworks_6_12_1),
+  ('NuGet.Frameworks-6.13.2', nix_NuGet_Frameworks_6_13_2),
   ('NuGet.Frameworks-6.14.0', nix_NuGet_Frameworks_6_14_0),
   ('NuGet.Frameworks-6.14.3', nix_NuGet_Frameworks_6_14_3),
   ('NuGet.Frameworks-6.15.0-preview.1.86', nix_NuGet_Frameworks_6_15_0_preview_1_86),
@@ -33143,6 +33220,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.PackageManagement', nix_NuGet_PackageManagement),
   ('NuGet.Packaging', nix_NuGet_Packaging),
   ('NuGet.Packaging-5.9.1-rc.8', nix_NuGet_Packaging_5_9_1_rc_8),
+  ('NuGet.Packaging-6.12.1', nix_NuGet_Packaging_6_12_1),
+  ('NuGet.Packaging-6.13.2', nix_NuGet_Packaging_6_13_2),
   ('NuGet.Packaging-6.14.0', nix_NuGet_Packaging_6_14_0),
   ('NuGet.Packaging-6.14.3', nix_NuGet_Packaging_6_14_3),
   ('NuGet.Packaging-6.15.0-preview.1.86', nix_NuGet_Packaging_6_15_0_preview_1_86),
@@ -33156,6 +33235,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.ProjectModel-7.3.0', nix_NuGet_ProjectModel_7_3_0),
   ('NuGet.Protocol', nix_NuGet_Protocol),
   ('NuGet.Protocol-5.9.1-rc.8', nix_NuGet_Protocol_5_9_1_rc_8),
+  ('NuGet.Protocol-6.12.1', nix_NuGet_Protocol_6_12_1),
+  ('NuGet.Protocol-6.13.2', nix_NuGet_Protocol_6_13_2),
   ('NuGet.Protocol-6.14.0', nix_NuGet_Protocol_6_14_0),
   ('NuGet.Protocol-6.14.3', nix_NuGet_Protocol_6_14_3),
   ('NuGet.Protocol-6.15.0-preview.1.86', nix_NuGet_Protocol_6_15_0_preview_1_86),
@@ -33164,9 +33245,12 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Repositories', nix_NuGet_Repositories),
   ('NuGet.Resolver', nix_NuGet_Resolver),
   ('NuGet.Resolver-5.9.1-rc.8', nix_NuGet_Resolver_5_9_1_rc_8),
+  ('NuGet.Resolver-6.12.1', nix_NuGet_Resolver_6_12_1),
   ('NuGet.RuntimeModel', nix_NuGet_RuntimeModel),
   ('NuGet.Versioning', nix_NuGet_Versioning),
   ('NuGet.Versioning-5.9.1-rc.8', nix_NuGet_Versioning_5_9_1_rc_8),
+  ('NuGet.Versioning-6.12.1', nix_NuGet_Versioning_6_12_1),
+  ('NuGet.Versioning-6.13.2', nix_NuGet_Versioning_6_13_2),
   ('NuGet.Versioning-6.14.0', nix_NuGet_Versioning_6_14_0),
   ('NuGet.Versioning-6.15.0-preview.1.86', nix_NuGet_Versioning_6_15_0_preview_1_86),
   ('NuGet.Versioning-6.3.4', nix_NuGet_Versioning_6_3_4),
@@ -33184,6 +33268,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NunitXml.TestLogger', nix_NunitXml_TestLogger),
   ('OCR-A', nix_OCR_A),
   ('OLE-Storage_Lite', nix_OLE_Storage_Lite),
+  ('OTAPI.Upcoming', nix_OTAPI_Upcoming),
   ('OVMF', nix_OVMF),
   ('OVMF-amdsev', nix_OVMF_amdsev),
   ('OVMF-cloud-hypervisor', nix_OVMF_cloud_hypervisor),
@@ -33545,6 +33630,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLite', nix_SQLite),
   ('SQLitePCLRaw.bundle_e_sqlcipher', nix_SQLitePCLRaw_bundle_e_sqlcipher),
   ('SQLitePCLRaw.bundle_e_sqlite3', nix_SQLitePCLRaw_bundle_e_sqlite3),
+  ('SQLitePCLRaw.bundle_e_sqlite3-2.1.10', nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_10),
   ('SQLitePCLRaw.bundle_e_sqlite3-2.1.11', nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_11),
   ('SQLitePCLRaw.bundle_e_sqlite3-2.1.13', nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_13),
   ('SQLitePCLRaw.bundle_e_sqlite3-2.1.4', nix_SQLitePCLRaw_bundle_e_sqlite3_2_1_4),
@@ -33554,6 +33640,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLitePCLRaw.bundle_green-2.1.11', nix_SQLitePCLRaw_bundle_green_2_1_11),
   ('SQLitePCLRaw.config.e_sqlite3', nix_SQLitePCLRaw_config_e_sqlite3),
   ('SQLitePCLRaw.core', nix_SQLitePCLRaw_core),
+  ('SQLitePCLRaw.core-2.1.10', nix_SQLitePCLRaw_core_2_1_10),
   ('SQLitePCLRaw.core-2.1.11', nix_SQLitePCLRaw_core_2_1_11),
   ('SQLitePCLRaw.core-2.1.13', nix_SQLitePCLRaw_core_2_1_13),
   ('SQLitePCLRaw.core-2.1.2', nix_SQLitePCLRaw_core_2_1_2),
@@ -33563,6 +33650,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLitePCLRaw.lib.e_sqlcipher', nix_SQLitePCLRaw_lib_e_sqlcipher),
   ('SQLitePCLRaw.lib.e_sqlcipher-2.1.6', nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6),
   ('SQLitePCLRaw.lib.e_sqlite3', nix_SQLitePCLRaw_lib_e_sqlite3),
+  ('SQLitePCLRaw.lib.e_sqlite3-2.1.10', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_10),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.13', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.2', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.4', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_4),
@@ -33570,6 +33658,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLitePCLRaw.provider.dynamic_cdecl', nix_SQLitePCLRaw_provider_dynamic_cdecl),
   ('SQLitePCLRaw.provider.e_sqlcipher', nix_SQLitePCLRaw_provider_e_sqlcipher),
   ('SQLitePCLRaw.provider.e_sqlite3', nix_SQLitePCLRaw_provider_e_sqlite3),
+  ('SQLitePCLRaw.provider.e_sqlite3-2.1.10', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_10),
   ('SQLitePCLRaw.provider.e_sqlite3-2.1.13', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13),
   ('SQLitePCLRaw.provider.e_sqlite3-2.1.2', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2),
   ('SQLitePCLRaw.provider.e_sqlite3-2.1.4', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_4),
@@ -33877,6 +33966,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Std.UriTemplate', nix_Std_UriTemplate),
   ('SteamKit2', nix_SteamKit2),
   ('SteamKit2-3.4.0', nix_SteamKit2_3_4_0),
+  ('Steamworks.NET', nix_Steamworks_NET),
   ('Stream', nix_Stream),
   ('Stream-Buffered', nix_Stream_Buffered),
   ('StreamJsonRpc', nix_StreamJsonRpc),
@@ -34111,6 +34201,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Diagnostics.PerformanceCounter', nix_System_Diagnostics_PerformanceCounter),
   ('System.Diagnostics.PerformanceCounter-7.0.0', nix_System_Diagnostics_PerformanceCounter_7_0_0),
   ('System.Diagnostics.PerformanceCounter-8.0.0', nix_System_Diagnostics_PerformanceCounter_8_0_0),
+  ('System.Diagnostics.PerformanceCounter-9.0.0', nix_System_Diagnostics_PerformanceCounter_9_0_0),
   ('System.Diagnostics.Process', nix_System_Diagnostics_Process),
   ('System.Diagnostics.Process-4.3.0', nix_System_Diagnostics_Process_4_3_0),
   ('System.Diagnostics.StackTrace', nix_System_Diagnostics_StackTrace),
@@ -34297,6 +34388,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Reflection.Metadata-9.0.0', nix_System_Reflection_Metadata_9_0_0),
   ('System.Reflection.Metadata-9.0.3', nix_System_Reflection_Metadata_9_0_3),
   ('System.Reflection.MetadataLoadContext', nix_System_Reflection_MetadataLoadContext),
+  ('System.Reflection.MetadataLoadContext-9.0.0', nix_System_Reflection_MetadataLoadContext_9_0_0),
   ('System.Reflection.MetadataLoadContext-9.0.5', nix_System_Reflection_MetadataLoadContext_9_0_5),
   ('System.Reflection.Primitives', nix_System_Reflection_Primitives),
   ('System.Reflection.Primitives-4.0.1', nix_System_Reflection_Primitives_4_0_1),
@@ -34465,6 +34557,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Text.Json-8.0.0', nix_System_Text_Json_8_0_0),
   ('System.Text.Json-8.0.1', nix_System_Text_Json_8_0_1),
   ('System.Text.Json-8.0.3', nix_System_Text_Json_8_0_3),
+  ('System.Text.Json-8.0.4', nix_System_Text_Json_8_0_4),
   ('System.Text.Json-8.0.5', nix_System_Text_Json_8_0_5),
   ('System.Text.Json-8.0.6', nix_System_Text_Json_8_0_6),
   ('System.Text.Json-9.0.0', nix_System_Text_Json_9_0_0),
@@ -34518,6 +34611,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Windows.Extensions-4.7.0', nix_System_Windows_Extensions_4_7_0),
   ('System.Windows.Extensions-5.0.0', nix_System_Windows_Extensions_5_0_0),
   ('System.Windows.Extensions-6.0.0', nix_System_Windows_Extensions_6_0_0),
+  ('System.Windows.Extensions-8.0.0', nix_System_Windows_Extensions_8_0_0),
   ('System.Windows.Extensions-9.0.0', nix_System_Windows_Extensions_9_0_0),
   ('System.Xml.ReaderWriter', nix_System_Xml_ReaderWriter),
   ('System.Xml.ReaderWriter-4.0.11', nix_System_Xml_ReaderWriter_4_0_11),
@@ -34838,6 +34932,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ZXing.Net', nix_ZXing_Net),
   ('ZstdNet', nix_ZstdNet),
   ('ZstdSharp.Port', nix_ZstdSharp_Port),
+  ('ZstdSharp.Port-0.8.0', nix_ZstdSharp_Port_0_8_0),
   ('ZstdSharp.Port-0.8.4', nix_ZstdSharp_Port_0_8_4),
   ('ZstdSharp.Port-0.8.7', nix_ZstdSharp_Port_0_8_7),
   ('a-keys-path', nix_a_keys_path),
@@ -59147,9 +59242,32 @@ PACKAGES: Map[str, Package] = Map([
   ('trustedcoin', nix_trustedcoin),
   ('trustme', nix_trustme),
   ('truststore', nix_truststore),
+  ('trusttunnel-endpoint', nix_trusttunnel_endpoint),
+  ('trustymail', nix_trustymail),
+  ('truvari', nix_truvari),
+  ('trx', nix_trx),
+  ('try', nix_try),
+  ('tryton', nix_tryton),
+  ('trytond', nix_trytond),
+  ('trzsz-ssh', nix_trzsz_ssh),
+  ('ts', nix_ts),
+  ('ts-warp', nix_ts_warp),
+  ('ts_query_ls', nix_ts_query_ls),
+  ('tscli', nix_tscli),
   ('tsdl-image', nix_tsdl_image),
   ('tsdl-ttf', nix_tsdl_ttf),
+  ('tsduck', nix_tsduck),
+  ('tsgolint', nix_tsgolint),
+  ('tshock', nix_tshock),
+  ('tsid', nix_tsid),
+  ('tsidp', nix_tsidp),
+  ('tslib', nix_tslib),
+  ('tsm-client-unwrapped', nix_tsm_client_unwrapped),
+  ('tsocks', nix_tsocks),
   ('tsort', nix_tsort),
+  ('tsshd', nix_tsshd),
+  ('tsukae', nix_tsukae),
+  ('tsukimi', nix_tsukimi),
   ('tsx', nix_tsx),
   ('ttf-bitstream-vera', nix_ttf_bitstream_vera),
   ('ttfautohint', nix_ttfautohint),

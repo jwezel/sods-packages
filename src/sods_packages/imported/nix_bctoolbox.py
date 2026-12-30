@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_bc_decaf import nix_bc_decaf
 from sods_packages.imported.nix_bcunit import nix_bcunit
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bctoolbox = package(
   name='bctoolbox',
@@ -24,6 +25,7 @@ nix_bctoolbox = package(
     nix_bc_decaf,
     nix_bcunit,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Utilities library for Linphone',
