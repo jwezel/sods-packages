@@ -187807,6 +187807,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vdr"
   },
+  "vdr-with-plugins": {
+    "attr": "wrapVdr",
+    "module": "nix_vdr_with_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vdr_with_plugins"
+  },
   "vdrift": {
     "aliases": [
       "vdrift-bin"
@@ -193368,17 +193374,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wreq"
   },
+  "write-good": {
+    "attr": "write-good",
+    "module": "nix_write_good",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_write_good"
+  },
+  "writedisk": {
+    "attr": "writedisk",
+    "module": "nix_writedisk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_writedisk"
+  },
+  "writefreely": {
+    "attr": "writefreely",
+    "module": "nix_writefreely",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_writefreely"
+  },
+  "wrk": {
+    "attr": "wrk",
+    "module": "nix_wrk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrk"
+  },
+  "wrk2": {
+    "attr": "wrk2",
+    "module": "nix_wrk2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrk2"
+  },
+  "wrkflw": {
+    "attr": "wrkflw",
+    "module": "nix_wrkflw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrkflw"
+  },
+  "wrtag": {
+    "attr": "wrtag",
+    "module": "nix_wrtag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wrtag"
+  },
+  "wsdd": {
+    "attr": "wsdd",
+    "module": "nix_wsdd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsdd"
+  },
+  "wshowkeys-unstable": {
+    "attr": "wshowkeys",
+    "module": "nix_wshowkeys_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wshowkeys_unstable"
+  },
   "wsjtx": {
-    "attr": "dependency:/nix/store/lgwdi3js9nqy15b4sinblncxg0i0js59-wsjtx-3.0.2.drv",
+    "attr": "wsjtx",
     "module": "nix_wsjtx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wsjtx"
   },
+  "wsjtz": {
+    "attr": "wsjtz",
+    "module": "nix_wsjtz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsjtz"
+  },
+  "wsl-open": {
+    "attr": "wsl-open",
+    "module": "nix_wsl_open",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsl_open"
+  },
+  "wsl-vpnkit-unresholved": {
+    "attr": "wsl-vpnkit",
+    "module": "nix_wsl_vpnkit_unresholved",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsl_vpnkit_unresholved"
+  },
+  "wsl2-ssh-agent": {
+    "attr": "wsl2-ssh-agent",
+    "module": "nix_wsl2_ssh_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsl2_ssh_agent"
+  },
   "wslay": {
-    "attr": "dependency:/nix/store/b0ccpdba2jqk76xwmbmxwg0w6c2k45k8-wslay-1.1.1.drv",
+    "attr": "wslay",
     "module": "nix_wslay",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wslay"
+  },
+  "wsmancli": {
+    "attr": "wsmancli",
+    "module": "nix_wsmancli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsmancli"
   },
   "wsproto": {
     "attr": "dependency:/nix/store/w5fpyip2pylkv22cjdm68bp2iqap90sl-python3.14-wsproto-1.3.2.drv",
@@ -193386,14 +193476,32 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wsproto"
   },
+  "wsrepl": {
+    "attr": "wsrepl",
+    "module": "nix_wsrepl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsrepl"
+  },
   "wstsound": {
-    "attr": "dependency:/nix/store/84dqpggpf6y1xvcv8cml6jnhp18iihgm-wstsound-0.3.0-unstable-2025-07-21.drv",
+    "attr": "wstsound",
     "module": "nix_wstsound",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wstsound"
   },
+  "wstunnel": {
+    "attr": "wstunnel",
+    "module": "nix_wstunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wstunnel"
+  },
+  "wsysmon": {
+    "attr": "wsysmon",
+    "module": "nix_wsysmon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsysmon"
+  },
   "wt": {
-    "attr": "dependency:/nix/store/p6d41llfvhrx8lb0fpsdmwq1j36cy25j-wt-4.14.4.drv",
+    "attr": "wt",
     "module": "nix_wt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wt"

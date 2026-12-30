@@ -1,0 +1,55 @@
+{
+  "attr": "wrapWithXFileSearchPathHook",
+  "error": "wrapWithXFileSearchPathHook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "wrapWithXFileSearchPathHook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/zaaapsik24f38b2y4qc917rl9ncwv32m-wrapWithXFileSearchPathHook.drv": {
+        "attr": "wrapWithXFileSearchPathHook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/zaaapsik24f38b2y4qc917rl9ncwv32m-wrapWithXFileSearchPathHook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "wrapWithXFileSearchPathHook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "wrapWithXFileSearchPathHook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/zaaapsik24f38b2y4qc917rl9ncwv32m-wrapWithXFileSearchPathHook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "wrapWithXFileSearchPathHook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "wrapWithXFileSearchPathHook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -1,0 +1,55 @@
+{
+  "attr": "writableTmpDirAsHomeHook",
+  "error": "writable-tmpdir-as-home-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "writable-tmpdir-as-home-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/666v39xmb1dbfm7npsg96qzls1ngk90d-writable-tmpdir-as-home-hook.drv": {
+        "attr": "writable-tmpdir-as-home-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/666v39xmb1dbfm7npsg96qzls1ngk90d-writable-tmpdir-as-home-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "writable-tmpdir-as-home-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "writable-tmpdir-as-home-hook",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/666v39xmb1dbfm7npsg96qzls1ngk90d-writable-tmpdir-as-home-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "writable-tmpdir-as-home-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "writable-tmpdir-as-home-hook",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -13,6 +13,7 @@ from sods_packages.imported.nix_opusfile import nix_opusfile
 from sods_packages.imported.nix_libogg import nix_libogg
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_wstsound = package(
   name='wstsound',
@@ -35,6 +36,7 @@ nix_wstsound = package(
     nix_libogg,
     nix_gtest,
     nix_tinycmmc,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Windstille Sound Library',

@@ -30601,6 +30601,7 @@ from sods_packages.imported.nix_vdirsyncer import nix_vdirsyncer
 from sods_packages.imported.nix_vdo import nix_vdo
 from sods_packages.imported.nix_vdpauinfo import nix_vdpauinfo
 from sods_packages.imported.nix_vdr import nix_vdr
+from sods_packages.imported.nix_vdr_with_plugins import nix_vdr_with_plugins
 from sods_packages.imported.nix_vdrift import nix_vdrift
 from sods_packages.imported.nix_vdrsymbols import nix_vdrsymbols
 from sods_packages.imported.nix_vdu_controls import nix_vdu_controls
@@ -31502,10 +31503,27 @@ from sods_packages.imported.nix_wrangler import nix_wrangler
 from sods_packages.imported.nix_wrap import nix_wrap
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
+from sods_packages.imported.nix_write_good import nix_write_good
+from sods_packages.imported.nix_writedisk import nix_writedisk
+from sods_packages.imported.nix_writefreely import nix_writefreely
+from sods_packages.imported.nix_wrk import nix_wrk
+from sods_packages.imported.nix_wrk2 import nix_wrk2
+from sods_packages.imported.nix_wrkflw import nix_wrkflw
+from sods_packages.imported.nix_wrtag import nix_wrtag
+from sods_packages.imported.nix_wsdd import nix_wsdd
+from sods_packages.imported.nix_wshowkeys_unstable import nix_wshowkeys_unstable
 from sods_packages.imported.nix_wsjtx import nix_wsjtx
+from sods_packages.imported.nix_wsjtz import nix_wsjtz
+from sods_packages.imported.nix_wsl_open import nix_wsl_open
+from sods_packages.imported.nix_wsl_vpnkit_unresholved import nix_wsl_vpnkit_unresholved
+from sods_packages.imported.nix_wsl2_ssh_agent import nix_wsl2_ssh_agent
 from sods_packages.imported.nix_wslay import nix_wslay
+from sods_packages.imported.nix_wsmancli import nix_wsmancli
 from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_wsrepl import nix_wsrepl
 from sods_packages.imported.nix_wstsound import nix_wstsound
+from sods_packages.imported.nix_wstunnel import nix_wstunnel
+from sods_packages.imported.nix_wsysmon import nix_wsysmon
 from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wtforms import nix_wtforms
@@ -62415,6 +62433,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vdo', nix_vdo),
   ('vdpauinfo', nix_vdpauinfo),
   ('vdr', nix_vdr),
+  ('vdr-with-plugins', nix_vdr_with_plugins),
   ('vdrift', nix_vdrift),
   ('vdrsymbols', nix_vdrsymbols),
   ('vdu_controls', nix_vdu_controls),
@@ -63316,10 +63335,27 @@ PACKAGES: Map[str, Package] = Map([
   ('wrap', nix_wrap),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),
+  ('write-good', nix_write_good),
+  ('writedisk', nix_writedisk),
+  ('writefreely', nix_writefreely),
+  ('wrk', nix_wrk),
+  ('wrk2', nix_wrk2),
+  ('wrkflw', nix_wrkflw),
+  ('wrtag', nix_wrtag),
+  ('wsdd', nix_wsdd),
+  ('wshowkeys-unstable', nix_wshowkeys_unstable),
   ('wsjtx', nix_wsjtx),
+  ('wsjtz', nix_wsjtz),
+  ('wsl-open', nix_wsl_open),
+  ('wsl-vpnkit-unresholved', nix_wsl_vpnkit_unresholved),
+  ('wsl2-ssh-agent', nix_wsl2_ssh_agent),
   ('wslay', nix_wslay),
+  ('wsmancli', nix_wsmancli),
   ('wsproto', nix_wsproto),
+  ('wsrepl', nix_wsrepl),
   ('wstsound', nix_wstsound),
+  ('wstunnel', nix_wstunnel),
+  ('wsysmon', nix_wsysmon),
   ('wt', nix_wt),
   ('wtf8', nix_wtf8),
   ('wtforms', nix_wtforms),
