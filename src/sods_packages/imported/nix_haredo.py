@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_harec import nix_harec
+from sods_packages.imported.nix_qbe import nix_qbe
 
 nix_haredo = package(
   name='haredo',
@@ -20,6 +22,8 @@ nix_haredo = package(
   outputs=('out', 'man'),
   inputs=(
     nix_scdoc,
+    nix_harec,
+    nix_qbe,
   ),
   impure_host_toolchain=True,
   synopsis='Simple and unix-idiomatic build automator',

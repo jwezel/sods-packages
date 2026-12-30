@@ -10,6 +10,14 @@ from sods_packages.imported.nix_mnemonic import nix_mnemonic
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libusb1 import nix_libusb1
 from sods_packages.imported.nix_ecdsa import nix_ecdsa
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_hidapi import nix_hidapi
 
 nix_keepkey = package(
   name='keepkey',
@@ -31,6 +39,14 @@ nix_keepkey = package(
     nix_python3,
     nix_libusb1,
     nix_ecdsa,
+    nix_six,
+    nix_setuptools,
+    nix_protobuf,
+    nix_wheel,
+    nix_installer,
+    nix_systemd_minimal_libs,
+    nix_abseil_cpp,
+    nix_hidapi,
   ),
   impure_host_toolchain=True,
   synopsis='KeepKey Python client',

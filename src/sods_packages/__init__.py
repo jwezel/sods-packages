@@ -4780,6 +4780,8 @@ from sods_packages.imported.nix_Tomlyn import nix_Tomlyn
 from sods_packages.imported.nix_Tomlyn_0_19_0 import nix_Tomlyn_0_19_0
 from sods_packages.imported.nix_Tomlyn_0_20_0 import nix_Tomlyn_0_20_0
 from sods_packages.imported.nix_Tomlyn_Signed import nix_Tomlyn_Signed
+from sods_packages.imported.nix_TrguiNG import nix_TrguiNG
+from sods_packages.imported.nix_TrguiNG_frontend import nix_TrguiNG_frontend
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
 from sods_packages.imported.nix_TypeShape import nix_TypeShape
@@ -6278,6 +6280,7 @@ from sods_packages.imported.nix_backoff import nix_backoff
 from sods_packages.imported.nix_backoff_0_1_1 import nix_backoff_0_1_1
 from sods_packages.imported.nix_backport import nix_backport
 from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
+from sods_packages.imported.nix_backports_shutil_which import nix_backports_shutil_which
 from sods_packages.imported.nix_backrefs import nix_backrefs
 from sods_packages.imported.nix_backrest import nix_backrest
 from sods_packages.imported.nix_backward import nix_backward
@@ -6495,6 +6498,7 @@ from sods_packages.imported.nix_beartype import nix_beartype
 from sods_packages.imported.nix_beats import nix_beats
 from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
 from sods_packages.imported.nix_beautysh import nix_beautysh
+from sods_packages.imported.nix_bech32 import nix_bech32
 from sods_packages.imported.nix_bed import nix_bed
 from sods_packages.imported.nix_bedops import nix_bedops
 from sods_packages.imported.nix_bedtools import nix_bedtools
@@ -8587,6 +8591,7 @@ from sods_packages.imported.nix_config_store import nix_config_store
 from sods_packages.imported.nix_config_value import nix_config_value
 from sods_packages.imported.nix_config_visualizer import nix_config_visualizer
 from sods_packages.imported.nix_configargparse import nix_configargparse
+from sods_packages.imported.nix_configargparse_1_9_0 import nix_configargparse_1_9_0
 from sods_packages.imported.nix_configobj import nix_configobj
 from sods_packages.imported.nix_configparser import nix_configparser
 from sods_packages.imported.nix_configshell_fb import nix_configshell_fb
@@ -10504,6 +10509,7 @@ from sods_packages.imported.nix_ecspresso import nix_ecspresso
 from sods_packages.imported.nix_ectool import nix_ectool
 from sods_packages.imported.nix_ecwolf import nix_ecwolf
 from sods_packages.imported.nix_ed25519 import nix_ed25519
+from sods_packages.imported.nix_ed25519_1_5 import nix_ed25519_1_5
 from sods_packages.imported.nix_edac_utils import nix_edac_utils
 from sods_packages.imported.nix_edb import nix_edb
 from sods_packages.imported.nix_eddie import nix_eddie
@@ -16928,6 +16934,7 @@ from sods_packages.imported.nix_libadwaita import nix_libadwaita
 from sods_packages.imported.nix_libaec import nix_libaec
 from sods_packages.imported.nix_libagar import nix_libagar
 from sods_packages.imported.nix_libagar_test import nix_libagar_test
+from sods_packages.imported.nix_libagent import nix_libagent
 from sods_packages.imported.nix_libaio import nix_libaio
 from sods_packages.imported.nix_libajantv2 import nix_libajantv2
 from sods_packages.imported.nix_libamplsolver import nix_libamplsolver
@@ -24060,6 +24067,7 @@ from sods_packages.imported.nix_pymorphy3_dicts_ru import nix_pymorphy3_dicts_ru
 from sods_packages.imported.nix_pymorphy3_dicts_uk import nix_pymorphy3_dicts_uk
 from sods_packages.imported.nix_pympler import nix_pympler
 from sods_packages.imported.nix_pympress import nix_pympress
+from sods_packages.imported.nix_pymsgbox import nix_pymsgbox
 from sods_packages.imported.nix_pymupdf import nix_pymupdf
 from sods_packages.imported.nix_pymupdf_fonts import nix_pymupdf_fonts
 from sods_packages.imported.nix_pymysql import nix_pymysql
@@ -29124,6 +29132,8 @@ from sods_packages.imported.nix_trdsql import nix_trdsql
 from sods_packages.imported.nix_tre import nix_tre
 from sods_packages.imported.nix_tre_command import nix_tre_command
 from sods_packages.imported.nix_trealla import nix_trealla
+from sods_packages.imported.nix_tree import nix_tree
+from sods_packages.imported.nix_tree_from_tags import nix_tree_from_tags
 from sods_packages.imported.nix_tree_sitter import nix_tree_sitter
 from sods_packages.imported.nix_tree_sitter_0_25_2 import nix_tree_sitter_0_25_2
 from sods_packages.imported.nix_tree_sitter_html import nix_tree_sitter_html
@@ -29134,12 +29144,28 @@ from sods_packages.imported.nix_tree_sitter_markdown import nix_tree_sitter_mark
 from sods_packages.imported.nix_tree_sitter_python import nix_tree_sitter_python
 from sods_packages.imported.nix_tree_sitter_rust import nix_tree_sitter_rust
 from sods_packages.imported.nix_tree_view import nix_tree_view
+from sods_packages.imported.nix_treecat import nix_treecat
+from sods_packages.imported.nix_treedome import nix_treedome
 from sods_packages.imported.nix_treefmt import nix_treefmt
 from sods_packages.imported.nix_treefmt_go_modules import nix_treefmt_go_modules
+from sods_packages.imported.nix_treegen import nix_treegen
+from sods_packages.imported.nix_treemd import nix_treemd
+from sods_packages.imported.nix_treemix import nix_treemix
+from sods_packages.imported.nix_treesheets import nix_treesheets
 from sods_packages.imported.nix_treetop import nix_treetop
+from sods_packages.imported.nix_trelby import nix_trelby
+from sods_packages.imported.nix_trellis import nix_trellis
+from sods_packages.imported.nix_tremc import nix_tremc
+from sods_packages.imported.nix_tremotesf import nix_tremotesf
 from sods_packages.imported.nix_treq import nix_treq
+from sods_packages.imported.nix_trevorproxy import nix_trevorproxy
+from sods_packages.imported.nix_trevorspray import nix_trevorspray
 from sods_packages.imported.nix_trexio import nix_trexio
 from sods_packages.imported.nix_trezor import nix_trezor
+from sods_packages.imported.nix_trezor_agent import nix_trezor_agent
+from sods_packages.imported.nix_trezor_suite import nix_trezor_suite
+from sods_packages.imported.nix_trezord_go import nix_trezord_go
+from sods_packages.imported.nix_trf import nix_trf
 from sods_packages.imported.nix_trie import nix_trie
 from sods_packages.imported.nix_triehash import nix_triehash
 from sods_packages.imported.nix_trio import nix_trio
@@ -34642,6 +34668,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Tomlyn-0.19.0', nix_Tomlyn_0_19_0),
   ('Tomlyn-0.20.0', nix_Tomlyn_0_20_0),
   ('Tomlyn.Signed', nix_Tomlyn_Signed),
+  ('TrguiNG', nix_TrguiNG),
+  ('TrguiNG-frontend', nix_TrguiNG_frontend),
   ('Try-Tiny', nix_Try_Tiny),
   ('Type-Tiny', nix_Type_Tiny),
   ('TypeShape', nix_TypeShape),
@@ -36140,6 +36168,7 @@ PACKAGES: Map[str, Package] = Map([
   ('backoff-0.1.1', nix_backoff_0_1_1),
   ('backport', nix_backport),
   ('backports-entry-points-selectable', nix_backports_entry_points_selectable),
+  ('backports-shutil-which', nix_backports_shutil_which),
   ('backrefs', nix_backrefs),
   ('backrest', nix_backrest),
   ('backward', nix_backward),
@@ -36357,6 +36386,7 @@ PACKAGES: Map[str, Package] = Map([
   ('beats', nix_beats),
   ('beautifulsoup4', nix_beautifulsoup4),
   ('beautysh', nix_beautysh),
+  ('bech32', nix_bech32),
   ('bed', nix_bed),
   ('bedops', nix_bedops),
   ('bedtools', nix_bedtools),
@@ -38449,6 +38479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('config-value', nix_config_value),
   ('config-visualizer', nix_config_visualizer),
   ('configargparse', nix_configargparse),
+  ('configargparse-1.9.0', nix_configargparse_1_9_0),
   ('configobj', nix_configobj),
   ('configparser', nix_configparser),
   ('configshell-fb', nix_configshell_fb),
@@ -40366,6 +40397,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ectool', nix_ectool),
   ('ecwolf', nix_ecwolf),
   ('ed25519', nix_ed25519),
+  ('ed25519-1.5', nix_ed25519_1_5),
   ('edac-utils', nix_edac_utils),
   ('edb', nix_edb),
   ('eddie', nix_eddie),
@@ -46790,6 +46822,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libaec', nix_libaec),
   ('libagar', nix_libagar),
   ('libagar-test', nix_libagar_test),
+  ('libagent', nix_libagent),
   ('libaio', nix_libaio),
   ('libajantv2', nix_libajantv2),
   ('libamplsolver', nix_libamplsolver),
@@ -53922,6 +53955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pymorphy3-dicts-uk', nix_pymorphy3_dicts_uk),
   ('pympler', nix_pympler),
   ('pympress', nix_pympress),
+  ('pymsgbox', nix_pymsgbox),
   ('pymupdf', nix_pymupdf),
   ('pymupdf-fonts', nix_pymupdf_fonts),
   ('pymysql', nix_pymysql),
@@ -58986,6 +59020,8 @@ PACKAGES: Map[str, Package] = Map([
   ('tre', nix_tre),
   ('tre-command', nix_tre_command),
   ('trealla', nix_trealla),
+  ('tree', nix_tree),
+  ('tree-from-tags', nix_tree_from_tags),
   ('tree-sitter', nix_tree_sitter),
   ('tree-sitter-0.25.2', nix_tree_sitter_0_25_2),
   ('tree-sitter-html', nix_tree_sitter_html),
@@ -58996,12 +59032,28 @@ PACKAGES: Map[str, Package] = Map([
   ('tree-sitter-python', nix_tree_sitter_python),
   ('tree-sitter-rust', nix_tree_sitter_rust),
   ('tree-view', nix_tree_view),
+  ('treecat', nix_treecat),
+  ('treedome', nix_treedome),
   ('treefmt', nix_treefmt),
   ('treefmt-go-modules', nix_treefmt_go_modules),
+  ('treegen', nix_treegen),
+  ('treemd', nix_treemd),
+  ('treemix', nix_treemix),
+  ('treesheets', nix_treesheets),
   ('treetop', nix_treetop),
+  ('trelby', nix_trelby),
+  ('trellis', nix_trellis),
+  ('tremc', nix_tremc),
+  ('tremotesf', nix_tremotesf),
   ('treq', nix_treq),
+  ('trevorproxy', nix_trevorproxy),
+  ('trevorspray', nix_trevorspray),
   ('trexio', nix_trexio),
   ('trezor', nix_trezor),
+  ('trezor-agent', nix_trezor_agent),
+  ('trezor-suite', nix_trezor_suite),
+  ('trezord-go', nix_trezord_go),
+  ('trf', nix_trf),
   ('trie', nix_trie),
   ('triehash', nix_triehash),
   ('trio', nix_trio),
