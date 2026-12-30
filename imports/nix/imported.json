@@ -190574,6 +190574,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_watson"
   },
+  "watson-ruby": {
+    "attr": "watson-ruby",
+    "module": "nix_watson_ruby",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_watson_ruby"
+  },
   "watt": {
     "attr": "watt",
     "module": "nix_watt",

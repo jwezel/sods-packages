@@ -31047,6 +31047,7 @@ from sods_packages.imported.nix_watchman import nix_watchman
 from sods_packages.imported.nix_watchmate import nix_watchmate
 from sods_packages.imported.nix_waterfurnace_aurora import nix_waterfurnace_aurora
 from sods_packages.imported.nix_watson import nix_watson
+from sods_packages.imported.nix_watson_ruby import nix_watson_ruby
 from sods_packages.imported.nix_watt import nix_watt
 from sods_packages.imported.nix_wavefunctioncollapse import nix_wavefunctioncollapse
 from sods_packages.imported.nix_wavegain import nix_wavegain
@@ -62655,6 +62656,7 @@ PACKAGES: Map[str, Package] = Map([
   ('watchmate', nix_watchmate),
   ('waterfurnace_aurora', nix_waterfurnace_aurora),
   ('watson', nix_watson),
+  ('watson-ruby', nix_watson_ruby),
   ('watt', nix_watt),
   ('wavefunctioncollapse', nix_wavefunctioncollapse),
   ('wavegain', nix_wavegain),
