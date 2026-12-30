@@ -158523,6 +158523,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sc_im"
   },
+  "sc2-headless": {
+    "attr": "sc2-headless",
+    "module": "nix_sc2_headless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sc2_headless"
+  },
   "sc2-smurf-detector": {
     "attr": "sc2-smurf-detector",
     "module": "nix_sc2_smurf_detector",
@@ -168076,6 +168082,9 @@
     "variable": "nix_steam_tui"
   },
   "steam-unwrapped": {
+    "aliases": [
+      "steam"
+    ],
     "attr": "steam-unwrapped",
     "module": "nix_steam_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -168523,6 +168532,9 @@
     "variable": "nix_storcli"
   },
   "storebackup": {
+    "aliases": [
+      "storeBackup"
+    ],
     "attr": "storebackup",
     "module": "nix_storebackup",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -169215,6 +169227,9 @@
     "variable": "nix_sublime_syntax_convertor"
   },
   "sublimetext3": {
+    "aliases": [
+      "sublime3-dev"
+    ],
     "attr": "sublime3",
     "module": "nix_sublimetext3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -169641,12 +169656,18 @@
     "variable": "nix_supersonic"
   },
   "supertux": {
+    "aliases": [
+      "superTux"
+    ],
     "attr": "supertux",
     "module": "nix_supertux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_supertux"
   },
   "supertuxkart": {
+    "aliases": [
+      "superTuxKart"
+    ],
     "attr": "supertuxkart",
     "module": "nix_supertuxkart",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -169743,6 +169764,9 @@
     "variable": "nix_surge_downloader"
   },
   "surge-xt": {
+    "aliases": [
+      "surge-XT"
+    ],
     "attr": "surge-xt",
     "module": "nix_surge_xt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -172740,6 +172764,9 @@
     "variable": "nix_teamspeak6_client"
   },
   "teamtype": {
+    "aliases": [
+      "ethersync"
+    ],
     "attr": "teamtype",
     "module": "nix_teamtype",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -173095,22 +173122,60 @@
   },
   "temurin-bin": {
     "aliases": [
+      "openjdk11-bootstrap",
+      "openjdk17-bootstrap",
+      "openjdk8-bootstrap",
       "temurin-bin-11",
       "temurin-bin-17",
       "temurin-bin-21",
       "temurin-bin-25",
-      "temurin-bin-26"
+      "temurin-bin-26",
+      "temurin-bin-27",
+      "temurin-bin-8"
     ],
     "attr": "temurin-bin",
     "module": "nix_temurin_bin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_temurin_bin"
   },
+  "temurin-jre-bin": {
+    "aliases": [
+      "temurin-jre-bin-11",
+      "temurin-jre-bin-17",
+      "temurin-jre-bin-21",
+      "temurin-jre-bin-25",
+      "temurin-jre-bin-26",
+      "temurin-jre-bin-27",
+      "temurin-jre-bin-8"
+    ],
+    "attr": "temurin-jre-bin",
+    "module": "nix_temurin_jre_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temurin_jre_bin"
+  },
   "tenacity": {
-    "attr": "dependency:/nix/store/dngnvxzpjwpz81nlx54b6f32n10pmys1-python3.14-tenacity-9.2.0.drv",
+    "attr": "tenacity",
     "module": "nix_tenacity",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tenacity"
+  },
+  "tendermint": {
+    "attr": "tendermint",
+    "module": "nix_tendermint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tendermint"
+  },
+  "tenderness": {
+    "attr": "tenderness",
+    "module": "nix_tenderness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tenderness"
+  },
+  "tenere": {
+    "attr": "tenere",
+    "module": "nix_tenere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tenere"
   },
   "tensile": {
     "attr": "dependency:/nix/store/y7hnkas5byxrv7hx1rxp4jds0bfm7p37-python3.14-tensile-7.2.4.drv",

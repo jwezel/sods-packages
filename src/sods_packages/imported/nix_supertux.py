@@ -36,6 +36,7 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_supertux = package(
   name='supertux',
@@ -79,6 +80,7 @@ nix_supertux = package(
     nix_xorgproto,
     nix_nghttp3,
     nix_libpng_apng,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Classic 2D jump'n run sidescroller game",

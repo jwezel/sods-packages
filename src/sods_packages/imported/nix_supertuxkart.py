@@ -42,6 +42,7 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_bluez import nix_bluez
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_mcpp import nix_mcpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_supertuxkart = package(
   name='supertuxkart',
@@ -93,6 +94,7 @@ nix_supertuxkart = package(
     nix_bluez,
     nix_libjpeg_turbo,
     nix_mcpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='3D open-source arcade racer',

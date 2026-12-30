@@ -25827,6 +25827,7 @@ from sods_packages.imported.nix_sby import nix_sby
 from sods_packages.imported.nix_sc import nix_sc
 from sods_packages.imported.nix_sc_controller import nix_sc_controller
 from sods_packages.imported.nix_sc_im import nix_sc_im
+from sods_packages.imported.nix_sc2_headless import nix_sc2_headless
 from sods_packages.imported.nix_sc2_smurf_detector import nix_sc2_smurf_detector
 from sods_packages.imported.nix_sca2d import nix_sca2d
 from sods_packages.imported.nix_scala import nix_scala
@@ -28202,7 +28203,11 @@ from sods_packages.imported.nix_temporal_ui_server import nix_temporal_ui_server
 from sods_packages.imported.nix_temporal_capi import nix_temporal_capi
 from sods_packages.imported.nix_temporary import nix_temporary
 from sods_packages.imported.nix_temurin_bin import nix_temurin_bin
+from sods_packages.imported.nix_temurin_jre_bin import nix_temurin_jre_bin
 from sods_packages.imported.nix_tenacity import nix_tenacity
+from sods_packages.imported.nix_tendermint import nix_tendermint
+from sods_packages.imported.nix_tenderness import nix_tenderness
+from sods_packages.imported.nix_tenere import nix_tenere
 from sods_packages.imported.nix_tensile import nix_tensile
 from sods_packages.imported.nix_tensorboard import nix_tensorboard
 from sods_packages.imported.nix_tensorboard_data_server import nix_tensorboard_data_server
@@ -54951,6 +54956,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sc', nix_sc),
   ('sc-controller', nix_sc_controller),
   ('sc-im', nix_sc_im),
+  ('sc2-headless', nix_sc2_headless),
   ('sc2-smurf-detector', nix_sc2_smurf_detector),
   ('sca2d', nix_sca2d),
   ('scala', nix_scala),
@@ -57326,7 +57332,11 @@ PACKAGES: Map[str, Package] = Map([
   ('temporal_capi', nix_temporal_capi),
   ('temporary', nix_temporary),
   ('temurin-bin', nix_temurin_bin),
+  ('temurin-jre-bin', nix_temurin_jre_bin),
   ('tenacity', nix_tenacity),
+  ('tendermint', nix_tendermint),
+  ('tenderness', nix_tenderness),
+  ('tenere', nix_tenere),
   ('tensile', nix_tensile),
   ('tensorboard', nix_tensorboard),
   ('tensorboard-data-server', nix_tensorboard_data_server),

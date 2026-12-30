@@ -20,6 +20,7 @@ from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_surge_xt = package(
   name='surge-xt',
@@ -52,6 +53,7 @@ nix_surge_xt = package(
     nix_xorgproto,
     nix_libpng_apng,
     nix_libxinerama,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='LV2, VST3 & CLAP synthesizer plug-in (previously released as Vember Audio Surge)',
