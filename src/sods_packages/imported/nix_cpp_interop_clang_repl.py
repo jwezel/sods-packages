@@ -11,6 +11,10 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_cpp_interop_clang_repl = package(
   name='cpp-interop-clang-repl',
@@ -31,6 +35,10 @@ nix_cpp_interop_clang_repl = package(
     nix_python3,
     nix_libxml2,
     nix_libffi,
+    nix_llvm,
+    nix_clang,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Clang-based C++ interoperability library (clang-repl backend)',

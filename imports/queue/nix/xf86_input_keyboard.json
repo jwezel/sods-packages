@@ -1,0 +1,48 @@
+{
+  "attr": "xf86-input-keyboard",
+  "error": "xf86-input-keyboard: not available on the import host platform (Nixpkgs platforms: i686-freebsd, x86_64-freebsd, aarch64-freebsd, aarch64-netbsd, armv6l-netbsd, armv7a-netbsd, armv7l-netbsd, i686-netbsd, m68k-netbsd, mipsel-netbsd, powerpc-netbsd, riscv32-netbsd, riscv64-netbsd, x86_64-netbsd, i686-openbsd, x86_64-openbsd, x86_64-solaris)",
+  "metadata": {
+    "attr": "xf86-input-keyboard",
+    "availableOnHost": false,
+    "buildSystem": "unknown",
+    "dependencyGraph": {},
+    "description": "Keyboard input driver for non-Linux platforms for the Xorg X server",
+    "doCheck": true,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "",
+    "homepage": "https://gitlab.freedesktop.org/xorg/driver/xf86-input-keyboard",
+    "license": "",
+    "name": "xf86-input-keyboard-2.1.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-freebsd",
+      "x86_64-freebsd",
+      "aarch64-freebsd",
+      "aarch64-netbsd",
+      "armv6l-netbsd",
+      "armv7a-netbsd",
+      "armv7l-netbsd",
+      "i686-netbsd",
+      "m68k-netbsd",
+      "mipsel-netbsd",
+      "powerpc-netbsd",
+      "riscv32-netbsd",
+      "riscv64-netbsd",
+      "x86_64-netbsd",
+      "i686-openbsd",
+      "x86_64-openbsd",
+      "x86_64-solaris"
+    ],
+    "pname": "xf86-input-keyboard",
+    "source": null,
+    "sourceReason": null,
+    "sourceRoot": null,
+    "version": "2.1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

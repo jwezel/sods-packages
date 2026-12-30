@@ -31755,9 +31755,29 @@ from sods_packages.imported.nix_xenomapper import nix_xenomapper
 from sods_packages.imported.nix_xenon import nix_xenon
 from sods_packages.imported.nix_xeol import nix_xeol
 from sods_packages.imported.nix_xephem import nix_xephem
+from sods_packages.imported.nix_xepub import nix_xepub
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
+from sods_packages.imported.nix_xeus import nix_xeus
+from sods_packages.imported.nix_xeus_cpp import nix_xeus_cpp
+from sods_packages.imported.nix_xeus_zmq import nix_xeus_zmq
+from sods_packages.imported.nix_xev import nix_xev
 from sods_packages.imported.nix_xevd import nix_xevd
 from sods_packages.imported.nix_xeve import nix_xeve
+from sods_packages.imported.nix_xeyes import nix_xeyes
+from sods_packages.imported.nix_xf86_input_evdev import nix_xf86_input_evdev
+from sods_packages.imported.nix_xf86_input_joystick import nix_xf86_input_joystick
+from sods_packages.imported.nix_xf86_input_libinput import nix_xf86_input_libinput
+from sods_packages.imported.nix_xf86_input_synaptics import nix_xf86_input_synaptics
+from sods_packages.imported.nix_xf86_input_vmmouse import nix_xf86_input_vmmouse
+from sods_packages.imported.nix_xf86_input_void import nix_xf86_input_void
+from sods_packages.imported.nix_xf86_input_wacom import nix_xf86_input_wacom
+from sods_packages.imported.nix_xf86_video_amdgpu import nix_xf86_video_amdgpu
+from sods_packages.imported.nix_xf86_video_apm import nix_xf86_video_apm
+from sods_packages.imported.nix_xf86_video_ark import nix_xf86_video_ark
+from sods_packages.imported.nix_xf86_video_ast import nix_xf86_video_ast
+from sods_packages.imported.nix_xf86_video_ati import nix_xf86_video_ati
+from sods_packages.imported.nix_xf86_video_chips import nix_xf86_video_chips
+from sods_packages.imported.nix_xf86_video_cirrus import nix_xf86_video_cirrus
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
 from sods_packages.imported.nix_xfconf import nix_xfconf
@@ -63761,9 +63781,29 @@ PACKAGES: Map[str, Package] = Map([
   ('xenon', nix_xenon),
   ('xeol', nix_xeol),
   ('xephem', nix_xephem),
+  ('xepub', nix_xepub),
   ('xerces-c', nix_xerces_c),
+  ('xeus', nix_xeus),
+  ('xeus-cpp', nix_xeus_cpp),
+  ('xeus-zmq', nix_xeus_zmq),
+  ('xev', nix_xev),
   ('xevd', nix_xevd),
   ('xeve', nix_xeve),
+  ('xeyes', nix_xeyes),
+  ('xf86-input-evdev', nix_xf86_input_evdev),
+  ('xf86-input-joystick', nix_xf86_input_joystick),
+  ('xf86-input-libinput', nix_xf86_input_libinput),
+  ('xf86-input-synaptics', nix_xf86_input_synaptics),
+  ('xf86-input-vmmouse', nix_xf86_input_vmmouse),
+  ('xf86-input-void', nix_xf86_input_void),
+  ('xf86-input-wacom', nix_xf86_input_wacom),
+  ('xf86-video-amdgpu', nix_xf86_video_amdgpu),
+  ('xf86-video-apm', nix_xf86_video_apm),
+  ('xf86-video-ark', nix_xf86_video_ark),
+  ('xf86-video-ast', nix_xf86_video_ast),
+  ('xf86-video-ati', nix_xf86_video_ati),
+  ('xf86-video-chips', nix_xf86_video_chips),
+  ('xf86-video-cirrus', nix_xf86_video_cirrus),
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
   ('xfce4-panel', nix_xfce4_panel),
   ('xfconf', nix_xfconf),
