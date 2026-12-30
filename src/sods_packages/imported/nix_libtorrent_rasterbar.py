@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libtorrent_rasterbar = package(
   name='libtorrent-rasterbar',
@@ -27,6 +28,7 @@ nix_libtorrent_rasterbar = package(
     nix_boost,
     nix_openssl,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Efficient feature complete C++ bittorrent implementation',

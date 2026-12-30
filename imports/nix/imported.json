@@ -179025,6 +179025,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trf"
   },
+  "tribler": {
+    "attr": "tribler",
+    "module": "nix_tribler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tribler"
+  },
+  "trickest-cli": {
+    "attr": "trickest-cli",
+    "module": "nix_trickest_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trickest_cli"
+  },
+  "trickle": {
+    "attr": "trickle",
+    "module": "nix_trickle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trickle"
+  },
+  "trickster": {
+    "attr": "trickster",
+    "module": "nix_trickster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trickster"
+  },
+  "tridactyl-native": {
+    "attr": "tridactyl-native",
+    "module": "nix_tridactyl_native",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tridactyl_native"
+  },
   "trie": {
     "attr": "dependency:/nix/store/iq6s1502f5xvwizyl0ga29mgwy40w8d8-ocaml4.14.5-trie-1.0.0.drv",
     "module": "nix_trie",
@@ -179032,10 +179062,106 @@
     "variable": "nix_trie"
   },
   "triehash": {
-    "attr": "dependency:/nix/store/b05h80c8ilxadiqj92204lzl437qcba2-triehash-0.3.drv",
+    "attr": "triehash",
     "module": "nix_triehash",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_triehash"
+  },
+  "triforce-lv2": {
+    "attr": "triforce-lv2",
+    "module": "nix_triforce_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_triforce_lv2"
+  },
+  "trigger-control": {
+    "attr": "trigger-control",
+    "module": "nix_trigger_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trigger_control"
+  },
+  "trigger-rally": {
+    "attr": "trigger",
+    "module": "nix_trigger_rally",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trigger_rally"
+  },
+  "triggerhappy": {
+    "attr": "triggerhappy",
+    "module": "nix_triggerhappy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_triggerhappy"
+  },
+  "trilinos": {
+    "aliases": [
+      "trilinos-mpi"
+    ],
+    "attr": "trilinos",
+    "module": "nix_trilinos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trilinos"
+  },
+  "trilium-desktop": {
+    "aliases": [
+      "trilium-next-desktop"
+    ],
+    "attr": "trilium-desktop",
+    "module": "nix_trilium_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trilium_desktop"
+  },
+  "trilium-server": {
+    "attr": "trilium-server",
+    "module": "nix_trilium_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trilium_server"
+  },
+  "trillian": {
+    "attr": "trillian",
+    "module": "nix_trillian",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trillian"
+  },
+  "trillian-im": {
+    "attr": "trillian-im",
+    "module": "nix_trillian_im",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trillian_im"
+  },
+  "trimage": {
+    "attr": "trimage",
+    "module": "nix_trimage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trimage"
+  },
+  "trimal": {
+    "attr": "trimal",
+    "module": "nix_trimal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trimal"
+  },
+  "trimmomatic": {
+    "attr": "trimmomatic",
+    "module": "nix_trimmomatic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trimmomatic"
+  },
+  "trinity": {
+    "attr": "trinity",
+    "module": "nix_trinity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trinity"
+  },
+  "trino-cli": {
+    "attr": "trino-cli",
+    "module": "nix_trino_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trino_cli"
+  },
+  "trinsic-cli": {
+    "attr": "trinsic-cli",
+    "module": "nix_trinsic_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trinsic_cli"
   },
   "trio": {
     "attr": "dependency:/nix/store/aby7sv3lqpidgkbl9n0bp3j66d2d31ij-python3.14-trio-0.34.0.drv",
@@ -179054,6 +179180,12 @@
     "module": "nix_trio_websocket",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trio_websocket"
+  },
+  "trippy": {
+    "attr": "trippy",
+    "module": "nix_trippy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trippy"
   },
   "triton": {
     "attr": "dependency:/nix/store/f63f6k7y4aqpqvfb1hbsxhs36nmradj1-python3.14-triton-3.9.0.drv",

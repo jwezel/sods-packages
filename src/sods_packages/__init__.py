@@ -29166,11 +29166,32 @@ from sods_packages.imported.nix_trezor_agent import nix_trezor_agent
 from sods_packages.imported.nix_trezor_suite import nix_trezor_suite
 from sods_packages.imported.nix_trezord_go import nix_trezord_go
 from sods_packages.imported.nix_trf import nix_trf
+from sods_packages.imported.nix_tribler import nix_tribler
+from sods_packages.imported.nix_trickest_cli import nix_trickest_cli
+from sods_packages.imported.nix_trickle import nix_trickle
+from sods_packages.imported.nix_trickster import nix_trickster
+from sods_packages.imported.nix_tridactyl_native import nix_tridactyl_native
 from sods_packages.imported.nix_trie import nix_trie
 from sods_packages.imported.nix_triehash import nix_triehash
+from sods_packages.imported.nix_triforce_lv2 import nix_triforce_lv2
+from sods_packages.imported.nix_trigger_control import nix_trigger_control
+from sods_packages.imported.nix_trigger_rally import nix_trigger_rally
+from sods_packages.imported.nix_triggerhappy import nix_triggerhappy
+from sods_packages.imported.nix_trilinos import nix_trilinos
+from sods_packages.imported.nix_trilium_desktop import nix_trilium_desktop
+from sods_packages.imported.nix_trilium_server import nix_trilium_server
+from sods_packages.imported.nix_trillian import nix_trillian
+from sods_packages.imported.nix_trillian_im import nix_trillian_im
+from sods_packages.imported.nix_trimage import nix_trimage
+from sods_packages.imported.nix_trimal import nix_trimal
+from sods_packages.imported.nix_trimmomatic import nix_trimmomatic
+from sods_packages.imported.nix_trinity import nix_trinity
+from sods_packages.imported.nix_trino_cli import nix_trino_cli
+from sods_packages.imported.nix_trinsic_cli import nix_trinsic_cli
 from sods_packages.imported.nix_trio import nix_trio
 from sods_packages.imported.nix_trio_typing import nix_trio_typing
 from sods_packages.imported.nix_trio_websocket import nix_trio_websocket
+from sods_packages.imported.nix_trippy import nix_trippy
 from sods_packages.imported.nix_triton import nix_triton
 from sods_packages.imported.nix_triton_llvm import nix_triton_llvm
 from sods_packages.imported.nix_trlib import nix_trlib
@@ -59054,11 +59075,32 @@ PACKAGES: Map[str, Package] = Map([
   ('trezor-suite', nix_trezor_suite),
   ('trezord-go', nix_trezord_go),
   ('trf', nix_trf),
+  ('tribler', nix_tribler),
+  ('trickest-cli', nix_trickest_cli),
+  ('trickle', nix_trickle),
+  ('trickster', nix_trickster),
+  ('tridactyl-native', nix_tridactyl_native),
   ('trie', nix_trie),
   ('triehash', nix_triehash),
+  ('triforce-lv2', nix_triforce_lv2),
+  ('trigger-control', nix_trigger_control),
+  ('trigger-rally', nix_trigger_rally),
+  ('triggerhappy', nix_triggerhappy),
+  ('trilinos', nix_trilinos),
+  ('trilium-desktop', nix_trilium_desktop),
+  ('trilium-server', nix_trilium_server),
+  ('trillian', nix_trillian),
+  ('trillian-im', nix_trillian_im),
+  ('trimage', nix_trimage),
+  ('trimal', nix_trimal),
+  ('trimmomatic', nix_trimmomatic),
+  ('trinity', nix_trinity),
+  ('trino-cli', nix_trino_cli),
+  ('trinsic-cli', nix_trinsic_cli),
   ('trio', nix_trio),
   ('trio-typing', nix_trio_typing),
   ('trio-websocket', nix_trio_websocket),
+  ('trippy', nix_trippy),
   ('triton', nix_triton),
   ('triton-llvm', nix_triton_llvm),
   ('trlib', nix_trlib),
