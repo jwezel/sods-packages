@@ -120816,6 +120816,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mill"
   },
+  "mill-0.11.12": {
+    "attr": "dependency:/nix/store/cfpjzn553dg7n0z3s1772hh5w9wqvs43-mill-0.11.12.drv",
+    "module": "nix_mill_0_11_12",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mill_0_11_12"
+  },
   "millennium": {
     "attr": "millennium",
     "module": "nix_millennium",
@@ -189061,6 +189067,60 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vvvvvv"
   },
+  "vwifi": {
+    "attr": "vwifi",
+    "module": "nix_vwifi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vwifi"
+  },
+  "vwsfriend": {
+    "attr": "vwsfriend",
+    "module": "nix_vwsfriend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vwsfriend"
+  },
+  "vxl": {
+    "attr": "vxl",
+    "module": "nix_vxl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vxl"
+  },
+  "vxwm": {
+    "attr": "vxwm",
+    "module": "nix_vxwm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vxwm"
+  },
+  "vy": {
+    "attr": "vy",
+    "module": "nix_vy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vy"
+  },
+  "vym": {
+    "attr": "vym",
+    "module": "nix_vym",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vym"
+  },
+  "vyper": {
+    "attr": "vyper",
+    "module": "nix_vyper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vyper"
+  },
+  "vyxal": {
+    "attr": "vyxal",
+    "module": "nix_vyxal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vyxal"
+  },
+  "vzic": {
+    "attr": "vzic",
+    "module": "nix_vzic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vzic"
+  },
   "w3lib": {
     "attr": "dependency:/nix/store/bdvda6npcpadxmw43d9iirklfra54rxd-python3.14-w3lib-2.5.0.drv",
     "module": "nix_w3lib",
@@ -189068,16 +189128,76 @@
     "variable": "nix_w3lib"
   },
   "w3m": {
-    "attr": "dependency:/nix/store/76nzwk3ic9bp71jlssrqgmx4ckn6pz90-w3m-0.5.6.drv",
+    "aliases": [
+      "w3m-batch",
+      "w3m-full",
+      "w3m-nographics",
+      "w3m-nox"
+    ],
+    "attr": "w3m",
     "module": "nix_w3m",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_w3m"
+  },
+  "w_scan2": {
+    "attr": "w_scan2",
+    "module": "nix_w_scan2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_w_scan2"
+  },
+  "waagent": {
+    "attr": "waagent",
+    "module": "nix_waagent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waagent"
+  },
+  "wabt": {
+    "attr": "wabt",
+    "module": "nix_wabt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wabt"
+  },
+  "wac-cli": {
+    "attr": "wac-cli",
+    "module": "nix_wac_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wac_cli"
   },
   "wacz": {
     "attr": "py-wacz",
     "module": "nix_wacz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wacz"
+  },
+  "wad": {
+    "attr": "wad",
+    "module": "nix_wad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wad"
+  },
+  "wadgadget": {
+    "attr": "wadgadget",
+    "module": "nix_wadgadget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wadgadget"
+  },
+  "wadptr": {
+    "attr": "wadptr",
+    "module": "nix_wadptr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wadptr"
+  },
+  "waf": {
+    "attr": "waf",
+    "module": "nix_waf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waf"
+  },
+  "waf-tester": {
+    "attr": "waf-tester",
+    "module": "nix_waf_tester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waf_tester"
   },
   "waffle": {
     "attr": "dependency:/nix/store/c1jk3pllnigz24ps5k499clnns71mwcw-waffle-1.8.3.drv",

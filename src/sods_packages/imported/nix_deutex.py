@@ -10,6 +10,12 @@ from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_deutex = package(
   name='deutex',
@@ -30,6 +36,12 @@ nix_deutex = package(
     nix_libpng_apng,
     nix_libxml2,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line tool to create and modify WAD files for games built on the original Doom engine',

@@ -19703,6 +19703,7 @@ from sods_packages.imported.nix_mikrotik_exporter_unstable import nix_mikrotik_e
 from sods_packages.imported.nix_miktex import nix_miktex
 from sods_packages.imported.nix_milkytracker import nix_milkytracker
 from sods_packages.imported.nix_mill import nix_mill
+from sods_packages.imported.nix_mill_0_11_12 import nix_mill_0_11_12
 from sods_packages.imported.nix_millennium import nix_millennium
 from sods_packages.imported.nix_millepede_ii import nix_millepede_ii
 from sods_packages.imported.nix_miller import nix_miller
@@ -30801,9 +30802,27 @@ from sods_packages.imported.nix_vulture import nix_vulture
 from sods_packages.imported.nix_vunnel import nix_vunnel
 from sods_packages.imported.nix_vvenc import nix_vvenc
 from sods_packages.imported.nix_vvvvvv import nix_vvvvvv
+from sods_packages.imported.nix_vwifi import nix_vwifi
+from sods_packages.imported.nix_vwsfriend import nix_vwsfriend
+from sods_packages.imported.nix_vxl import nix_vxl
+from sods_packages.imported.nix_vxwm import nix_vxwm
+from sods_packages.imported.nix_vy import nix_vy
+from sods_packages.imported.nix_vym import nix_vym
+from sods_packages.imported.nix_vyper import nix_vyper
+from sods_packages.imported.nix_vyxal import nix_vyxal
+from sods_packages.imported.nix_vzic import nix_vzic
 from sods_packages.imported.nix_w3lib import nix_w3lib
 from sods_packages.imported.nix_w3m import nix_w3m
+from sods_packages.imported.nix_w_scan2 import nix_w_scan2
+from sods_packages.imported.nix_waagent import nix_waagent
+from sods_packages.imported.nix_wabt import nix_wabt
+from sods_packages.imported.nix_wac_cli import nix_wac_cli
 from sods_packages.imported.nix_wacz import nix_wacz
+from sods_packages.imported.nix_wad import nix_wad
+from sods_packages.imported.nix_wadgadget import nix_wadgadget
+from sods_packages.imported.nix_wadptr import nix_wadptr
+from sods_packages.imported.nix_waf import nix_waf
+from sods_packages.imported.nix_waf_tester import nix_waf_tester
 from sods_packages.imported.nix_waffle import nix_waffle
 from sods_packages.imported.nix_wai import nix_wai
 from sods_packages.imported.nix_wai_app_static import nix_wai_app_static
@@ -50916,6 +50935,7 @@ PACKAGES: Map[str, Package] = Map([
   ('miktex', nix_miktex),
   ('milkytracker', nix_milkytracker),
   ('mill', nix_mill),
+  ('mill-0.11.12', nix_mill_0_11_12),
   ('millennium', nix_millennium),
   ('millepede-ii', nix_millepede_ii),
   ('miller', nix_miller),
@@ -62014,9 +62034,27 @@ PACKAGES: Map[str, Package] = Map([
   ('vunnel', nix_vunnel),
   ('vvenc', nix_vvenc),
   ('vvvvvv', nix_vvvvvv),
+  ('vwifi', nix_vwifi),
+  ('vwsfriend', nix_vwsfriend),
+  ('vxl', nix_vxl),
+  ('vxwm', nix_vxwm),
+  ('vy', nix_vy),
+  ('vym', nix_vym),
+  ('vyper', nix_vyper),
+  ('vyxal', nix_vyxal),
+  ('vzic', nix_vzic),
   ('w3lib', nix_w3lib),
   ('w3m', nix_w3m),
+  ('w_scan2', nix_w_scan2),
+  ('waagent', nix_waagent),
+  ('wabt', nix_wabt),
+  ('wac-cli', nix_wac_cli),
   ('wacz', nix_wacz),
+  ('wad', nix_wad),
+  ('wadgadget', nix_wadgadget),
+  ('wadptr', nix_wadptr),
+  ('waf', nix_waf),
+  ('waf-tester', nix_waf_tester),
   ('waffle', nix_waffle),
   ('wai', nix_wai),
   ('wai-app-static', nix_wai_app_static),

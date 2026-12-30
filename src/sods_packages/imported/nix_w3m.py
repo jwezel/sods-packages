@@ -9,6 +9,9 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gpm import nix_gpm
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_w3m = package(
   name='w3m',
@@ -29,6 +32,9 @@ nix_w3m = package(
     ncurses,
     nix_boehm_gc,
     nix_openssl,
+    nix_gpm,
+    nix_libx11,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Text-mode web browser',

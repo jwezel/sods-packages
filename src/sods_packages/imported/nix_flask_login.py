@@ -11,6 +11,18 @@ from sods_packages.imported.nix_blinker import nix_blinker
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_flask_login = package(
   name='flask-login',
@@ -32,6 +44,18 @@ nix_flask_login = package(
     nix_flit_core,
     nix_python3,
     nix_semantic_version,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_markupsafe,
+    nix_installer,
+    nix_jinja2,
+    nix_pytest,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='User session management for Flask',
