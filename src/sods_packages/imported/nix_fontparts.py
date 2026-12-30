@@ -14,6 +14,11 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_booleanoperations import nix_booleanoperations
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyclipper import nix_pyclipper
 
 nix_fontparts = package(
   name='fontparts',
@@ -38,6 +43,11 @@ nix_fontparts = package(
     nix_unicodedata2,
     nix_booleanoperations,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_wheel,
+    nix_installer,
+    nix_pyclipper,
   ),
   impure_host_toolchain=True,
   synopsis='API for interacting with the parts of fonts during the font development process',

@@ -8,6 +8,12 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_construct_2_10_70 import nix_construct_2_10_70
 from sods_packages.imported.nix_cffi import nix_cffi
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_construct import nix_construct
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_brotlipy = package(
   name='brotlipy',
@@ -25,6 +31,12 @@ nix_brotlipy = package(
     nix_construct_2_10_70,
     nix_cffi,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_construct,
+    nix_lz4,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python bindings for the reference Brotli encoder/decoder',

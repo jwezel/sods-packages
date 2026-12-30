@@ -29439,12 +29439,33 @@ from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_twingate import nix_twingate
 from sods_packages.imported.nix_twinkle import nix_twinkle
 from sods_packages.imported.nix_twisted import nix_twisted
+from sods_packages.imported.nix_twitch_chat_downloader import nix_twitch_chat_downloader
+from sods_packages.imported.nix_twitch_cli import nix_twitch_cli
+from sods_packages.imported.nix_twitch_dl import nix_twitch_dl
+from sods_packages.imported.nix_twitch_hls_client import nix_twitch_hls_client
+from sods_packages.imported.nix_twitch_tui import nix_twitch_tui
+from sods_packages.imported.nix_twitter_bootstrap import nix_twitter_bootstrap
+from sods_packages.imported.nix_twitter_color_emoji import nix_twitter_color_emoji
+from sods_packages.imported.nix_twm import nix_twm
+from sods_packages.imported.nix_twmn import nix_twmn
 from sods_packages.imported.nix_twolame import nix_twolame
+from sods_packages.imported.nix_twspace_crawler import nix_twspace_crawler
+from sods_packages.imported.nix_twspace_dl import nix_twspace_dl
+from sods_packages.imported.nix_twtxt import nix_twtxt
+from sods_packages.imported.nix_twurl import nix_twurl
 from sods_packages.imported.nix_txaio import nix_txaio
+from sods_packages.imported.nix_txm import nix_txm
+from sods_packages.imported.nix_txr import nix_txr
 from sods_packages.imported.nix_txt2man import nix_txt2man
 from sods_packages.imported.nix_txt2tags import nix_txt2tags
 from sods_packages.imported.nix_txtorcon import nix_txtorcon
+from sods_packages.imported.nix_txtpbfmt import nix_txtpbfmt
+from sods_packages.imported.nix_txtw import nix_txtw
 from sods_packages.imported.nix_ty import nix_ty
+from sods_packages.imported.nix_tygo import nix_tygo
+from sods_packages.imported.nix_tylax import nix_tylax
+from sods_packages.imported.nix_tym import nix_tym
+from sods_packages.imported.nix_typ2docx import nix_typ2docx
 from sods_packages.imported.nix_typed_process import nix_typed_process
 from sods_packages.imported.nix_typegist import nix_typegist
 from sods_packages.imported.nix_typeguard import nix_typeguard
@@ -59572,12 +59593,33 @@ PACKAGES: Map[str, Package] = Map([
   ('twingate', nix_twingate),
   ('twinkle', nix_twinkle),
   ('twisted', nix_twisted),
+  ('twitch-chat-downloader', nix_twitch_chat_downloader),
+  ('twitch-cli', nix_twitch_cli),
+  ('twitch-dl', nix_twitch_dl),
+  ('twitch-hls-client', nix_twitch_hls_client),
+  ('twitch-tui', nix_twitch_tui),
+  ('twitter-bootstrap', nix_twitter_bootstrap),
+  ('twitter-color-emoji', nix_twitter_color_emoji),
+  ('twm', nix_twm),
+  ('twmn', nix_twmn),
   ('twolame', nix_twolame),
+  ('twspace-crawler', nix_twspace_crawler),
+  ('twspace-dl', nix_twspace_dl),
+  ('twtxt', nix_twtxt),
+  ('twurl', nix_twurl),
   ('txaio', nix_txaio),
+  ('txm', nix_txm),
+  ('txr', nix_txr),
   ('txt2man', nix_txt2man),
   ('txt2tags', nix_txt2tags),
   ('txtorcon', nix_txtorcon),
+  ('txtpbfmt', nix_txtpbfmt),
+  ('txtw', nix_txtw),
   ('ty', nix_ty),
+  ('tygo', nix_tygo),
+  ('tylax', nix_tylax),
+  ('tym', nix_tym),
+  ('typ2docx', nix_typ2docx),
   ('typed-process', nix_typed_process),
   ('typegist', nix_typegist),
   ('typeguard', nix_typeguard),

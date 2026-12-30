@@ -10,6 +10,10 @@ from sods_packages.imported.nix_defcon import nix_defcon
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_mutatormath = package(
   name='mutatormath',
@@ -29,6 +33,10 @@ nix_mutatormath = package(
     nix_unzip,
     nix_unicodedata2,
     nix_python3,
+    nix_packaging,
+    nix_fonttools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Piecewise linear interpolation in multiple dimensions with multiple, arbitrarily placed, masters',

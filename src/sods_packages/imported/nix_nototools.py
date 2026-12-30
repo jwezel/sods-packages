@@ -34,6 +34,18 @@ from sods_packages.imported.nix_ufonormalizer import nix_ufonormalizer
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_appdirs import nix_appdirs
 from sods_packages.imported.nix_fontparts import nix_fontparts
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_construct import nix_construct
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_zopfli import nix_zopfli
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_nototools = package(
   name='nototools',
@@ -78,6 +90,18 @@ nix_nototools = package(
     nix_python3,
     nix_appdirs,
     nix_fontparts,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_wheel,
+    nix_brotli,
+    nix_click,
+    nix_installer,
+    nix_construct,
+    nix_lz4,
+    nix_cffi,
+    nix_zopfli,
+    nix_tqdm,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Noto fonts support tools and scripts plus web site generation',

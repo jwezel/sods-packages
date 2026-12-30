@@ -12,6 +12,15 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_mutatormath import nix_mutatormath
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_fontparts import nix_fontparts
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_fontpens import nix_fontpens
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyclipper import nix_pyclipper
+from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
+from sods_packages.imported.nix_booleanoperations import nix_booleanoperations
 
 nix_ufoprocessor = package(
   name='ufoprocessor',
@@ -33,6 +42,15 @@ nix_ufoprocessor = package(
     nix_mutatormath,
     nix_python3,
     nix_fontparts,
+    nix_packaging,
+    nix_fontpens,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_pyclipper,
+    nix_unicodedata2,
+    nix_booleanoperations,
   ),
   impure_host_toolchain=True,
   synopsis='Read, write and generate UFOs with designspace data',
