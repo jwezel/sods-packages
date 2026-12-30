@@ -74,6 +74,7 @@ from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_lcms2 import nix_lcms2
 
 nix_ffmpeg = package(
   name='ffmpeg',
@@ -162,6 +163,7 @@ nix_ffmpeg = package(
     nix_libpng_apng,
     nix_libxml2,
     nix_libjpeg_turbo,
+    nix_lcms2,
   ),
   impure_host_toolchain=True,
   synopsis='Complete, cross-platform solution to record, convert and stream audio and video',

@@ -5012,6 +5012,7 @@ from sods_packages.imported.nix_Updatum import nix_Updatum
 from sods_packages.imported.nix_User_Identity import nix_User_Identity
 from sods_packages.imported.nix_Utility_CommandLine_Arguments import nix_Utility_CommandLine_Arguments
 from sods_packages.imported.nix_Utility_EnvironmentVariables import nix_Utility_EnvironmentVariables
+from sods_packages.imported.nix_VASSAL import nix_VASSAL
 from sods_packages.imported.nix_VYaml import nix_VYaml
 from sods_packages.imported.nix_VYaml_0_25_1 import nix_VYaml_0_25_1
 from sods_packages.imported.nix_VYaml_Annotations import nix_VYaml_Annotations
@@ -5986,6 +5987,7 @@ from sods_packages.imported.nix_argus import nix_argus
 from sods_packages.imported.nix_argus_clients import nix_argus_clients
 from sods_packages.imported.nix_argyllcms import nix_argyllcms
 from sods_packages.imported.nix_aria2 import nix_aria2
+from sods_packages.imported.nix_aria2p import nix_aria2p
 from sods_packages.imported.nix_ariang import nix_ariang
 from sods_packages.imported.nix_ariang_native import nix_ariang_native
 from sods_packages.imported.nix_aribb24 import nix_aribb24
@@ -6073,6 +6075,7 @@ from sods_packages.imported.nix_asciidoctor import nix_asciidoctor
 from sods_packages.imported.nix_asciidoctorj import nix_asciidoctorj
 from sods_packages.imported.nix_asciigraph import nix_asciigraph
 from sods_packages.imported.nix_asciijump import nix_asciijump
+from sods_packages.imported.nix_asciimatics import nix_asciimatics
 from sods_packages.imported.nix_asciimol import nix_asciimol
 from sods_packages.imported.nix_asciinema import nix_asciinema
 from sods_packages.imported.nix_asciinema_scenario import nix_asciinema_scenario
@@ -8463,6 +8466,7 @@ from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_clpeak import nix_clpeak
 from sods_packages.imported.nix_clr import nix_clr
 from sods_packages.imported.nix_clucene_core import nix_clucene_core
+from sods_packages.imported.nix_clunk import nix_clunk
 from sods_packages.imported.nix_clustal_omega import nix_clustal_omega
 from sods_packages.imported.nix_cluster import nix_cluster
 from sods_packages.imported.nix_clusterctl import nix_clusterctl
@@ -10937,6 +10941,7 @@ from sods_packages.imported.nix_emmylua_formatter import nix_emmylua_formatter
 from sods_packages.imported.nix_emmylua_ls import nix_emmylua_ls
 from sods_packages.imported.nix_emocli import nix_emocli
 from sods_packages.imported.nix_emoji import nix_emoji
+from sods_packages.imported.nix_emoji_country_flag import nix_emoji_country_flag
 from sods_packages.imported.nix_emoji_picker import nix_emoji_picker
 from sods_packages.imported.nix_emoji_runner import nix_emoji_runner
 from sods_packages.imported.nix_emojify import nix_emojify
@@ -30256,11 +30261,33 @@ from sods_packages.imported.nix_validators import nix_validators
 from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_valkey import nix_valkey
 from sods_packages.imported.nix_valkey_9_2_0 import nix_valkey_9_2_0
+from sods_packages.imported.nix_vals import nix_vals
+from sods_packages.imported.nix_valuta import nix_valuta
 from sods_packages.imported.nix_vamp_plugin_sdk import nix_vamp_plugin_sdk
+from sods_packages.imported.nix_vampire import nix_vampire
 from sods_packages.imported.nix_vampire_for_isabelle import nix_vampire_for_isabelle
 from sods_packages.imported.nix_vandelay import nix_vandelay
+from sods_packages.imported.nix_vangers import nix_vangers
+from sods_packages.imported.nix_vanguards import nix_vanguards
+from sods_packages.imported.nix_vanilla_dmz import nix_vanilla_dmz
+from sods_packages.imported.nix_vanilla_wiiu import nix_vanilla_wiiu
+from sods_packages.imported.nix_vanillara import nix_vanillara
+from sods_packages.imported.nix_vanillatd import nix_vanillatd
+from sods_packages.imported.nix_vapor import nix_vapor
+from sods_packages.imported.nix_vaporizer2 import nix_vaporizer2
+from sods_packages.imported.nix_vapoursynth import nix_vapoursynth
+from sods_packages.imported.nix_vapoursynth_bestsource import nix_vapoursynth_bestsource
+from sods_packages.imported.nix_vapoursynth_eedi3 import nix_vapoursynth_eedi3
+from sods_packages.imported.nix_vapoursynth_mvtools import nix_vapoursynth_mvtools
+from sods_packages.imported.nix_vapoursynth_nnedi3cl import nix_vapoursynth_nnedi3cl
+from sods_packages.imported.nix_vapoursynth_znedi3 import nix_vapoursynth_znedi3
+from sods_packages.imported.nix_varia import nix_varia
+from sods_packages.imported.nix_variant_lite import nix_variant_lite
 from sods_packages.imported.nix_variantslib import nix_variantslib
 from sods_packages.imported.nix_variantslib_0_16_0 import nix_variantslib_0_16_0
+from sods_packages.imported.nix_variety import nix_variety
+from sods_packages.imported.nix_varscan import nix_varscan
+from sods_packages.imported.nix_varunastra import nix_varunastra
 from sods_packages.imported.nix_vault import nix_vault
 from sods_packages.imported.nix_vcd_parser import nix_vcd_parser
 from sods_packages.imported.nix_vcdimager import nix_vcdimager
@@ -35767,6 +35794,7 @@ PACKAGES: Map[str, Package] = Map([
   ('User-Identity', nix_User_Identity),
   ('Utility.CommandLine.Arguments', nix_Utility_CommandLine_Arguments),
   ('Utility.EnvironmentVariables', nix_Utility_EnvironmentVariables),
+  ('VASSAL', nix_VASSAL),
   ('VYaml', nix_VYaml),
   ('VYaml-0.25.1', nix_VYaml_0_25_1),
   ('VYaml.Annotations', nix_VYaml_Annotations),
@@ -36741,6 +36769,7 @@ PACKAGES: Map[str, Package] = Map([
   ('argus-clients', nix_argus_clients),
   ('argyllcms', nix_argyllcms),
   ('aria2', nix_aria2),
+  ('aria2p', nix_aria2p),
   ('ariang', nix_ariang),
   ('ariang-native', nix_ariang_native),
   ('aribb24', nix_aribb24),
@@ -36828,6 +36857,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asciidoctorj', nix_asciidoctorj),
   ('asciigraph', nix_asciigraph),
   ('asciijump', nix_asciijump),
+  ('asciimatics', nix_asciimatics),
   ('asciimol', nix_asciimol),
   ('asciinema', nix_asciinema),
   ('asciinema-scenario', nix_asciinema_scenario),
@@ -39218,6 +39248,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clpeak', nix_clpeak),
   ('clr', nix_clr),
   ('clucene-core', nix_clucene_core),
+  ('clunk', nix_clunk),
   ('clustal-omega', nix_clustal_omega),
   ('cluster', nix_cluster),
   ('clusterctl', nix_clusterctl),
@@ -41692,6 +41723,7 @@ PACKAGES: Map[str, Package] = Map([
   ('emmylua_ls', nix_emmylua_ls),
   ('emocli', nix_emocli),
   ('emoji', nix_emoji),
+  ('emoji-country-flag', nix_emoji_country_flag),
   ('emoji-picker', nix_emoji_picker),
   ('emoji-runner', nix_emoji_runner),
   ('emojify', nix_emojify),
@@ -61011,11 +61043,33 @@ PACKAGES: Map[str, Package] = Map([
   ('valijson', nix_valijson),
   ('valkey', nix_valkey),
   ('valkey-9.2.0', nix_valkey_9_2_0),
+  ('vals', nix_vals),
+  ('valuta', nix_valuta),
   ('vamp-plugin-sdk', nix_vamp_plugin_sdk),
+  ('vampire', nix_vampire),
   ('vampire-for-isabelle', nix_vampire_for_isabelle),
   ('vandelay', nix_vandelay),
+  ('vangers', nix_vangers),
+  ('vanguards', nix_vanguards),
+  ('vanilla-dmz', nix_vanilla_dmz),
+  ('vanilla-wiiu', nix_vanilla_wiiu),
+  ('vanillara', nix_vanillara),
+  ('vanillatd', nix_vanillatd),
+  ('vapor', nix_vapor),
+  ('vaporizer2', nix_vaporizer2),
+  ('vapoursynth', nix_vapoursynth),
+  ('vapoursynth-bestsource', nix_vapoursynth_bestsource),
+  ('vapoursynth-eedi3', nix_vapoursynth_eedi3),
+  ('vapoursynth-mvtools', nix_vapoursynth_mvtools),
+  ('vapoursynth-nnedi3cl', nix_vapoursynth_nnedi3cl),
+  ('vapoursynth-znedi3', nix_vapoursynth_znedi3),
+  ('varia', nix_varia),
+  ('variant-lite', nix_variant_lite),
   ('variantslib', nix_variantslib),
   ('variantslib-0.16.0', nix_variantslib_0_16_0),
+  ('variety', nix_variety),
+  ('varscan', nix_varscan),
+  ('varunastra', nix_varunastra),
   ('vault', nix_vault),
   ('vcd_parser', nix_vcd_parser),
   ('vcdimager', nix_vcdimager),

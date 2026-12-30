@@ -1,0 +1,55 @@
+{
+  "attr": "vapoursynth-editor",
+  "error": "vapoursynth-editor: missing source metadata",
+  "metadata": {
+    "attr": "vapoursynth-editor",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/c0p8cba295yd77a1qp0xnj05asv7v4c3-vapoursynth-editor-R19-mod-6.8-with-plugins.drv": {
+        "attr": "vapoursynth-editor",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/c0p8cba295yd77a1qp0xnj05asv7v4c3-vapoursynth-editor-R19-mod-6.8-with-plugins.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "vapoursynth-editor-R19-mod-6.8-with-plugins",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "vapoursynth-editor",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "R19-mod-6.8"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/c0p8cba295yd77a1qp0xnj05asv7v4c3-vapoursynth-editor-R19-mod-6.8-with-plugins.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "vapoursynth-editor-R19-mod-6.8-with-plugins",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "vapoursynth-editor",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "R19-mod-6.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
