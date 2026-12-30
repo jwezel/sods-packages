@@ -27766,6 +27766,7 @@ from sods_packages.imported.nix_swell_foop import nix_swell_foop
 from sods_packages.imported.nix_swfmill import nix_swfmill
 from sods_packages.imported.nix_swftools import nix_swftools
 from sods_packages.imported.nix_swgp_go import nix_swgp_go
+from sods_packages.imported.nix_swh import nix_swh
 from sods_packages.imported.nix_swh_lv2 import nix_swh_lv2
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
@@ -57003,6 +57004,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swfmill', nix_swfmill),
   ('swftools', nix_swftools),
   ('swgp-go', nix_swgp_go),
+  ('swh', nix_swh),
   ('swh-lv2', nix_swh_lv2),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),

@@ -170424,6 +170424,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swgp_go"
   },
+  "swh": {
+    "attr": "swh",
+    "module": "nix_swh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swh"
+  },
   "swh-lv2": {
     "attr": "swh_lv2",
     "module": "nix_swh_lv2",
