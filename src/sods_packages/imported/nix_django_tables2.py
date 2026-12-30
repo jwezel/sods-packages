@@ -17,6 +17,23 @@ from sods_packages.imported.nix_psycopg2 import nix_psycopg2
 from sods_packages.imported.nix_tablib import nix_tablib
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_django_tables2 = package(
   name='django-tables2',
@@ -44,6 +61,23 @@ nix_django_tables2 = package(
     nix_tablib,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_et_xmlfile,
+    nix_django,
+    nix_tomlkit,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Django app for creating HTML tables',

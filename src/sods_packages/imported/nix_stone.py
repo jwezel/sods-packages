@@ -10,6 +10,14 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_stone = package(
   name='stone',
@@ -30,6 +38,14 @@ nix_stone = package(
     nix_jinja2,
     nix_mock,
     nix_python3,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_markupsafe,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Official API Spec Language for Dropbox API V2',

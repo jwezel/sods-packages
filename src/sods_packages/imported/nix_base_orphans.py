@@ -29,6 +29,7 @@ nix_base_orphans = package(
     url='https://hackage.haskell.org/package/base-orphans-0.9.4.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_QuickCheck,

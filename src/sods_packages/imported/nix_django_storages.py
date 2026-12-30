@@ -17,6 +17,60 @@ from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_boto3 import nix_boto3
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_google_cloud_storage import nix_google_cloud_storage
+from sods_packages.imported.nix_google_resumable_media import nix_google_resumable_media
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_google_cloud_core import nix_google_cloud_core
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_stone import nix_stone
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_dropbox import nix_dropbox
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_botocore import nix_botocore
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pycryptodome import nix_pycryptodome
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_responses import nix_responses
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_django_storages = package(
   name='django-storages',
@@ -44,6 +98,60 @@ nix_django_storages = package(
     nix_boto3,
     nix_python3,
     nix_google_cloud_storage,
+    nix_google_resumable_media,
+    nix_pyasn1,
+    nix_packaging,
+    nix_six,
+    nix_google_api_core,
+    nix_invoke,
+    nix_idna,
+    nix_asgiref,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_google_cloud_core,
+    nix_typing_extensions,
+    nix_google_crc32c,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_types_toml,
+    nix_werkzeug,
+    nix_protobuf,
+    nix_stone,
+    nix_nss_cacert,
+    nix_dropbox,
+    nix_wheel,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_types_pyyaml,
+    nix_sqlparse,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_botocore,
+    nix_google_auth,
+    nix_markupsafe,
+    nix_pycryptodome,
+    nix_pyyaml,
+    nix_installer,
+    nix_proto_plus,
+    nix_jinja2,
+    nix_urllib3,
+    nix_xmltodict,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_azure_core,
+    nix_jmespath,
+    nix_pyasn1_modules,
+    nix_responses,
+    nix_grpc,
+    nix_s3transfer,
+    nix_requests,
+    nix_django,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of custom storage backends for Django',

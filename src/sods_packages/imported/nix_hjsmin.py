@@ -6,6 +6,14 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
 from sods_packages.imported.nix_language_javascript import nix_language_javascript
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_hjsmin = package(
   name='hjsmin',
@@ -21,6 +29,14 @@ nix_hjsmin = package(
   inputs=(
     nix_optparse_applicative,
     nix_language_javascript,
+    nix_prettyprinter,
+    nix_ansi_terminal,
+    nix_ansi_terminal_types,
+    nix_utf8_string,
+    nix_ghc,
+    nix_blaze_builder,
+    nix_prettyprinter_ansi_terminal,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Haskell implementation of a javascript minifier',

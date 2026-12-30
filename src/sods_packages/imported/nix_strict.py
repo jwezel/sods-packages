@@ -8,6 +8,7 @@ from sods_packages.imported.nix_assoc import nix_assoc
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_these import nix_these
 from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_tagged import nix_tagged
 
 nix_strict = package(
   name='strict',
@@ -24,6 +25,7 @@ nix_strict = package(
     nix_hashable,
     nix_these,
     nix_ghc,
+    nix_tagged,
   ),
   impure_host_toolchain=True,
   synopsis='Strict data types and String IO',

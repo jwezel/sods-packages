@@ -9,6 +9,35 @@ from sods_packages.imported.nix_ipdb import nix_ipdb
 from sods_packages.imported.nix_django_6_1_4 import nix_django_6_1_4
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_djangorestframework import nix_djangorestframework
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_ipython import nix_ipython
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_drf_nested_routers = package(
   name='drf-nested-routers',
@@ -29,6 +58,35 @@ nix_drf_nested_routers = package(
     nix_django_6_1_4,
     nix_python3,
     nix_djangorestframework,
+    nix_packaging,
+    nix_toml,
+    nix_asgiref,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_typing_extensions,
+    nix_pure_eval,
+    nix_decorator,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_pexpect,
+    nix_installer,
+    nix_asttokens,
+    nix_traitlets,
+    nix_executing,
+    nix_prompt_toolkit,
+    nix_ptyprocess,
+    nix_ipython,
+    nix_parso,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_django,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Provides routers and fields to create nested resources in the Django Rest Framework',

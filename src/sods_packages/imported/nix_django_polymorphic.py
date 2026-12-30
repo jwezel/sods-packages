@@ -11,6 +11,25 @@ from sods_packages.imported.nix_django_test_migrations import nix_django_test_mi
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest_playwright import nix_pytest_playwright
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_playwright import nix_playwright
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_python_slugify import nix_python_slugify
 
 nix_django_polymorphic = package(
   name='django-polymorphic',
@@ -32,6 +51,25 @@ nix_django_polymorphic = package(
     nix_python3,
     nix_pytest_playwright,
     nix_hatchling,
+    nix_packaging,
+    nix_greenlet,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_playwright,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_text_unidecode,
+    nix_django,
+    nix_tomlkit,
+    nix_pytest,
+    nix_python_slugify,
   ),
   impure_host_toolchain=True,
   synopsis='Improved Django model inheritance with automatic downcasting',

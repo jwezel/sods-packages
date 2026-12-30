@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_defusedxml import nix_defusedxml
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_python3_openid = package(
   name='python3-openid',
@@ -22,6 +25,9 @@ nix_python3_openid = package(
   inputs=(
     nix_defusedxml,
     nix_python3,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='OpenID support for modern servers and consumers',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_buddy = package(
   name='buddy',
@@ -18,6 +19,7 @@ nix_buddy = package(
   build_system=gnu_build_system,
   inputs=(
     bison,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Binary decision diagram package',

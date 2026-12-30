@@ -13,6 +13,12 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
 from sods_packages.imported.nix_buddy import nix_buddy
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_maude = package(
   name='maude',
@@ -35,6 +41,12 @@ nix_maude = package(
     bison,
     nix_tecla_1_6_3,
     nix_buddy,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_tecla,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='High-level specification language',

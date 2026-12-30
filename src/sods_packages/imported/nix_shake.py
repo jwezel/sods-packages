@@ -18,6 +18,7 @@ from sods_packages.imported.nix_js_dgtable import nix_js_dgtable
 from sods_packages.imported.nix_utf8_string import nix_utf8_string
 from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_clock import nix_clock
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_shake = package(
   name='shake',
@@ -45,6 +46,7 @@ nix_shake = package(
     nix_utf8_string,
     nix_splitmix,
     nix_clock,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Build system library, like Make, but more accurate dependencies',

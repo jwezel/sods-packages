@@ -12,6 +12,44 @@ from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_xml_conduit import nix_xml_conduit
 from sods_packages.imported.nix_HUnit import nix_HUnit
 from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_blaze_markup import nix_blaze_markup
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_blaze_html import nix_blaze_html
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_html_conduit = package(
   name='html-conduit',
@@ -32,6 +70,44 @@ nix_html_conduit = package(
     nix_xml_conduit,
     nix_HUnit,
     nix_resourcet,
+    nix_tagged,
+    nix_unordered_containers,
+    nix_call_stack,
+    nix_random,
+    nix_mono_traversable,
+    nix_quickcheck_io,
+    nix_optparse_applicative,
+    nix_network,
+    nix_prettyprinter,
+    nix_data_default,
+    nix_haskell_lexer,
+    nix_primitive,
+    nix_ansi_terminal,
+    nix_blaze_markup,
+    nix_QuickCheck,
+    nix_vector,
+    nix_blaze_html,
+    nix_typed_process,
+    nix_scientific,
+    nix_hspec_expectations,
+    nix_hspec_core,
+    nix_ansi_terminal_types,
+    nix_async,
+    nix_split,
+    nix_unliftio_core,
+    nix_hashable,
+    nix_ghc,
+    nix_hspec_discover,
+    nix_vector_stream,
+    nix_blaze_builder,
+    nix_tasty,
+    nix_splitmix,
+    nix_vector_algorithms,
+    nix_streaming_commons,
+    nix_integer_logarithms,
+    nix_bitvec,
+    nix_prettyprinter_ansi_terminal,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Parse HTML documents using xml-conduit datatypes',

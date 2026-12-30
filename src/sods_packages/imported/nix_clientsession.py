@@ -15,6 +15,25 @@ from sods_packages.imported.nix_cereal_0_5_8_3 import nix_cereal_0_5_8_3
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_clientsession = package(
   name='clientsession',
@@ -38,6 +57,25 @@ nix_clientsession = package(
     nix_QuickCheck,
     nix_hspec,
     nix_HUnit,
+    nix_call_stack,
+    nix_random,
+    nix_entropy,
+    nix_quickcheck_io,
+    nix_cereal,
+    nix_haskell_lexer,
+    nix_primitive,
+    nix_ansi_terminal,
+    nix_base16,
+    nix_hspec_expectations,
+    nix_hspec_core,
+    nix_ansi_terminal_types,
+    nix_hashable,
+    nix_ghc,
+    nix_text_short,
+    nix_hspec_discover,
+    nix_ram,
+    nix_splitmix,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Securely store session data in a client-side cookie',

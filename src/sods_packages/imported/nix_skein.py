@@ -8,6 +8,22 @@ from sods_packages.imported.nix_crypto_api import nix_crypto_api
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_cereal_0_5_8_3 import nix_cereal_0_5_8_3
 from sods_packages.imported.nix_hspec import nix_hspec
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_skein = package(
   name='skein',
@@ -24,6 +40,22 @@ nix_skein = package(
     nix_tagged,
     nix_cereal_0_5_8_3,
     nix_hspec,
+    nix_call_stack,
+    nix_random,
+    nix_entropy,
+    nix_quickcheck_io,
+    nix_HUnit,
+    nix_cereal,
+    nix_haskell_lexer,
+    nix_ansi_terminal,
+    nix_QuickCheck,
+    nix_hspec_expectations,
+    nix_hspec_core,
+    nix_ansi_terminal_types,
+    nix_ghc,
+    nix_hspec_discover,
+    nix_splitmix,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Skein, a family of cryptographic hash functions. Includes Skein-MAC as well.',

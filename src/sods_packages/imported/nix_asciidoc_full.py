@@ -4,6 +4,22 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_asciidoc_full = package(
   name='asciidoc-full',
@@ -17,6 +33,24 @@ nix_asciidoc_full = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pytest_mock,
+    nix_packaging,
+    nix_libtool,
+    nix_gnum4,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_gettext,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_autoconf,
+    nix_unzip,
+    nix_automake,
+    nix_python3,
+    nix_pytest,
+  ),
   impure_host_toolchain=True,
   synopsis='Text-based document generation system',
   home_page='https://asciidoc-py.github.io/',

@@ -7,6 +7,13 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_django_6_1_4 import nix_django_6_1_4
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_djangorestframework import nix_djangorestframework
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_django import nix_django
 
 nix_djangorestframework_recursive = package(
   name='djangorestframework-recursive',
@@ -25,6 +32,13 @@ nix_djangorestframework_recursive = package(
     nix_django_6_1_4,
     nix_python3,
     nix_djangorestframework,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_setuptools,
+    nix_wheel,
+    nix_sqlparse,
+    nix_installer,
+    nix_django,
   ),
   impure_host_toolchain=True,
   synopsis='Recursive Serialization for Django REST framework',

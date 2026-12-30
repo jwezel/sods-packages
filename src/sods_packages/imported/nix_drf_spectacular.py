@@ -33,6 +33,36 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_djangorestframework import nix_djangorestframework
 from sods_packages.imported.nix_django_rest_knox import nix_django_rest_knox
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jwcrypto import nix_jwcrypto
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_drf_spectacular = package(
   name='drf-spectacular',
@@ -76,6 +106,36 @@ nix_drf_spectacular = package(
     nix_python3,
     nix_djangorestframework,
     nix_django_rest_knox,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_asgiref,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_sqlparse,
+    nix_oauthlib,
+    nix_referencing,
+    nix_installer,
+    nix_jsonschema_specifications,
+    nix_jwcrypto,
+    nix_urllib3,
+    nix_cffi,
+    nix_deprecated,
+    nix_django,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Sane and flexible OpenAPI 3 schema generation for Django REST framework',

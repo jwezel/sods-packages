@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_js_jquery = package(
   name='js-jquery',
@@ -19,6 +20,7 @@ nix_js_jquery = package(
   outputs=('out', 'data'),
   inputs=(
     nix_ghc_binary,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Obtain minified jQuery code',

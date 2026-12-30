@@ -11,6 +11,20 @@ from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_psycopg2 import nix_psycopg2
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_django_ninja = package(
   name='django-ninja',
@@ -32,6 +46,20 @@ nix_django_ninja = package(
     nix_psycopg2,
     nix_pytest_asyncio,
     nix_python3,
+    nix_packaging,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_installer,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_django,
+    nix_pytest,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Web framework for building APIs with Django and Python type hints',

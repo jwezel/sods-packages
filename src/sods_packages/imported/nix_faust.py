@@ -15,6 +15,12 @@ from sods.pkgs import ncurses
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods.pkgs import which
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_faust = package(
   name='faust',
@@ -42,6 +48,12 @@ nix_faust = package(
     nix_libxml2_2_15_4,
     which,
     nix_libtasn1,
+    nix_gnum4,
+    nix_llvm,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_cmake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Functional programming language for realtime audio signal processing',

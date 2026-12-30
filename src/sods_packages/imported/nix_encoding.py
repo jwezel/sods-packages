@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_regex_compat import nix_regex_compat
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_splitmix import nix_splitmix
 
 nix_encoding = package(
   name='encoding',
@@ -22,6 +28,12 @@ nix_encoding = package(
     nix_regex_compat,
     nix_QuickCheck,
     nix_HUnit,
+    nix_call_stack,
+    nix_random,
+    nix_regex_posix,
+    nix_ghc,
+    nix_regex_base,
+    nix_splitmix,
   ),
   impure_host_toolchain=True,
   synopsis='A library for various character encodings',

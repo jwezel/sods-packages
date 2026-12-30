@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_regex_compat = package(
   name='regex-compat',
@@ -20,6 +21,7 @@ nix_regex_compat = package(
   inputs=(
     nix_regex_posix,
     nix_regex_base,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Replaces/enhances "Text.Regex"',
