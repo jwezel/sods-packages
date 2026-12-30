@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "taffybar",
   "error": "taffybar-with-packages: missing source metadata",
+  "last_triage_at": "2026-12-30T01:24:28Z",
+  "last_triage_error": "taffybar-with-packages is a source-less buildCommand wrapper around ghcWithPackages; its real upstream package haskellPackages.taffybar has a 917-package Haskell/GTK dependency graph (above the 128-node importer limit) and requires a GHC 9.12.4/cabal Haskell toolchain that SODS does not provide",
   "metadata": {
     "attr": "taffybar-with-packages",
     "availableOnHost": true,
@@ -209,5 +212,5 @@
     "version": "7.1.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
