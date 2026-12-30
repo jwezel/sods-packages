@@ -8,6 +8,7 @@ from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_wlcs = package(
   name='wlcs',
@@ -25,6 +26,7 @@ nix_wlcs = package(
     nix_wayland_scanner,
     nix_boost,
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Wayland Conformance Test Suite',

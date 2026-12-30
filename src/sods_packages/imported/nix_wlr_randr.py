@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_wlr_randr = package(
   name='wlr-randr',
@@ -24,6 +27,9 @@ nix_wlr_randr = package(
     nix_wayland,
     nix_wayland_scanner,
     nix_scdoc,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Xrandr clone for wlroots compositors',

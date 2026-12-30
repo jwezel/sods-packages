@@ -192672,26 +192672,138 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wla_dx"
   },
+  "wlay": {
+    "attr": "wlay",
+    "module": "nix_wlay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlay"
+  },
+  "wlc": {
+    "attr": "wlc",
+    "module": "nix_wlc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlc"
+  },
+  "wlclock": {
+    "attr": "wlclock",
+    "module": "nix_wlclock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlclock"
+  },
   "wlcs": {
-    "attr": "dependency:/nix/store/kgb0gybab0sc81v9arbz27ns7zhf913z-wlcs-1.8.1.drv",
+    "attr": "wlcs",
     "module": "nix_wlcs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlcs"
   },
+  "wldash": {
+    "attr": "wldash",
+    "module": "nix_wldash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wldash"
+  },
+  "wleave": {
+    "attr": "wleave",
+    "module": "nix_wleave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wleave"
+  },
+  "wlgreet": {
+    "attr": "wlgreet",
+    "module": "nix_wlgreet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlgreet"
+  },
+  "wlinhibit": {
+    "attr": "wlinhibit",
+    "module": "nix_wlinhibit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlinhibit"
+  },
+  "wlink": {
+    "attr": "wlink",
+    "module": "nix_wlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlink"
+  },
+  "wljoywake": {
+    "attr": "wljoywake",
+    "module": "nix_wljoywake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wljoywake"
+  },
+  "wllvm": {
+    "attr": "wllvm",
+    "module": "nix_wllvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wllvm"
+  },
+  "wlock": {
+    "attr": "wlock",
+    "module": "nix_wlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlock"
+  },
+  "wlogout": {
+    "attr": "wlogout",
+    "module": "nix_wlogout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlogout"
+  },
+  "wlopm": {
+    "attr": "wlopm",
+    "module": "nix_wlopm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlopm"
+  },
+  "wlprop": {
+    "attr": "wlprop",
+    "module": "nix_wlprop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlprop"
+  },
+  "wlr-layout-ui": {
+    "attr": "wlr-layout-ui",
+    "module": "nix_wlr_layout_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlr_layout_ui"
+  },
   "wlr-protocols": {
-    "attr": "dependency:/nix/store/nw7487fz1j5swf5wznz99mzr65vdv698-wlr-protocols-0-unstable-2022-09-05.drv",
+    "attr": "wlr-protocols",
     "module": "nix_wlr_protocols",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlr_protocols"
   },
   "wlr-randr": {
-    "attr": "dependency:/nix/store/iaxgw7fxb7zwrhxs70v4vn2b3kzljj7a-wlr-randr-0.5.0.drv",
+    "attr": "wlr-randr",
     "module": "nix_wlr_randr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlr_randr"
   },
+  "wlr-utils": {
+    "attr": "wlr-utils",
+    "module": "nix_wlr_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlr_utils"
+  },
+  "wlr-which-key": {
+    "attr": "wlr-which-key",
+    "module": "nix_wlr_which_key",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlr_which_key"
+  },
+  "wlrctl": {
+    "attr": "wlrctl",
+    "module": "nix_wlrctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlrctl"
+  },
   "wlroots": {
-    "attr": "dependency:/nix/store/c7d4ysz776ajb7nfn2q6a2mcvjas3258-wlroots-0.20.3.drv",
+    "aliases": [
+      "wlroots_0_19",
+      "wlroots_0_20"
+    ],
+    "attr": "wlroots",
     "module": "nix_wlroots",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlroots"
@@ -192701,6 +192813,12 @@
     "module": "nix_wlroots_0_19_3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlroots_0_19_3"
+  },
+  "wlsunset": {
+    "attr": "wlsunset",
+    "module": "nix_wlsunset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlsunset"
   },
   "wmctrl": {
     "attr": "dependency:/nix/store/2axrrflyqq1bx0k6j6iw01za6rlpp9p5-wmctrl-1.07.drv",

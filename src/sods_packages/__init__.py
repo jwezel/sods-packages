@@ -31388,11 +31388,30 @@ from sods_packages.imported.nix_wl_restart import nix_wl_restart
 from sods_packages.imported.nix_wl_screenrec import nix_wl_screenrec
 from sods_packages.imported.nix_wl_tray_bridge import nix_wl_tray_bridge
 from sods_packages.imported.nix_wla_dx import nix_wla_dx
+from sods_packages.imported.nix_wlay import nix_wlay
+from sods_packages.imported.nix_wlc import nix_wlc
+from sods_packages.imported.nix_wlclock import nix_wlclock
 from sods_packages.imported.nix_wlcs import nix_wlcs
+from sods_packages.imported.nix_wldash import nix_wldash
+from sods_packages.imported.nix_wleave import nix_wleave
+from sods_packages.imported.nix_wlgreet import nix_wlgreet
+from sods_packages.imported.nix_wlinhibit import nix_wlinhibit
+from sods_packages.imported.nix_wlink import nix_wlink
+from sods_packages.imported.nix_wljoywake import nix_wljoywake
+from sods_packages.imported.nix_wllvm import nix_wllvm
+from sods_packages.imported.nix_wlock import nix_wlock
+from sods_packages.imported.nix_wlogout import nix_wlogout
+from sods_packages.imported.nix_wlopm import nix_wlopm
+from sods_packages.imported.nix_wlprop import nix_wlprop
+from sods_packages.imported.nix_wlr_layout_ui import nix_wlr_layout_ui
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
 from sods_packages.imported.nix_wlr_randr import nix_wlr_randr
+from sods_packages.imported.nix_wlr_utils import nix_wlr_utils
+from sods_packages.imported.nix_wlr_which_key import nix_wlr_which_key
+from sods_packages.imported.nix_wlrctl import nix_wlrctl
 from sods_packages.imported.nix_wlroots import nix_wlroots
 from sods_packages.imported.nix_wlroots_0_19_3 import nix_wlroots_0_19_3
+from sods_packages.imported.nix_wlsunset import nix_wlsunset
 from sods_packages.imported.nix_wmctrl import nix_wmctrl
 from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
@@ -63100,11 +63119,30 @@ PACKAGES: Map[str, Package] = Map([
   ('wl-screenrec', nix_wl_screenrec),
   ('wl-tray-bridge', nix_wl_tray_bridge),
   ('wla-dx', nix_wla_dx),
+  ('wlay', nix_wlay),
+  ('wlc', nix_wlc),
+  ('wlclock', nix_wlclock),
   ('wlcs', nix_wlcs),
+  ('wldash', nix_wldash),
+  ('wleave', nix_wleave),
+  ('wlgreet', nix_wlgreet),
+  ('wlinhibit', nix_wlinhibit),
+  ('wlink', nix_wlink),
+  ('wljoywake', nix_wljoywake),
+  ('wllvm', nix_wllvm),
+  ('wlock', nix_wlock),
+  ('wlogout', nix_wlogout),
+  ('wlopm', nix_wlopm),
+  ('wlprop', nix_wlprop),
+  ('wlr-layout-ui', nix_wlr_layout_ui),
   ('wlr-protocols', nix_wlr_protocols),
   ('wlr-randr', nix_wlr_randr),
+  ('wlr-utils', nix_wlr_utils),
+  ('wlr-which-key', nix_wlr_which_key),
+  ('wlrctl', nix_wlrctl),
   ('wlroots', nix_wlroots),
   ('wlroots-0.19.3', nix_wlroots_0_19_3),
+  ('wlsunset', nix_wlsunset),
   ('wmctrl', nix_wmctrl),
   ('woff2', nix_woff2),
   ('word-wrap', nix_word_wrap),
