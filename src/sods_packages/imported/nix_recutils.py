@@ -11,6 +11,15 @@ from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_recutils = package(
   name='recutils',
@@ -30,6 +39,15 @@ nix_recutils = package(
     nix_check,
     nix_libgcrypt,
     nix_libgpg_error,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Tools and libraries to access human-editable, text-based databases',

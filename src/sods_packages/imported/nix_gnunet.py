@@ -27,6 +27,22 @@ from sods.pkgs import ncurses
 from sods_packages.imported.nix_jansson import nix_jansson
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_gnunet = package(
   name='gnunet',
@@ -62,6 +78,22 @@ nix_gnunet = package(
     nix_jansson,
     nix_libgcrypt,
     nix_libxml2_2_15_4,
+    nix_krb5,
+    nix_gnum4,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libcap,
+    nix_nettle,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_meson,
+    nix_python3,
+    nix_nghttp3,
+    nix_libxml2,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis="GNU's decentralized anonymous and censorship-resistant P2P framework",

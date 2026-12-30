@@ -171273,23 +171273,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tailscale_exporter"
   },
+  "tailscale-gitops-pusher": {
+    "attr": "tailscale-gitops-pusher",
+    "module": "nix_tailscale_gitops_pusher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailscale_gitops_pusher"
+  },
+  "tailscale-nginx-auth": {
+    "attr": "tailscale-nginx-auth",
+    "module": "nix_tailscale_nginx_auth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailscale_nginx_auth"
+  },
+  "tailscale-systray": {
+    "attr": "tailscale-systray",
+    "module": "nix_tailscale_systray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailscale_systray"
+  },
+  "tailscalesd": {
+    "attr": "tailscalesd",
+    "module": "nix_tailscalesd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailscalesd"
+  },
+  "tailsnitch": {
+    "attr": "tailsnitch",
+    "module": "nix_tailsnitch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailsnitch"
+  },
+  "tailspin": {
+    "attr": "tailspin",
+    "module": "nix_tailspin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailspin"
+  },
+  "tailwindcss-language-server": {
+    "attr": "tailwindcss-language-server",
+    "module": "nix_tailwindcss_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tailwindcss_language_server"
+  },
   "tailwindcss_3": {
-    "attr": "dependency:/nix/store/8qf51yn0gsjmwa1csi9vgwg8jg6ls4m5-tailwindcss_3-3.4.17.drv",
+    "aliases": [
+      "tailwindcss"
+    ],
+    "attr": "tailwindcss_3",
     "module": "nix_tailwindcss_3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tailwindcss_3"
   },
   "tailwindcss_4": {
-    "attr": "dependency:/nix/store/ywkznr3bd4larfldmhlnzjv5fkf2bs3h-tailwindcss_4-4.3.5.drv",
+    "attr": "tailwindcss_4",
     "module": "nix_tailwindcss_4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tailwindcss_4"
   },
+  "taisei": {
+    "attr": "taisei",
+    "module": "nix_taisei",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taisei"
+  },
+  "taizen": {
+    "attr": "taizen",
+    "module": "nix_taizen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taizen"
+  },
+  "takao": {
+    "attr": "takao",
+    "module": "nix_takao",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_takao"
+  },
   "taktuk": {
-    "attr": "dependency:/nix/store/rf2m4mdjwls61in0payww9bhjy24hrkl-taktuk-3.7.8.drv",
+    "attr": "taktuk",
     "module": "nix_taktuk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_taktuk"
+  },
+  "taldir": {
+    "attr": "taldir",
+    "module": "nix_taldir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taldir"
+  },
+  "talecast": {
+    "attr": "talecast",
+    "module": "nix_talecast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_talecast"
+  },
+  "talentedhack": {
+    "attr": "talentedhack",
+    "module": "nix_talentedhack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_talentedhack"
+  },
+  "taler-challenger": {
+    "attr": "taler-challenger",
+    "module": "nix_taler_challenger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_challenger"
+  },
+  "taler-depolymerization": {
+    "attr": "taler-depolymerization",
+    "module": "nix_taler_depolymerization",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_depolymerization"
+  },
+  "taler-exchange": {
+    "attr": "taler-exchange",
+    "module": "nix_taler_exchange",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_exchange"
+  },
+  "taler-mdb": {
+    "attr": "taler-mdb",
+    "module": "nix_taler_mdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_mdb"
+  },
+  "taler-merchant": {
+    "attr": "taler-merchant",
+    "module": "nix_taler_merchant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_merchant"
+  },
+  "taler-sync": {
+    "attr": "taler-sync",
+    "module": "nix_taler_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_sync"
+  },
+  "taler-twister": {
+    "attr": "taler-twister",
+    "module": "nix_taler_twister",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_taler_twister"
   },
   "talloc": {
     "attr": "dependency:/nix/store/xd3mpa73a3q256fsy4cgsvrrcnkp52rp-talloc-2.5.0.drv",

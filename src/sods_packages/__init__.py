@@ -27905,9 +27905,29 @@ from sods_packages.imported.nix_tailer import nix_tailer
 from sods_packages.imported.nix_tailor_gui import nix_tailor_gui
 from sods_packages.imported.nix_tailscale import nix_tailscale
 from sods_packages.imported.nix_tailscale_exporter import nix_tailscale_exporter
+from sods_packages.imported.nix_tailscale_gitops_pusher import nix_tailscale_gitops_pusher
+from sods_packages.imported.nix_tailscale_nginx_auth import nix_tailscale_nginx_auth
+from sods_packages.imported.nix_tailscale_systray import nix_tailscale_systray
+from sods_packages.imported.nix_tailscalesd import nix_tailscalesd
+from sods_packages.imported.nix_tailsnitch import nix_tailsnitch
+from sods_packages.imported.nix_tailspin import nix_tailspin
+from sods_packages.imported.nix_tailwindcss_language_server import nix_tailwindcss_language_server
 from sods_packages.imported.nix_tailwindcss_3 import nix_tailwindcss_3
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
+from sods_packages.imported.nix_taisei import nix_taisei
+from sods_packages.imported.nix_taizen import nix_taizen
+from sods_packages.imported.nix_takao import nix_takao
 from sods_packages.imported.nix_taktuk import nix_taktuk
+from sods_packages.imported.nix_taldir import nix_taldir
+from sods_packages.imported.nix_talecast import nix_talecast
+from sods_packages.imported.nix_talentedhack import nix_talentedhack
+from sods_packages.imported.nix_taler_challenger import nix_taler_challenger
+from sods_packages.imported.nix_taler_depolymerization import nix_taler_depolymerization
+from sods_packages.imported.nix_taler_exchange import nix_taler_exchange
+from sods_packages.imported.nix_taler_mdb import nix_taler_mdb
+from sods_packages.imported.nix_taler_merchant import nix_taler_merchant
+from sods_packages.imported.nix_taler_sync import nix_taler_sync
+from sods_packages.imported.nix_taler_twister import nix_taler_twister
 from sods_packages.imported.nix_talloc import nix_talloc
 from sods_packages.imported.nix_talos import nix_talos
 from sods_packages.imported.nix_taplo import nix_taplo
@@ -56781,9 +56801,29 @@ PACKAGES: Map[str, Package] = Map([
   ('tailor_gui', nix_tailor_gui),
   ('tailscale', nix_tailscale),
   ('tailscale-exporter', nix_tailscale_exporter),
+  ('tailscale-gitops-pusher', nix_tailscale_gitops_pusher),
+  ('tailscale-nginx-auth', nix_tailscale_nginx_auth),
+  ('tailscale-systray', nix_tailscale_systray),
+  ('tailscalesd', nix_tailscalesd),
+  ('tailsnitch', nix_tailsnitch),
+  ('tailspin', nix_tailspin),
+  ('tailwindcss-language-server', nix_tailwindcss_language_server),
   ('tailwindcss_3', nix_tailwindcss_3),
   ('tailwindcss_4', nix_tailwindcss_4),
+  ('taisei', nix_taisei),
+  ('taizen', nix_taizen),
+  ('takao', nix_takao),
   ('taktuk', nix_taktuk),
+  ('taldir', nix_taldir),
+  ('talecast', nix_talecast),
+  ('talentedhack', nix_talentedhack),
+  ('taler-challenger', nix_taler_challenger),
+  ('taler-depolymerization', nix_taler_depolymerization),
+  ('taler-exchange', nix_taler_exchange),
+  ('taler-mdb', nix_taler_mdb),
+  ('taler-merchant', nix_taler_merchant),
+  ('taler-sync', nix_taler_sync),
+  ('taler-twister', nix_taler_twister),
   ('talloc', nix_talloc),
   ('talos', nix_talos),
   ('taplo', nix_taplo),

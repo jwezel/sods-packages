@@ -8,6 +8,9 @@ from sods_packages.imported.nix_appstream import nix_appstream
 from sods_packages.imported.nix_inih import nix_inih
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_gamemode = package(
   name='gamemode',
@@ -26,6 +29,9 @@ nix_gamemode = package(
     nix_inih,
     nix_dbus,
     nix_systemd_minimal_libs,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Optimise Linux system performance on demand',

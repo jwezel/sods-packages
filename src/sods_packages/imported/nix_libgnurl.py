@@ -10,6 +10,10 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
 
 nix_libgnurl = package(
   name='libgnurl',
@@ -29,6 +33,10 @@ nix_libgnurl = package(
     nix_libunistring,
     nix_gnutls,
     nix_python3,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gmp_with_cxx,
+    nix_nettle,
   ),
   impure_host_toolchain=True,
   synopsis='Fork of libcurl used by GNUnet',
