@@ -71089,6 +71089,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fffuu"
   },
+  "ffi": {
+    "attr": "dependency:/nix/store/d69bgkfckd3mmgskirrq6pp7pdykkgxd-ruby3.4-ffi-1.17.2.drv",
+    "module": "nix_ffi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffi"
+  },
   "ffizer": {
     "attr": "ffizer",
     "module": "nix_ffizer",
@@ -154437,6 +154443,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_razergenie"
   },
+  "rb-fsevent": {
+    "attr": "dependency:/nix/store/g7mdwy20rgf17761lclghy02nr9ryv4y-ruby3.4-rb-fsevent-0.11.2.drv",
+    "module": "nix_rb_fsevent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rb_fsevent"
+  },
+  "rb-inotify": {
+    "attr": "dependency:/nix/store/qbcdwrl8y65b1r1a7mg79siq03dc518m-ruby3.4-rb-inotify-0.11.1.drv",
+    "module": "nix_rb_inotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rb_inotify"
+  },
   "rbdoom-3-bfg": {
     "attr": "rbdoom-3-bfg",
     "module": "nix_rbdoom_3_bfg",
@@ -161510,6 +161528,18 @@
     "module": "nix_sass",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sass"
+  },
+  "sass-3.7.4": {
+    "attr": "dependency:/nix/store/nyymlndppynjbimpsj5i664rg0ja1gbb-ruby3.4-sass-3.7.4.drv",
+    "module": "nix_sass_3_7_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sass_3_7_4"
+  },
+  "sass-listen": {
+    "attr": "dependency:/nix/store/z5vzkkmpa91mg832lhrzamf9rraymwfz-ruby3.4-sass-listen-4.0.0.drv",
+    "module": "nix_sass_listen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sass_listen"
   },
   "sassc": {
     "attr": "sassc",
@@ -185937,7 +185967,8 @@
       "more",
       "mount",
       "umount",
-      "utillinux"
+      "utillinux",
+      "wall"
     ],
     "attr": "util-linux",
     "module": "nix_util_linux",
@@ -189200,10 +189231,34 @@
     "variable": "nix_waf_tester"
   },
   "waffle": {
-    "attr": "dependency:/nix/store/c1jk3pllnigz24ps5k499clnns71mwcw-waffle-1.8.3.drv",
+    "attr": "waffle",
     "module": "nix_waffle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_waffle"
+  },
+  "wafw00f": {
+    "attr": "wafw00f",
+    "module": "nix_wafw00f",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wafw00f"
+  },
+  "wagyu": {
+    "attr": "wagyu",
+    "module": "nix_wagyu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wagyu"
+  },
+  "wahay": {
+    "attr": "wahay",
+    "module": "nix_wahay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wahay"
+  },
+  "wahjam": {
+    "attr": "wahjam",
+    "module": "nix_wahjam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wahjam"
   },
   "wai": {
     "attr": "dependency:/nix/store/wxc9kwfw341nk1idkf8sz12czj2p0ypk-wai-3.2.5.drv",
@@ -189254,16 +189309,22 @@
     "variable": "nix_wai_websockets"
   },
   "wails": {
-    "attr": "dependency:/nix/store/h2rnfwp9pv74v5l2p9143x7w4xrax5hh-wails-2.17.0.drv",
+    "attr": "wails",
     "module": "nix_wails",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wails"
   },
   "wails3": {
-    "attr": "dependency:/nix/store/isrkqhybd5fi0b4d56mqp0bd8l0r0q01-wails3-3.1.0.drv",
+    "attr": "wails3",
     "module": "nix_wails3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wails3"
+  },
+  "wait4x": {
+    "attr": "wait4x",
+    "module": "nix_wait4x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wait4x"
   },
   "waitress": {
     "attr": "dependency:/nix/store/yhb3hylscz8kak5mjvca3g4j1nrddfh1-python3.14-waitress-3.0.2.drv",
@@ -189271,17 +189332,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_waitress"
   },
+  "wakapi": {
+    "attr": "wakapi",
+    "module": "nix_wakapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wakapi"
+  },
+  "wakatime-cli": {
+    "attr": "wakatime-cli",
+    "module": "nix_wakatime_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wakatime_cli"
+  },
+  "wakelan": {
+    "attr": "wakelan",
+    "module": "nix_wakelan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wakelan"
+  },
+  "wakeonlan": {
+    "attr": "wakeonlan",
+    "module": "nix_wakeonlan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wakeonlan"
+  },
+  "wal-g": {
+    "attr": "wal-g",
+    "module": "nix_wal_g",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wal_g"
+  },
+  "wal-listener": {
+    "attr": "wal-listener",
+    "module": "nix_wal_listener",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wal_listener"
+  },
+  "walk": {
+    "attr": "walk",
+    "module": "nix_walk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_walk"
+  },
+  "walker": {
+    "attr": "walker",
+    "module": "nix_walker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_walker"
+  },
+  "wallabag": {
+    "attr": "wallabag",
+    "module": "nix_wallabag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wallabag"
+  },
   "wallet-engine": {
-    "attr": "dependency:/nix/store/7ha78rhg75gvyvrjpd2ah2lagdbqsa5h-wallet-engine-0.0.7-unstable-2026-10-02.drv",
+    "attr": "wallet-engine",
     "module": "nix_wallet_engine",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wallet_engine"
   },
+  "wallrizz": {
+    "attr": "wallrizz",
+    "module": "nix_wallrizz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wallrizz"
+  },
+  "walls": {
+    "attr": "walls",
+    "module": "nix_walls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_walls"
+  },
+  "wallust": {
+    "attr": "wallust",
+    "module": "nix_wallust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wallust"
+  },
   "wallutils": {
-    "attr": "dependency:/nix/store/3wlmyvy8cdwg63287pav15wy9a894szc-wallutils-5.14.6.drv",
+    "attr": "wallutils",
     "module": "nix_wallutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wallutils"
+  },
+  "wally": {
+    "attr": "wally",
+    "module": "nix_wally",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wally"
+  },
+  "wally-cli": {
+    "attr": "wally-cli",
+    "module": "nix_wally_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wally_cli"
   },
   "wand": {
     "attr": "dependency:/nix/store/6gmyv93s3rwy6wcnj5qijlqf6aj9qp23-python3.14-wand-0.7.3.drv",

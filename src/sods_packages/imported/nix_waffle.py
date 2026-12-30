@@ -14,6 +14,11 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_waffle = package(
   name='waffle',
@@ -37,6 +42,11 @@ nix_waffle = package(
     nix_bash_completion,
     nix_wayland_protocols,
     nix_mesa_libgbm,
+    nix_libdrm,
+    nix_cmake,
+    nix_xorgproto,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform C library that allows one to defer selection of an OpenGL API and window system until runtime',

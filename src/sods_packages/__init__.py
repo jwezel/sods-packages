@@ -11686,6 +11686,7 @@ from sods_packages.imported.nix_ffcast import nix_ffcast
 from sods_packages.imported.nix_fff import nix_fff
 from sods_packages.imported.nix_fff_mcp import nix_fff_mcp
 from sods_packages.imported.nix_fffuu import nix_fffuu
+from sods_packages.imported.nix_ffi import nix_ffi
 from sods_packages.imported.nix_ffizer import nix_ffizer
 from sods_packages.imported.nix_fflas_ffpack import nix_fflas_ffpack
 from sods_packages.imported.nix_fflinuxprint import nix_fflinuxprint
@@ -25170,6 +25171,8 @@ from sods_packages.imported.nix_raysession import nix_raysession
 from sods_packages.imported.nix_raze import nix_raze
 from sods_packages.imported.nix_razer_cli import nix_razer_cli
 from sods_packages.imported.nix_razergenie import nix_razergenie
+from sods_packages.imported.nix_rb_fsevent import nix_rb_fsevent
+from sods_packages.imported.nix_rb_inotify import nix_rb_inotify
 from sods_packages.imported.nix_rbdoom_3_bfg import nix_rbdoom_3_bfg
 from sods_packages.imported.nix_rbenv import nix_rbenv
 from sods_packages.imported.nix_rbitcoin import nix_rbitcoin
@@ -26323,6 +26326,8 @@ from sods_packages.imported.nix_sarif_fmt import nix_sarif_fmt
 from sods_packages.imported.nix_sarif_tools import nix_sarif_tools
 from sods_packages.imported.nix_sasquatch import nix_sasquatch
 from sods_packages.imported.nix_sass import nix_sass
+from sods_packages.imported.nix_sass_3_7_4 import nix_sass_3_7_4
+from sods_packages.imported.nix_sass_listen import nix_sass_listen
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_sasutils import nix_sasutils
 from sods_packages.imported.nix_sasview import nix_sasview
@@ -30824,6 +30829,10 @@ from sods_packages.imported.nix_wadptr import nix_wadptr
 from sods_packages.imported.nix_waf import nix_waf
 from sods_packages.imported.nix_waf_tester import nix_waf_tester
 from sods_packages.imported.nix_waffle import nix_waffle
+from sods_packages.imported.nix_wafw00f import nix_wafw00f
+from sods_packages.imported.nix_wagyu import nix_wagyu
+from sods_packages.imported.nix_wahay import nix_wahay
+from sods_packages.imported.nix_wahjam import nix_wahjam
 from sods_packages.imported.nix_wai import nix_wai
 from sods_packages.imported.nix_wai_app_static import nix_wai_app_static
 from sods_packages.imported.nix_wai_cors import nix_wai_cors
@@ -30834,9 +30843,24 @@ from sods_packages.imported.nix_wai_middleware_prometheus import nix_wai_middlew
 from sods_packages.imported.nix_wai_websockets import nix_wai_websockets
 from sods_packages.imported.nix_wails import nix_wails
 from sods_packages.imported.nix_wails3 import nix_wails3
+from sods_packages.imported.nix_wait4x import nix_wait4x
 from sods_packages.imported.nix_waitress import nix_waitress
+from sods_packages.imported.nix_wakapi import nix_wakapi
+from sods_packages.imported.nix_wakatime_cli import nix_wakatime_cli
+from sods_packages.imported.nix_wakelan import nix_wakelan
+from sods_packages.imported.nix_wakeonlan import nix_wakeonlan
+from sods_packages.imported.nix_wal_g import nix_wal_g
+from sods_packages.imported.nix_wal_listener import nix_wal_listener
+from sods_packages.imported.nix_walk import nix_walk
+from sods_packages.imported.nix_walker import nix_walker
+from sods_packages.imported.nix_wallabag import nix_wallabag
 from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
+from sods_packages.imported.nix_wallrizz import nix_wallrizz
+from sods_packages.imported.nix_walls import nix_walls
+from sods_packages.imported.nix_wallust import nix_wallust
 from sods_packages.imported.nix_wallutils import nix_wallutils
+from sods_packages.imported.nix_wally import nix_wally
+from sods_packages.imported.nix_wally_cli import nix_wally_cli
 from sods_packages.imported.nix_wand import nix_wand
 from sods_packages.imported.nix_wandio import nix_wandio
 from sods_packages.imported.nix_wangle import nix_wangle
@@ -42918,6 +42942,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fff', nix_fff),
   ('fff-mcp', nix_fff_mcp),
   ('fffuu', nix_fffuu),
+  ('ffi', nix_ffi),
   ('ffizer', nix_ffizer),
   ('fflas-ffpack', nix_fflas_ffpack),
   ('fflinuxprint', nix_fflinuxprint),
@@ -56402,6 +56427,8 @@ PACKAGES: Map[str, Package] = Map([
   ('raze', nix_raze),
   ('razer-cli', nix_razer_cli),
   ('razergenie', nix_razergenie),
+  ('rb-fsevent', nix_rb_fsevent),
+  ('rb-inotify', nix_rb_inotify),
   ('rbdoom-3-bfg', nix_rbdoom_3_bfg),
   ('rbenv', nix_rbenv),
   ('rbitcoin', nix_rbitcoin),
@@ -57555,6 +57582,8 @@ PACKAGES: Map[str, Package] = Map([
   ('sarif-tools', nix_sarif_tools),
   ('sasquatch', nix_sasquatch),
   ('sass', nix_sass),
+  ('sass-3.7.4', nix_sass_3_7_4),
+  ('sass-listen', nix_sass_listen),
   ('sassc', nix_sassc),
   ('sasutils', nix_sasutils),
   ('sasview', nix_sasview),
@@ -62056,6 +62085,10 @@ PACKAGES: Map[str, Package] = Map([
   ('waf', nix_waf),
   ('waf-tester', nix_waf_tester),
   ('waffle', nix_waffle),
+  ('wafw00f', nix_wafw00f),
+  ('wagyu', nix_wagyu),
+  ('wahay', nix_wahay),
+  ('wahjam', nix_wahjam),
   ('wai', nix_wai),
   ('wai-app-static', nix_wai_app_static),
   ('wai-cors', nix_wai_cors),
@@ -62066,9 +62099,24 @@ PACKAGES: Map[str, Package] = Map([
   ('wai-websockets', nix_wai_websockets),
   ('wails', nix_wails),
   ('wails3', nix_wails3),
+  ('wait4x', nix_wait4x),
   ('waitress', nix_waitress),
+  ('wakapi', nix_wakapi),
+  ('wakatime-cli', nix_wakatime_cli),
+  ('wakelan', nix_wakelan),
+  ('wakeonlan', nix_wakeonlan),
+  ('wal-g', nix_wal_g),
+  ('wal-listener', nix_wal_listener),
+  ('walk', nix_walk),
+  ('walker', nix_walker),
+  ('wallabag', nix_wallabag),
   ('wallet-engine', nix_wallet_engine),
+  ('wallrizz', nix_wallrizz),
+  ('walls', nix_walls),
+  ('wallust', nix_wallust),
   ('wallutils', nix_wallutils),
+  ('wally', nix_wally),
+  ('wally-cli', nix_wally_cli),
   ('wand', nix_wand),
   ('wandio', nix_wandio),
   ('wangle', nix_wangle),

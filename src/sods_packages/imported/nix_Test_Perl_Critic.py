@@ -8,6 +8,37 @@ from sods_packages.imported.nix_MCE import nix_MCE
 from sods_packages.imported.nix_Perl_Critic import nix_Perl_Critic
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_PPIx_QuoteLike import nix_PPIx_QuoteLike
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_File_Which import nix_File_Which
+from sods_packages.imported.nix_PPIx_Regexp import nix_PPIx_Regexp
+from sods_packages.imported.nix_PPI import nix_PPI
+from sods_packages.imported.nix_Pod_Spell import nix_Pod_Spell
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_PPIx_Utilities import nix_PPIx_Utilities
+from sods_packages.imported.nix_B_Keywords import nix_B_Keywords
+from sods_packages.imported.nix_Lingua_EN_Inflect import nix_Lingua_EN_Inflect
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Perl_Tidy import nix_Perl_Tidy
+from sods_packages.imported.nix_PPIx_Utils import nix_PPIx_Utils
+from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Readonly import nix_Readonly
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
+from sods_packages.imported.nix_String_Format import nix_String_Format
+from sods_packages.imported.nix_IO_String import nix_IO_String
+from sods_packages.imported.nix_Config_Tiny import nix_Config_Tiny
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_List_SomeUtils import nix_List_SomeUtils
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_Test_Perl_Critic = package(
   name='Test-Perl-Critic',
@@ -25,6 +56,37 @@ nix_Test_Perl_Critic = package(
     nix_Perl_Critic,
     nix_perl,
     nix_Module_Build,
+    nix_Class_Data_Inheritable,
+    nix_Exception_Class,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_PPIx_QuoteLike,
+    nix_Module_Pluggable,
+    nix_File_Which,
+    nix_PPIx_Regexp,
+    nix_PPI,
+    nix_Pod_Spell,
+    nix_Params_Util,
+    nix_PPIx_Utilities,
+    nix_B_Keywords,
+    nix_Lingua_EN_Inflect,
+    nix_Try_Tiny,
+    nix_Perl_Tidy,
+    nix_PPIx_Utils,
+    nix_Class_Tiny,
+    nix_Devel_StackTrace,
+    nix_Readonly,
+    nix_Clone,
+    nix_Task_Weaken,
+    nix_Module_Runtime,
+    nix_Path_Tiny,
+    nix_String_Format,
+    nix_IO_String,
+    nix_Config_Tiny,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
+    nix_List_SomeUtils,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Use Perl::Critic in test programs',
