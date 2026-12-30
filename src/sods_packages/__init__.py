@@ -29807,15 +29807,36 @@ from sods_packages.imported.nix_undistract_me import nix_undistract_me
 from sods_packages.imported.nix_undmg import nix_undmg
 from sods_packages.imported.nix_undock import nix_undock
 from sods_packages.imported.nix_undocker import nix_undocker
+from sods_packages.imported.nix_undollar import nix_undollar
+from sods_packages.imported.nix_unetbootin import nix_unetbootin
+from sods_packages.imported.nix_unflac import nix_unflac
+from sods_packages.imported.nix_unfold import nix_unfold
+from sods_packages.imported.nix_unfonts_core import nix_unfonts_core
+from sods_packages.imported.nix_unfs3 import nix_unfs3
+from sods_packages.imported.nix_unftp import nix_unftp
+from sods_packages.imported.nix_unfurl import nix_unfurl
+from sods_packages.imported.nix_ungit import nix_ungit
+from sods_packages.imported.nix_unhide import nix_unhide
+from sods_packages.imported.nix_unhide_gui import nix_unhide_gui
+from sods_packages.imported.nix_uni import nix_uni
 from sods_packages.imported.nix_uni_algo import nix_uni_algo
+from sods_packages.imported.nix_uni_sync import nix_uni_sync
+from sods_packages.imported.nix_uni_vga import nix_uni_vga
+from sods_packages.imported.nix_uni2ascii import nix_uni2ascii
 from sods_packages.imported.nix_unibilium import nix_unibilium
+from sods_packages.imported.nix_unicode_character_database import nix_unicode_character_database
 from sods_packages.imported.nix_unicode_collation import nix_unicode_collation
 from sods_packages.imported.nix_unicode_data import nix_unicode_data
 from sods_packages.imported.nix_unicode_display_width import nix_unicode_display_width
 from sods_packages.imported.nix_unicode_emoji import nix_unicode_emoji
+from sods_packages.imported.nix_unicode_idna import nix_unicode_idna
+from sods_packages.imported.nix_unicode_paracode import nix_unicode_paracode
 from sods_packages.imported.nix_unicode_transforms import nix_unicode_transforms
 from sods_packages.imported.nix_unicodecsv import nix_unicodecsv
 from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
+from sods_packages.imported.nix_unicodeit import nix_unicodeit
+from sods_packages.imported.nix_unicon_lang import nix_unicon_lang
+from sods_packages.imported.nix_unicorn import nix_unicorn
 from sods_packages.imported.nix_unidata_blocks import nix_unidata_blocks
 from sods_packages.imported.nix_unidecode import nix_unidecode
 from sods_packages.imported.nix_unifdef import nix_unifdef
@@ -60223,15 +60244,36 @@ PACKAGES: Map[str, Package] = Map([
   ('undmg', nix_undmg),
   ('undock', nix_undock),
   ('undocker', nix_undocker),
+  ('undollar', nix_undollar),
+  ('unetbootin', nix_unetbootin),
+  ('unflac', nix_unflac),
+  ('unfold', nix_unfold),
+  ('unfonts-core', nix_unfonts_core),
+  ('unfs3', nix_unfs3),
+  ('unftp', nix_unftp),
+  ('unfurl', nix_unfurl),
+  ('ungit', nix_ungit),
+  ('unhide', nix_unhide),
+  ('unhide-gui', nix_unhide_gui),
+  ('uni', nix_uni),
   ('uni-algo', nix_uni_algo),
+  ('uni-sync', nix_uni_sync),
+  ('uni-vga', nix_uni_vga),
+  ('uni2ascii', nix_uni2ascii),
   ('unibilium', nix_unibilium),
+  ('unicode-character-database', nix_unicode_character_database),
   ('unicode-collation', nix_unicode_collation),
   ('unicode-data', nix_unicode_data),
   ('unicode-display_width', nix_unicode_display_width),
   ('unicode-emoji', nix_unicode_emoji),
+  ('unicode-idna', nix_unicode_idna),
+  ('unicode-paracode', nix_unicode_paracode),
   ('unicode-transforms', nix_unicode_transforms),
   ('unicodecsv', nix_unicodecsv),
   ('unicodedata2', nix_unicodedata2),
+  ('unicodeit', nix_unicodeit),
+  ('unicon-lang', nix_unicon_lang),
+  ('unicorn', nix_unicorn),
   ('unidata-blocks', nix_unidata_blocks),
   ('unidecode', nix_unidecode),
   ('unifdef', nix_unifdef),
