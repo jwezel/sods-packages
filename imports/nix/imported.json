@@ -48342,6 +48342,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_character_ps"
   },
+  "characteristics": {
+    "attr": "characteristics",
+    "module": "nix_characteristics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_characteristics"
+  },
   "charasay": {
     "attr": "charasay",
     "module": "nix_charasay",
@@ -136992,6 +136998,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_paint"
   },
+  "paint-2.2.1": {
+    "attr": "paint-2.2.1",
+    "module": "nix_paint_2_2_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paint_2_2_1"
+  },
   "pairdrop": {
     "attr": "pairdrop",
     "module": "nix_pairdrop",
@@ -152939,6 +152951,12 @@
     "module": "nix_ratify",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ratify"
+  },
+  "rationalist": {
+    "attr": "rationalist",
+    "module": "nix_rationalist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rationalist"
   },
   "ratman": {
     "attr": "ratman",
@@ -172788,6 +172806,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_symbolicator"
   },
+  "symbolify": {
+    "attr": "symbolify",
+    "module": "nix_symbolify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symbolify"
+  },
   "symcc": {
     "attr": "symcc",
     "module": "nix_symcc",
@@ -183094,6 +183118,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unibilium"
   },
+  "unicode-categories": {
+    "attr": "unicode-categories",
+    "module": "nix_unicode_categories",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_categories"
+  },
   "unicode-character-database": {
     "attr": "unicode-character-database",
     "module": "nix_unicode_character_database",
@@ -183118,11 +183148,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_display_width"
   },
+  "unicode-display_width-2.1.0": {
+    "attr": "unicode-display_width-2.1.0",
+    "module": "nix_unicode_display_width_2_1_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_display_width_2_1_0"
+  },
   "unicode-emoji": {
     "attr": "unicode-emoji",
     "module": "nix_unicode_emoji",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_emoji"
+  },
+  "unicode-emoji-2.9.0": {
+    "attr": "unicode-emoji-2.9.0",
+    "module": "nix_unicode_emoji_2_9_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_emoji_2_9_0"
   },
   "unicode-idna": {
     "attr": "unicode-idna",
@@ -183130,17 +183172,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_idna"
   },
+  "unicode-name": {
+    "attr": "unicode-name",
+    "module": "nix_unicode_name",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_name"
+  },
   "unicode-paracode": {
     "attr": "unicode-paracode",
     "module": "nix_unicode_paracode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_paracode"
   },
+  "unicode-sequence_name": {
+    "attr": "unicode-sequence_name",
+    "module": "nix_unicode_sequence_name",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_sequence_name"
+  },
   "unicode-transforms": {
     "attr": "dependency:/nix/store/jcc302w5vqqfc5in964yvrl9hss31ngr-unicode-transforms-0.4.0.1.drv",
     "module": "nix_unicode_transforms",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_transforms"
+  },
+  "unicode-types": {
+    "attr": "unicode-types",
+    "module": "nix_unicode_types",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_types"
+  },
+  "unicode-version": {
+    "attr": "unicode-version",
+    "module": "nix_unicode_version",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_version"
   },
   "unicodecsv": {
     "attr": "dependency:/nix/store/n2wf8350bgc9hg8qz39zc7gcdcd7k2vq-python3.14-unicodecsv-0.14.2.drv",
@@ -183339,6 +183405,12 @@
     "module": "nix_uniplate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uniplate"
+  },
+  "uniscribe": {
+    "attr": "uniscribe",
+    "module": "nix_uniscribe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uniscribe"
   },
   "unison": {
     "attr": "unison",

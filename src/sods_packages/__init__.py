@@ -7984,6 +7984,7 @@ from sods_packages.imported.nix_channels import nix_channels
 from sods_packages.imported.nix_chaos import nix_chaos
 from sods_packages.imported.nix_character_encoding_utils import nix_character_encoding_utils
 from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_characteristics import nix_characteristics
 from sods_packages.imported.nix_charasay import nix_charasay
 from sods_packages.imported.nix_chardet import nix_chardet
 from sods_packages.imported.nix_charge_lnd import nix_charge_lnd
@@ -22319,6 +22320,7 @@ from sods_packages.imported.nix_paho_mqtt_c import nix_paho_mqtt_c
 from sods_packages.imported.nix_paho_mqtt_cpp import nix_paho_mqtt_cpp
 from sods_packages.imported.nix_pahole import nix_pahole
 from sods_packages.imported.nix_paint import nix_paint
+from sods_packages.imported.nix_paint_2_2_1 import nix_paint_2_2_1
 from sods_packages.imported.nix_pairdrop import nix_pairdrop
 from sods_packages.imported.nix_paisa import nix_paisa
 from sods_packages.imported.nix_pakcs import nix_pakcs
@@ -24923,6 +24925,7 @@ from sods_packages.imported.nix_ratchet import nix_ratchet
 from sods_packages.imported.nix_ratelimit import nix_ratelimit
 from sods_packages.imported.nix_rathole import nix_rathole
 from sods_packages.imported.nix_ratify import nix_ratify
+from sods_packages.imported.nix_rationalist import nix_rationalist
 from sods_packages.imported.nix_ratman import nix_ratman
 from sods_packages.imported.nix_ratmen import nix_ratmen
 from sods_packages.imported.nix_ratools import nix_ratools
@@ -28156,6 +28159,7 @@ from sods_packages.imported.nix_sylkserver import nix_sylkserver
 from sods_packages.imported.nix_symbola import nix_symbola
 from sods_packages.imported.nix_symbolic_preview import nix_symbolic_preview
 from sods_packages.imported.nix_symbolicator import nix_symbolicator
+from sods_packages.imported.nix_symbolify import nix_symbolify
 from sods_packages.imported.nix_symcc import nix_symcc
 from sods_packages.imported.nix_symengine import nix_symengine
 from sods_packages.imported.nix_symex import nix_symex
@@ -29828,14 +29832,21 @@ from sods_packages.imported.nix_uni_sync import nix_uni_sync
 from sods_packages.imported.nix_uni_vga import nix_uni_vga
 from sods_packages.imported.nix_uni2ascii import nix_uni2ascii
 from sods_packages.imported.nix_unibilium import nix_unibilium
+from sods_packages.imported.nix_unicode_categories import nix_unicode_categories
 from sods_packages.imported.nix_unicode_character_database import nix_unicode_character_database
 from sods_packages.imported.nix_unicode_collation import nix_unicode_collation
 from sods_packages.imported.nix_unicode_data import nix_unicode_data
 from sods_packages.imported.nix_unicode_display_width import nix_unicode_display_width
+from sods_packages.imported.nix_unicode_display_width_2_1_0 import nix_unicode_display_width_2_1_0
 from sods_packages.imported.nix_unicode_emoji import nix_unicode_emoji
+from sods_packages.imported.nix_unicode_emoji_2_9_0 import nix_unicode_emoji_2_9_0
 from sods_packages.imported.nix_unicode_idna import nix_unicode_idna
+from sods_packages.imported.nix_unicode_name import nix_unicode_name
 from sods_packages.imported.nix_unicode_paracode import nix_unicode_paracode
+from sods_packages.imported.nix_unicode_sequence_name import nix_unicode_sequence_name
 from sods_packages.imported.nix_unicode_transforms import nix_unicode_transforms
+from sods_packages.imported.nix_unicode_types import nix_unicode_types
+from sods_packages.imported.nix_unicode_version import nix_unicode_version
 from sods_packages.imported.nix_unicodecsv import nix_unicodecsv
 from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_unicodeit import nix_unicodeit
@@ -29869,6 +29880,7 @@ from sods_packages.imported.nix_unionFind import nix_unionFind
 from sods_packages.imported.nix_unionfs_fuse import nix_unionfs_fuse
 from sods_packages.imported.nix_unipicker import nix_unipicker
 from sods_packages.imported.nix_uniplate import nix_uniplate
+from sods_packages.imported.nix_uniscribe import nix_uniscribe
 from sods_packages.imported.nix_unison import nix_unison
 from sods_packages.imported.nix_unison_code_manager import nix_unison_code_manager
 from sods_packages.imported.nix_unitree_sdk2 import nix_unitree_sdk2
@@ -38575,6 +38587,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chaos', nix_chaos),
   ('character-encoding-utils', nix_character_encoding_utils),
   ('character-ps', nix_character_ps),
+  ('characteristics', nix_characteristics),
   ('charasay', nix_charasay),
   ('chardet', nix_chardet),
   ('charge-lnd', nix_charge_lnd),
@@ -52910,6 +52923,7 @@ PACKAGES: Map[str, Package] = Map([
   ('paho.mqtt.cpp', nix_paho_mqtt_cpp),
   ('pahole', nix_pahole),
   ('paint', nix_paint),
+  ('paint-2.2.1', nix_paint_2_2_1),
   ('pairdrop', nix_pairdrop),
   ('paisa', nix_paisa),
   ('pakcs', nix_pakcs),
@@ -55514,6 +55528,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ratelimit', nix_ratelimit),
   ('rathole', nix_rathole),
   ('ratify', nix_ratify),
+  ('rationalist', nix_rationalist),
   ('ratman', nix_ratman),
   ('ratmen', nix_ratmen),
   ('ratools', nix_ratools),
@@ -58747,6 +58762,7 @@ PACKAGES: Map[str, Package] = Map([
   ('symbola', nix_symbola),
   ('symbolic-preview', nix_symbolic_preview),
   ('symbolicator', nix_symbolicator),
+  ('symbolify', nix_symbolify),
   ('symcc', nix_symcc),
   ('symengine', nix_symengine),
   ('symex', nix_symex),
@@ -60419,14 +60435,21 @@ PACKAGES: Map[str, Package] = Map([
   ('uni-vga', nix_uni_vga),
   ('uni2ascii', nix_uni2ascii),
   ('unibilium', nix_unibilium),
+  ('unicode-categories', nix_unicode_categories),
   ('unicode-character-database', nix_unicode_character_database),
   ('unicode-collation', nix_unicode_collation),
   ('unicode-data', nix_unicode_data),
   ('unicode-display_width', nix_unicode_display_width),
+  ('unicode-display_width-2.1.0', nix_unicode_display_width_2_1_0),
   ('unicode-emoji', nix_unicode_emoji),
+  ('unicode-emoji-2.9.0', nix_unicode_emoji_2_9_0),
   ('unicode-idna', nix_unicode_idna),
+  ('unicode-name', nix_unicode_name),
   ('unicode-paracode', nix_unicode_paracode),
+  ('unicode-sequence_name', nix_unicode_sequence_name),
   ('unicode-transforms', nix_unicode_transforms),
+  ('unicode-types', nix_unicode_types),
+  ('unicode-version', nix_unicode_version),
   ('unicodecsv', nix_unicodecsv),
   ('unicodedata2', nix_unicodedata2),
   ('unicodeit', nix_unicodeit),
@@ -60460,6 +60483,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unionfs-fuse', nix_unionfs_fuse),
   ('unipicker', nix_unipicker),
   ('uniplate', nix_uniplate),
+  ('uniscribe', nix_uniscribe),
   ('unison', nix_unison),
   ('unison-code-manager', nix_unison_code_manager),
   ('unitree-sdk2', nix_unitree_sdk2),
