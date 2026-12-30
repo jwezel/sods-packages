@@ -8,6 +8,11 @@ from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
 
 nix_sudachipy = package(
   name='sudachipy',
@@ -26,6 +31,11 @@ nix_sudachipy = package(
     nix_rustc,
     nix_python3,
     nix_cargo_1_99_1,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_cargo,
+    nix_semantic_version,
   ),
   impure_host_toolchain=True,
   synopsis='Japanese morphological analyzer',

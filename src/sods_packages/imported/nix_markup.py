@@ -11,6 +11,8 @@ from sods_packages.imported.nix_uutf import nix_uutf
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_markup = package(
   name='markup',
@@ -32,6 +34,8 @@ nix_markup = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_stdlib_shims,
+    nix_ocaml4_14_5_uchar,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Pair of best-effort parsers implementing the HTML5 and XML specifications',

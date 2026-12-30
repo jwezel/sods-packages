@@ -21849,6 +21849,8 @@ from sods_packages.imported.nix_odig import nix_odig
 from sods_packages.imported.nix_odin import nix_odin
 from sods_packages.imported.nix_odin2 import nix_odin2
 from sods_packages.imported.nix_odo import nix_odo
+from sods_packages.imported.nix_odoc import nix_odoc
+from sods_packages.imported.nix_odoc_parser import nix_odoc_parser
 from sods_packages.imported.nix_odoo import nix_odoo
 from sods_packages.imported.nix_odp_dpdk import nix_odp_dpdk
 from sods_packages.imported.nix_odpic import nix_odpic
@@ -31547,16 +31549,35 @@ from sods_packages.imported.nix_wvkbd import nix_wvkbd
 from sods_packages.imported.nix_wvstreams import nix_wvstreams
 from sods_packages.imported.nix_wwcd import nix_wwcd
 from sods_packages.imported.nix_wxc import nix_wxc
+from sods_packages.imported.nix_wxedid import nix_wxedid
+from sods_packages.imported.nix_wxformbuilder import nix_wxformbuilder
+from sods_packages.imported.nix_wxhexeditor import nix_wxhexeditor
 from sods_packages.imported.nix_wxinspector import nix_wxinspector
+from sods_packages.imported.nix_wxmacmolplt import nix_wxmacmolplt
+from sods_packages.imported.nix_wxmaxima import nix_wxmaxima
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxpython_4_2_5 import nix_wxpython_4_2_5
 from sods_packages.imported.nix_wxsqlite3 import nix_wxsqlite3
+from sods_packages.imported.nix_wxsqliteplus import nix_wxsqliteplus
 from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
 from sods_packages.imported.nix_wxwidgets_3_1_7 import nix_wxwidgets_3_1_7
 from sods_packages.imported.nix_wxwidgets_3_3_4 import nix_wxwidgets_3_3_4
 from sods_packages.imported.nix_wxwidgets_prusa3d_patched import nix_wxwidgets_prusa3d_patched
+from sods_packages.imported.nix_wyoming_faster_whisper import nix_wyoming_faster_whisper
+from sods_packages.imported.nix_wyoming_openwakeword import nix_wyoming_openwakeword
+from sods_packages.imported.nix_wyoming_piper import nix_wyoming_piper
+from sods_packages.imported.nix_wyoming_satellite import nix_wyoming_satellite
+from sods_packages.imported.nix_wyrd import nix_wyrd
+from sods_packages.imported.nix_wyvern import nix_wyvern
+from sods_packages.imported.nix_x_create_mouse_void import nix_x_create_mouse_void
 from sods_packages.imported.nix_x_wr_timezone import nix_x_wr_timezone
+from sods_packages.imported.nix_x11_ssh_askpass import nix_x11_ssh_askpass
+from sods_packages.imported.nix_x11basic import nix_x11basic
+from sods_packages.imported.nix_x11docker import nix_x11docker
+from sods_packages.imported.nix_x11perf import nix_x11perf
+from sods_packages.imported.nix_x11spice import nix_x11spice
+from sods_packages.imported.nix_x11vnc import nix_x11vnc
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
 from sods_packages.imported.nix_x42_plugins import nix_x42_plugins
@@ -53698,6 +53719,8 @@ PACKAGES: Map[str, Package] = Map([
   ('odin', nix_odin),
   ('odin2', nix_odin2),
   ('odo', nix_odo),
+  ('odoc', nix_odoc),
+  ('odoc-parser', nix_odoc_parser),
   ('odoo', nix_odoo),
   ('odp-dpdk', nix_odp_dpdk),
   ('odpic', nix_odpic),
@@ -63396,16 +63419,35 @@ PACKAGES: Map[str, Package] = Map([
   ('wvstreams', nix_wvstreams),
   ('wwcd', nix_wwcd),
   ('wxc', nix_wxc),
+  ('wxedid', nix_wxedid),
+  ('wxformbuilder', nix_wxformbuilder),
+  ('wxhexeditor', nix_wxhexeditor),
   ('wxinspector', nix_wxinspector),
+  ('wxmacmolplt', nix_wxmacmolplt),
+  ('wxmaxima', nix_wxmaxima),
   ('wxpython', nix_wxpython),
   ('wxpython-4.2.5', nix_wxpython_4_2_5),
   ('wxsqlite3', nix_wxsqlite3),
+  ('wxsqliteplus', nix_wxsqliteplus),
   ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
   ('wxwidgets-3.1.7', nix_wxwidgets_3_1_7),
   ('wxwidgets-3.3.4', nix_wxwidgets_3_3_4),
   ('wxwidgets-prusa3d-patched', nix_wxwidgets_prusa3d_patched),
+  ('wyoming-faster-whisper', nix_wyoming_faster_whisper),
+  ('wyoming-openwakeword', nix_wyoming_openwakeword),
+  ('wyoming-piper', nix_wyoming_piper),
+  ('wyoming-satellite', nix_wyoming_satellite),
+  ('wyrd', nix_wyrd),
+  ('wyvern', nix_wyvern),
+  ('x-create-mouse-void', nix_x_create_mouse_void),
   ('x-wr-timezone', nix_x_wr_timezone),
+  ('x11-ssh-askpass', nix_x11_ssh_askpass),
+  ('x11basic', nix_x11basic),
+  ('x11docker', nix_x11docker),
+  ('x11perf', nix_x11perf),
+  ('x11spice', nix_x11spice),
+  ('x11vnc', nix_x11vnc),
   ('x264', nix_x264),
   ('x265', nix_x265),
   ('x42-plugins', nix_x42_plugins),

@@ -10,6 +10,8 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_tyxml = package(
   name='tyxml',
@@ -29,6 +31,8 @@ nix_tyxml = package(
     nix_ocaml5_5_2_findlib,
     nix_re,
     nix_ocaml5_5_2_uchar,
+    nix_ocaml4_14_5_uchar,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Library that makes it almost impossible for your OCaml programs to generate wrong XML output, using static typing',

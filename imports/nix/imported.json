@@ -134001,6 +134001,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_odo"
   },
+  "odoc": {
+    "attr": "dependency:/nix/store/rwggmn7vclq14ifxl8n1mqwk7jzq0263-ocaml4.14.5-odoc-3.2.1.drv",
+    "module": "nix_odoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odoc"
+  },
+  "odoc-parser": {
+    "attr": "dependency:/nix/store/55jil2z25275mizkk7cj049f0aiwdw4b-ocaml4.14.5-odoc-parser-3.2.1.drv",
+    "module": "nix_odoc_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odoc_parser"
+  },
   "odoo": {
     "aliases": [
       "odoo18",
@@ -193641,11 +193653,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxc"
   },
+  "wxedid": {
+    "attr": "wxedid",
+    "module": "nix_wxedid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxedid"
+  },
+  "wxformbuilder": {
+    "attr": "wxformbuilder",
+    "module": "nix_wxformbuilder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxformbuilder"
+  },
+  "wxhexeditor": {
+    "attr": "wxhexeditor",
+    "module": "nix_wxhexeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxhexeditor"
+  },
   "wxinspector": {
-    "attr": "dependency:/nix/store/yi3vg1j5df5wpznlvgmk1a62dv5imic1-wxinspector-1.0.0.drv",
+    "attr": "wxinspector",
     "module": "nix_wxinspector",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxinspector"
+  },
+  "wxmacmolplt": {
+    "attr": "wxmacmolplt",
+    "module": "nix_wxmacmolplt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxmacmolplt"
+  },
+  "wxmaxima": {
+    "attr": "wxmaxima",
+    "module": "nix_wxmaxima",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxmaxima"
   },
   "wxpython": {
     "attr": "dependency:/nix/store/hihzlyqii4wk4arvc1i3y0h3cxil0mm1-python3.14-wxpython-4.3.2.drv",
@@ -193660,16 +193702,22 @@
     "variable": "nix_wxpython_4_2_5"
   },
   "wxsqlite3": {
-    "attr": "dependency:/nix/store/k70vlq5w80lsrrhc1qrpq8rdinrzb1hd-wxsqlite3-4.12.8.drv",
+    "attr": "wxsqlite3",
     "module": "nix_wxsqlite3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxsqlite3"
+  },
+  "wxsqliteplus": {
+    "attr": "wxsqliteplus",
+    "module": "nix_wxsqliteplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxsqliteplus"
   },
   "wxsvg": {
     "aliases": [
       "wxSVG"
     ],
-    "attr": "dependency:/nix/store/km6md7pd9xas7mgmn7izk005jpbakqsb-wxsvg-1.5.25.drv",
+    "attr": "wxsvg",
     "module": "nix_wxsvg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxsvg"
@@ -193678,7 +193726,10 @@
     "aliases": [
       "wxGTK31",
       "wxGTK32",
-      "wxGTK33"
+      "wxGTK33",
+      "wxwidgets_3_1",
+      "wxwidgets_3_2",
+      "wxwidgets_3_3"
     ],
     "attr": "dependency:/nix/store/8q17rb14xpr407dc4l9khsmkcarrhp9b-wxwidgets-3.2.12.drv",
     "module": "nix_wxwidgets",
@@ -193703,11 +193754,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxwidgets_prusa3d_patched"
   },
+  "wyoming-faster-whisper": {
+    "attr": "wyoming-faster-whisper",
+    "module": "nix_wyoming_faster_whisper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyoming_faster_whisper"
+  },
+  "wyoming-openwakeword": {
+    "attr": "wyoming-openwakeword",
+    "module": "nix_wyoming_openwakeword",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyoming_openwakeword"
+  },
+  "wyoming-piper": {
+    "attr": "wyoming-piper",
+    "module": "nix_wyoming_piper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyoming_piper"
+  },
+  "wyoming-satellite": {
+    "attr": "wyoming-satellite",
+    "module": "nix_wyoming_satellite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyoming_satellite"
+  },
+  "wyrd": {
+    "attr": "wyrd",
+    "module": "nix_wyrd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyrd"
+  },
+  "wyvern": {
+    "attr": "wyvern",
+    "module": "nix_wyvern",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wyvern"
+  },
+  "x-create-mouse-void": {
+    "attr": "x-create-mouse-void",
+    "module": "nix_x_create_mouse_void",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x_create_mouse_void"
+  },
   "x-wr-timezone": {
     "attr": "dependency:/nix/store/637dd31n1sch63pimpa4sfwhsr0abby1-python3.14-x-wr-timezone-2.0.1.drv",
     "module": "nix_x_wr_timezone",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_x_wr_timezone"
+  },
+  "x11-ssh-askpass": {
+    "attr": "x11_ssh_askpass",
+    "module": "nix_x11_ssh_askpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11_ssh_askpass"
+  },
+  "x11basic": {
+    "attr": "x11basic",
+    "module": "nix_x11basic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11basic"
+  },
+  "x11docker": {
+    "attr": "x11docker",
+    "module": "nix_x11docker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11docker"
+  },
+  "x11perf": {
+    "attr": "x11perf",
+    "module": "nix_x11perf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11perf"
+  },
+  "x11spice": {
+    "attr": "x11spice",
+    "module": "nix_x11spice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11spice"
+  },
+  "x11vnc": {
+    "attr": "x11vnc",
+    "module": "nix_x11vnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_x11vnc"
   },
   "x264": {
     "attr": "dependency:/nix/store/ar2csssd3pvmvg681cgcg9mdzphmn74h-x264-0-unstable-2025-09-10.drv",
