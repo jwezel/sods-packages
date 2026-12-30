@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_oxipng = package(
   name='oxipng',
@@ -16,6 +18,10 @@ nix_oxipng = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_rustc,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Multithreaded lossless PNG compression optimizer',
   home_page='https://github.com/oxipng/oxipng',

@@ -24272,6 +24272,7 @@ from sods_packages.imported.nix_pyrseas import nix_pyrseas
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
 from sods_packages.imported.nix_pyscan import nix_pyscan
 from sods_packages.imported.nix_pyscard import nix_pyscard
+from sods_packages.imported.nix_pysdl2 import nix_pysdl2
 from sods_packages.imported.nix_pysendfile import nix_pysendfile
 from sods_packages.imported.nix_pysentation import nix_pysentation
 from sods_packages.imported.nix_pyserial import nix_pyserial
@@ -29947,12 +29948,34 @@ from sods_packages.imported.nix_updfparser import nix_updfparser
 from sods_packages.imported.nix_updog import nix_updog
 from sods_packages.imported.nix_updreplay import nix_updreplay
 from sods_packages.imported.nix_upiano import nix_upiano
+from sods_packages.imported.nix_upki import nix_upki
 from sods_packages.imported.nix_uplink_NET import nix_uplink_NET
 from sods_packages.imported.nix_uplink_NET_Linux import nix_uplink_NET_Linux
 from sods_packages.imported.nix_uplink_NET_Mac import nix_uplink_NET_Mac
 from sods_packages.imported.nix_uplink_NET_Win import nix_uplink_NET_Win
+from sods_packages.imported.nix_uplosi import nix_uplosi
+from sods_packages.imported.nix_upnp_router_control import nix_upnp_router_control
 from sods_packages.imported.nix_upower import nix_upower
+from sods_packages.imported.nix_upower_notify import nix_upower_notify
+from sods_packages.imported.nix_uppaal import nix_uppaal
+from sods_packages.imported.nix_uppy_companion import nix_uppy_companion
+from sods_packages.imported.nix_ups import nix_ups
+from sods_packages.imported.nix_upscaler import nix_upscaler
+from sods_packages.imported.nix_upscayl import nix_upscayl
+from sods_packages.imported.nix_upscayl_ncnn import nix_upscayl_ncnn
+from sods_packages.imported.nix_upsies import nix_upsies
+from sods_packages.imported.nix_upspin import nix_upspin
+from sods_packages.imported.nix_upsun import nix_upsun
+from sods_packages.imported.nix_upterm import nix_upterm
+from sods_packages.imported.nix_uptime_kuma import nix_uptime_kuma
+from sods_packages.imported.nix_uptimed import nix_uptimed
 from sods_packages.imported.nix_upx import nix_upx
+from sods_packages.imported.nix_uqm import nix_uqm
+from sods_packages.imported.nix_uqmi import nix_uqmi
+from sods_packages.imported.nix_urbackup_client import nix_urbackup_client
+from sods_packages.imported.nix_urban_cli import nix_urban_cli
+from sods_packages.imported.nix_urbanterror import nix_urbanterror
+from sods_packages.imported.nix_urbit import nix_urbit
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
 from sods_packages.imported.nix_uri import nix_uri
@@ -30093,6 +30116,7 @@ from sods_packages.imported.nix_vttlib import nix_vttlib
 from sods_packages.imported.nix_vty import nix_vty
 from sods_packages.imported.nix_vty_crossplatform import nix_vty_crossplatform
 from sods_packages.imported.nix_vty_unix import nix_vty_unix
+from sods_packages.imported.nix_vulkan import nix_vulkan
 from sods_packages.imported.nix_vulkan_extension_layer import nix_vulkan_extension_layer
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_vulkan_headers_1_4_350 import nix_vulkan_headers_1_4_350
@@ -54785,6 +54809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyrsistent', nix_pyrsistent),
   ('pyscan', nix_pyscan),
   ('pyscard', nix_pyscard),
+  ('pysdl2', nix_pysdl2),
   ('pysendfile', nix_pysendfile),
   ('pysentation', nix_pysentation),
   ('pyserial', nix_pyserial),
@@ -60460,12 +60485,34 @@ PACKAGES: Map[str, Package] = Map([
   ('updog', nix_updog),
   ('updreplay', nix_updreplay),
   ('upiano', nix_upiano),
+  ('upki', nix_upki),
   ('uplink.NET', nix_uplink_NET),
   ('uplink.NET.Linux', nix_uplink_NET_Linux),
   ('uplink.NET.Mac', nix_uplink_NET_Mac),
   ('uplink.NET.Win', nix_uplink_NET_Win),
+  ('uplosi', nix_uplosi),
+  ('upnp-router-control', nix_upnp_router_control),
   ('upower', nix_upower),
+  ('upower-notify', nix_upower_notify),
+  ('uppaal', nix_uppaal),
+  ('uppy-companion', nix_uppy_companion),
+  ('ups', nix_ups),
+  ('upscaler', nix_upscaler),
+  ('upscayl', nix_upscayl),
+  ('upscayl-ncnn', nix_upscayl_ncnn),
+  ('upsies', nix_upsies),
+  ('upspin', nix_upspin),
+  ('upsun', nix_upsun),
+  ('upterm', nix_upterm),
+  ('uptime-kuma', nix_uptime_kuma),
+  ('uptimed', nix_uptimed),
   ('upx', nix_upx),
+  ('uqm', nix_uqm),
+  ('uqmi', nix_uqmi),
+  ('urbackup-client', nix_urbackup_client),
+  ('urban-cli', nix_urban_cli),
+  ('urbanterror', nix_urbanterror),
+  ('urbit', nix_urbit),
   ('urdfdom', nix_urdfdom),
   ('urdfdom-headers', nix_urdfdom_headers),
   ('uri', nix_uri),
@@ -60606,6 +60653,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vty', nix_vty),
   ('vty-crossplatform', nix_vty_crossplatform),
   ('vty-unix', nix_vty_unix),
+  ('vulkan', nix_vulkan),
   ('vulkan-extension-layer', nix_vulkan_extension_layer),
   ('vulkan-headers', nix_vulkan_headers),
   ('vulkan-headers-1.4.350', nix_vulkan_headers_1_4_350),

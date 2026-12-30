@@ -9,6 +9,11 @@ from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_glslang import nix_glslang
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 
 nix_ncnn = package(
   name='ncnn',
@@ -27,6 +32,11 @@ nix_ncnn = package(
     nix_protobuf_36_2,
     nix_glslang,
     nix_vulkan_loader,
+    nix_protobuf,
+    nix_spirv_tools,
+    nix_abseil_cpp,
+    nix_cmake,
+    nix_spirv_headers,
   ),
   impure_host_toolchain=True,
   synopsis='Neural network inference framework',

@@ -16,6 +16,35 @@ from sods_packages.imported.nix_h2_4_4_1 import nix_h2_4_4_1
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_wsproto import nix_wsproto
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_hyperframe import nix_hyperframe
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_h2 import nix_h2
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_hypercorn = package(
   name='hypercorn',
@@ -42,6 +71,35 @@ nix_hypercorn = package(
     nix_pytest_asyncio,
     nix_wsproto,
     nix_python3,
+    nix_pyasn1,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_pylsqpack,
+    nix_anyio,
+    nix_idna,
+    nix_service_identity,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_hyperframe,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_hpack,
+    nix_iniconfig,
+    nix_attrs,
+    nix_outcome,
+    nix_installer,
+    nix_httpx,
+    nix_sniffio,
+    nix_h2,
+    nix_cffi,
+    nix_pyasn1_modules,
+    nix_pyopenssl,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='ASGI web server inspired by Gunicorn',

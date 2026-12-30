@@ -148946,6 +148946,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyscard"
   },
+  "pysdl2": {
+    "attr": "dependency:/nix/store/9rgrqlkfcvh7bara7figh1i4asvn1igf-python3.14-pysdl2-0.9.17-unstable-2025-11-18.drv",
+    "module": "nix_pysdl2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pysdl2"
+  },
   "pysendfile": {
     "attr": "dependency:/nix/store/rh1jcwri91gva7im1yw2njcp92nwnk50-python3.14-pysendfile-2.0.1.drv",
     "module": "nix_pysendfile",
@@ -183814,6 +183820,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_upiano"
   },
+  "upki": {
+    "attr": "upki",
+    "module": "nix_upki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upki"
+  },
   "uplink.NET": {
     "attr": "dependency:/nix/store/1x4q2aa97cf0pccqh5019qhc3971js5y-uplink.NET-2.14.3623.drv",
     "module": "nix_uplink_NET",
@@ -183838,17 +183850,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uplink_NET_Win"
   },
+  "uplosi": {
+    "attr": "uplosi",
+    "module": "nix_uplosi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uplosi"
+  },
+  "upnp-router-control": {
+    "attr": "upnp-router-control",
+    "module": "nix_upnp_router_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upnp_router_control"
+  },
   "upower": {
-    "attr": "dependency:/nix/store/fhw7jhs2hcd00n0ry4p88mrcrl2a3maf-upower-1.91.6.drv",
+    "attr": "upower",
     "module": "nix_upower",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_upower"
   },
+  "upower-notify": {
+    "attr": "upower-notify",
+    "module": "nix_upower_notify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upower_notify"
+  },
+  "uppaal": {
+    "attr": "uppaal",
+    "module": "nix_uppaal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uppaal"
+  },
+  "uppy-companion": {
+    "attr": "uppy-companion",
+    "module": "nix_uppy_companion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uppy_companion"
+  },
+  "ups": {
+    "attr": "ups",
+    "module": "nix_ups",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ups"
+  },
+  "upscaler": {
+    "attr": "upscaler",
+    "module": "nix_upscaler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upscaler"
+  },
+  "upscayl": {
+    "attr": "upscayl",
+    "module": "nix_upscayl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upscayl"
+  },
+  "upscayl-ncnn": {
+    "attr": "upscayl-ncnn",
+    "module": "nix_upscayl_ncnn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upscayl_ncnn"
+  },
+  "upsies": {
+    "attr": "upsies",
+    "module": "nix_upsies",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upsies"
+  },
+  "upspin": {
+    "attr": "upspin",
+    "module": "nix_upspin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upspin"
+  },
+  "upsun": {
+    "attr": "upsun",
+    "module": "nix_upsun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upsun"
+  },
+  "upterm": {
+    "attr": "upterm",
+    "module": "nix_upterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_upterm"
+  },
+  "uptime-kuma": {
+    "attr": "uptime-kuma",
+    "module": "nix_uptime_kuma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uptime_kuma"
+  },
+  "uptimed": {
+    "attr": "uptimed",
+    "module": "nix_uptimed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uptimed"
+  },
   "upx": {
-    "attr": "dependency:/nix/store/q3gl6k9xa5v928m2lddwsg2xh79a9lz0-upx-5.3.1.drv",
+    "attr": "upx",
     "module": "nix_upx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_upx"
+  },
+  "uqm": {
+    "attr": "uqm",
+    "module": "nix_uqm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uqm"
+  },
+  "uqmi": {
+    "attr": "uqmi",
+    "module": "nix_uqmi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uqmi"
+  },
+  "urbackup-client": {
+    "attr": "urbackup-client",
+    "module": "nix_urbackup_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_urbackup_client"
+  },
+  "urban-cli": {
+    "attr": "urban-cli",
+    "module": "nix_urban_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_urban_cli"
+  },
+  "urbanterror": {
+    "attr": "urbanterror",
+    "module": "nix_urbanterror",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_urbanterror"
+  },
+  "urbit": {
+    "attr": "urbit",
+    "module": "nix_urbit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_urbit"
   },
   "urdfdom": {
     "attr": "dependency:/nix/store/pcs5hkr7x9f9zm9rhigkjfig3bdlk0jx-urdfdom-6.0.0.drv",
@@ -184704,6 +184842,12 @@
     "module": "nix_vty_unix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vty_unix"
+  },
+  "vulkan": {
+    "attr": "dependency:/nix/store/lp6ghvgl2ms0zxjcyg5zhy18cnvfa941-python3.14-vulkan-1.3.275.1.drv",
+    "module": "nix_vulkan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vulkan"
   },
   "vulkan-extension-layer": {
     "attr": "dependency:/nix/store/khxyx7akba2bi4ja6fiv98knyhj32nzy-vulkan-extension-layer-1.4.363.0.drv",
