@@ -16,6 +16,11 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_GD = package(
   name='GD',
@@ -41,6 +46,11 @@ nix_GD = package(
     nix_gd,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_libx11,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Perl interface to the gd2 graphics library',

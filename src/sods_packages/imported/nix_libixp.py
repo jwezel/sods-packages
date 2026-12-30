@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_txt2tags import nix_txt2tags
 from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libixp = package(
   name='libixp',
@@ -22,6 +23,7 @@ nix_libixp = package(
   inputs=(
     nix_txt2tags,
     nix_unzip,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Portable, simple C-language 9P client and server library',

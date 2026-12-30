@@ -8,6 +8,7 @@ from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rtl_433 = package(
   name='rtl_433',
@@ -25,6 +26,7 @@ nix_rtl_433 = package(
     nix_systemd_minimal_libs,
     nix_libusb,
     nix_soapysdr,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Decode traffic from devices that broadcast on 433.9 MHz, 868 MHz, 315 MHz, 345 MHz and 915 MHz',

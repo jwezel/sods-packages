@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Carp_Clan import nix_Carp_Clan
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Bit_Vector = package(
   name='Bit-Vector',
@@ -21,6 +22,7 @@ nix_Bit_Vector = package(
   inputs=(
     nix_perl,
     nix_Carp_Clan,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis="Efficient bit vector, set of integers and 'big int' math library",

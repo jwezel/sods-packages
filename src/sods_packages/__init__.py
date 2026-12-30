@@ -1601,6 +1601,7 @@ from sods_packages.imported.nix_Ignore_0_1_50 import nix_Ignore_0_1_50
 from sods_packages.imported.nix_Image_ExifTool import nix_Image_ExifTool
 from sods_packages.imported.nix_Image_Magick import nix_Image_Magick
 from sods_packages.imported.nix_Image_Scale import nix_Image_Scale
+from sods_packages.imported.nix_Image_Size import nix_Image_Size
 from sods_packages.imported.nix_Import_Into import nix_Import_Into
 from sods_packages.imported.nix_Importer import nix_Importer
 from sods_packages.imported.nix_ImpromptuInterface import nix_ImpromptuInterface
@@ -31412,8 +31413,31 @@ from sods_packages.imported.nix_wlrctl import nix_wlrctl
 from sods_packages.imported.nix_wlroots import nix_wlroots
 from sods_packages.imported.nix_wlroots_0_19_3 import nix_wlroots_0_19_3
 from sods_packages.imported.nix_wlsunset import nix_wlsunset
+from sods_packages.imported.nix_wluma import nix_wluma
+from sods_packages.imported.nix_wlvncc import nix_wlvncc
+from sods_packages.imported.nix_wmbusmeters import nix_wmbusmeters
 from sods_packages.imported.nix_wmctrl import nix_wmctrl
+from sods_packages.imported.nix_wmderland import nix_wmderland
+from sods_packages.imported.nix_wmderlandc import nix_wmderlandc
+from sods_packages.imported.nix_wmenu import nix_wmenu
+from sods_packages.imported.nix_wmfocus import nix_wmfocus
+from sods_packages.imported.nix_wmfs import nix_wmfs
+from sods_packages.imported.nix_wmic_bin import nix_wmic_bin
+from sods_packages.imported.nix_wmiexec_pro import nix_wmiexec_pro
+from sods_packages.imported.nix_wmii import nix_wmii
+from sods_packages.imported.nix_wml import nix_wml
+from sods_packages.imported.nix_wmname import nix_wmname
+from sods_packages.imported.nix_wmutils_core import nix_wmutils_core
+from sods_packages.imported.nix_wmutils_libwm import nix_wmutils_libwm
+from sods_packages.imported.nix_wmutils_opt import nix_wmutils_opt
+from sods_packages.imported.nix_wob import nix_wob
+from sods_packages.imported.nix_woeusb import nix_woeusb
+from sods_packages.imported.nix_woeusb_ng import nix_woeusb_ng
 from sods_packages.imported.nix_woff2 import nix_woff2
+from sods_packages.imported.nix_wofi import nix_wofi
+from sods_packages.imported.nix_wofi_emoji import nix_wofi_emoji
+from sods_packages.imported.nix_wofi_pass import nix_wofi_pass
+from sods_packages.imported.nix_wofi_power_menu import nix_wofi_power_menu
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
 from sods_packages.imported.nix_word8 import nix_word8
 from sods_packages.imported.nix_wpebackend_fdo import nix_wpebackend_fdo
@@ -33332,6 +33356,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Image-ExifTool', nix_Image_ExifTool),
   ('Image-Magick', nix_Image_Magick),
   ('Image-Scale', nix_Image_Scale),
+  ('Image-Size', nix_Image_Size),
   ('Import-Into', nix_Import_Into),
   ('Importer', nix_Importer),
   ('ImpromptuInterface', nix_ImpromptuInterface),
@@ -63143,8 +63168,31 @@ PACKAGES: Map[str, Package] = Map([
   ('wlroots', nix_wlroots),
   ('wlroots-0.19.3', nix_wlroots_0_19_3),
   ('wlsunset', nix_wlsunset),
+  ('wluma', nix_wluma),
+  ('wlvncc', nix_wlvncc),
+  ('wmbusmeters', nix_wmbusmeters),
   ('wmctrl', nix_wmctrl),
+  ('wmderland', nix_wmderland),
+  ('wmderlandc', nix_wmderlandc),
+  ('wmenu', nix_wmenu),
+  ('wmfocus', nix_wmfocus),
+  ('wmfs', nix_wmfs),
+  ('wmic-bin', nix_wmic_bin),
+  ('wmiexec-pro', nix_wmiexec_pro),
+  ('wmii', nix_wmii),
+  ('wml', nix_wml),
+  ('wmname', nix_wmname),
+  ('wmutils-core', nix_wmutils_core),
+  ('wmutils-libwm', nix_wmutils_libwm),
+  ('wmutils-opt', nix_wmutils_opt),
+  ('wob', nix_wob),
+  ('woeusb', nix_woeusb),
+  ('woeusb-ng', nix_woeusb_ng),
   ('woff2', nix_woff2),
+  ('wofi', nix_wofi),
+  ('wofi-emoji', nix_wofi_emoji),
+  ('wofi-pass', nix_wofi_pass),
+  ('wofi-power-menu', nix_wofi_power_menu),
   ('word-wrap', nix_word_wrap),
   ('word8', nix_word8),
   ('wpebackend-fdo', nix_wpebackend_fdo),
