@@ -67,6 +67,35 @@ from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libexif import nix_libexif
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_wine_staging = package(
   name='wine-staging',
@@ -142,6 +171,35 @@ nix_wine_staging = package(
     nix_fontconfig,
     nix_python3,
     nix_gettext,
+    nix_libxcb,
+    nix_harfbuzz,
+    nix_libjpeg_turbo,
+    nix_libxft,
+    nix_libxcrypt,
+    nix_expat,
+    nix_libtiff,
+    nix_gmp_with_cxx,
+    nix_libdeflate,
+    nix_libffi,
+    nix_gdk_pixbuf,
+    nix_libexif,
+    nix_lerc,
+    nix_pixman,
+    nix_libxdamage,
+    nix_fribidi,
+    nix_brotli,
+    nix_pango,
+    nix_gsettings_desktop_schemas,
+    nix_libxau,
+    nix_graphite2,
+    nix_libwebp,
+    nix_xorgproto,
+    nix_libice,
+    nix_nettle,
+    nix_libsm,
+    nix_libpng_apng,
+    nix_at_spi2_core,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source implementation of the Windows API on top of X, OpenGL, and Unix (with staging patches)',

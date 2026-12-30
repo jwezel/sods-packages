@@ -1,0 +1,32 @@
+{
+  "attr": "wine-discord-ipc-bridge",
+  "error": "wine-discord-ipc-bridge: not available on the import host platform (Nixpkgs platforms: i686-windows)",
+  "metadata": {
+    "attr": "wine-discord-ipc-bridge",
+    "availableOnHost": false,
+    "buildSystem": "unknown",
+    "dependencyGraph": {},
+    "description": "Enable games running under wine to use Discord Rich Presence",
+    "doCheck": true,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "",
+    "homepage": "https://github.com/0e4ef622/wine-discord-ipc-bridge",
+    "license": "",
+    "name": "wine-discord-ipc-bridge-0.0.3",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-windows"
+    ],
+    "pname": "wine-discord-ipc-bridge",
+    "source": null,
+    "sourceReason": null,
+    "sourceRoot": null,
+    "version": "0.0.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

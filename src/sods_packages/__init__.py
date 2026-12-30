@@ -31305,14 +31305,31 @@ from sods_packages.imported.nix_win2xcur import nix_win2xcur
 from sods_packages.imported.nix_winboat import nix_winboat
 from sods_packages.imported.nix_winbox import nix_winbox
 from sods_packages.imported.nix_windmill import nix_windmill
+from sods_packages.imported.nix_windowchef import nix_windowchef
+from sods_packages.imported.nix_windowlab import nix_windowlab
+from sods_packages.imported.nix_windowmaker import nix_windowmaker
+from sods_packages.imported.nix_windows10_icons import nix_windows10_icons
+from sods_packages.imported.nix_windowtolayer import nix_windowtolayer
+from sods_packages.imported.nix_windsend import nix_windsend
+from sods_packages.imported.nix_windsend_rs import nix_windsend_rs
+from sods_packages.imported.nix_windterm import nix_windterm
 from sods_packages.imported.nix_wine import nix_wine
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wine64 import nix_wine64
+from sods_packages.imported.nix_wineasio import nix_wineasio
 from sods_packages.imported.nix_winetricks import nix_winetricks
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
+from sods_packages.imported.nix_wingpanel_indicator_namarupa import nix_wingpanel_indicator_namarupa
 from sods_packages.imported.nix_wingpanel_indicator_sound import nix_wingpanel_indicator_sound
+from sods_packages.imported.nix_wings import nix_wings
+from sods_packages.imported.nix_wipe import nix_wipe
+from sods_packages.imported.nix_wipefreespace import nix_wipefreespace
+from sods_packages.imported.nix_wipeout_rewrite import nix_wipeout_rewrite
+from sods_packages.imported.nix_wiper import nix_wiper
 from sods_packages.imported.nix_wire import nix_wire
+from sods_packages.imported.nix_wire_desktop import nix_wire_desktop
+from sods_packages.imported.nix_wired import nix_wired
 from sods_packages.imported.nix_wireguard_exporter import nix_wireguard_exporter
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireplumber import nix_wireplumber
@@ -31545,6 +31562,7 @@ from sods_packages.imported.nix_yard_solargraph import nix_yard_solargraph
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
+from sods_packages.imported.nix_yarn_berry_3_8_7 import nix_yarn_berry_3_8_7
 from sods_packages.imported.nix_yarn_berry_offline import nix_yarn_berry_offline
 from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yash import nix_yash
@@ -62954,14 +62972,31 @@ PACKAGES: Map[str, Package] = Map([
   ('winboat', nix_winboat),
   ('winbox', nix_winbox),
   ('windmill', nix_windmill),
+  ('windowchef', nix_windowchef),
+  ('windowlab', nix_windowlab),
+  ('windowmaker', nix_windowmaker),
+  ('windows10-icons', nix_windows10_icons),
+  ('windowtolayer', nix_windowtolayer),
+  ('windsend', nix_windsend),
+  ('windsend-rs', nix_windsend_rs),
+  ('windterm', nix_windterm),
   ('wine', nix_wine),
   ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),
   ('wine64', nix_wine64),
+  ('wineasio', nix_wineasio),
   ('winetricks', nix_winetricks),
   ('wingpanel', nix_wingpanel),
+  ('wingpanel-indicator-namarupa', nix_wingpanel_indicator_namarupa),
   ('wingpanel-indicator-sound', nix_wingpanel_indicator_sound),
+  ('wings', nix_wings),
+  ('wipe', nix_wipe),
+  ('wipefreespace', nix_wipefreespace),
+  ('wipeout-rewrite', nix_wipeout_rewrite),
+  ('wiper', nix_wiper),
   ('wire', nix_wire),
+  ('wire-desktop', nix_wire_desktop),
+  ('wired', nix_wired),
   ('wireguard-exporter', nix_wireguard_exporter),
   ('wireless-tools', nix_wireless_tools),
   ('wireplumber', nix_wireplumber),
@@ -63194,6 +63229,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yarl', nix_yarl),
   ('yarn', nix_yarn),
   ('yarn-berry', nix_yarn_berry),
+  ('yarn-berry-3.8.7', nix_yarn_berry_3_8_7),
   ('yarn-berry-offline', nix_yarn_berry_offline),
   ('yascreen', nix_yascreen),
   ('yash', nix_yash),

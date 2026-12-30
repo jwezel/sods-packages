@@ -60800,6 +60800,9 @@
     "variable": "nix_devin_cli"
   },
   "devin-desktop": {
+    "aliases": [
+      "windsurf"
+    ],
     "attr": "devin-desktop",
     "module": "nix_devin_desktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -192159,14 +192162,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_windmill"
   },
+  "windowchef": {
+    "attr": "windowchef",
+    "module": "nix_windowchef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windowchef"
+  },
+  "windowlab": {
+    "attr": "windowlab",
+    "module": "nix_windowlab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windowlab"
+  },
+  "windowmaker": {
+    "attr": "windowmaker",
+    "module": "nix_windowmaker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windowmaker"
+  },
+  "windows10-icons": {
+    "attr": "windows10-icons",
+    "module": "nix_windows10_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windows10_icons"
+  },
+  "windowtolayer": {
+    "attr": "windowtolayer",
+    "module": "nix_windowtolayer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windowtolayer"
+  },
+  "windsend": {
+    "attr": "windsend",
+    "module": "nix_windsend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windsend"
+  },
+  "windsend-rs": {
+    "attr": "windsend-rs",
+    "module": "nix_windsend_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windsend_rs"
+  },
+  "windterm": {
+    "attr": "windterm",
+    "module": "nix_windterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windterm"
+  },
   "wine": {
-    "attr": "dependency:/nix/store/28whlyg235vn3p8m2ak0l3sypwa0645h-wine-11.0.drv",
+    "aliases": [
+      "wine-wayland"
+    ],
+    "attr": "wine",
     "module": "nix_wine",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wine"
   },
   "wine-staging": {
-    "attr": "dependency:/nix/store/npb3lk11djmz2lxdvksxic16yw5j9gca-wine-staging-11.23.drv",
+    "attr": "wine-staging",
     "module": "nix_wine_staging",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wine_staging"
@@ -192178,13 +192232,19 @@
     "variable": "nix_wine_wow64"
   },
   "wine64": {
-    "attr": "dependency:/nix/store/pzkrxd6y79n0pd48v8g2973i9h77f835-wine64-11.22.drv",
+    "attr": "wine64",
     "module": "nix_wine64",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wine64"
   },
+  "wineasio": {
+    "attr": "wineasio",
+    "module": "nix_wineasio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wineasio"
+  },
   "winetricks": {
-    "attr": "dependency:/nix/store/wb6h9y6dkr7lb6198n5c6iaaspv0yyw4-winetricks-20260125.drv",
+    "attr": "winetricks",
     "module": "nix_winetricks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_winetricks"
@@ -192195,17 +192255,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wingpanel"
   },
+  "wingpanel-indicator-namarupa": {
+    "attr": "wingpanel-indicator-namarupa",
+    "module": "nix_wingpanel_indicator_namarupa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wingpanel_indicator_namarupa"
+  },
   "wingpanel-indicator-sound": {
     "attr": "dependency:/nix/store/5r6ball75vz99p9xp2jzsvf79fcs0ji9-wingpanel-indicator-sound-8.0.3.drv",
     "module": "nix_wingpanel_indicator_sound",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wingpanel_indicator_sound"
   },
+  "wings": {
+    "attr": "wings",
+    "module": "nix_wings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wings"
+  },
+  "wipe": {
+    "attr": "wipe",
+    "module": "nix_wipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wipe"
+  },
+  "wipefreespace": {
+    "attr": "wipefreespace",
+    "module": "nix_wipefreespace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wipefreespace"
+  },
+  "wipeout-rewrite": {
+    "attr": "wipeout-rewrite",
+    "module": "nix_wipeout_rewrite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wipeout_rewrite"
+  },
+  "wiper": {
+    "attr": "wiper",
+    "module": "nix_wiper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiper"
+  },
   "wire": {
-    "attr": "dependency:/nix/store/yi1r6l46c6psk2w7xsyycd3kmlhzkfq4-wire-0.7.0.drv",
+    "attr": "wire",
     "module": "nix_wire",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wire"
+  },
+  "wire-desktop": {
+    "attr": "wire-desktop",
+    "module": "nix_wire_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wire_desktop"
+  },
+  "wired": {
+    "attr": "wired",
+    "module": "nix_wired",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wired"
   },
   "wireguard-exporter": {
     "attr": "prometheus-wireguard-exporter",
@@ -193604,6 +193712,12 @@
     "module": "nix_yarn_berry",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yarn_berry"
+  },
+  "yarn-berry-3.8.7": {
+    "attr": "dependency:/nix/store/flsz7hx9ixcmm0s0w1rizhl10shhhqaq-yarn-berry-3.8.7.drv",
+    "module": "nix_yarn_berry_3_8_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarn_berry_3_8_7"
   },
   "yarn-berry-offline": {
     "attr": "dependency:/nix/store/213kg92n4ad3sfn0z3ci2r76ip9cf76g-yarn-berry-offline-4.19.0.drv",
