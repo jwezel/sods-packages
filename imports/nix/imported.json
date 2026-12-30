@@ -3401,6 +3401,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_BouncyCastle_Cryptography_2_6_1"
   },
+  "BouncyCastle.Cryptography-2.7.0": {
+    "attr": "dependency:/nix/store/7nwhy9zzx5gpn87mqghz1ixiwfn63h3f-BouncyCastle.Cryptography-2.7.0.drv",
+    "module": "nix_BouncyCastle_Cryptography_2_7_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_BouncyCastle_Cryptography_2_7_0"
+  },
   "BouncyCastle.NetCore": {
     "attr": "dependency:/nix/store/k3krjgxn3bi159fla89fiq6hpdh5b1g1-BouncyCastle.NetCore-2.2.1.drv",
     "module": "nix_BouncyCastle_NetCore",
@@ -10298,6 +10304,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_AspNetCore_Authentication_JwtBearer_10_0_9"
   },
+  "Microsoft.AspNetCore.Authentication.OpenIdConnect": {
+    "attr": "dependency:/nix/store/a20d4qy9npsb2dbni6n8snnxxqns369i-Microsoft.AspNetCore.Authentication.OpenIdConnect-10.0.13.drv",
+    "module": "nix_Microsoft_AspNetCore_Authentication_OpenIdConnect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_AspNetCore_Authentication_OpenIdConnect"
+  },
   "Microsoft.AspNetCore.Authorization": {
     "attr": "dependency:/nix/store/s0gp99mi8ib5wlp88gkmmp58im1nvfq8-Microsoft.AspNetCore.Authorization-10.0.14.drv",
     "module": "nix_Microsoft_AspNetCore_Authorization",
@@ -14342,6 +14354,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Abstractions_8_17_0"
   },
+  "Microsoft.IdentityModel.Abstractions-8.19.2": {
+    "attr": "dependency:/nix/store/s63ch4cq5p7pf3cv9hy5r2rcjhz4c2il-Microsoft.IdentityModel.Abstractions-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_Abstractions_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Abstractions_8_19_2"
+  },
   "Microsoft.IdentityModel.Abstractions-8.22.0": {
     "attr": "dependency:/nix/store/xdq49a7wa8v2mc33l999n1rc1npijzzn-Microsoft.IdentityModel.Abstractions-8.22.0.drv",
     "module": "nix_Microsoft_IdentityModel_Abstractions_8_22_0",
@@ -14389,6 +14407,12 @@
     "module": "nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0"
+  },
+  "Microsoft.IdentityModel.JsonWebTokens-8.19.2": {
+    "attr": "dependency:/nix/store/spghgy75642r255670vsz5rlg8mmia7i-Microsoft.IdentityModel.JsonWebTokens-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_JsonWebTokens_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_JsonWebTokens_8_19_2"
   },
   "Microsoft.IdentityModel.JsonWebTokens-8.22.0": {
     "attr": "dependency:/nix/store/wqd2sk2pwvdy7y79k7njal8xjw0fwplq-Microsoft.IdentityModel.JsonWebTokens-8.22.0.drv",
@@ -14438,6 +14462,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Logging_8_17_0"
   },
+  "Microsoft.IdentityModel.Logging-8.19.2": {
+    "attr": "dependency:/nix/store/b711n0rsmk7ygyknfpfdicvbpx54vgaq-Microsoft.IdentityModel.Logging-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_Logging_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Logging_8_19_2"
+  },
   "Microsoft.IdentityModel.Logging-8.22.0": {
     "attr": "dependency:/nix/store/z9z0gj8lahwrm2d32d935mcn9g2yncjy-Microsoft.IdentityModel.Logging-8.22.0.drv",
     "module": "nix_Microsoft_IdentityModel_Logging_8_22_0",
@@ -14474,6 +14504,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Protocols_8_17_0"
   },
+  "Microsoft.IdentityModel.Protocols-8.19.2": {
+    "attr": "dependency:/nix/store/6l4z45i0rlq5hba5rxfdbkkk4af4xkzi-Microsoft.IdentityModel.Protocols-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_Protocols_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Protocols_8_19_2"
+  },
   "Microsoft.IdentityModel.Protocols.OpenIdConnect": {
     "attr": "dependency:/nix/store/npfx85khp0cgz3cj67ac6rcr7chv9ynz-Microsoft.IdentityModel.Protocols.OpenIdConnect-8.7.0.drv",
     "module": "nix_Microsoft_IdentityModel_Protocols_OpenIdConnect",
@@ -14497,6 +14533,12 @@
     "module": "nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0"
+  },
+  "Microsoft.IdentityModel.Protocols.OpenIdConnect-8.19.2": {
+    "attr": "dependency:/nix/store/7vr6ha7npnhpqr4jyp0am3zg2a6389s8-Microsoft.IdentityModel.Protocols.OpenIdConnect-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_19_2"
   },
   "Microsoft.IdentityModel.Tokens": {
     "attr": "dependency:/nix/store/gqpygvnncplgdk231w00cfhk4qa4kba9-Microsoft.IdentityModel.Tokens-8.13.1.drv",
@@ -14527,6 +14569,12 @@
     "module": "nix_Microsoft_IdentityModel_Tokens_8_17_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Tokens_8_17_0"
+  },
+  "Microsoft.IdentityModel.Tokens-8.19.2": {
+    "attr": "dependency:/nix/store/057mxb15pijl2yzcz9vr6cijqq42ijmp-Microsoft.IdentityModel.Tokens-8.19.2.drv",
+    "module": "nix_Microsoft_IdentityModel_Tokens_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Tokens_8_19_2"
   },
   "Microsoft.IdentityModel.Tokens-8.22.0": {
     "attr": "dependency:/nix/store/hamhpdkcnjf4hhwbmaihh8r6mrw7gvln-Microsoft.IdentityModel.Tokens-8.22.0.drv",
@@ -19949,6 +19997,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_QRCoder"
   },
+  "QRCoder-1.8.1": {
+    "attr": "dependency:/nix/store/r6yrgxk7b33za0ap2ygp94php2yd7a81-QRCoder-1.8.1.drv",
+    "module": "nix_QRCoder_1_8_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_QRCoder_1_8_1"
+  },
   "Qoi.NetStandard": {
     "attr": "dependency:/nix/store/06di7r5id3cwk6rl7c5rp25p4fp7d5wq-Qoi.NetStandard-1.0.0.drv",
     "module": "nix_Qoi_NetStandard",
@@ -24264,6 +24318,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_System_DirectoryServices_Protocols"
   },
+  "System.DirectoryServices.Protocols-10.0.13": {
+    "attr": "dependency:/nix/store/kkccsqsdmgknpkn2vrv21nqvf59higdz-System.DirectoryServices.Protocols-10.0.13.drv",
+    "module": "nix_System_DirectoryServices_Protocols_10_0_13",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_System_DirectoryServices_Protocols_10_0_13"
+  },
   "System.Drawing.Common": {
     "attr": "dependency:/nix/store/c9ljm94pwjp3l4fryqrsqf9j9hc9z0iy-System.Drawing.Common-7.0.0.drv",
     "module": "nix_System_Drawing_Common",
@@ -24713,6 +24773,12 @@
     "module": "nix_System_IdentityModel_Tokens_Jwt_8_17_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_System_IdentityModel_Tokens_Jwt_8_17_0"
+  },
+  "System.IdentityModel.Tokens.Jwt-8.19.2": {
+    "attr": "dependency:/nix/store/0j2rgjxnvdw1ns5hfwq8dcvwq4q36apd-System.IdentityModel.Tokens.Jwt-8.19.2.drv",
+    "module": "nix_System_IdentityModel_Tokens_Jwt_8_19_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_System_IdentityModel_Tokens_Jwt_8_19_2"
   },
   "System.IdentityModel.Tokens.Jwt-8.22.0": {
     "attr": "dependency:/nix/store/kjkzy2dg3bc66fvh1mdnpb21zcn6hmvx-System.IdentityModel.Tokens.Jwt-8.22.0.drv",
@@ -172561,23 +172627,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tdir"
   },
+  "tdl": {
+    "attr": "tdl",
+    "module": "nix_tdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdl"
+  },
+  "tdlib": {
+    "attr": "tdlib",
+    "module": "nix_tdlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdlib"
+  },
+  "tdnf": {
+    "attr": "tdnf",
+    "module": "nix_tdnf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdnf"
+  },
+  "tdns-cli": {
+    "attr": "tdns-cli",
+    "module": "nix_tdns_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdns_cli"
+  },
+  "tdrop": {
+    "attr": "tdrop",
+    "module": "nix_tdrop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tdrop"
+  },
+  "tea": {
+    "attr": "tea",
+    "module": "nix_tea",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tea"
+  },
+  "tea-dash": {
+    "attr": "tea-dash",
+    "module": "nix_tea_dash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tea_dash"
+  },
+  "tealdeer": {
+    "attr": "tealdeer",
+    "module": "nix_tealdeer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tealdeer"
+  },
   "teamcity-messages": {
     "attr": "dependency:/nix/store/5x2nz8dm4mrkvr0z59kzanm9v6krdr84-python3.14-teamcity-messages-1.33.drv",
     "module": "nix_teamcity_messages",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_teamcity_messages"
   },
+  "teamocil": {
+    "attr": "teamocil",
+    "module": "nix_teamocil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teamocil"
+  },
+  "teams-for-linux": {
+    "attr": "teams-for-linux",
+    "module": "nix_teams_for_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teams_for_linux"
+  },
+  "teamspeak-server": {
+    "attr": "teamspeak_server",
+    "module": "nix_teamspeak_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teamspeak_server"
+  },
+  "teamspeak6-client": {
+    "attr": "teamspeak6-client",
+    "module": "nix_teamspeak6_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teamspeak6_client"
+  },
   "teamtype": {
-    "attr": "ethersync",
+    "attr": "teamtype",
     "module": "nix_teamtype",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_teamtype"
+  },
+  "teamviewer": {
+    "attr": "teamviewer",
+    "module": "nix_teamviewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teamviewer"
+  },
+  "teapot": {
+    "attr": "teapot",
+    "module": "nix_teapot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teapot"
+  },
+  "teavpn2": {
+    "attr": "teavpn2",
+    "module": "nix_teavpn2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teavpn2"
+  },
+  "tebreak": {
+    "attr": "tebreak",
+    "module": "nix_tebreak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tebreak"
+  },
+  "techmino": {
+    "attr": "techmino",
+    "module": "nix_techmino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_techmino"
+  },
+  "technitium-dns-server": {
+    "attr": "technitium-dns-server",
+    "module": "nix_technitium_dns_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_technitium_dns_server"
+  },
+  "technitium-dns-server-library": {
+    "attr": "technitium-dns-server-library",
+    "module": "nix_technitium_dns_server_library",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_technitium_dns_server_library"
   },
   "tecla": {
     "aliases": [
       "gnome-tecla"
     ],
-    "attr": "dependency:/nix/store/0g65i3kszmyg4nh5hsqh22njbhkfk2xf-tecla-51.0.drv",
+    "attr": "tecla",
     "module": "nix_tecla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tecla"
@@ -172587,6 +172767,24 @@
     "module": "nix_tecla_1_6_3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tecla_1_6_3"
+  },
+  "tecnoballz": {
+    "attr": "tecnoballz",
+    "module": "nix_tecnoballz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tecnoballz"
+  },
+  "tecoc": {
+    "attr": "tecoc",
+    "module": "nix_tecoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tecoc"
+  },
+  "tectonic": {
+    "attr": "tectonic",
+    "module": "nix_tectonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tectonic"
   },
   "telepathy-glib": {
     "attr": "dependency:/nix/store/pxr6k5zrqky716wnj77nkmw48zcn9qkp-telepathy-glib-0.24.2.drv",

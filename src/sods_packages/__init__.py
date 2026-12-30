@@ -570,6 +570,7 @@ from sods_packages.imported.nix_Boogie_VCGeneration import nix_Boogie_VCGenerati
 from sods_packages.imported.nix_Boolean import nix_Boolean
 from sods_packages.imported.nix_BouncyCastle_Cryptography import nix_BouncyCastle_Cryptography
 from sods_packages.imported.nix_BouncyCastle_Cryptography_2_6_1 import nix_BouncyCastle_Cryptography_2_6_1
+from sods_packages.imported.nix_BouncyCastle_Cryptography_2_7_0 import nix_BouncyCastle_Cryptography_2_7_0
 from sods_packages.imported.nix_BouncyCastle_NetCore import nix_BouncyCastle_NetCore
 from sods_packages.imported.nix_BunLabs_NAudio_Flac import nix_BunLabs_NAudio_Flac
 from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
@@ -1716,6 +1717,7 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_osx_x64 import 
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32 import nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_JwtBearer import nix_Microsoft_AspNetCore_Authentication_JwtBearer
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_JwtBearer_10_0_9 import nix_Microsoft_AspNetCore_Authentication_JwtBearer_10_0_9
+from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_OpenIdConnect import nix_Microsoft_AspNetCore_Authentication_OpenIdConnect
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authorization import nix_Microsoft_AspNetCore_Authorization
 from sods_packages.imported.nix_Microsoft_AspNetCore_Connections_Abstractions import nix_Microsoft_AspNetCore_Connections_Abstractions
 from sods_packages.imported.nix_Microsoft_AspNetCore_Connections_Abstractions_10_0_9 import nix_Microsoft_AspNetCore_Connections_Abstractions_10_0_9
@@ -2390,6 +2392,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_35_0 impo
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_7_3_1 import nix_Microsoft_IdentityModel_Abstractions_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_0_1 import nix_Microsoft_IdentityModel_Abstractions_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_17_0 import nix_Microsoft_IdentityModel_Abstractions_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_19_2 import nix_Microsoft_IdentityModel_Abstractions_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_22_0 import nix_Microsoft_IdentityModel_Abstractions_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_23_0 import nix_Microsoft_IdentityModel_Abstractions_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_3_0 import nix_Microsoft_IdentityModel_Abstractions_8_3_0
@@ -2398,6 +2401,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_6_34_0 imp
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1 import nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1 import nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_19_2 import nix_Microsoft_IdentityModel_JsonWebTokens_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0
@@ -2406,21 +2410,25 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_6_34_0 import ni
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_7_3_1 import nix_Microsoft_IdentityModel_Logging_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_0_1 import nix_Microsoft_IdentityModel_Logging_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_17_0 import nix_Microsoft_IdentityModel_Logging_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_19_2 import nix_Microsoft_IdentityModel_Logging_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_22_0 import nix_Microsoft_IdentityModel_Logging_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_23_0 import nix_Microsoft_IdentityModel_Logging_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_3_0 import nix_Microsoft_IdentityModel_Logging_8_3_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols import nix_Microsoft_IdentityModel_Protocols
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_7_3_1 import nix_Microsoft_IdentityModel_Protocols_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_8_17_0 import nix_Microsoft_IdentityModel_Protocols_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_8_19_2 import nix_Microsoft_IdentityModel_Protocols_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_7_3_1 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_19_2 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens import nix_Microsoft_IdentityModel_Tokens
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_6_34_0 import nix_Microsoft_IdentityModel_Tokens_6_34_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_7_3_1 import nix_Microsoft_IdentityModel_Tokens_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_0_1 import nix_Microsoft_IdentityModel_Tokens_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_17_0 import nix_Microsoft_IdentityModel_Tokens_8_17_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_19_2 import nix_Microsoft_IdentityModel_Tokens_8_19_2
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_22_0 import nix_Microsoft_IdentityModel_Tokens_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_23_0 import nix_Microsoft_IdentityModel_Tokens_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_3_0 import nix_Microsoft_IdentityModel_Tokens_8_3_0
@@ -3322,6 +3330,7 @@ from sods_packages.imported.nix_QBittorrent_Client import nix_QBittorrent_Client
 from sods_packages.imported.nix_QCDNUM import nix_QCDNUM
 from sods_packages.imported.nix_QMediathekView import nix_QMediathekView
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
+from sods_packages.imported.nix_QRCoder_1_8_1 import nix_QRCoder_1_8_1
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
 from sods_packages.imported.nix_QtRVSim import nix_QtRVSim
 from sods_packages.imported.nix_Quake3e import nix_Quake3e
@@ -4039,6 +4048,7 @@ from sods_packages.imported.nix_System_Diagnostics_Tracing_4_1_0 import nix_Syst
 from sods_packages.imported.nix_System_DirectoryServices import nix_System_DirectoryServices
 from sods_packages.imported.nix_System_DirectoryServices_AccountManagement import nix_System_DirectoryServices_AccountManagement
 from sods_packages.imported.nix_System_DirectoryServices_Protocols import nix_System_DirectoryServices_Protocols
+from sods_packages.imported.nix_System_DirectoryServices_Protocols_10_0_13 import nix_System_DirectoryServices_Protocols_10_0_13
 from sods_packages.imported.nix_System_Drawing_Common import nix_System_Drawing_Common
 from sods_packages.imported.nix_System_Drawing_Common_10_0_3 import nix_System_Drawing_Common_10_0_3
 from sods_packages.imported.nix_System_Drawing_Common_10_0_5 import nix_System_Drawing_Common_10_0_5
@@ -4114,6 +4124,7 @@ from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_6_34_0 import ni
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_7_3_1 import nix_System_IdentityModel_Tokens_Jwt_7_3_1
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_0_1 import nix_System_IdentityModel_Tokens_Jwt_8_0_1
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_17_0 import nix_System_IdentityModel_Tokens_Jwt_8_17_0
+from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_19_2 import nix_System_IdentityModel_Tokens_Jwt_8_19_2
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_22_0 import nix_System_IdentityModel_Tokens_Jwt_8_22_0
 from sods_packages.imported.nix_System_Linq import nix_System_Linq
 from sods_packages.imported.nix_System_Linq_4_3_0 import nix_System_Linq_4_3_0
@@ -28115,10 +28126,32 @@ from sods_packages.imported.nix_tde2e import nix_tde2e
 from sods_packages.imported.nix_tdf import nix_tdf
 from sods_packages.imported.nix_tdigest import nix_tdigest
 from sods_packages.imported.nix_tdir import nix_tdir
+from sods_packages.imported.nix_tdl import nix_tdl
+from sods_packages.imported.nix_tdlib import nix_tdlib
+from sods_packages.imported.nix_tdnf import nix_tdnf
+from sods_packages.imported.nix_tdns_cli import nix_tdns_cli
+from sods_packages.imported.nix_tdrop import nix_tdrop
+from sods_packages.imported.nix_tea import nix_tea
+from sods_packages.imported.nix_tea_dash import nix_tea_dash
+from sods_packages.imported.nix_tealdeer import nix_tealdeer
 from sods_packages.imported.nix_teamcity_messages import nix_teamcity_messages
+from sods_packages.imported.nix_teamocil import nix_teamocil
+from sods_packages.imported.nix_teams_for_linux import nix_teams_for_linux
+from sods_packages.imported.nix_teamspeak_server import nix_teamspeak_server
+from sods_packages.imported.nix_teamspeak6_client import nix_teamspeak6_client
 from sods_packages.imported.nix_teamtype import nix_teamtype
+from sods_packages.imported.nix_teamviewer import nix_teamviewer
+from sods_packages.imported.nix_teapot import nix_teapot
+from sods_packages.imported.nix_teavpn2 import nix_teavpn2
+from sods_packages.imported.nix_tebreak import nix_tebreak
+from sods_packages.imported.nix_techmino import nix_techmino
+from sods_packages.imported.nix_technitium_dns_server import nix_technitium_dns_server
+from sods_packages.imported.nix_technitium_dns_server_library import nix_technitium_dns_server_library
 from sods_packages.imported.nix_tecla import nix_tecla
 from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
+from sods_packages.imported.nix_tecnoballz import nix_tecnoballz
+from sods_packages.imported.nix_tecoc import nix_tecoc
+from sods_packages.imported.nix_tectonic import nix_tectonic
 from sods_packages.imported.nix_telepathy_glib import nix_telepathy_glib
 from sods_packages.imported.nix_templ import nix_templ
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
@@ -29616,6 +29649,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Boolean', nix_Boolean),
   ('BouncyCastle.Cryptography', nix_BouncyCastle_Cryptography),
   ('BouncyCastle.Cryptography-2.6.1', nix_BouncyCastle_Cryptography_2_6_1),
+  ('BouncyCastle.Cryptography-2.7.0', nix_BouncyCastle_Cryptography_2_7_0),
   ('BouncyCastle.NetCore', nix_BouncyCastle_NetCore),
   ('BunLabs.NAudio.Flac', nix_BunLabs_NAudio_Flac),
   ('Business-ISBN', nix_Business_ISBN),
@@ -30762,6 +30796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Runtime.osx-x64-3.1.32', nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32),
   ('Microsoft.AspNetCore.Authentication.JwtBearer', nix_Microsoft_AspNetCore_Authentication_JwtBearer),
   ('Microsoft.AspNetCore.Authentication.JwtBearer-10.0.9', nix_Microsoft_AspNetCore_Authentication_JwtBearer_10_0_9),
+  ('Microsoft.AspNetCore.Authentication.OpenIdConnect', nix_Microsoft_AspNetCore_Authentication_OpenIdConnect),
   ('Microsoft.AspNetCore.Authorization', nix_Microsoft_AspNetCore_Authorization),
   ('Microsoft.AspNetCore.Connections.Abstractions', nix_Microsoft_AspNetCore_Connections_Abstractions),
   ('Microsoft.AspNetCore.Connections.Abstractions-10.0.9', nix_Microsoft_AspNetCore_Connections_Abstractions_10_0_9),
@@ -31436,6 +31471,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Abstractions-7.3.1', nix_Microsoft_IdentityModel_Abstractions_7_3_1),
   ('Microsoft.IdentityModel.Abstractions-8.0.1', nix_Microsoft_IdentityModel_Abstractions_8_0_1),
   ('Microsoft.IdentityModel.Abstractions-8.17.0', nix_Microsoft_IdentityModel_Abstractions_8_17_0),
+  ('Microsoft.IdentityModel.Abstractions-8.19.2', nix_Microsoft_IdentityModel_Abstractions_8_19_2),
   ('Microsoft.IdentityModel.Abstractions-8.22.0', nix_Microsoft_IdentityModel_Abstractions_8_22_0),
   ('Microsoft.IdentityModel.Abstractions-8.23.0', nix_Microsoft_IdentityModel_Abstractions_8_23_0),
   ('Microsoft.IdentityModel.Abstractions-8.3.0', nix_Microsoft_IdentityModel_Abstractions_8_3_0),
@@ -31444,6 +31480,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.JsonWebTokens-7.3.1', nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1),
   ('Microsoft.IdentityModel.JsonWebTokens-8.0.1', nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1),
   ('Microsoft.IdentityModel.JsonWebTokens-8.17.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0),
+  ('Microsoft.IdentityModel.JsonWebTokens-8.19.2', nix_Microsoft_IdentityModel_JsonWebTokens_8_19_2),
   ('Microsoft.IdentityModel.JsonWebTokens-8.22.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0),
   ('Microsoft.IdentityModel.JsonWebTokens-8.23.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0),
   ('Microsoft.IdentityModel.JsonWebTokens-8.3.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0),
@@ -31452,21 +31489,25 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Logging-7.3.1', nix_Microsoft_IdentityModel_Logging_7_3_1),
   ('Microsoft.IdentityModel.Logging-8.0.1', nix_Microsoft_IdentityModel_Logging_8_0_1),
   ('Microsoft.IdentityModel.Logging-8.17.0', nix_Microsoft_IdentityModel_Logging_8_17_0),
+  ('Microsoft.IdentityModel.Logging-8.19.2', nix_Microsoft_IdentityModel_Logging_8_19_2),
   ('Microsoft.IdentityModel.Logging-8.22.0', nix_Microsoft_IdentityModel_Logging_8_22_0),
   ('Microsoft.IdentityModel.Logging-8.23.0', nix_Microsoft_IdentityModel_Logging_8_23_0),
   ('Microsoft.IdentityModel.Logging-8.3.0', nix_Microsoft_IdentityModel_Logging_8_3_0),
   ('Microsoft.IdentityModel.Protocols', nix_Microsoft_IdentityModel_Protocols),
   ('Microsoft.IdentityModel.Protocols-7.3.1', nix_Microsoft_IdentityModel_Protocols_7_3_1),
   ('Microsoft.IdentityModel.Protocols-8.17.0', nix_Microsoft_IdentityModel_Protocols_8_17_0),
+  ('Microsoft.IdentityModel.Protocols-8.19.2', nix_Microsoft_IdentityModel_Protocols_8_19_2),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect-7.3.1', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_7_3_1),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.0.1', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.17.0', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0),
+  ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.19.2', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_19_2),
   ('Microsoft.IdentityModel.Tokens', nix_Microsoft_IdentityModel_Tokens),
   ('Microsoft.IdentityModel.Tokens-6.34.0', nix_Microsoft_IdentityModel_Tokens_6_34_0),
   ('Microsoft.IdentityModel.Tokens-7.3.1', nix_Microsoft_IdentityModel_Tokens_7_3_1),
   ('Microsoft.IdentityModel.Tokens-8.0.1', nix_Microsoft_IdentityModel_Tokens_8_0_1),
   ('Microsoft.IdentityModel.Tokens-8.17.0', nix_Microsoft_IdentityModel_Tokens_8_17_0),
+  ('Microsoft.IdentityModel.Tokens-8.19.2', nix_Microsoft_IdentityModel_Tokens_8_19_2),
   ('Microsoft.IdentityModel.Tokens-8.22.0', nix_Microsoft_IdentityModel_Tokens_8_22_0),
   ('Microsoft.IdentityModel.Tokens-8.23.0', nix_Microsoft_IdentityModel_Tokens_8_23_0),
   ('Microsoft.IdentityModel.Tokens-8.3.0', nix_Microsoft_IdentityModel_Tokens_8_3_0),
@@ -32368,6 +32409,7 @@ PACKAGES: Map[str, Package] = Map([
   ('QCDNUM', nix_QCDNUM),
   ('QMediathekView', nix_QMediathekView),
   ('QRCoder', nix_QRCoder),
+  ('QRCoder-1.8.1', nix_QRCoder_1_8_1),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
   ('QtRVSim', nix_QtRVSim),
   ('Quake3e', nix_Quake3e),
@@ -33085,6 +33127,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.DirectoryServices', nix_System_DirectoryServices),
   ('System.DirectoryServices.AccountManagement', nix_System_DirectoryServices_AccountManagement),
   ('System.DirectoryServices.Protocols', nix_System_DirectoryServices_Protocols),
+  ('System.DirectoryServices.Protocols-10.0.13', nix_System_DirectoryServices_Protocols_10_0_13),
   ('System.Drawing.Common', nix_System_Drawing_Common),
   ('System.Drawing.Common-10.0.3', nix_System_Drawing_Common_10_0_3),
   ('System.Drawing.Common-10.0.5', nix_System_Drawing_Common_10_0_5),
@@ -33160,6 +33203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IdentityModel.Tokens.Jwt-7.3.1', nix_System_IdentityModel_Tokens_Jwt_7_3_1),
   ('System.IdentityModel.Tokens.Jwt-8.0.1', nix_System_IdentityModel_Tokens_Jwt_8_0_1),
   ('System.IdentityModel.Tokens.Jwt-8.17.0', nix_System_IdentityModel_Tokens_Jwt_8_17_0),
+  ('System.IdentityModel.Tokens.Jwt-8.19.2', nix_System_IdentityModel_Tokens_Jwt_8_19_2),
   ('System.IdentityModel.Tokens.Jwt-8.22.0', nix_System_IdentityModel_Tokens_Jwt_8_22_0),
   ('System.Linq', nix_System_Linq),
   ('System.Linq-4.3.0', nix_System_Linq_4_3_0),
@@ -57161,10 +57205,32 @@ PACKAGES: Map[str, Package] = Map([
   ('tdf', nix_tdf),
   ('tdigest', nix_tdigest),
   ('tdir', nix_tdir),
+  ('tdl', nix_tdl),
+  ('tdlib', nix_tdlib),
+  ('tdnf', nix_tdnf),
+  ('tdns-cli', nix_tdns_cli),
+  ('tdrop', nix_tdrop),
+  ('tea', nix_tea),
+  ('tea-dash', nix_tea_dash),
+  ('tealdeer', nix_tealdeer),
   ('teamcity-messages', nix_teamcity_messages),
+  ('teamocil', nix_teamocil),
+  ('teams-for-linux', nix_teams_for_linux),
+  ('teamspeak-server', nix_teamspeak_server),
+  ('teamspeak6-client', nix_teamspeak6_client),
   ('teamtype', nix_teamtype),
+  ('teamviewer', nix_teamviewer),
+  ('teapot', nix_teapot),
+  ('teavpn2', nix_teavpn2),
+  ('tebreak', nix_tebreak),
+  ('techmino', nix_techmino),
+  ('technitium-dns-server', nix_technitium_dns_server),
+  ('technitium-dns-server-library', nix_technitium_dns_server_library),
   ('tecla', nix_tecla),
   ('tecla-1.6.3', nix_tecla_1_6_3),
+  ('tecnoballz', nix_tecnoballz),
+  ('tecoc', nix_tecoc),
+  ('tectonic', nix_tectonic),
   ('telepathy-glib', nix_telepathy_glib),
   ('templ', nix_templ),
   ('templ-foks', nix_templ_foks),
