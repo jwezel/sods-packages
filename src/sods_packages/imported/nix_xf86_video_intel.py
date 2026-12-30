@@ -38,6 +38,8 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods.pkgs import xz
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_xf86_video_intel = package(
   name='xf86-video-intel',
@@ -85,6 +87,8 @@ nix_xf86_video_intel = package(
     nix_libxcb_util,
     xz,
     nix_libxinerama,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source Xorg graphics driver for Intel graphics',
