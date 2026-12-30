@@ -28823,6 +28823,7 @@ from sods_packages.imported.nix_tesla_auth import nix_tesla_auth
 from sods_packages.imported.nix_tessen import nix_tessen
 from sods_packages.imported.nix_tessera import nix_tessera
 from sods_packages.imported.nix_tesseract import nix_tesseract
+from sods_packages.imported.nix_tesseract_3_05_02 import nix_tesseract_3_05_02
 from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
 from sods_packages.imported.nix_test_framework import nix_test_framework
@@ -30630,20 +30631,39 @@ from sods_packages.imported.nix_vncdotool import nix_vncdotool
 from sods_packages.imported.nix_vncrec import nix_vncrec
 from sods_packages.imported.nix_vndr import nix_vndr
 from sods_packages.imported.nix_vnote import nix_vnote
+from sods_packages.imported.nix_vnstat import nix_vnstat
 from sods_packages.imported.nix_vo_aacenc import nix_vo_aacenc
 from sods_packages.imported.nix_vo_amrwbenc import nix_vo_amrwbenc
+from sods_packages.imported.nix_vobcopy import nix_vobcopy
 from sods_packages.imported.nix_vobject import nix_vobject
+from sods_packages.imported.nix_vobsub2srt import nix_vobsub2srt
 from sods_packages.imported.nix_vodozemac_bindings_cpp import nix_vodozemac_bindings_cpp
+from sods_packages.imported.nix_voicevox import nix_voicevox
+from sods_packages.imported.nix_voicevox_core import nix_voicevox_core
+from sods_packages.imported.nix_voicevox_engine import nix_voicevox_engine
 from sods_packages.imported.nix_void import nix_void
+from sods_packages.imported.nix_voidmap import nix_voidmap
+from sods_packages.imported.nix_voikko_fi import nix_voikko_fi
+from sods_packages.imported.nix_vokoscreen_ng import nix_vokoscreen_ng
+from sods_packages.imported.nix_volanta import nix_volanta
+from sods_packages.imported.nix_volantes_cursors import nix_volantes_cursors
+from sods_packages.imported.nix_volatility2_bin import nix_volatility2_bin
+from sods_packages.imported.nix_volatility3 import nix_volatility3
+from sods_packages.imported.nix_volctl import nix_volctl
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volk_3_2_0 import nix_volk_3_2_0
+from sods_packages.imported.nix_vollkorn import nix_vollkorn
+from sods_packages.imported.nix_volt import nix_volt
+from sods_packages.imported.nix_volta import nix_volta
 from sods_packages.imported.nix_volume_controller import nix_volume_controller
 from sods_packages.imported.nix_volume_controller_2_0_8 import nix_volume_controller_2_0_8
 from sods_packages.imported.nix_volume_controller_3_7_1 import nix_volume_controller_3_7_1
 from sods_packages.imported.nix_volume_key import nix_volume_key
+from sods_packages.imported.nix_volumeicon import nix_volumeicon
 from sods_packages.imported.nix_voluptuous import nix_voluptuous
 from sods_packages.imported.nix_voluptuous_stubs import nix_voluptuous_stubs
 from sods_packages.imported.nix_voms import nix_voms
+from sods_packages.imported.nix_vopono import nix_vopono
 from sods_packages.imported.nix_vorbis import nix_vorbis
 from sods_packages.imported.nix_vorbis_tools import nix_vorbis_tools
 from sods_packages.imported.nix_vsqlite import nix_vsqlite
@@ -59902,6 +59922,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tessen', nix_tessen),
   ('tessera', nix_tessera),
   ('tesseract', nix_tesseract),
+  ('tesseract-3.05.02', nix_tesseract_3_05_02),
   ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),
   ('test-framework', nix_test_framework),
@@ -61709,20 +61730,39 @@ PACKAGES: Map[str, Package] = Map([
   ('vncrec', nix_vncrec),
   ('vndr', nix_vndr),
   ('vnote', nix_vnote),
+  ('vnstat', nix_vnstat),
   ('vo-aacenc', nix_vo_aacenc),
   ('vo-amrwbenc', nix_vo_amrwbenc),
+  ('vobcopy', nix_vobcopy),
   ('vobject', nix_vobject),
+  ('vobsub2srt', nix_vobsub2srt),
   ('vodozemac-bindings-cpp', nix_vodozemac_bindings_cpp),
+  ('voicevox', nix_voicevox),
+  ('voicevox-core', nix_voicevox_core),
+  ('voicevox-engine', nix_voicevox_engine),
   ('void', nix_void),
+  ('voidmap', nix_voidmap),
+  ('voikko-fi', nix_voikko_fi),
+  ('vokoscreen-ng', nix_vokoscreen_ng),
+  ('volanta', nix_volanta),
+  ('volantes-cursors', nix_volantes_cursors),
+  ('volatility2-bin', nix_volatility2_bin),
+  ('volatility3', nix_volatility3),
+  ('volctl', nix_volctl),
   ('volk', nix_volk),
   ('volk-3.2.0', nix_volk_3_2_0),
+  ('vollkorn', nix_vollkorn),
+  ('volt', nix_volt),
+  ('volta', nix_volta),
   ('volume_controller', nix_volume_controller),
   ('volume_controller-2.0.8', nix_volume_controller_2_0_8),
   ('volume_controller-3.7.1', nix_volume_controller_3_7_1),
   ('volume_key', nix_volume_key),
+  ('volumeicon', nix_volumeicon),
   ('voluptuous', nix_voluptuous),
   ('voluptuous-stubs', nix_voluptuous_stubs),
   ('voms', nix_voms),
+  ('vopono', nix_vopono),
   ('vorbis', nix_vorbis),
   ('vorbis-tools', nix_vorbis_tools),
   ('vsqlite', nix_vsqlite),

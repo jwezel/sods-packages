@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_vodozemac_bindings_cpp = package(
   name='vodozemac-bindings-cpp',
@@ -24,6 +26,8 @@ nix_vodozemac_bindings_cpp = package(
   inputs=(
     nix_perl,
     nix_cargo_1_99_1,
+    nix_libxcrypt,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='C++ bindings for the vodozemac cryptographic library.',
