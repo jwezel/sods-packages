@@ -11,6 +11,15 @@ from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libopenraw = package(
   name='libopenraw',
@@ -30,6 +39,15 @@ nix_libopenraw = package(
     nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     nix_libjpeg_turbo,
+    nix_gettext,
+    nix_lerc,
+    nix_libtiff,
+    nix_cargo,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='RAW camerafile decoding library',

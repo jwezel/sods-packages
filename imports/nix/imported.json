@@ -147726,6 +147726,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyinfra"
   },
+  "pyinotify": {
+    "attr": "dependency:/nix/store/avnldycx1f6wa6ig5pqv27bcndxjfdq5-python3.14-pyinotify-0.9.6.drv",
+    "module": "nix_pyinotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyinotify"
+  },
   "pyinstaller": {
     "attr": "dependency:/nix/store/f1a8dymqxpg7isb6b5c0n9jgnv66bzl2-python3.14-pyinstaller-6.22.3.drv",
     "module": "nix_pyinstaller",
@@ -149016,6 +149022,12 @@
     "module": "nix_python_ldap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_ldap"
+  },
+  "python-linux-procfs": {
+    "attr": "dependency:/nix/store/zx649vx87yq1h9c22mwskwhdxxn6dnvh-python3.14-python-linux-procfs-0.7.3.drv",
+    "module": "nix_python_linux_procfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_linux_procfs"
   },
   "python-lorem": {
     "attr": "dependency:/nix/store/p9xq62vxf75rhwrayqk5mlmi7pm1jvy2-python3.14-python-lorem-1.3.0.post3.drv",
@@ -180180,17 +180192,167 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tuliprox"
   },
+  "tumbler": {
+    "attr": "tumbler",
+    "module": "nix_tumbler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tumbler"
+  },
+  "tumiki-fighters": {
+    "attr": "tumiki-fighters",
+    "module": "nix_tumiki_fighters",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tumiki_fighters"
+  },
+  "tun2proxy": {
+    "attr": "tun2proxy",
+    "module": "nix_tun2proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tun2proxy"
+  },
+  "tun2socks": {
+    "attr": "tun2socks",
+    "module": "nix_tun2socks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tun2socks"
+  },
+  "tuna": {
+    "attr": "tuna",
+    "module": "nix_tuna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuna"
+  },
+  "tunctl": {
+    "attr": "tunctl",
+    "module": "nix_tunctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunctl"
+  },
+  "tuned": {
+    "attr": "tuned",
+    "module": "nix_tuned",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuned"
+  },
+  "tunefish": {
+    "attr": "tunefish",
+    "module": "nix_tunefish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunefish"
+  },
+  "tuner": {
+    "attr": "tuner",
+    "module": "nix_tuner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuner"
+  },
+  "tunnelgraf": {
+    "attr": "tunnelgraf",
+    "module": "nix_tunnelgraf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunnelgraf"
+  },
+  "tunnelto": {
+    "attr": "tunnelto",
+    "module": "nix_tunnelto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunnelto"
+  },
+  "tunnelx": {
+    "attr": "tunnelx",
+    "module": "nix_tunnelx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunnelx"
+  },
+  "tuntox": {
+    "attr": "tuntox",
+    "module": "nix_tuntox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuntox"
+  },
+  "tunwg": {
+    "attr": "tunwg",
+    "module": "nix_tunwg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tunwg"
+  },
+  "tup": {
+    "attr": "tup",
+    "module": "nix_tup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tup"
+  },
   "tuple": {
-    "attr": "dependency:/nix/store/1r4pgnim0wdm9w6b6085sff71gkpb7v3-tuple-0.3.0.2.drv",
+    "attr": "tuple",
     "module": "nix_tuple",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tuple"
+  },
+  "tuptime": {
+    "attr": "tuptime",
+    "module": "nix_tuptime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuptime"
+  },
+  "turbo": {
+    "attr": "turbo",
+    "module": "nix_turbo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turbo"
+  },
+  "turbo-unwrapped": {
+    "attr": "turbo-unwrapped",
+    "module": "nix_turbo_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turbo_unwrapped"
+  },
+  "turbocase": {
+    "attr": "turbocase",
+    "module": "nix_turbocase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turbocase"
   },
   "turbohtml": {
     "attr": "dependency:/nix/store/1g3p9yai87lpr7033c6s9nf1lcz3z7wd-python3.14-turbohtml-1.17.0.drv",
     "module": "nix_turbohtml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_turbohtml"
+  },
+  "turborepo-remote-cache": {
+    "attr": "turborepo-remote-cache",
+    "module": "nix_turborepo_remote_cache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turborepo_remote_cache"
+  },
+  "turbovnc": {
+    "attr": "turbovnc",
+    "module": "nix_turbovnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turbovnc"
+  },
+  "turingdb": {
+    "attr": "turingdb",
+    "module": "nix_turingdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turingdb"
+  },
+  "turingplus": {
+    "attr": "turingplus",
+    "module": "nix_turingplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turingplus"
+  },
+  "turingplus-bootstrap": {
+    "attr": "dependency:/nix/store/0jkvk1wbzw6g7w1qzki7qdwc40j8x02g-turingplus-bootstrap-6.2.1.drv",
+    "module": "nix_turingplus_bootstrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turingplus_bootstrap"
+  },
+  "turn-rs": {
+    "attr": "turn-rs",
+    "module": "nix_turn_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_turn_rs"
   },
   "turso": {
     "attr": "limbo",

@@ -24071,6 +24071,7 @@ from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_pyhibp import nix_pyhibp
 from sods_packages.imported.nix_pyicu import nix_pyicu
 from sods_packages.imported.nix_pyinfra import nix_pyinfra
+from sods_packages.imported.nix_pyinotify import nix_pyinotify
 from sods_packages.imported.nix_pyinstaller import nix_pyinstaller
 from sods_packages.imported.nix_pyinstaller_hooks_contrib import nix_pyinstaller_hooks_contrib
 from sods_packages.imported.nix_pyinstrument import nix_pyinstrument
@@ -24285,6 +24286,7 @@ from sods_packages.imported.nix_python_ironicclient import nix_python_ironicclie
 from sods_packages.imported.nix_python_json_logger import nix_python_json_logger
 from sods_packages.imported.nix_python_launcher import nix_python_launcher
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
+from sods_packages.imported.nix_python_linux_procfs import nix_python_linux_procfs
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_magnumclient import nix_python_magnumclient
@@ -29355,8 +29357,33 @@ from sods_packages.imported.nix_tukai import nix_tukai
 from sods_packages.imported.nix_tuleap_cli import nix_tuleap_cli
 from sods_packages.imported.nix_tulip import nix_tulip
 from sods_packages.imported.nix_tuliprox import nix_tuliprox
+from sods_packages.imported.nix_tumbler import nix_tumbler
+from sods_packages.imported.nix_tumiki_fighters import nix_tumiki_fighters
+from sods_packages.imported.nix_tun2proxy import nix_tun2proxy
+from sods_packages.imported.nix_tun2socks import nix_tun2socks
+from sods_packages.imported.nix_tuna import nix_tuna
+from sods_packages.imported.nix_tunctl import nix_tunctl
+from sods_packages.imported.nix_tuned import nix_tuned
+from sods_packages.imported.nix_tunefish import nix_tunefish
+from sods_packages.imported.nix_tuner import nix_tuner
+from sods_packages.imported.nix_tunnelgraf import nix_tunnelgraf
+from sods_packages.imported.nix_tunnelto import nix_tunnelto
+from sods_packages.imported.nix_tunnelx import nix_tunnelx
+from sods_packages.imported.nix_tuntox import nix_tuntox
+from sods_packages.imported.nix_tunwg import nix_tunwg
+from sods_packages.imported.nix_tup import nix_tup
 from sods_packages.imported.nix_tuple import nix_tuple
+from sods_packages.imported.nix_tuptime import nix_tuptime
+from sods_packages.imported.nix_turbo import nix_turbo
+from sods_packages.imported.nix_turbo_unwrapped import nix_turbo_unwrapped
+from sods_packages.imported.nix_turbocase import nix_turbocase
 from sods_packages.imported.nix_turbohtml import nix_turbohtml
+from sods_packages.imported.nix_turborepo_remote_cache import nix_turborepo_remote_cache
+from sods_packages.imported.nix_turbovnc import nix_turbovnc
+from sods_packages.imported.nix_turingdb import nix_turingdb
+from sods_packages.imported.nix_turingplus import nix_turingplus
+from sods_packages.imported.nix_turingplus_bootstrap import nix_turingplus_bootstrap
+from sods_packages.imported.nix_turn_rs import nix_turn_rs
 from sods_packages.imported.nix_turso import nix_turso
 from sods_packages.imported.nix_turtle import nix_turtle
 from sods_packages.imported.nix_twain import nix_twain
@@ -54125,6 +54152,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyhibp', nix_pyhibp),
   ('pyicu', nix_pyicu),
   ('pyinfra', nix_pyinfra),
+  ('pyinotify', nix_pyinotify),
   ('pyinstaller', nix_pyinstaller),
   ('pyinstaller-hooks-contrib', nix_pyinstaller_hooks_contrib),
   ('pyinstrument', nix_pyinstrument),
@@ -54339,6 +54367,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-json-logger', nix_python_json_logger),
   ('python-launcher', nix_python_launcher),
   ('python-ldap', nix_python_ldap),
+  ('python-linux-procfs', nix_python_linux_procfs),
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
   ('python-magnumclient', nix_python_magnumclient),
@@ -59409,8 +59438,33 @@ PACKAGES: Map[str, Package] = Map([
   ('tuleap-cli', nix_tuleap_cli),
   ('tulip', nix_tulip),
   ('tuliprox', nix_tuliprox),
+  ('tumbler', nix_tumbler),
+  ('tumiki-fighters', nix_tumiki_fighters),
+  ('tun2proxy', nix_tun2proxy),
+  ('tun2socks', nix_tun2socks),
+  ('tuna', nix_tuna),
+  ('tunctl', nix_tunctl),
+  ('tuned', nix_tuned),
+  ('tunefish', nix_tunefish),
+  ('tuner', nix_tuner),
+  ('tunnelgraf', nix_tunnelgraf),
+  ('tunnelto', nix_tunnelto),
+  ('tunnelx', nix_tunnelx),
+  ('tuntox', nix_tuntox),
+  ('tunwg', nix_tunwg),
+  ('tup', nix_tup),
   ('tuple', nix_tuple),
+  ('tuptime', nix_tuptime),
+  ('turbo', nix_turbo),
+  ('turbo-unwrapped', nix_turbo_unwrapped),
+  ('turbocase', nix_turbocase),
   ('turbohtml', nix_turbohtml),
+  ('turborepo-remote-cache', nix_turborepo_remote_cache),
+  ('turbovnc', nix_turbovnc),
+  ('turingdb', nix_turingdb),
+  ('turingplus', nix_turingplus),
+  ('turingplus-bootstrap', nix_turingplus_bootstrap),
+  ('turn-rs', nix_turn_rs),
   ('turso', nix_turso),
   ('turtle', nix_turtle),
   ('twain', nix_twain),
