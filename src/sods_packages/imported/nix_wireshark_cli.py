@@ -39,6 +39,19 @@ from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_audiofile import nix_audiofile
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_wireshark_cli = package(
   name='wireshark-cli',
@@ -88,6 +101,19 @@ nix_wireshark_cli = package(
     nix_python3,
     nix_nghttp3,
     nix_libxml2,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_audiofile,
+    nix_lerc,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_libtiff,
+    nix_cmake,
+    nix_libdeflate,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Powerful network protocol analyzer',

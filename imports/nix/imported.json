@@ -101018,6 +101018,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_latex2mathml"
   },
+  "latexcodec": {
+    "attr": "dependency:/nix/store/ws8zpi6kbz6sm3lqmy62zilwam6r0w30-python3.14-latexcodec-3.0.1.drv",
+    "module": "nix_latexcodec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latexcodec"
+  },
   "latexminted": {
     "attr": "latexminted",
     "module": "nix_latexminted",
@@ -134958,6 +134964,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pagefind_extended"
   },
+  "pagelabels": {
+    "attr": "dependency:/nix/store/y3qxnhif71xigy640m8ag7vb5i8nix34-python3.14-pagelabels-1.2.1.drv",
+    "module": "nix_pagelabels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pagelabels"
+  },
   "pagemon": {
     "attr": "pagemon",
     "module": "nix_pagemon",
@@ -145891,6 +145903,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pybreaker"
   },
+  "pybtex": {
+    "attr": "dependency:/nix/store/7jiw1my4gqsylxai34wwd4j8aw2jcsxl-python3.14-pybtex-0.26.1.drv",
+    "module": "nix_pybtex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pybtex"
+  },
   "pybugz": {
     "attr": "pybugz",
     "module": "nix_pybugz",
@@ -146595,6 +146613,12 @@
     "module": "nix_pynput",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pynput"
+  },
+  "pynvim": {
+    "attr": "dependency:/nix/store/9xb3scif7xhfq3njjbpmyhv3wgwgsx3r-python3.14-pynvim-0.6.0.drv",
+    "module": "nix_pynvim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pynvim"
   },
   "pyocd": {
     "attr": "pyocd",
@@ -154823,6 +154847,12 @@
     "module": "nix_rom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rom"
+  },
+  "roman": {
+    "attr": "dependency:/nix/store/h5dqg6fzj6z2cnhzhqishpdcx6g3l5x9-python3.14-roman-5.2.drv",
+    "module": "nix_roman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roman"
   },
   "roman-numerals": {
     "attr": "dependency:/nix/store/q4ryld7k86rncnjj5d0fyjqagvs32zr5-python3.14-roman-numerals-4.1.0.drv",
@@ -173368,6 +173398,150 @@
     "module": "nix_terminal_space_program",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_terminal_space_program"
+  },
+  "terminal-stocks": {
+    "attr": "terminal-stocks",
+    "module": "nix_terminal_stocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_stocks"
+  },
+  "terminal-toys": {
+    "attr": "terminal-toys",
+    "module": "nix_terminal_toys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_toys"
+  },
+  "terminal-typeracer": {
+    "attr": "terminal-typeracer",
+    "module": "nix_terminal_typeracer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminal_typeracer"
+  },
+  "terminalmap": {
+    "attr": "terminalmap",
+    "module": "nix_terminalmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminalmap"
+  },
+  "terminaltexteffects": {
+    "attr": "terminaltexteffects",
+    "module": "nix_terminaltexteffects",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminaltexteffects"
+  },
+  "terminator": {
+    "attr": "terminator",
+    "module": "nix_terminator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminator"
+  },
+  "termineter": {
+    "attr": "termineter",
+    "module": "nix_termineter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termineter"
+  },
+  "terminus": {
+    "attr": "terminus",
+    "module": "nix_terminus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminus"
+  },
+  "terminus-font": {
+    "attr": "terminus_font",
+    "module": "nix_terminus_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminus_font"
+  },
+  "terminus-font-ttf": {
+    "attr": "terminus_font_ttf",
+    "module": "nix_terminus_font_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminus_font_ttf"
+  },
+  "terminus-rs": {
+    "attr": "terminus-rs",
+    "module": "nix_terminus_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminus_rs"
+  },
+  "terminusdb": {
+    "attr": "terminusdb",
+    "module": "nix_terminusdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_terminusdb"
+  },
+  "termirs": {
+    "attr": "termirs",
+    "module": "nix_termirs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termirs"
+  },
+  "termius": {
+    "attr": "termius",
+    "module": "nix_termius",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termius"
+  },
+  "termpaint": {
+    "attr": "termpaint",
+    "module": "nix_termpaint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termpaint"
+  },
+  "termpdf.py": {
+    "attr": "termpdfpy",
+    "module": "nix_termpdf_py",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termpdf_py"
+  },
+  "termpicker": {
+    "attr": "termpicker",
+    "module": "nix_termpicker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termpicker"
+  },
+  "termscp": {
+    "attr": "termscp",
+    "module": "nix_termscp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termscp"
+  },
+  "termshark": {
+    "attr": "termshark",
+    "module": "nix_termshark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termshark"
+  },
+  "termshot": {
+    "attr": "termshot",
+    "module": "nix_termshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termshot"
+  },
+  "termsnap": {
+    "attr": "termsnap",
+    "module": "nix_termsnap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termsnap"
+  },
+  "termsonic": {
+    "attr": "termsonic",
+    "module": "nix_termsonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termsonic"
+  },
+  "termsvg": {
+    "attr": "termsvg",
+    "module": "nix_termsvg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termsvg"
+  },
+  "termsyn": {
+    "attr": "termsyn",
+    "module": "nix_termsyn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_termsyn"
   },
   "tesseract": {
     "attr": "dependency:/nix/store/4485y6v0dbkyn27hxnv1i2g98c6kg7y1-tesseract-5.5.5.drv",

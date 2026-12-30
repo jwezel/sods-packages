@@ -33,6 +33,9 @@ from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_tesseract import nix_tesseract
+from sods_packages.imported.nix_leptonica import nix_leptonica
+from sods_packages.imported.nix_swig import nix_swig
 
 nix_mupdf = package(
   name='mupdf',
@@ -75,6 +78,9 @@ nix_mupdf = package(
     nix_libxrender,
     nix_xorgproto,
     nix_libxfixes,
+    nix_tesseract,
+    nix_leptonica,
+    nix_swig,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight PDF, XPS, and E-book viewer and toolkit written in portable C',

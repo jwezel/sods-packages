@@ -16513,6 +16513,7 @@ from sods_packages.imported.nix_laszip_0_3_0 import nix_laszip_0_3_0
 from sods_packages.imported.nix_laszip_2_2_0 import nix_laszip_2_2_0
 from sods_packages.imported.nix_latex2html import nix_latex2html
 from sods_packages.imported.nix_latex2mathml import nix_latex2mathml
+from sods_packages.imported.nix_latexcodec import nix_latexcodec
 from sods_packages.imported.nix_latexminted import nix_latexminted
 from sods_packages.imported.nix_latexml_oxide import nix_latexml_oxide
 from sods_packages.imported.nix_latexrun import nix_latexrun
@@ -21983,6 +21984,7 @@ from sods_packages.imported.nix_paf import nix_paf
 from sods_packages.imported.nix_page import nix_page
 from sods_packages.imported.nix_pageedit import nix_pageedit
 from sods_packages.imported.nix_pagefind_extended import nix_pagefind_extended
+from sods_packages.imported.nix_pagelabels import nix_pagelabels
 from sods_packages.imported.nix_pagemon import nix_pagemon
 from sods_packages.imported.nix_paginate import nix_paginate
 from sods_packages.imported.nix_paging_calculator import nix_paging_calculator
@@ -23767,6 +23769,7 @@ from sods_packages.imported.nix_pybind11_protobuf import nix_pybind11_protobuf
 from sods_packages.imported.nix_pybind11_stubgen import nix_pybind11_stubgen
 from sods_packages.imported.nix_pybluez import nix_pybluez
 from sods_packages.imported.nix_pybreaker import nix_pybreaker
+from sods_packages.imported.nix_pybtex import nix_pybtex
 from sods_packages.imported.nix_pybugz import nix_pybugz
 from sods_packages.imported.nix_pycairo import nix_pycairo
 from sods_packages.imported.nix_pycaption import nix_pycaption
@@ -23884,6 +23887,7 @@ from sods_packages.imported.nix_pynetbox import nix_pynetbox
 from sods_packages.imported.nix_pynitrokey import nix_pynitrokey
 from sods_packages.imported.nix_pynng import nix_pynng
 from sods_packages.imported.nix_pynput import nix_pynput
+from sods_packages.imported.nix_pynvim import nix_pynvim
 from sods_packages.imported.nix_pyocd import nix_pyocd
 from sods_packages.imported.nix_pyodbc import nix_pyodbc
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
@@ -25226,6 +25230,7 @@ from sods_packages.imported.nix_rolespec import nix_rolespec
 from sods_packages.imported.nix_rolldown import nix_rolldown
 from sods_packages.imported.nix_rollo_printer import nix_rollo_printer
 from sods_packages.imported.nix_rom import nix_rom
+from sods_packages.imported.nix_roman import nix_roman
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_romm import nix_romm
@@ -28240,6 +28245,30 @@ from sods_packages.imported.nix_terminal_progress_bar import nix_terminal_progre
 from sods_packages.imported.nix_terminal_rain_lightning import nix_terminal_rain_lightning
 from sods_packages.imported.nix_terminal_size import nix_terminal_size
 from sods_packages.imported.nix_terminal_space_program import nix_terminal_space_program
+from sods_packages.imported.nix_terminal_stocks import nix_terminal_stocks
+from sods_packages.imported.nix_terminal_toys import nix_terminal_toys
+from sods_packages.imported.nix_terminal_typeracer import nix_terminal_typeracer
+from sods_packages.imported.nix_terminalmap import nix_terminalmap
+from sods_packages.imported.nix_terminaltexteffects import nix_terminaltexteffects
+from sods_packages.imported.nix_terminator import nix_terminator
+from sods_packages.imported.nix_termineter import nix_termineter
+from sods_packages.imported.nix_terminus import nix_terminus
+from sods_packages.imported.nix_terminus_font import nix_terminus_font
+from sods_packages.imported.nix_terminus_font_ttf import nix_terminus_font_ttf
+from sods_packages.imported.nix_terminus_rs import nix_terminus_rs
+from sods_packages.imported.nix_terminusdb import nix_terminusdb
+from sods_packages.imported.nix_termirs import nix_termirs
+from sods_packages.imported.nix_termius import nix_termius
+from sods_packages.imported.nix_termpaint import nix_termpaint
+from sods_packages.imported.nix_termpdf_py import nix_termpdf_py
+from sods_packages.imported.nix_termpicker import nix_termpicker
+from sods_packages.imported.nix_termscp import nix_termscp
+from sods_packages.imported.nix_termshark import nix_termshark
+from sods_packages.imported.nix_termshot import nix_termshot
+from sods_packages.imported.nix_termsnap import nix_termsnap
+from sods_packages.imported.nix_termsonic import nix_termsonic
+from sods_packages.imported.nix_termsvg import nix_termsvg
+from sods_packages.imported.nix_termsyn import nix_termsyn
 from sods_packages.imported.nix_tesseract import nix_tesseract
 from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
@@ -45662,6 +45691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('laszip-2.2.0', nix_laszip_2_2_0),
   ('latex2html', nix_latex2html),
   ('latex2mathml', nix_latex2mathml),
+  ('latexcodec', nix_latexcodec),
   ('latexminted', nix_latexminted),
   ('latexml-oxide', nix_latexml_oxide),
   ('latexrun', nix_latexrun),
@@ -51132,6 +51162,7 @@ PACKAGES: Map[str, Package] = Map([
   ('page', nix_page),
   ('pageedit', nix_pageedit),
   ('pagefind-extended', nix_pagefind_extended),
+  ('pagelabels', nix_pagelabels),
   ('pagemon', nix_pagemon),
   ('paginate', nix_paginate),
   ('paging-calculator', nix_paging_calculator),
@@ -52916,6 +52947,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pybind11-stubgen', nix_pybind11_stubgen),
   ('pybluez', nix_pybluez),
   ('pybreaker', nix_pybreaker),
+  ('pybtex', nix_pybtex),
   ('pybugz', nix_pybugz),
   ('pycairo', nix_pycairo),
   ('pycaption', nix_pycaption),
@@ -53033,6 +53065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pynitrokey', nix_pynitrokey),
   ('pynng', nix_pynng),
   ('pynput', nix_pynput),
+  ('pynvim', nix_pynvim),
   ('pyocd', nix_pyocd),
   ('pyodbc', nix_pyodbc),
   ('pyopengl', nix_pyopengl),
@@ -54375,6 +54408,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rolldown', nix_rolldown),
   ('rollo-printer', nix_rollo_printer),
   ('rom', nix_rom),
+  ('roman', nix_roman),
   ('roman-numerals', nix_roman_numerals),
   ('romkatv_libgit2', nix_romkatv_libgit2),
   ('romm', nix_romm),
@@ -57389,6 +57423,30 @@ PACKAGES: Map[str, Package] = Map([
   ('terminal-rain-lightning', nix_terminal_rain_lightning),
   ('terminal-size', nix_terminal_size),
   ('terminal-space-program', nix_terminal_space_program),
+  ('terminal-stocks', nix_terminal_stocks),
+  ('terminal-toys', nix_terminal_toys),
+  ('terminal-typeracer', nix_terminal_typeracer),
+  ('terminalmap', nix_terminalmap),
+  ('terminaltexteffects', nix_terminaltexteffects),
+  ('terminator', nix_terminator),
+  ('termineter', nix_termineter),
+  ('terminus', nix_terminus),
+  ('terminus-font', nix_terminus_font),
+  ('terminus-font-ttf', nix_terminus_font_ttf),
+  ('terminus-rs', nix_terminus_rs),
+  ('terminusdb', nix_terminusdb),
+  ('termirs', nix_termirs),
+  ('termius', nix_termius),
+  ('termpaint', nix_termpaint),
+  ('termpdf.py', nix_termpdf_py),
+  ('termpicker', nix_termpicker),
+  ('termscp', nix_termscp),
+  ('termshark', nix_termshark),
+  ('termshot', nix_termshot),
+  ('termsnap', nix_termsnap),
+  ('termsonic', nix_termsonic),
+  ('termsvg', nix_termsvg),
+  ('termsyn', nix_termsyn),
   ('tesseract', nix_tesseract),
   ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),
