@@ -28967,6 +28967,7 @@ from sods_packages.imported.nix_tomb import nix_tomb
 from sods_packages.imported.nix_tombi import nix_tombi
 from sods_packages.imported.nix_tombl import nix_tombl
 from sods_packages.imported.nix_tomboy_ng import nix_tomboy_ng
+from sods_packages.imported.nix_tomcat_mysql_jdbc import nix_tomcat_mysql_jdbc
 from sods_packages.imported.nix_tomcat_native import nix_tomcat_native
 from sods_packages.imported.nix_tome2 import nix_tome2
 from sods_packages.imported.nix_tome4 import nix_tome4
@@ -58876,6 +58877,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tombi', nix_tombi),
   ('tombl', nix_tombl),
   ('tomboy-ng', nix_tomboy_ng),
+  ('tomcat-mysql-jdbc', nix_tomcat_mysql_jdbc),
   ('tomcat-native', nix_tomcat_native),
   ('tome2', nix_tome2),
   ('tome4', nix_tome4),
