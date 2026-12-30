@@ -10,6 +10,8 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_spdlog import nix_spdlog
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_wasmedge = package(
   name='wasmedge',
@@ -29,6 +31,8 @@ nix_wasmedge = package(
     nix_libxml2,
     nix_libffi,
     nix_spdlog,
+    nix_fmt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications',

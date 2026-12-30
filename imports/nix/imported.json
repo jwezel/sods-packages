@@ -189569,18 +189569,72 @@
   "wasm-bindgen-cli": {
     "aliases": [
       "wasm-bindgen-cli_0_2_100",
-      "wasm-bindgen-cli_0_2_104"
+      "wasm-bindgen-cli_0_2_104",
+      "wasm-bindgen-cli_0_2_105",
+      "wasm-bindgen-cli_0_2_106",
+      "wasm-bindgen-cli_0_2_108",
+      "wasm-bindgen-cli_0_2_114",
+      "wasm-bindgen-cli_0_2_117",
+      "wasm-bindgen-cli_0_2_118",
+      "wasm-bindgen-cli_0_2_120",
+      "wasm-bindgen-cli_0_2_121",
+      "wasm-bindgen-cli_0_2_122",
+      "wasm-bindgen-cli_0_2_125",
+      "wasm-bindgen-cli_0_2_126",
+      "wasm-bindgen-cli_0_2_127",
+      "wasm-bindgen-cli_0_2_128",
+      "wasm-bindgen-cli_0_2_129",
+      "wasm-bindgen-cli_0_2_130",
+      "wasm-bindgen-cli_0_2_93",
+      "wasm-bindgen-cli_0_2_95",
+      "wasm-bindgen-cli_0_2_99"
     ],
     "attr": "wasm-bindgen-cli",
     "module": "nix_wasm_bindgen_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wasm_bindgen_cli"
   },
+  "wasm-component-ld": {
+    "attr": "wasm-component-ld",
+    "module": "nix_wasm_component_ld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_component_ld"
+  },
+  "wasm-language-tools": {
+    "attr": "wasm-language-tools",
+    "module": "nix_wasm_language_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_language_tools"
+  },
+  "wasm-pack": {
+    "attr": "wasm-pack",
+    "module": "nix_wasm_pack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_pack"
+  },
+  "wasm-text-gen": {
+    "attr": "wasm-text-gen",
+    "module": "nix_wasm_text_gen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_text_gen"
+  },
+  "wasm-tools": {
+    "attr": "wasm-tools",
+    "module": "nix_wasm_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasm_tools"
+  },
   "wasmedge": {
-    "attr": "dependency:/nix/store/nal4fggs7w92qwiq9rwbhj7w7gg0cis6-wasmedge-0.18.1.drv",
+    "attr": "wasmedge",
     "module": "nix_wasmedge",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wasmedge"
+  },
+  "wasmer": {
+    "attr": "wasmer",
+    "module": "nix_wasmer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wasmer"
   },
   "wassima": {
     "attr": "dependency:/nix/store/bqlx9rikp1dixr2q8zpw1845whk8fxd0-python3.14-wassima-2.1.5.drv",

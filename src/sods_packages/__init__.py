@@ -30885,7 +30885,13 @@ from sods_packages.imported.nix_warzone2100 import nix_warzone2100
 from sods_packages.imported.nix_wash_cli import nix_wash_cli
 from sods_packages.imported.nix_wasm import nix_wasm
 from sods_packages.imported.nix_wasm_bindgen_cli import nix_wasm_bindgen_cli
+from sods_packages.imported.nix_wasm_component_ld import nix_wasm_component_ld
+from sods_packages.imported.nix_wasm_language_tools import nix_wasm_language_tools
+from sods_packages.imported.nix_wasm_pack import nix_wasm_pack
+from sods_packages.imported.nix_wasm_text_gen import nix_wasm_text_gen
+from sods_packages.imported.nix_wasm_tools import nix_wasm_tools
 from sods_packages.imported.nix_wasmedge import nix_wasmedge
+from sods_packages.imported.nix_wasmer import nix_wasmer
 from sods_packages.imported.nix_wassima import nix_wassima
 from sods_packages.imported.nix_watchdog import nix_watchdog
 from sods_packages.imported.nix_watcher import nix_watcher
@@ -62159,7 +62165,13 @@ PACKAGES: Map[str, Package] = Map([
   ('wash-cli', nix_wash_cli),
   ('wasm', nix_wasm),
   ('wasm-bindgen-cli', nix_wasm_bindgen_cli),
+  ('wasm-component-ld', nix_wasm_component_ld),
+  ('wasm-language-tools', nix_wasm_language_tools),
+  ('wasm-pack', nix_wasm_pack),
+  ('wasm-text-gen', nix_wasm_text_gen),
+  ('wasm-tools', nix_wasm_tools),
   ('wasmedge', nix_wasmedge),
+  ('wasmer', nix_wasmer),
   ('wassima', nix_wassima),
   ('watchdog', nix_watchdog),
   ('watcher', nix_watcher),
