@@ -5707,6 +5707,7 @@ from sods_packages.imported.nix_aseprite import nix_aseprite
 from sods_packages.imported.nix_aseq2json import nix_aseq2json
 from sods_packages.imported.nix_asfa import nix_asfa
 from sods_packages.imported.nix_asgi_lifespan import nix_asgi_lifespan
+from sods_packages.imported.nix_asgineer import nix_asgineer
 from sods_packages.imported.nix_asgiref import nix_asgiref
 from sods_packages.imported.nix_asha_pipewire_sink import nix_asha_pipewire_sink
 from sods_packages.imported.nix_ashell import nix_ashell
@@ -15174,6 +15175,7 @@ from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_ipset import nix_ipset
 from sods_packages.imported.nix_ipsw import nix_ipsw
 from sods_packages.imported.nix_iptables import nix_iptables
+from sods_packages.imported.nix_iptools import nix_iptools
 from sods_packages.imported.nix_iptraf_ng import nix_iptraf_ng
 from sods_packages.imported.nix_iptsd import nix_iptsd
 from sods_packages.imported.nix_iptstate import nix_iptstate
@@ -15264,6 +15266,7 @@ from sods_packages.imported.nix_itch_dl import nix_itch_dl
 from sods_packages.imported.nix_itchiodl import nix_itchiodl
 from sods_packages.imported.nix_itd import nix_itd
 from sods_packages.imported.nix_ite_backlight import nix_ite_backlight
+from sods_packages.imported.nix_itemdb import nix_itemdb
 from sods_packages.imported.nix_iter import nix_iter
 from sods_packages.imported.nix_iterable_io import nix_iterable_io
 from sods_packages.imported.nix_itgmania import nix_itgmania
@@ -23604,6 +23607,7 @@ from sods_packages.imported.nix_psb_status import nix_psb_status
 from sods_packages.imported.nix_psc_package_simple import nix_psc_package_simple
 from sods_packages.imported.nix_pscale import nix_pscale
 from sods_packages.imported.nix_pscircle import nix_pscircle
+from sods_packages.imported.nix_pscript import nix_pscript
 from sods_packages.imported.nix_pseudo import nix_pseudo
 from sods_packages.imported.nix_psftools import nix_psftools
 from sods_packages.imported.nix_pshash import nix_pshash
@@ -28594,10 +28598,30 @@ from sods_packages.imported.nix_times_newer_roman import nix_times_newer_roman
 from sods_packages.imported.nix_timescaledb_parallel_copy import nix_timescaledb_parallel_copy
 from sods_packages.imported.nix_timescaledb_tune import nix_timescaledb_tune
 from sods_packages.imported.nix_timeshift import nix_timeshift
+from sods_packages.imported.nix_timetagger import nix_timetagger
+from sods_packages.imported.nix_timetagger_cli import nix_timetagger_cli
+from sods_packages.imported.nix_timeular import nix_timeular
+from sods_packages.imported.nix_timew_sync_client import nix_timew_sync_client
+from sods_packages.imported.nix_timew_sync_server import nix_timew_sync_server
+from sods_packages.imported.nix_timewall import nix_timewall
+from sods_packages.imported.nix_timewarrior import nix_timewarrior
 from sods_packages.imported.nix_timezone import nix_timezone
 from sods_packages.imported.nix_timezone_olson import nix_timezone_olson
 from sods_packages.imported.nix_timezone_series import nix_timezone_series
+from sods_packages.imported.nix_timg import nix_timg
 from sods_packages.imported.nix_timidity import nix_timidity
+from sods_packages.imported.nix_timoni import nix_timoni
+from sods_packages.imported.nix_timr_tui import nix_timr_tui
+from sods_packages.imported.nix_tinc import nix_tinc
+from sods_packages.imported.nix_tinfoil_cli import nix_tinfoil_cli
+from sods_packages.imported.nix_ting import nix_ting
+from sods_packages.imported.nix_tini import nix_tini
+from sods_packages.imported.nix_tint import nix_tint
+from sods_packages.imported.nix_tint2 import nix_tint2
+from sods_packages.imported.nix_tintin import nix_tintin
+from sods_packages.imported.nix_tinty import nix_tinty
+from sods_packages.imported.nix_tiny import nix_tiny
+from sods_packages.imported.nix_tiny_cuda_nn import nix_tiny_cuda_nn
 from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
 from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
 from sods_packages.imported.nix_tinyasr import nix_tinyasr
@@ -35120,6 +35144,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aseq2json', nix_aseq2json),
   ('asfa', nix_asfa),
   ('asgi-lifespan', nix_asgi_lifespan),
+  ('asgineer', nix_asgineer),
   ('asgiref', nix_asgiref),
   ('asha-pipewire-sink', nix_asha_pipewire_sink),
   ('ashell', nix_ashell),
@@ -44587,6 +44612,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipset', nix_ipset),
   ('ipsw', nix_ipsw),
   ('iptables', nix_iptables),
+  ('iptools', nix_iptools),
   ('iptraf-ng', nix_iptraf_ng),
   ('iptsd', nix_iptsd),
   ('iptstate', nix_iptstate),
@@ -44677,6 +44703,7 @@ PACKAGES: Map[str, Package] = Map([
   ('itchiodl', nix_itchiodl),
   ('itd', nix_itd),
   ('ite-backlight', nix_ite_backlight),
+  ('itemdb', nix_itemdb),
   ('iter', nix_iter),
   ('iterable-io', nix_iterable_io),
   ('itgmania', nix_itgmania),
@@ -53017,6 +53044,7 @@ PACKAGES: Map[str, Package] = Map([
   ('psc-package-simple', nix_psc_package_simple),
   ('pscale', nix_pscale),
   ('pscircle', nix_pscircle),
+  ('pscript', nix_pscript),
   ('pseudo', nix_pseudo),
   ('psftools', nix_psftools),
   ('pshash', nix_pshash),
@@ -58007,10 +58035,30 @@ PACKAGES: Map[str, Package] = Map([
   ('timescaledb-parallel-copy', nix_timescaledb_parallel_copy),
   ('timescaledb-tune', nix_timescaledb_tune),
   ('timeshift', nix_timeshift),
+  ('timetagger', nix_timetagger),
+  ('timetagger_cli', nix_timetagger_cli),
+  ('timeular', nix_timeular),
+  ('timew-sync-client', nix_timew_sync_client),
+  ('timew-sync-server', nix_timew_sync_server),
+  ('timewall', nix_timewall),
+  ('timewarrior', nix_timewarrior),
   ('timezone', nix_timezone),
   ('timezone-olson', nix_timezone_olson),
   ('timezone-series', nix_timezone_series),
+  ('timg', nix_timg),
   ('timidity', nix_timidity),
+  ('timoni', nix_timoni),
+  ('timr-tui', nix_timr_tui),
+  ('tinc', nix_tinc),
+  ('tinfoil-cli', nix_tinfoil_cli),
+  ('ting', nix_ting),
+  ('tini', nix_tini),
+  ('tint', nix_tint),
+  ('tint2', nix_tint2),
+  ('tintin', nix_tintin),
+  ('tinty', nix_tinty),
+  ('tiny', nix_tiny),
+  ('tiny-cuda-nn', nix_tiny_cuda_nn),
   ('tiny-proxy', nix_tiny_proxy),
   ('tiny_httpd', nix_tiny_httpd),
   ('tinyasr', nix_tinyasr),

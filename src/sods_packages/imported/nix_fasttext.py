@@ -4,6 +4,12 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_fasttext = package(
   name='fasttext',
@@ -16,6 +22,14 @@ nix_fasttext = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_numpy,
+    nix_pybind11,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Library for text classification and representation learning',
   home_page='https://fasttext.cc/',

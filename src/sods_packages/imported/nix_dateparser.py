@@ -20,6 +20,28 @@ from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_langdetect import nix_langdetect
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_pymeeus import nix_pymeeus
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_w3lib import nix_w3lib
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_smmap import nix_smmap
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_gitdb import nix_gitdb
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_cssselect import nix_cssselect
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_dateparser = package(
   name='dateparser',
@@ -50,6 +72,28 @@ nix_dateparser = package(
     nix_langdetect,
     nix_requests,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_ruamel_yaml_clib,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_pymeeus,
+    nix_wheel,
+    nix_iniconfig,
+    nix_w3lib,
+    nix_lxml,
+    nix_installer,
+    nix_ruamel_base,
+    nix_urllib3,
+    nix_smmap,
+    nix_jmespath,
+    nix_gitdb,
+    nix_pytest,
+    nix_cssselect,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Date parsing library designed to parse dates from HTML pages',

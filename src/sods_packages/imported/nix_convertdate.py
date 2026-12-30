@@ -8,6 +8,13 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pymeeus import nix_pymeeus
 from sods_packages.imported.nix_pytz import nix_pytz
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_convertdate = package(
   name='convertdate',
@@ -26,6 +33,13 @@ nix_convertdate = package(
     nix_pymeeus,
     nix_pytz,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Utils for converting between date formats and calculating holidays',

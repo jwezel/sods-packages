@@ -34399,6 +34399,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asgi_lifespan"
   },
+  "asgineer": {
+    "attr": "dependency:/nix/store/r7xsmk5cw3j0nnb8bkm6yar5lyag3df9-python3.14-asgineer-0.9.5.drv",
+    "module": "nix_asgineer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asgineer"
+  },
   "asgiref": {
     "attr": "dependency:/nix/store/3134pr4ycmvmzzfpclj41h6v9c4i2jad-python3.14-asgiref-3.13.0.drv",
     "module": "nix_asgiref",
@@ -92787,6 +92793,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iptables"
   },
+  "iptools": {
+    "attr": "dependency:/nix/store/19mcyvaf3cyzxx0hqg8nxhxn0dcmr0zh-python3.14-iptools-0.7.0.drv",
+    "module": "nix_iptools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iptools"
+  },
   "iptraf-ng": {
     "attr": "iptraf-ng",
     "module": "nix_iptraf_ng",
@@ -93343,6 +93355,12 @@
     "module": "nix_ite_backlight",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ite_backlight"
+  },
+  "itemdb": {
+    "attr": "dependency:/nix/store/hlqpjrhzh4dqpya2rm8xksqhdpnz71qp-python3.14-itemdb-1.3.0.drv",
+    "module": "nix_itemdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_itemdb"
   },
   "iter": {
     "attr": "dependency:/nix/store/mi0jgmndwh9mahil6shhi8v89wsncpra-ocaml4.14.5-iter-1.9.drv",
@@ -144895,6 +144913,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pscircle"
   },
+  "pscript": {
+    "attr": "dependency:/nix/store/0ik9qjgz2v8p49h5dxx4ss2dgz3sbhw9-python3.14-pscript-0.8.0.drv",
+    "module": "nix_pscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pscript"
+  },
   "pseudo": {
     "attr": "pseudo",
     "module": "nix_pseudo",
@@ -175526,12 +175550,55 @@
   },
   "timeshift": {
     "aliases": [
-      "timeshift-minimal"
+      "timeshift-minimal",
+      "timeshift-unwrapped"
     ],
     "attr": "timeshift",
     "module": "nix_timeshift",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_timeshift"
+  },
+  "timetagger": {
+    "attr": "timetagger",
+    "module": "nix_timetagger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timetagger"
+  },
+  "timetagger_cli": {
+    "attr": "timetagger_cli",
+    "module": "nix_timetagger_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timetagger_cli"
+  },
+  "timeular": {
+    "attr": "timeular",
+    "module": "nix_timeular",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timeular"
+  },
+  "timew-sync-client": {
+    "attr": "timew-sync-client",
+    "module": "nix_timew_sync_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timew_sync_client"
+  },
+  "timew-sync-server": {
+    "attr": "timew-sync-server",
+    "module": "nix_timew_sync_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timew_sync_server"
+  },
+  "timewall": {
+    "attr": "timewall",
+    "module": "nix_timewall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timewall"
+  },
+  "timewarrior": {
+    "attr": "timewarrior",
+    "module": "nix_timewarrior",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timewarrior"
   },
   "timezone": {
     "attr": "dependency:/nix/store/yxdphc78aj54bvzzwhpliwa3lk1khcl0-ocaml5.5.2-timezone-0.17.0.drv",
@@ -175551,11 +175618,92 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_timezone_series"
   },
+  "timg": {
+    "attr": "timg",
+    "module": "nix_timg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timg"
+  },
   "timidity": {
-    "attr": "dependency:/nix/store/kijnqjafv9wfh5ws2nibrljysnlc6i7j-timidity-2.15.0.drv",
+    "attr": "timidity",
     "module": "nix_timidity",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_timidity"
+  },
+  "timoni": {
+    "attr": "timoni",
+    "module": "nix_timoni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timoni"
+  },
+  "timr-tui": {
+    "attr": "timr-tui",
+    "module": "nix_timr_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_timr_tui"
+  },
+  "tinc": {
+    "aliases": [
+      "tinc_pre"
+    ],
+    "attr": "tinc",
+    "module": "nix_tinc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinc"
+  },
+  "tinfoil-cli": {
+    "attr": "tinfoil-cli",
+    "module": "nix_tinfoil_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinfoil_cli"
+  },
+  "ting": {
+    "attr": "ting",
+    "module": "nix_ting",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ting"
+  },
+  "tini": {
+    "attr": "tini",
+    "module": "nix_tini",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tini"
+  },
+  "tint": {
+    "attr": "tint",
+    "module": "nix_tint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tint"
+  },
+  "tint2": {
+    "attr": "tint2",
+    "module": "nix_tint2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tint2"
+  },
+  "tintin": {
+    "attr": "tintin",
+    "module": "nix_tintin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tintin"
+  },
+  "tinty": {
+    "attr": "tinty",
+    "module": "nix_tinty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinty"
+  },
+  "tiny": {
+    "attr": "tiny",
+    "module": "nix_tiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiny"
+  },
+  "tiny-cuda-nn": {
+    "attr": "tiny-cuda-nn",
+    "module": "nix_tiny_cuda_nn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiny_cuda_nn"
   },
   "tiny-proxy": {
     "attr": "dependency:/nix/store/9cs436lpsh1v6w0hkwwj79sam0apv3c5-python3.14-tiny-proxy-0.2.1.drv",

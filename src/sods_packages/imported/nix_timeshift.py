@@ -55,6 +55,15 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_help2man import nix_help2man
+from sods_packages.imported.nix_libgee import nix_libgee
+from sods_packages.imported.nix_xapp import nix_xapp
+from sods_packages.imported.nix_vte import nix_vte
+from sods_packages.imported.nix_json_glib import nix_json_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_timeshift = package(
   name='timeshift',
@@ -121,6 +130,15 @@ nix_timeshift = package(
     nix_libjpeg_turbo,
     xz,
     nix_libxinerama,
+    nix_help2man,
+    nix_libgee,
+    nix_xapp,
+    nix_vte,
+    nix_json_glib,
+    nix_meson,
+    nix_vala,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='System restore tool for Linux',
