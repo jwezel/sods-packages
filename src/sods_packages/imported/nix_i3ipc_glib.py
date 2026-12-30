@@ -10,6 +10,14 @@ from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods.pkgs import which
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_i3ipc_glib = package(
   name='i3ipc-glib',
@@ -30,6 +38,14 @@ nix_i3ipc_glib = package(
     nix_json_glib,
     nix_gtk_doc,
     which,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_glib,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C interface library to i3wm',

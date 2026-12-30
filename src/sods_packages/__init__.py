@@ -31809,8 +31809,29 @@ from sods_packages.imported.nix_xf86_video_vbox import nix_xf86_video_vbox
 from sods_packages.imported.nix_xf86_video_vesa import nix_xf86_video_vesa
 from sods_packages.imported.nix_xf86_video_vmware import nix_xf86_video_vmware
 from sods_packages.imported.nix_xf86_video_voodoo import nix_xf86_video_voodoo
+from sods_packages.imported.nix_xfburn import nix_xfburn
+from sods_packages.imported.nix_xfce4_alsa_plugin import nix_xfce4_alsa_plugin
+from sods_packages.imported.nix_xfce4_appfinder import nix_xfce4_appfinder
+from sods_packages.imported.nix_xfce4_battery_plugin import nix_xfce4_battery_plugin
+from sods_packages.imported.nix_xfce4_clipman_plugin import nix_xfce4_clipman_plugin
+from sods_packages.imported.nix_xfce4_cpufreq_plugin import nix_xfce4_cpufreq_plugin
+from sods_packages.imported.nix_xfce4_cpugraph_plugin import nix_xfce4_cpugraph_plugin
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
+from sods_packages.imported.nix_xfce4_dict import nix_xfce4_dict
+from sods_packages.imported.nix_xfce4_dockbarx_plugin import nix_xfce4_dockbarx_plugin
+from sods_packages.imported.nix_xfce4_docklike_plugin import nix_xfce4_docklike_plugin
+from sods_packages.imported.nix_xfce4_eyes_plugin import nix_xfce4_eyes_plugin
+from sods_packages.imported.nix_xfce4_fsguard_plugin import nix_xfce4_fsguard_plugin
+from sods_packages.imported.nix_xfce4_genmon_plugin import nix_xfce4_genmon_plugin
+from sods_packages.imported.nix_xfce4_i3_workspaces_plugin import nix_xfce4_i3_workspaces_plugin
+from sods_packages.imported.nix_xfce4_icon_theme import nix_xfce4_icon_theme
+from sods_packages.imported.nix_xfce4_mailwatch_plugin import nix_xfce4_mailwatch_plugin
+from sods_packages.imported.nix_xfce4_mpc_plugin import nix_xfce4_mpc_plugin
+from sods_packages.imported.nix_xfce4_netload_plugin import nix_xfce4_netload_plugin
+from sods_packages.imported.nix_xfce4_notes_plugin import nix_xfce4_notes_plugin
+from sods_packages.imported.nix_xfce4_notifyd import nix_xfce4_notifyd
 from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
+from sods_packages.imported.nix_xfce4_panel_profiles import nix_xfce4_panel_profiles
 from sods_packages.imported.nix_xfconf import nix_xfconf
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
 from sods_packages.imported.nix_xgandalf import nix_xgandalf
@@ -63866,8 +63887,29 @@ PACKAGES: Map[str, Package] = Map([
   ('xf86-video-vesa', nix_xf86_video_vesa),
   ('xf86-video-vmware', nix_xf86_video_vmware),
   ('xf86-video-voodoo', nix_xf86_video_voodoo),
+  ('xfburn', nix_xfburn),
+  ('xfce4-alsa-plugin', nix_xfce4_alsa_plugin),
+  ('xfce4-appfinder', nix_xfce4_appfinder),
+  ('xfce4-battery-plugin', nix_xfce4_battery_plugin),
+  ('xfce4-clipman-plugin', nix_xfce4_clipman_plugin),
+  ('xfce4-cpufreq-plugin', nix_xfce4_cpufreq_plugin),
+  ('xfce4-cpugraph-plugin', nix_xfce4_cpugraph_plugin),
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
+  ('xfce4-dict', nix_xfce4_dict),
+  ('xfce4-dockbarx-plugin', nix_xfce4_dockbarx_plugin),
+  ('xfce4-docklike-plugin', nix_xfce4_docklike_plugin),
+  ('xfce4-eyes-plugin', nix_xfce4_eyes_plugin),
+  ('xfce4-fsguard-plugin', nix_xfce4_fsguard_plugin),
+  ('xfce4-genmon-plugin', nix_xfce4_genmon_plugin),
+  ('xfce4-i3-workspaces-plugin', nix_xfce4_i3_workspaces_plugin),
+  ('xfce4-icon-theme', nix_xfce4_icon_theme),
+  ('xfce4-mailwatch-plugin', nix_xfce4_mailwatch_plugin),
+  ('xfce4-mpc-plugin', nix_xfce4_mpc_plugin),
+  ('xfce4-netload-plugin', nix_xfce4_netload_plugin),
+  ('xfce4-notes-plugin', nix_xfce4_notes_plugin),
+  ('xfce4-notifyd', nix_xfce4_notifyd),
   ('xfce4-panel', nix_xfce4_panel),
+  ('xfce4-panel-profiles', nix_xfce4_panel_profiles),
   ('xfconf', nix_xfconf),
   ('xfsprogs', nix_xfsprogs),
   ('xgandalf', nix_xgandalf),

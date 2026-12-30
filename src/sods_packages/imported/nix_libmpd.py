@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libmpd = package(
   name='libmpd',
@@ -21,6 +23,8 @@ nix_libmpd = package(
   inputs=(
     nix_doxygen,
     nix_glib,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Higher level access to MPD functions',

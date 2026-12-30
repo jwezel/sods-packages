@@ -69480,6 +69480,9 @@
     "variable": "nix_exiv2"
   },
   "exo": {
+    "aliases": [
+      "xfce4-exo"
+    ],
     "attr": "exo",
     "module": "nix_exo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -195395,22 +195398,151 @@
     "variable": "nix_xf86_video_vmware"
   },
   "xf86-video-voodoo": {
+    "aliases": [
+      "xf86videovoodoo"
+    ],
     "attr": "xf86-video-voodoo",
     "module": "nix_xf86_video_voodoo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_voodoo"
   },
+  "xfburn": {
+    "attr": "xfburn",
+    "module": "nix_xfburn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfburn"
+  },
+  "xfce4-alsa-plugin": {
+    "attr": "xfce4-alsa-plugin",
+    "module": "nix_xfce4_alsa_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_alsa_plugin"
+  },
+  "xfce4-appfinder": {
+    "attr": "xfce4-appfinder",
+    "module": "nix_xfce4_appfinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_appfinder"
+  },
+  "xfce4-battery-plugin": {
+    "attr": "xfce4-battery-plugin",
+    "module": "nix_xfce4_battery_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_battery_plugin"
+  },
+  "xfce4-clipman-plugin": {
+    "attr": "xfce4-clipman-plugin",
+    "module": "nix_xfce4_clipman_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_clipman_plugin"
+  },
+  "xfce4-cpufreq-plugin": {
+    "attr": "xfce4-cpufreq-plugin",
+    "module": "nix_xfce4_cpufreq_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_cpufreq_plugin"
+  },
+  "xfce4-cpugraph-plugin": {
+    "attr": "xfce4-cpugraph-plugin",
+    "module": "nix_xfce4_cpugraph_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_cpugraph_plugin"
+  },
   "xfce4-dev-tools": {
-    "attr": "dependency:/nix/store/ck5ar3bhbh0z2kr4dy4ava2f3xf5d2cp-xfce4-dev-tools-4.20.0.drv",
+    "attr": "xfce4-dev-tools",
     "module": "nix_xfce4_dev_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xfce4_dev_tools"
   },
+  "xfce4-dict": {
+    "attr": "xfce4-dict",
+    "module": "nix_xfce4_dict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_dict"
+  },
+  "xfce4-dockbarx-plugin": {
+    "attr": "xfce4-dockbarx-plugin",
+    "module": "nix_xfce4_dockbarx_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_dockbarx_plugin"
+  },
+  "xfce4-docklike-plugin": {
+    "attr": "xfce4-docklike-plugin",
+    "module": "nix_xfce4_docklike_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_docklike_plugin"
+  },
+  "xfce4-eyes-plugin": {
+    "attr": "xfce4-eyes-plugin",
+    "module": "nix_xfce4_eyes_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_eyes_plugin"
+  },
+  "xfce4-fsguard-plugin": {
+    "attr": "xfce4-fsguard-plugin",
+    "module": "nix_xfce4_fsguard_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_fsguard_plugin"
+  },
+  "xfce4-genmon-plugin": {
+    "attr": "xfce4-genmon-plugin",
+    "module": "nix_xfce4_genmon_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_genmon_plugin"
+  },
+  "xfce4-i3-workspaces-plugin": {
+    "attr": "xfce4-i3-workspaces-plugin",
+    "module": "nix_xfce4_i3_workspaces_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_i3_workspaces_plugin"
+  },
+  "xfce4-icon-theme": {
+    "attr": "xfce4-icon-theme",
+    "module": "nix_xfce4_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_icon_theme"
+  },
+  "xfce4-mailwatch-plugin": {
+    "attr": "xfce4-mailwatch-plugin",
+    "module": "nix_xfce4_mailwatch_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_mailwatch_plugin"
+  },
+  "xfce4-mpc-plugin": {
+    "attr": "xfce4-mpc-plugin",
+    "module": "nix_xfce4_mpc_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_mpc_plugin"
+  },
+  "xfce4-netload-plugin": {
+    "attr": "xfce4-netload-plugin",
+    "module": "nix_xfce4_netload_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_netload_plugin"
+  },
+  "xfce4-notes-plugin": {
+    "attr": "xfce4-notes-plugin",
+    "module": "nix_xfce4_notes_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_notes_plugin"
+  },
+  "xfce4-notifyd": {
+    "attr": "xfce4-notifyd",
+    "module": "nix_xfce4_notifyd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_notifyd"
+  },
   "xfce4-panel": {
-    "attr": "dependency:/nix/store/7fbzjvh230ag92iy1bq3mfmnpbm14b2m-xfce4-panel-4.20.8.drv",
+    "attr": "xfce4-panel",
     "module": "nix_xfce4_panel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xfce4_panel"
+  },
+  "xfce4-panel-profiles": {
+    "attr": "xfce4-panel-profiles",
+    "module": "nix_xfce4_panel_profiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xfce4_panel_profiles"
   },
   "xfconf": {
     "attr": "dependency:/nix/store/12kl9h5mzzgl8jamkxk19z3ghpcvmjfp-xfconf-4.20.0.drv",
