@@ -198799,6 +198799,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_y509"
   },
+  "yEd": {
+    "attr": "yed",
+    "module": "nix_yEd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yEd"
+  },
   "yaak": {
     "attr": "yaak",
     "module": "nix_yaak",
@@ -199391,11 +199397,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ycmd"
   },
+  "ycwd": {
+    "attr": "ycwd",
+    "module": "nix_ycwd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ycwd"
+  },
   "yder": {
-    "attr": "dependency:/nix/store/2fzzcrsvx7arr7rgsgfy023vgb02cayz-yder-1.4.20.drv",
+    "attr": "yder",
     "module": "nix_yder",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yder"
+  },
+  "ydict": {
+    "attr": "ydict",
+    "module": "nix_ydict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ydict"
+  },
+  "ydiff": {
+    "attr": "ydiff",
+    "module": "nix_ydiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ydiff"
+  },
+  "ydotool": {
+    "attr": "ydotool",
+    "module": "nix_ydotool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ydotool"
   },
   "ydp-grand": {
     "attr": "soundfont-ydp-grand",
@@ -199403,23 +199433,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ydp_grand"
   },
+  "yeahconsole": {
+    "attr": "yeahconsole",
+    "module": "nix_yeahconsole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yeahconsole"
+  },
+  "yeetgif": {
+    "attr": "yeetgif",
+    "module": "nix_yeetgif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yeetgif"
+  },
+  "yek": {
+    "attr": "yek",
+    "module": "nix_yek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yek"
+  },
   "yelp": {
-    "attr": "dependency:/nix/store/w3szb8g3k4a9av351i4k6jdhrkj8rvcx-yelp-49.2.drv",
+    "attr": "yelp",
     "module": "nix_yelp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yelp"
   },
   "yelp-tools": {
-    "attr": "dependency:/nix/store/8h9s3ch4yn1vid8f5shf5h2j2dkjl91c-yelp-tools-42.1.drv",
+    "attr": "yelp-tools",
     "module": "nix_yelp_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yelp_tools"
   },
   "yelp-xsl": {
-    "attr": "dependency:/nix/store/63zz08ylb87j3qyijfd5160ga623y43b-yelp-xsl-49.0.drv",
+    "attr": "yelp-xsl",
     "module": "nix_yelp_xsl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yelp_xsl"
+  },
+  "yersinia": {
+    "attr": "yersinia",
+    "module": "nix_yersinia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yersinia"
+  },
+  "yeshup": {
+    "attr": "yeshup",
+    "module": "nix_yeshup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yeshup"
   },
   "yesod": {
     "attr": "dependency:/nix/store/4449m6422dsjiqqdw6mmiy5ikf5c4nn4-yesod-1.6.2.3.drv",
@@ -199457,11 +199517,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yesod_test"
   },
+  "yeswiki": {
+    "attr": "yeswiki",
+    "module": "nix_yeswiki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yeswiki"
+  },
+  "yet-another-cloudwatch-exporter": {
+    "attr": "yet-another-cloudwatch-exporter",
+    "module": "nix_yet_another_cloudwatch_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yet_another_cloudwatch_exporter"
+  },
+  "yetris": {
+    "attr": "yetris",
+    "module": "nix_yetris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yetris"
+  },
+  "yew-fmt": {
+    "attr": "yew-fmt",
+    "module": "nix_yew_fmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yew_fmt"
+  },
+  "yewtube": {
+    "attr": "yewtube",
+    "module": "nix_yewtube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yewtube"
+  },
+  "yex-lang": {
+    "attr": "yex-lang",
+    "module": "nix_yex_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yex_lang"
+  },
   "yffi": {
-    "attr": "dependency:/nix/store/7y9idr5s5cdlragnmrmm14sj78phyx2j-yffi-0.27.4.drv",
+    "attr": "yffi",
     "module": "nix_yffi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yffi"
+  },
+  "yggdrasil": {
+    "attr": "yggdrasil",
+    "module": "nix_yggdrasil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yggdrasil"
+  },
+  "yggdrasil-jumper": {
+    "attr": "yggdrasil-jumper",
+    "module": "nix_yggdrasil_jumper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yggdrasil_jumper"
+  },
+  "yggdrasil-ng": {
+    "attr": "yggdrasil-ng",
+    "module": "nix_yggdrasil_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yggdrasil_ng"
+  },
+  "yggstack": {
+    "attr": "yggstack",
+    "module": "nix_yggstack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yggstack"
   },
   "yices": {
     "attr": "dependency:/nix/store/9xia482j9j95lbmsqk1s2fdxn0am14fi-yices-2.7.0.drv",
@@ -199510,6 +199630,12 @@
     "module": "nix_youseedee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_youseedee"
+  },
+  "youtube-search-python": {
+    "attr": "dependency:/nix/store/qjgplci0r2k6kjw9v63p28kv72maymv7-python3.14-youtube-search-python-1.6.6.drv",
+    "module": "nix_youtube_search_python",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youtube_search_python"
   },
   "yq": {
     "attr": "dependency:/nix/store/1f44pmq4r02j44mxnsf52dak7ag1xl5w-python3.14-yq-3.4.3.drv",

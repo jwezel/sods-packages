@@ -32365,6 +32365,7 @@ from sods_packages.imported.nix_xyzservices import nix_xyzservices
 from sods_packages.imported.nix_xzoom import nix_xzoom
 from sods_packages.imported.nix_y_cruncher import nix_y_cruncher
 from sods_packages.imported.nix_y509 import nix_y509
+from sods_packages.imported.nix_yEd import nix_yEd
 from sods_packages.imported.nix_yaak import nix_yaak
 from sods_packages.imported.nix_yabasic import nix_yabasic
 from sods_packages.imported.nix_yabause import nix_yabause
@@ -32462,18 +32463,37 @@ from sods_packages.imported.nix_yazi import nix_yazi
 from sods_packages.imported.nix_yb import nix_yb
 from sods_packages.imported.nix_ycm_cmake_modules import nix_ycm_cmake_modules
 from sods_packages.imported.nix_ycmd import nix_ycmd
+from sods_packages.imported.nix_ycwd import nix_ycwd
 from sods_packages.imported.nix_yder import nix_yder
+from sods_packages.imported.nix_ydict import nix_ydict
+from sods_packages.imported.nix_ydiff import nix_ydiff
+from sods_packages.imported.nix_ydotool import nix_ydotool
 from sods_packages.imported.nix_ydp_grand import nix_ydp_grand
+from sods_packages.imported.nix_yeahconsole import nix_yeahconsole
+from sods_packages.imported.nix_yeetgif import nix_yeetgif
+from sods_packages.imported.nix_yek import nix_yek
 from sods_packages.imported.nix_yelp import nix_yelp
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
+from sods_packages.imported.nix_yersinia import nix_yersinia
+from sods_packages.imported.nix_yeshup import nix_yeshup
 from sods_packages.imported.nix_yesod import nix_yesod
 from sods_packages.imported.nix_yesod_core import nix_yesod_core
 from sods_packages.imported.nix_yesod_form import nix_yesod_form
 from sods_packages.imported.nix_yesod_persistent import nix_yesod_persistent
 from sods_packages.imported.nix_yesod_static import nix_yesod_static
 from sods_packages.imported.nix_yesod_test import nix_yesod_test
+from sods_packages.imported.nix_yeswiki import nix_yeswiki
+from sods_packages.imported.nix_yet_another_cloudwatch_exporter import nix_yet_another_cloudwatch_exporter
+from sods_packages.imported.nix_yetris import nix_yetris
+from sods_packages.imported.nix_yew_fmt import nix_yew_fmt
+from sods_packages.imported.nix_yewtube import nix_yewtube
+from sods_packages.imported.nix_yex_lang import nix_yex_lang
 from sods_packages.imported.nix_yffi import nix_yffi
+from sods_packages.imported.nix_yggdrasil import nix_yggdrasil
+from sods_packages.imported.nix_yggdrasil_jumper import nix_yggdrasil_jumper
+from sods_packages.imported.nix_yggdrasil_ng import nix_yggdrasil_ng
+from sods_packages.imported.nix_yggstack import nix_yggstack
 from sods_packages.imported.nix_yices import nix_yices
 from sods_packages.imported.nix_yoda import nix_yoda
 from sods_packages.imported.nix_yodl import nix_yodl
@@ -32482,6 +32502,7 @@ from sods_packages.imported.nix_yojson_3_0_0 import nix_yojson_3_0_0
 from sods_packages.imported.nix_yojson_with_position import nix_yojson_with_position
 from sods_packages.imported.nix_yosys import nix_yosys
 from sods_packages.imported.nix_youseedee import nix_youseedee
+from sods_packages.imported.nix_youtube_search_python import nix_youtube_search_python
 from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yt_dlp import nix_yt_dlp
@@ -64927,6 +64948,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xzoom', nix_xzoom),
   ('y-cruncher', nix_y_cruncher),
   ('y509', nix_y509),
+  ('yEd', nix_yEd),
   ('yaak', nix_yaak),
   ('yabasic', nix_yabasic),
   ('yabause', nix_yabause),
@@ -65024,18 +65046,37 @@ PACKAGES: Map[str, Package] = Map([
   ('yb', nix_yb),
   ('ycm-cmake-modules', nix_ycm_cmake_modules),
   ('ycmd', nix_ycmd),
+  ('ycwd', nix_ycwd),
   ('yder', nix_yder),
+  ('ydict', nix_ydict),
+  ('ydiff', nix_ydiff),
+  ('ydotool', nix_ydotool),
   ('ydp-grand', nix_ydp_grand),
+  ('yeahconsole', nix_yeahconsole),
+  ('yeetgif', nix_yeetgif),
+  ('yek', nix_yek),
   ('yelp', nix_yelp),
   ('yelp-tools', nix_yelp_tools),
   ('yelp-xsl', nix_yelp_xsl),
+  ('yersinia', nix_yersinia),
+  ('yeshup', nix_yeshup),
   ('yesod', nix_yesod),
   ('yesod-core', nix_yesod_core),
   ('yesod-form', nix_yesod_form),
   ('yesod-persistent', nix_yesod_persistent),
   ('yesod-static', nix_yesod_static),
   ('yesod-test', nix_yesod_test),
+  ('yeswiki', nix_yeswiki),
+  ('yet-another-cloudwatch-exporter', nix_yet_another_cloudwatch_exporter),
+  ('yetris', nix_yetris),
+  ('yew-fmt', nix_yew_fmt),
+  ('yewtube', nix_yewtube),
+  ('yex-lang', nix_yex_lang),
   ('yffi', nix_yffi),
+  ('yggdrasil', nix_yggdrasil),
+  ('yggdrasil-jumper', nix_yggdrasil_jumper),
+  ('yggdrasil-ng', nix_yggdrasil_ng),
+  ('yggstack', nix_yggstack),
   ('yices', nix_yices),
   ('yoda', nix_yoda),
   ('yodl', nix_yodl),
@@ -65044,6 +65085,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yojson-with-position', nix_yojson_with_position),
   ('yosys', nix_yosys),
   ('youseedee', nix_youseedee),
+  ('youtube-search-python', nix_youtube_search_python),
   ('yq', nix_yq),
   ('yq-go', nix_yq_go),
   ('yt-dlp', nix_yt_dlp),
