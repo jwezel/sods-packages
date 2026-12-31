@@ -32604,11 +32604,31 @@ from sods_packages.imported.nix_zandronum_server import nix_zandronum_server
 from sods_packages.imported.nix_zap import nix_zap
 from sods_packages.imported.nix_zap_chip import nix_zap_chip
 from sods_packages.imported.nix_zaparoo import nix_zaparoo
+from sods_packages.imported.nix_zapfast import nix_zapfast
+from sods_packages.imported.nix_zapp import nix_zapp
+from sods_packages.imported.nix_zapper import nix_zapper
+from sods_packages.imported.nix_zapret import nix_zapret
+from sods_packages.imported.nix_zapret2 import nix_zapret2
+from sods_packages.imported.nix_zapzap import nix_zapzap
 from sods_packages.imported.nix_zarchive import nix_zarchive
+from sods_packages.imported.nix_zarf import nix_zarf
 from sods_packages.imported.nix_zarr import nix_zarr
+from sods_packages.imported.nix_zashboard import nix_zashboard
+from sods_packages.imported.nix_zasm import nix_zasm
+from sods_packages.imported.nix_zat import nix_zat
+from sods_packages.imported.nix_zatackax import nix_zatackax
+from sods_packages.imported.nix_zathura_with_plugins import nix_zathura_with_plugins
+from sods_packages.imported.nix_zaz import nix_zaz
 from sods_packages.imported.nix_zbar import nix_zbar
+from sods_packages.imported.nix_zbctl import nix_zbctl
+from sods_packages.imported.nix_zbus_xmlgen import nix_zbus_xmlgen
 from sods_packages.imported.nix_zc_lockfile import nix_zc_lockfile
+from sods_packages.imported.nix_zcfan import nix_zcfan
+from sods_packages.imported.nix_zchaff import nix_zchaff
 from sods_packages.imported.nix_zchunk import nix_zchunk
+from sods_packages.imported.nix_zcool_qingke_huangyou import nix_zcool_qingke_huangyou
+from sods_packages.imported.nix_zd1211_firmware import nix_zd1211_firmware
+from sods_packages.imported.nix_zdbsp import nix_zdbsp
 from sods_packages.imported.nix_zdbspSharp import nix_zdbspSharp
 from sods_packages.imported.nix_zed import nix_zed
 from sods_packages.imported.nix_zed_open_capture import nix_zed_open_capture
@@ -65272,11 +65292,31 @@ PACKAGES: Map[str, Package] = Map([
   ('zap', nix_zap),
   ('zap-chip', nix_zap_chip),
   ('zaparoo', nix_zaparoo),
+  ('zapfast', nix_zapfast),
+  ('zapp', nix_zapp),
+  ('zapper', nix_zapper),
+  ('zapret', nix_zapret),
+  ('zapret2', nix_zapret2),
+  ('zapzap', nix_zapzap),
   ('zarchive', nix_zarchive),
+  ('zarf', nix_zarf),
   ('zarr', nix_zarr),
+  ('zashboard', nix_zashboard),
+  ('zasm', nix_zasm),
+  ('zat', nix_zat),
+  ('zatackax', nix_zatackax),
+  ('zathura-with-plugins', nix_zathura_with_plugins),
+  ('zaz', nix_zaz),
   ('zbar', nix_zbar),
+  ('zbctl', nix_zbctl),
+  ('zbus_xmlgen', nix_zbus_xmlgen),
   ('zc-lockfile', nix_zc_lockfile),
+  ('zcfan', nix_zcfan),
+  ('zchaff', nix_zchaff),
   ('zchunk', nix_zchunk),
+  ('zcool-qingke-huangyou', nix_zcool_qingke_huangyou),
+  ('zd1211-firmware', nix_zd1211_firmware),
+  ('zdbsp', nix_zdbsp),
   ('zdbspSharp', nix_zdbspSharp),
   ('zed', nix_zed),
   ('zed-open-capture', nix_zed_open_capture),

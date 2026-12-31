@@ -200252,11 +200252,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zaparoo"
   },
+  "zapfast": {
+    "attr": "zapfast",
+    "module": "nix_zapfast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapfast"
+  },
+  "zapp": {
+    "attr": "zapp",
+    "module": "nix_zapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapp"
+  },
+  "zapper": {
+    "attr": "zapper",
+    "module": "nix_zapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapper"
+  },
+  "zapret": {
+    "attr": "zapret",
+    "module": "nix_zapret",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapret"
+  },
+  "zapret2": {
+    "attr": "zapret2",
+    "module": "nix_zapret2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapret2"
+  },
+  "zapzap": {
+    "attr": "zapzap",
+    "module": "nix_zapzap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zapzap"
+  },
   "zarchive": {
-    "attr": "dependency:/nix/store/ljvsdf9sms579vcilgwicpi74hj6q6fi-zarchive-0.1.2.drv",
+    "attr": "zarchive",
     "module": "nix_zarchive",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zarchive"
+  },
+  "zarf": {
+    "attr": "zarf",
+    "module": "nix_zarf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zarf"
   },
   "zarr": {
     "attr": "dependency:/nix/store/fmyf6c6bvi7qsj056n22fikc5izr1yhc-python3.14-zarr-3.2.1.drv",
@@ -200264,11 +200306,63 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zarr"
   },
+  "zashboard": {
+    "attr": "zashboard",
+    "module": "nix_zashboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zashboard"
+  },
+  "zasm": {
+    "attr": "zasm",
+    "module": "nix_zasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zasm"
+  },
+  "zat": {
+    "attr": "zat",
+    "module": "nix_zat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zat"
+  },
+  "zatackax": {
+    "attr": "zatackax",
+    "module": "nix_zatackax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zatackax"
+  },
+  "zathura-with-plugins": {
+    "aliases": [
+      "zathura_mupdf",
+      "zathura_poppler"
+    ],
+    "attr": "zathura",
+    "module": "nix_zathura_with_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zathura_with_plugins"
+  },
+  "zaz": {
+    "attr": "zaz",
+    "module": "nix_zaz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zaz"
+  },
   "zbar": {
-    "attr": "dependency:/nix/store/4lkzx4bcngwyp9sv205c10ghhd0nbrc3-zbar-0.23.93.drv",
+    "attr": "zbar",
     "module": "nix_zbar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zbar"
+  },
+  "zbctl": {
+    "attr": "zbctl",
+    "module": "nix_zbctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zbctl"
+  },
+  "zbus_xmlgen": {
+    "attr": "zbus-xmlgen",
+    "module": "nix_zbus_xmlgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zbus_xmlgen"
   },
   "zc-lockfile": {
     "attr": "dependency:/nix/store/nqjz7msh9z809s8s5i8a8w4bxkqwnxj7-python3.14-zc-lockfile-4.0.drv",
@@ -200276,11 +200370,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zc_lockfile"
   },
+  "zcfan": {
+    "attr": "zcfan",
+    "module": "nix_zcfan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zcfan"
+  },
+  "zchaff": {
+    "attr": "zchaff",
+    "module": "nix_zchaff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zchaff"
+  },
   "zchunk": {
-    "attr": "dependency:/nix/store/d9pzmc9x687l26a4wwi8qn4k8dklsd0h-zchunk-1.5.5.drv",
+    "attr": "zchunk",
     "module": "nix_zchunk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zchunk"
+  },
+  "zcool-qingke-huangyou": {
+    "attr": "zcool-qingke-huangyou",
+    "module": "nix_zcool_qingke_huangyou",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zcool_qingke_huangyou"
+  },
+  "zd1211-firmware": {
+    "attr": "zd1211fw",
+    "module": "nix_zd1211_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zd1211_firmware"
+  },
+  "zdbsp": {
+    "attr": "zdbsp",
+    "module": "nix_zdbsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zdbsp"
   },
   "zdbspSharp": {
     "attr": "dependency:/nix/store/rn348vkg7c447a9m5k9ba0xg5jzn6flf-zdbspSharp-1.0.9.drv",
