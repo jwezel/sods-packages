@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "zpix-pixel-font",
   "error": "zpix-pixel-font: missing source metadata",
+  "last_triage_at": "2026-12-31T08:00:27Z",
+  "last_triage_error": "build validation failed for nix_zpix_pixel_font: sods build nix_zpix_pixel_font exited 1\nsods: unknown package: nix_zpix_pixel_font",
   "metadata": {
     "attr": "zpix-pixel-font",
     "availableOnHost": true,
