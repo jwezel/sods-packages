@@ -5,7 +5,6 @@ from __future__ import annotations
 from sods.core.values import Map
 from sods.pkgs.package import Package
 
-from sods_packages.imported.nix_iostruct import nix_iostruct
 from sods_packages.imported.nix_pkg_010editor import nix_pkg_010editor
 from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
@@ -15883,6 +15882,7 @@ from sods_packages.imported.nix_iortcw import nix_iortcw
 from sods_packages.imported.nix_iortcw_sp import nix_iortcw_sp
 from sods_packages.imported.nix_ios_safari_remote_debug import nix_ios_safari_remote_debug
 from sods_packages.imported.nix_ios_webkit_debug_proxy import nix_ios_webkit_debug_proxy
+from sods_packages.imported.nix_iostruct import nix_iostruct
 from sods_packages.imported.nix_iotas import nix_iotas
 from sods_packages.imported.nix_iotools import nix_iotools
 from sods_packages.imported.nix_iotop import nix_iotop
@@ -32594,6 +32594,7 @@ from sods_packages.imported.nix_ypbind_mt import nix_ypbind_mt
 from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yquake2 import nix_yquake2
+from sods_packages.imported.nix_yquake2_ctf import nix_yquake2_ctf
 from sods_packages.imported.nix_yscan import nix_yscan
 from sods_packages.imported.nix_ysfx import nix_ysfx
 from sods_packages.imported.nix_yt_dlg import nix_yt_dlg
@@ -65542,6 +65543,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yq', nix_yq),
   ('yq-go', nix_yq_go),
   ('yquake2', nix_yquake2),
+  ('yquake2-ctf', nix_yquake2_ctf),
   ('yscan', nix_yscan),
   ('ysfx', nix_ysfx),
   ('yt-dlg', nix_yt_dlg),
