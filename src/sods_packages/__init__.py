@@ -32595,6 +32595,7 @@ from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yquake2 import nix_yquake2
 from sods_packages.imported.nix_yquake2_ctf import nix_yquake2_ctf
+from sods_packages.imported.nix_yquake2_the_reckoning import nix_yquake2_the_reckoning
 from sods_packages.imported.nix_yscan import nix_yscan
 from sods_packages.imported.nix_ysfx import nix_ysfx
 from sods_packages.imported.nix_yt_dlg import nix_yt_dlg
@@ -65544,6 +65545,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yq-go', nix_yq_go),
   ('yquake2', nix_yquake2),
   ('yquake2-ctf', nix_yquake2_ctf),
+  ('yquake2-the-reckoning', nix_yquake2_the_reckoning),
   ('yscan', nix_yscan),
   ('ysfx', nix_ysfx),
   ('yt-dlg', nix_yt_dlg),

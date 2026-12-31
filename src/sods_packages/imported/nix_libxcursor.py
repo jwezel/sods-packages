@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libxcursor = package(
   name='libxcursor',
@@ -26,6 +29,9 @@ nix_libxcursor = package(
     nix_libxrender,
     nix_xorgproto,
     nix_libxfixes,
+    nix_libxcb,
+    nix_libxau,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis='X11 Cursor management library',

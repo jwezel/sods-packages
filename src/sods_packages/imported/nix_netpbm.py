@@ -23,10 +23,10 @@ nix_netpbm = package(
   version='11.16.4',
   source=origin(
     name='advanced-r5468',
-    sha256='1qs9h6lpgnkn8ryk9f8nnvamjjrfgdgv5c7hsxnhvrrk924qmnnn',
-    url='https://svn.code.sf.net/p/netpbm/code/advanced',
+    sha256='0cc1pjdwnnahv6qpmywysaz31ggp79irdqxavh2x00svjxaiqw5m',
+    url='https://github.com/leahneukirchen/netpbm-mirror',
     method='git-fetch',
-    commit='5468',
+    commit='b7b8b449e3299357750c6af38721e7492b335542',
     recursive=True,
     directory=True,
   ),
