@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "yquake2-ground-zero",
   "error": "yquake2-ground-zero: missing source metadata",
+  "last_triage_at": "2026-12-31T06:22:18Z",
+  "last_triage_error": "Added manual package nix_yquake2_ground_zero.py (mod origin https://github.com/yquake2/rogue/archive/ROGUE_2_16.tar.gz, sha256 1w7qfhz208f7qqplwa1xhisvl1i90hpxnfl3d9zcikl4z9rsfslf, builds game.so and reproduces the Nix wrapper/merged yquake2 layout with yquake2-ground-zero and yq2ded-ground-zero launchers) and registered it in imports/nix/imported.json and src/sods_packages/__init__.py. Fixed dependency nix_netpbm.py to use the verified git-svn mirror commit 64aa16aceeb68f6e6e32d184f0414eb3d9a5bf03 (netpbm 11.16.4 / svn r5468) with recursive hash 0cc1pjdwnnahv6qpmywysaz31ggp79irdqxavh2x00svjxaiqw5m because the imported SourceForge svn URL is not git-fetchable, and replaced nix_publicsuffix_list.py with a trivial-build-system unpack/install package that installs public_suffix_list.dat and tests/test_psl.txt instead of running the default make target that clones libpsl from the network. Remaining: build yquake2-ground-zero still fails in the transitive yquake2 closure at libxslt-1.1.45 (log /home/j/sods-import/triage/logs/builds/4nrx7il55agdbrrcfq2g0awaylz7a08s-libxslt-1.1.45.drv.log); diagnose and patch that dependency (and any further failing closure packages), build the yquake2 input closure and the root package, run the offline pytest suite, then remove the queue entry and write built outcome.",
   "metadata": {
     "attr": "yquake2-ground-zero",
     "availableOnHost": true,
