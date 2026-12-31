@@ -11,6 +11,8 @@ from sods_packages.imported.nix_mcpp_zeroc_ice import nix_mcpp_zeroc_ice
 from sods_packages.imported.nix_lmdb import nix_lmdb
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
+from sods_packages.imported.nix_libpass import nix_libpass
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_zeroc_ice = package(
   name='zeroc-ice',
@@ -32,6 +34,8 @@ nix_zeroc_ice = package(
     nix_lmdb,
     nix_openssl,
     nix_libedit,
+    nix_libpass,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Internet communications engine',

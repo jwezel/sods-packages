@@ -8654,6 +8654,7 @@ from sods_packages.imported.nix_cliquer import nix_cliquer
 from sods_packages.imported.nix_cliscord import nix_cliscord
 from sods_packages.imported.nix_clisp import nix_clisp
 from sods_packages.imported.nix_clive import nix_clive
+from sods_packages.imported.nix_clize import nix_clize
 from sods_packages.imported.nix_clj_kondo import nix_clj_kondo
 from sods_packages.imported.nix_cljfmt import nix_cljfmt
 from sods_packages.imported.nix_cljstyle import nix_cljstyle
@@ -21985,6 +21986,7 @@ from sods_packages.imported.nix_octosql import nix_octosql
 from sods_packages.imported.nix_octosuite import nix_octosuite
 from sods_packages.imported.nix_oculante import nix_oculante
 from sods_packages.imported.nix_ocurl import nix_ocurl
+from sods_packages.imported.nix_od import nix_od
 from sods_packages.imported.nix_oda_file_converter import nix_oda_file_converter
 from sods_packages.imported.nix_odamex import nix_odamex
 from sods_packages.imported.nix_odate import nix_odate
@@ -24765,6 +24767,7 @@ from sods_packages.imported.nix_pyrseas import nix_pyrseas
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
 from sods_packages.imported.nix_pyscan import nix_pyscan
 from sods_packages.imported.nix_pyscard import nix_pyscard
+from sods_packages.imported.nix_pyscss import nix_pyscss
 from sods_packages.imported.nix_pysdl2 import nix_pysdl2
 from sods_packages.imported.nix_pysendfile import nix_pysendfile
 from sods_packages.imported.nix_pysentation import nix_pysentation
@@ -25713,6 +25716,7 @@ from sods_packages.imported.nix_rep import nix_rep
 from sods_packages.imported.nix_rep_grep import nix_rep_grep
 from sods_packages.imported.nix_repak import nix_repak
 from sods_packages.imported.nix_repath_studio import nix_repath_studio
+from sods_packages.imported.nix_repeated_test import nix_repeated_test
 from sods_packages.imported.nix_repgrep import nix_repgrep
 from sods_packages.imported.nix_replace import nix_replace
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
@@ -27275,6 +27279,7 @@ from sods_packages.imported.nix_sigrok_cli import nix_sigrok_cli
 from sods_packages.imported.nix_sigrok_firmware_fx2lafw import nix_sigrok_firmware_fx2lafw
 from sods_packages.imported.nix_sigslot import nix_sigslot
 from sods_packages.imported.nix_sigsum import nix_sigsum
+from sods_packages.imported.nix_sigtools import nix_sigtools
 from sods_packages.imported.nix_sigtop import nix_sigtop
 from sods_packages.imported.nix_sigutils import nix_sigutils
 from sods_packages.imported.nix_sigwood import nix_sigwood
@@ -32658,10 +32663,32 @@ from sods_packages.imported.nix_zellij_unwrapped import nix_zellij_unwrapped
 from sods_packages.imported.nix_zelph import nix_zelph
 from sods_packages.imported.nix_zenith import nix_zenith
 from sods_packages.imported.nix_zenity import nix_zenity
+from sods_packages.imported.nix_zenmap import nix_zenmap
+from sods_packages.imported.nix_zenmonitor import nix_zenmonitor
+from sods_packages.imported.nix_zenn_cli import nix_zenn_cli
+from sods_packages.imported.nix_zennotes_desktop import nix_zennotes_desktop
+from sods_packages.imported.nix_zeno import nix_zeno
+from sods_packages.imported.nix_zenoh import nix_zenoh
+from sods_packages.imported.nix_zenoh_backend_filesystem import nix_zenoh_backend_filesystem
+from sods_packages.imported.nix_zenoh_backend_influxdb import nix_zenoh_backend_influxdb
+from sods_packages.imported.nix_zenoh_backend_rocksdb import nix_zenoh_backend_rocksdb
+from sods_packages.imported.nix_zenoh_c import nix_zenoh_c
+from sods_packages.imported.nix_zenoh_cpp import nix_zenoh_cpp
+from sods_packages.imported.nix_zenoh_plugin_dds import nix_zenoh_plugin_dds
+from sods_packages.imported.nix_zenoh_plugin_mqtt import nix_zenoh_plugin_mqtt
+from sods_packages.imported.nix_zenoh_plugin_webserver import nix_zenoh_plugin_webserver
+from sods_packages.imported.nix_zenroom import nix_zenroom
 from sods_packages.imported.nix_zensical import nix_zensical
 from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
+from sods_packages.imported.nix_zenstates import nix_zenstates
+from sods_packages.imported.nix_zentra import nix_zentra
+from sods_packages.imported.nix_zepp_simulator import nix_zepp_simulator
+from sods_packages.imported.nix_zerobin import nix_zerobin
+from sods_packages.imported.nix_zerobyte import nix_zerobyte
 from sods_packages.imported.nix_zeroc_ice import nix_zeroc_ice
+from sods_packages.imported.nix_zeroclaw import nix_zeroclaw
 from sods_packages.imported.nix_zeroconf import nix_zeroconf
+from sods_packages.imported.nix_zerofree import nix_zerofree
 from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
@@ -41366,6 +41393,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cliscord', nix_cliscord),
   ('clisp', nix_clisp),
   ('clive', nix_clive),
+  ('clize', nix_clize),
   ('clj-kondo', nix_clj_kondo),
   ('cljfmt', nix_cljfmt),
   ('cljstyle', nix_cljstyle),
@@ -54697,6 +54725,7 @@ PACKAGES: Map[str, Package] = Map([
   ('octosuite', nix_octosuite),
   ('oculante', nix_oculante),
   ('ocurl', nix_ocurl),
+  ('od', nix_od),
   ('oda-file-converter', nix_oda_file_converter),
   ('odamex', nix_odamex),
   ('odate', nix_odate),
@@ -57477,6 +57506,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyrsistent', nix_pyrsistent),
   ('pyscan', nix_pyscan),
   ('pyscard', nix_pyscard),
+  ('pyscss', nix_pyscss),
   ('pysdl2', nix_pysdl2),
   ('pysendfile', nix_pysendfile),
   ('pysentation', nix_pysentation),
@@ -58425,6 +58455,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rep-grep', nix_rep_grep),
   ('repak', nix_repak),
   ('repath-studio', nix_repath_studio),
+  ('repeated-test', nix_repeated_test),
   ('repgrep', nix_repgrep),
   ('replace', nix_replace),
   ('replace-megaparsec', nix_replace_megaparsec),
@@ -59987,6 +60018,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sigrok-firmware-fx2lafw', nix_sigrok_firmware_fx2lafw),
   ('sigslot', nix_sigslot),
   ('sigsum', nix_sigsum),
+  ('sigtools', nix_sigtools),
   ('sigtop', nix_sigtop),
   ('sigutils', nix_sigutils),
   ('sigwood', nix_sigwood),
@@ -65370,10 +65402,32 @@ PACKAGES: Map[str, Package] = Map([
   ('zelph', nix_zelph),
   ('zenith', nix_zenith),
   ('zenity', nix_zenity),
+  ('zenmap', nix_zenmap),
+  ('zenmonitor', nix_zenmonitor),
+  ('zenn-cli', nix_zenn_cli),
+  ('zennotes-desktop', nix_zennotes_desktop),
+  ('zeno', nix_zeno),
+  ('zenoh', nix_zenoh),
+  ('zenoh-backend-filesystem', nix_zenoh_backend_filesystem),
+  ('zenoh-backend-influxdb', nix_zenoh_backend_influxdb),
+  ('zenoh-backend-rocksdb', nix_zenoh_backend_rocksdb),
+  ('zenoh-c', nix_zenoh_c),
+  ('zenoh-cpp', nix_zenoh_cpp),
+  ('zenoh-plugin-dds', nix_zenoh_plugin_dds),
+  ('zenoh-plugin-mqtt', nix_zenoh_plugin_mqtt),
+  ('zenoh-plugin-webserver', nix_zenoh_plugin_webserver),
+  ('zenroom', nix_zenroom),
   ('zensical', nix_zensical),
   ('zensical-ui', nix_zensical_ui),
+  ('zenstates', nix_zenstates),
+  ('zentra', nix_zentra),
+  ('zepp-simulator', nix_zepp_simulator),
+  ('zerobin', nix_zerobin),
+  ('zerobyte', nix_zerobyte),
   ('zeroc-ice', nix_zeroc_ice),
+  ('zeroclaw', nix_zeroclaw),
   ('zeroconf', nix_zeroconf),
+  ('zerofree', nix_zerofree),
   ('zeromq', nix_zeromq),
   ('zfp', nix_zfp),
   ('zfs', nix_zfs),

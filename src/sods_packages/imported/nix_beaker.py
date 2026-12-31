@@ -15,6 +15,25 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
+from sods_packages.imported.nix_legacy_cgi import nix_legacy_cgi
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pycryptodome import nix_pycryptodome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_webob import nix_webob
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_waitress import nix_waitress
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_beaker = package(
   name='beaker',
@@ -40,6 +59,25 @@ nix_beaker = package(
     nix_python3,
     nix_pymongo,
     nix_python_memcached,
+    nix_legacy_cgi,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pycryptodome,
+    nix_installer,
+    nix_webob,
+    nix_dnspython,
+    nix_cffi,
+    nix_beautifulsoup4,
+    nix_pytest,
+    nix_soupsieve,
+    nix_waitress,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Session and Caching library with WSGI Middleware',

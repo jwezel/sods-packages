@@ -13,6 +13,7 @@ from sods_packages.imported.nix_zipp import nix_zipp
 from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
 from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pyinotify import nix_pyinotify
 
 nix_doit = package(
   name='doit',
@@ -35,6 +36,7 @@ nix_doit = package(
     nix_importlib_metadata,
     nix_cloudpickle,
     nix_python3,
+    nix_pyinotify,
   ),
   impure_host_toolchain=True,
   synopsis='Task management & automation tool',
