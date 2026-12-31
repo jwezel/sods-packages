@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "rss-bridge-cli",
-  "error": "rss-bridge-cli: missing source metadata",
-  "last_triage_at": "2026-12-29T20:48:44Z",
-  "last_triage_error": "Restored prior fixes (manual rss-bridge copy-install trivial build, manual rss-bridge-cli writeShellScriptBin wrapper around php/rss-bridge, trimmed php valgrind/systemd-minimal-libs inputs) and additionally fixed libargon2-20190702: gnu install did not honor make_flags, so it installed to /usr; overrode its build/install phases with PREFIX=\"$out\" LIBRARY_REL=lib. Offline pytest suite passes. rss-bridge builds; rss-bridge-cli build is still working through php's dependency chain (latest log: python3-3.14.10, after libargon2/re2c/util-linux-minimal/libcap-ng/swig/openssl/sqlite). Remaining: let python3/re2c/php finish, verify php configure succeeds, then complete rss-bridge-cli build; remove queue entry upon success.",
+  "error": "rss-bridge-cli: importer retry converts it to rss-bridge-cli, but build validation failed",
+  "last_triage_at": "2026-12-31T16:54:01Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "rss-bridge-cli",
     "availableOnHost": true,
