@@ -197434,6 +197434,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xorg_sgml_doctools"
   },
+  "xorg-sys-opengl": {
+    "attr": "xorg_sys_opengl",
+    "module": "nix_xorg_sys_opengl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorg_sys_opengl"
+  },
   "xorgproto": {
     "attr": "xorgproto",
     "module": "nix_xorgproto",

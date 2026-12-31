@@ -32140,6 +32140,7 @@ from sods_packages.imported.nix_xorg_cf_files import nix_xorg_cf_files
 from sods_packages.imported.nix_xorg_docs import nix_xorg_docs
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorg_sgml_doctools import nix_xorg_sgml_doctools
+from sods_packages.imported.nix_xorg_sys_opengl import nix_xorg_sys_opengl
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xortool import nix_xortool
 from sods_packages.imported.nix_xoscope import nix_xoscope
@@ -64612,6 +64613,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xorg-docs', nix_xorg_docs),
   ('xorg-server', nix_xorg_server),
   ('xorg-sgml-doctools', nix_xorg_sgml_doctools),
+  ('xorg-sys-opengl', nix_xorg_sys_opengl),
   ('xorgproto', nix_xorgproto),
   ('xortool', nix_xortool),
   ('xoscope', nix_xoscope),

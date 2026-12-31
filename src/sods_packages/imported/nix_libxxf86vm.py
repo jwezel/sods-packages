@@ -8,6 +8,8 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libxxf86vm = package(
   name='libxxf86vm',
@@ -26,6 +28,8 @@ nix_libxxf86vm = package(
     nix_libx11,
     nix_xorgproto,
     nix_libxau,
+    nix_libxcb,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis='Extension library for the XFree86-VidMode X extension',
