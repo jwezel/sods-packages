@@ -192431,6 +192431,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wcwidth"
   },
+  "wd": {
+    "attr": "zsh-wd",
+    "module": "nix_wd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wd"
+  },
   "wdiff": {
     "attr": "wdiff",
     "module": "nix_wdiff",
@@ -202064,17 +202070,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zsh_patina"
   },
+  "zsh-prezto": {
+    "attr": "zsh-prezto",
+    "module": "nix_zsh_prezto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_prezto"
+  },
+  "zsh-syntax-highlighting": {
+    "attr": "zsh-syntax-highlighting",
+    "module": "nix_zsh_syntax_highlighting",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_syntax_highlighting"
+  },
+  "zsh-system-clipboard": {
+    "attr": "zsh-system-clipboard",
+    "module": "nix_zsh_system_clipboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_system_clipboard"
+  },
+  "zsh-vi-mode": {
+    "attr": "zsh-vi-mode",
+    "module": "nix_zsh_vi_mode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_vi_mode"
+  },
+  "zsh-you-should-use": {
+    "attr": "zsh-you-should-use",
+    "module": "nix_zsh_you_should_use",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_you_should_use"
+  },
+  "zsh-z": {
+    "attr": "zsh-z",
+    "module": "nix_zsh_z",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_z"
+  },
+  "zsh-zhooks": {
+    "attr": "zsh-zhooks",
+    "module": "nix_zsh_zhooks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_zhooks"
+  },
+  "zsign": {
+    "attr": "zsign",
+    "module": "nix_zsign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsign"
+  },
+  "zsnes": {
+    "attr": "zsnes",
+    "module": "nix_zsnes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsnes"
+  },
+  "zsnes2": {
+    "attr": "zsnes2",
+    "module": "nix_zsnes2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsnes2"
+  },
+  "zsnow": {
+    "attr": "zsnow",
+    "module": "nix_zsnow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsnow"
+  },
+  "zssh": {
+    "attr": "zssh",
+    "module": "nix_zssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zssh"
+  },
   "zstandard": {
     "attr": "dependency:/nix/store/1k50704jw1gd4vzwhzk8w4bqf3d1c3n2-python3.14-zstandard-0.25.0.drv",
     "module": "nix_zstandard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zstandard"
   },
+  "zstxtns-utils": {
+    "attr": "zstxtns-utils",
+    "module": "nix_zstxtns_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zstxtns_utils"
+  },
+  "zsv": {
+    "attr": "zsv",
+    "module": "nix_zsv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsv"
+  },
+  "zsync": {
+    "attr": "zsync",
+    "module": "nix_zsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsync"
+  },
+  "zsync2": {
+    "attr": "zsync2",
+    "module": "nix_zsync2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsync2"
+  },
+  "ztags": {
+    "attr": "ztags",
+    "module": "nix_ztags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ztags"
+  },
+  "zthrottle": {
+    "attr": "zthrottle",
+    "module": "nix_zthrottle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zthrottle"
+  },
+  "ztools": {
+    "attr": "ztools",
+    "module": "nix_ztools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ztools"
+  },
+  "zuban": {
+    "attr": "zuban",
+    "module": "nix_zuban",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zuban"
+  },
   "zug": {
-    "attr": "dependency:/nix/store/pmkl2148n424w33xkhlcjq2g714f2qn0-zug-0.1.2.drv",
+    "attr": "zug",
     "module": "nix_zug",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zug"
+  },
+  "zulip": {
+    "attr": "zulip",
+    "module": "nix_zulip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zulip"
   },
   "zulu-ca-fx-jdk": {
     "attr": "dependency:/nix/store/wvkpjcihrblll7y2p7xb18qj77l0h3zl-zulu-ca-fx-jdk-27.0.1.0.3.drv",

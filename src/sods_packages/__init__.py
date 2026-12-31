@@ -31348,6 +31348,7 @@ from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_wd import nix_wd
 from sods_packages.imported.nix_wdiff import nix_wdiff
 from sods_packages.imported.nix_wdisplays import nix_wdisplays
 from sods_packages.imported.nix_wdt import nix_wdt
@@ -32895,8 +32896,29 @@ from sods_packages.imported.nix_zsh_history_to_fish import nix_zsh_history_to_fi
 from sods_packages.imported.nix_zsh_navigation_tools import nix_zsh_navigation_tools
 from sods_packages.imported.nix_zsh_nix_shell import nix_zsh_nix_shell
 from sods_packages.imported.nix_zsh_patina import nix_zsh_patina
+from sods_packages.imported.nix_zsh_prezto import nix_zsh_prezto
+from sods_packages.imported.nix_zsh_syntax_highlighting import nix_zsh_syntax_highlighting
+from sods_packages.imported.nix_zsh_system_clipboard import nix_zsh_system_clipboard
+from sods_packages.imported.nix_zsh_vi_mode import nix_zsh_vi_mode
+from sods_packages.imported.nix_zsh_you_should_use import nix_zsh_you_should_use
+from sods_packages.imported.nix_zsh_z import nix_zsh_z
+from sods_packages.imported.nix_zsh_zhooks import nix_zsh_zhooks
+from sods_packages.imported.nix_zsign import nix_zsign
+from sods_packages.imported.nix_zsnes import nix_zsnes
+from sods_packages.imported.nix_zsnes2 import nix_zsnes2
+from sods_packages.imported.nix_zsnow import nix_zsnow
+from sods_packages.imported.nix_zssh import nix_zssh
 from sods_packages.imported.nix_zstandard import nix_zstandard
+from sods_packages.imported.nix_zstxtns_utils import nix_zstxtns_utils
+from sods_packages.imported.nix_zsv import nix_zsv
+from sods_packages.imported.nix_zsync import nix_zsync
+from sods_packages.imported.nix_zsync2 import nix_zsync2
+from sods_packages.imported.nix_ztags import nix_ztags
+from sods_packages.imported.nix_zthrottle import nix_zthrottle
+from sods_packages.imported.nix_ztools import nix_ztools
+from sods_packages.imported.nix_zuban import nix_zuban
 from sods_packages.imported.nix_zug import nix_zug
+from sods_packages.imported.nix_zulip import nix_zulip
 from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
 from sods_packages.imported.nix_zulu_ca_jdk import nix_zulu_ca_jdk
 from sods_packages.imported.nix_zvbi import nix_zvbi
@@ -64253,6 +64275,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
   ('wcwidth', nix_wcwidth),
+  ('wd', nix_wd),
   ('wdiff', nix_wdiff),
   ('wdisplays', nix_wdisplays),
   ('wdt', nix_wdt),
@@ -65800,8 +65823,29 @@ PACKAGES: Map[str, Package] = Map([
   ('zsh-navigation-tools', nix_zsh_navigation_tools),
   ('zsh-nix-shell', nix_zsh_nix_shell),
   ('zsh-patina', nix_zsh_patina),
+  ('zsh-prezto', nix_zsh_prezto),
+  ('zsh-syntax-highlighting', nix_zsh_syntax_highlighting),
+  ('zsh-system-clipboard', nix_zsh_system_clipboard),
+  ('zsh-vi-mode', nix_zsh_vi_mode),
+  ('zsh-you-should-use', nix_zsh_you_should_use),
+  ('zsh-z', nix_zsh_z),
+  ('zsh-zhooks', nix_zsh_zhooks),
+  ('zsign', nix_zsign),
+  ('zsnes', nix_zsnes),
+  ('zsnes2', nix_zsnes2),
+  ('zsnow', nix_zsnow),
+  ('zssh', nix_zssh),
   ('zstandard', nix_zstandard),
+  ('zstxtns-utils', nix_zstxtns_utils),
+  ('zsv', nix_zsv),
+  ('zsync', nix_zsync),
+  ('zsync2', nix_zsync2),
+  ('ztags', nix_ztags),
+  ('zthrottle', nix_zthrottle),
+  ('ztools', nix_ztools),
+  ('zuban', nix_zuban),
   ('zug', nix_zug),
+  ('zulip', nix_zulip),
   ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),
   ('zulu-ca-jdk', nix_zulu_ca_jdk),
   ('zvbi', nix_zvbi),
