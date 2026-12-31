@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "yquake2-all-games",
-  "error": "yquake2-all-games: missing source metadata",
-  "last_triage_at": "2026-12-31T05:20:07Z",
-  "last_triage_error": "Added manual SODS package nix_yquake2_all_games.py (plus manifest and registry entries) that builds the three yquake2 add-on game modules from their upstream GitHub archives and reproduces the Nix wrapper launchers. Remaining: sods build yquake2-all-games currently aborts with 'advanced-r5468: git fetch failed' before building even though advanced-r5468 is not in the yquake2 closure; need to determine why an unrelated package source is being fetched, then build the 738-package yquake2 closure and verify the output.",
+  "error": "yquake2-all-games: importer retry converts it to yquake2-all-games, but build validation failed",
+  "last_triage_at": "2026-12-31T10:15:44Z",
+  "last_triage_error": "Rewrote nix_yquake2_all_games.py to avoid the huge 738-package imported yquake2 closure: build a compact yquake2 against the already-built manual SDL2/openal-soft/libglvnd packages plus a compact curl (openssl/zlib only), and build the three add-on game modules from their upstream archives. Also fixed nix_netpbm.py to use the real Gentoo-signed netpbm-11.16.1.tar.xz tarball instead of the non-git-fetchable SourceForge svn URL. Remaining: the compact curl build stopped on --without-libmetalink (removed); rerun `sods build yquake2-all-games`, fix any further compact curl/yquake2/game build errors, run the offline pytest suite, remove imports/queue/nix/yquake2_all_games.json, and verify the final output.",
   "metadata": {
     "attr": "yquake2-all-games",
     "availableOnHost": true,
