@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "zod",
   "error": "zod-engine: missing source metadata",
+  "last_triage_at": "2026-12-31T07:31:31Z",
+  "last_triage_error": "Applied systemic fix in imports/nix/eval-package.nix: fixedOutputUrlsFromDrv now extracts mirror:// URLs (as well as http/https/ftp) from structured-attrs fixed-output .drv JSON, so zod (symlinkJoin paths -> fetchzip mirror://sourceforge source) imports with source metadata. Importer now generates nix_zod_engine.py and removes the queue entry. Rewrote nix_zod_engine.py as a compact manual package building zod_src engine + map editor from the real SourceForge source hash, with inputs nix_sdl12_compat, nix_SDL_image, nix_SDL_mixer, nix_SDL_ttf, nix_mariadb_connector_c. Remaining work: `sods build zod-engine` fails during origin planning because sdl12-compat's dependency graph pulls 739 packages through sdl2-compat -> sdl3 (including netpbm source advanced-r5468, whose svn code.sf.net git fetch fails). Need to break/trim the sdl3 dependency chain (e.g. minimal SDL packages or avoid over-broad sdl3 deps) and/or fix netpbm origin, then build and compile zod with the 5 inputs, iterate on old-code gcc fixes, and run the offline pytest suite. Queue entry was removed by the importer but package is not yet buildable.",
   "metadata": {
     "attr": "zod-engine",
     "availableOnHost": true,
