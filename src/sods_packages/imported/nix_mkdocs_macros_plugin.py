@@ -18,6 +18,48 @@ from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_mkdocs_test import nix_mkdocs_test
 from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_backrefs import nix_backrefs
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_paginate import nix_paginate
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_mkdocs_material_extensions import nix_mkdocs_material_extensions
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 
 nix_mkdocs_macros_plugin = package(
   name='mkdocs-macros-plugin',
@@ -46,6 +88,48 @@ nix_mkdocs_macros_plugin = package(
     nix_mkdocs_test,
     nix_mkdocs_material,
     nix_python3,
+    nix_backrefs,
+    nix_rich,
+    nix_six,
+    nix_toml,
+    nix_pandas,
+    nix_colorama,
+    nix_markdown,
+    nix_regex,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_mkdocs_get_deps,
+    nix_platformdirs,
+    nix_pygments,
+    nix_paginate,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_ghp_import,
+    nix_click,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_zipp,
+    nix_mergedeep,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_pytz,
+    nix_numpy,
+    nix_beautifulsoup4,
+    nix_tzdata,
+    nix_babel,
+    nix_watchdog,
+    nix_mkdocs_material_extensions,
+    nix_requests,
+    nix_pytest,
+    nix_pyyaml_env_tag,
+    nix_soupsieve,
+    nix_certifi,
+    nix_pymdown_extensions,
   ),
   impure_host_toolchain=True,
   synopsis='Create richer and more beautiful pages in MkDocs, by using variables and calls to macros in the markdown code',

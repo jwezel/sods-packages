@@ -13,6 +13,25 @@ from sods_packages.imported.nix_asciidoc import nix_asciidoc
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_pacman = package(
   name='pacman',
@@ -35,6 +54,25 @@ nix_pacman = package(
     nix_gpgme,
     nix_bash_interactive,
     nix_openssl,
+    nix_krb5,
+    nix_libxcrypt,
+    nix_libassuan,
+    nix_publicsuffix_list,
+    nix_attr,
+    nix_brotli,
+    nix_pth,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_glib,
+    nix_meson,
+    nix_libgpg_error,
+    nix_python3,
+    nix_nghttp3,
+    nix_acl,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Simple library-based package manager',

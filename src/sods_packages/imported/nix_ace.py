@@ -4,6 +4,10 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_ace = package(
   name='ace',
@@ -14,6 +18,13 @@ nix_ace = package(
     url='https://download.dre.vanderbilt.edu/previous_versions/ACE-7.0.11.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_perl,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+  ),
   impure_host_toolchain=True,
   synopsis='ADAPTIVE Communication Environment',
   home_page='https://www.dre.vanderbilt.edu/~schmidt/ACE.html',

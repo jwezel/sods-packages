@@ -18,6 +18,10 @@ from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_maim = package(
   name='maim',
@@ -45,6 +49,10 @@ nix_maim = package(
     nix_libxfixes,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_libxau,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line screenshot utility',

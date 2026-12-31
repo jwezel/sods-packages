@@ -90,6 +90,7 @@ from sods_packages.imported.nix_AngleSharp_Xml import nix_AngleSharp_Xml
 from sods_packages.imported.nix_AnimatedImage_Avalonia import nix_AnimatedImage_Avalonia
 from sods_packages.imported.nix_AntTweakBar import nix_AntTweakBar
 from sods_packages.imported.nix_Antlr4_Runtime_Standard import nix_Antlr4_Runtime_Standard
+from sods_packages.imported.nix_Antlr4_Runtime_Standard_4_13_1 import nix_Antlr4_Runtime_Standard_4_13_1
 from sods_packages.imported.nix_Any_Moose import nix_Any_Moose
 from sods_packages.imported.nix_Any_URI_Escape import nix_Any_URI_Escape
 from sods_packages.imported.nix_AnyEvent import nix_AnyEvent
@@ -719,6 +720,7 @@ from sods_packages.imported.nix_Clone import nix_Clone
 from sods_packages.imported.nix_Clone_Choose import nix_Clone_Choose
 from sods_packages.imported.nix_Clone_PP import nix_Clone_PP
 from sods_packages.imported.nix_ClosedXML import nix_ClosedXML
+from sods_packages.imported.nix_ClosedXML_0_95_4 import nix_ClosedXML_0_95_4
 from sods_packages.imported.nix_ClosedXML_Parser import nix_ClosedXML_Parser
 from sods_packages.imported.nix_CoCoL import nix_CoCoL
 from sods_packages.imported.nix_CocoR import nix_CocoR
@@ -795,6 +797,7 @@ from sods_packages.imported.nix_CryptSharpStandard import nix_CryptSharpStandard
 from sods_packages.imported.nix_CryptX import nix_CryptX
 from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
 from sods_packages.imported.nix_CsvHelper_12_1_2 import nix_CsvHelper_12_1_2
+from sods_packages.imported.nix_CsvHelper_12_2_2 import nix_CsvHelper_12_2_2
 from sods_packages.imported.nix_CsvHelper_33_1_0 import nix_CsvHelper_33_1_0
 from sods_packages.imported.nix_Curses import nix_Curses
 from sods_packages.imported.nix_Curses_UI import nix_Curses_UI
@@ -917,6 +920,7 @@ from sods_packages.imported.nix_Docker_DotNet import nix_Docker_DotNet
 from sods_packages.imported.nix_Docker_DotNet_X509 import nix_Docker_DotNet_X509
 from sods_packages.imported.nix_Docnet_Core import nix_Docnet_Core
 from sods_packages.imported.nix_DocumentFormat_OpenXml import nix_DocumentFormat_OpenXml
+from sods_packages.imported.nix_DocumentFormat_OpenXml_2_7_2 import nix_DocumentFormat_OpenXml_2_7_2
 from sods_packages.imported.nix_DocumentFormat_OpenXml_3_4_1 import nix_DocumentFormat_OpenXml_3_4_1
 from sods_packages.imported.nix_DocumentFormat_OpenXml_Framework import nix_DocumentFormat_OpenXml_Framework
 from sods_packages.imported.nix_DocumentFormat_OpenXml_Framework_3_4_1 import nix_DocumentFormat_OpenXml_Framework_3_4_1
@@ -993,6 +997,7 @@ from sods_packages.imported.nix_ExCSS import nix_ExCSS
 from sods_packages.imported.nix_ExCSS_4_2_3 import nix_ExCSS_4_2_3
 from sods_packages.imported.nix_ExCSS_4_3_0 import nix_ExCSS_4_3_0
 from sods_packages.imported.nix_ExcelNumberFormat import nix_ExcelNumberFormat
+from sods_packages.imported.nix_ExcelNumberFormat_1_0_10 import nix_ExcelNumberFormat_1_0_10
 from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
 from sods_packages.imported.nix_Expecto import nix_Expecto
 from sods_packages.imported.nix_Expecto_FsCheck import nix_Expecto_FsCheck
@@ -1256,6 +1261,7 @@ from sods_packages.imported.nix_Google_OrTools_runtime_osx_arm64 import nix_Goog
 from sods_packages.imported.nix_Google_OrTools_runtime_osx_x64 import nix_Google_OrTools_runtime_osx_x64
 from sods_packages.imported.nix_Google_OrTools_runtime_win_x64 import nix_Google_OrTools_runtime_win_x64
 from sods_packages.imported.nix_Google_Protobuf import nix_Google_Protobuf
+from sods_packages.imported.nix_Google_Protobuf_3_25_2 import nix_Google_Protobuf_3_25_2
 from sods_packages.imported.nix_Google_Protobuf_3_25_3 import nix_Google_Protobuf_3_25_3
 from sods_packages.imported.nix_Google_Protobuf_3_26_1 import nix_Google_Protobuf_3_26_1
 from sods_packages.imported.nix_Google_Protobuf_3_29_3 import nix_Google_Protobuf_3_29_3
@@ -2020,6 +2026,7 @@ from sods_packages.imported.nix_Microsoft_Build_Framework_18_0_2 import nix_Micr
 from sods_packages.imported.nix_Microsoft_Build_Framework_18_7_1 import nix_Microsoft_Build_Framework_18_7_1
 from sods_packages.imported.nix_Microsoft_Build_Locator import nix_Microsoft_Build_Locator
 from sods_packages.imported.nix_Microsoft_Build_Locator_1_10_2 import nix_Microsoft_Build_Locator_1_10_2
+from sods_packages.imported.nix_Microsoft_Build_Locator_1_4_1 import nix_Microsoft_Build_Locator_1_4_1
 from sods_packages.imported.nix_Microsoft_Build_NoTargets import nix_Microsoft_Build_NoTargets
 from sods_packages.imported.nix_Microsoft_Build_NuGetSdkResolver import nix_Microsoft_Build_NuGetSdkResolver
 from sods_packages.imported.nix_Microsoft_Build_Runtime import nix_Microsoft_Build_Runtime
@@ -2053,6 +2060,7 @@ from sods_packages.imported.nix_Microsoft_ClearScript_V8_Native_linux_x64 import
 from sods_packages.imported.nix_Microsoft_ClearScript_V8_Native_osx_arm64 import nix_Microsoft_ClearScript_V8_Native_osx_arm64
 from sods_packages.imported.nix_Microsoft_ClearScript_V8_Native_osx_x64 import nix_Microsoft_ClearScript_V8_Native_osx_x64
 from sods_packages.imported.nix_Microsoft_ClearScript_V8_Native_win_x64 import nix_Microsoft_ClearScript_V8_Native_win_x64
+from sods_packages.imported.nix_Microsoft_CodeAnalysis import nix_Microsoft_CodeAnalysis
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzer_Testing import nix_Microsoft_CodeAnalysis_Analyzer_Testing
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_AnalyzerUtilities import nix_Microsoft_CodeAnalysis_AnalyzerUtilities
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers import nix_Microsoft_CodeAnalysis_Analyzers
@@ -2064,6 +2072,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_3_3_3 import ni
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_4_14_0 import nix_Microsoft_CodeAnalysis_Analyzers_4_14_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_5_0_0_1_25277_114 import nix_Microsoft_CodeAnalysis_Analyzers_5_0_0_1_25277_114
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25555_17 import nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25555_17
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25625_1 import nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25625_1
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_5_9_0 import nix_Microsoft_CodeAnalysis_Analyzers_5_9_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_5_9_0_1_26328_17 import nix_Microsoft_CodeAnalysis_Analyzers_5_9_0_1_26328_17
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_BannedApiAnalyzers import nix_Microsoft_CodeAnalysis_BannedApiAnalyzers
@@ -2090,6 +2099,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_8_0 import nix_M
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_9_2 import nix_Microsoft_CodeAnalysis_CSharp_4_9_2
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_5_0_0 import nix_Microsoft_CodeAnalysis_CSharp_5_0_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_5_12_0_1_26463_1 import nix_Microsoft_CodeAnalysis_CSharp_5_12_0_1_26463_1
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_5_3_0 import nix_Microsoft_CodeAnalysis_CSharp_5_3_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_5_3_0_2_25555_17 import nix_Microsoft_CodeAnalysis_CSharp_5_3_0_2_25555_17
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_5_9_0 import nix_Microsoft_CodeAnalysis_CSharp_5_9_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Analyzer_Testing import nix_Microsoft_CodeAnalysis_CSharp_Analyzer_Testing
@@ -2113,6 +2123,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_11_0 
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_5_0 import nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_5_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_8_0 import nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_8_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_12_0_1_26463_1 import nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_12_0_1_26463_1
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0 import nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0_2_25555_17 import nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0_2_25555_17
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CodeFix_Testing import nix_Microsoft_CodeAnalysis_CodeFix_Testing
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common import nix_Microsoft_CodeAnalysis_Common
@@ -2132,6 +2143,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_8_0 import nix_M
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_9_2 import nix_Microsoft_CodeAnalysis_Common_4_9_2
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_5_0_0 import nix_Microsoft_CodeAnalysis_Common_5_0_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_5_12_0_1_26463_1 import nix_Microsoft_CodeAnalysis_Common_5_12_0_1_26463_1
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_5_3_0 import nix_Microsoft_CodeAnalysis_Common_5_3_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_5_3_0_2_25555_17 import nix_Microsoft_CodeAnalysis_Common_5_3_0_2_25555_17
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_5_9_0 import nix_Microsoft_CodeAnalysis_Common_5_9_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Elfie import nix_Microsoft_CodeAnalysis_Elfie
@@ -2160,6 +2172,8 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Scripting_Common_5_3_0_2_
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Scripting_Common_5_9_0 import nix_Microsoft_CodeAnalysis_Scripting_Common_5_9_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_SourceGenerators_Testing import nix_Microsoft_CodeAnalysis_SourceGenerators_Testing
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Testing_Verifiers_XUnit import nix_Microsoft_CodeAnalysis_Testing_Verifiers_XUnit
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_VisualBasic import nix_Microsoft_CodeAnalysis_VisualBasic
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_VisualBasic_Workspaces import nix_Microsoft_CodeAnalysis_VisualBasic_Workspaces
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common import nix_Microsoft_CodeAnalysis_Workspaces_Common
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_1_0_1 import nix_Microsoft_CodeAnalysis_Workspaces_Common_1_0_1
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_3_11_0 import nix_Microsoft_CodeAnalysis_Workspaces_Common_3_11_0
@@ -2169,9 +2183,11 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_4_11_0 
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_4_5_0 import nix_Microsoft_CodeAnalysis_Workspaces_Common_4_5_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_4_8_0 import nix_Microsoft_CodeAnalysis_Workspaces_Common_4_8_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_5_12_0_1_26463_1 import nix_Microsoft_CodeAnalysis_Workspaces_Common_5_12_0_1_26463_1
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0 import nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0_2_25555_17 import nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0_2_25555_17
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_MSBuild import nix_Microsoft_CodeAnalysis_Workspaces_MSBuild
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_12_0_1_26463_1 import nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_12_0_1_26463_1
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_3_0 import nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_3_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage import nix_Microsoft_CodeCoverage
 from sods_packages.imported.nix_Microsoft_CodeCoverage_16_6_1 import nix_Microsoft_CodeCoverage_16_6_1
 from sods_packages.imported.nix_Microsoft_CodeCoverage_16_7_1 import nix_Microsoft_CodeCoverage_16_7_1
@@ -3090,6 +3106,7 @@ from sods_packages.imported.nix_Microsoft_Win32_SystemEvents import nix_Microsof
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_10_0_13 import nix_Microsoft_Win32_SystemEvents_10_0_13
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_10_0_3 import nix_Microsoft_Win32_SystemEvents_10_0_3
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_10_0_5 import nix_Microsoft_Win32_SystemEvents_10_0_5
+from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_4_5_0 import nix_Microsoft_Win32_SystemEvents_4_5_0
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_5_0_0 import nix_Microsoft_Win32_SystemEvents_5_0_0
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_6_0_0 import nix_Microsoft_Win32_SystemEvents_6_0_0
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_8_0_0 import nix_Microsoft_Win32_SystemEvents_8_0_0
@@ -4547,6 +4564,7 @@ from sods_packages.imported.nix_System_Drawing_Common import nix_System_Drawing_
 from sods_packages.imported.nix_System_Drawing_Common_10_0_13 import nix_System_Drawing_Common_10_0_13
 from sods_packages.imported.nix_System_Drawing_Common_10_0_3 import nix_System_Drawing_Common_10_0_3
 from sods_packages.imported.nix_System_Drawing_Common_10_0_5 import nix_System_Drawing_Common_10_0_5
+from sods_packages.imported.nix_System_Drawing_Common_4_5_0 import nix_System_Drawing_Common_4_5_0
 from sods_packages.imported.nix_System_Drawing_Common_5_0_0 import nix_System_Drawing_Common_5_0_0
 from sods_packages.imported.nix_System_Drawing_Common_5_0_3 import nix_System_Drawing_Common_5_0_3
 from sods_packages.imported.nix_System_Drawing_Common_6_0_0 import nix_System_Drawing_Common_6_0_0
@@ -4601,6 +4619,7 @@ from sods_packages.imported.nix_System_IO_Hashing_6_0_0 import nix_System_IO_Has
 from sods_packages.imported.nix_System_IO_Hashing_9_0_2 import nix_System_IO_Hashing_9_0_2
 from sods_packages.imported.nix_System_IO_Packaging import nix_System_IO_Packaging
 from sods_packages.imported.nix_System_IO_Packaging_10_0_12 import nix_System_IO_Packaging_10_0_12
+from sods_packages.imported.nix_System_IO_Packaging_4_0_0 import nix_System_IO_Packaging_4_0_0
 from sods_packages.imported.nix_System_IO_Packaging_9_0_2 import nix_System_IO_Packaging_9_0_2
 from sods_packages.imported.nix_System_IO_Pipelines import nix_System_IO_Pipelines
 from sods_packages.imported.nix_System_IO_Pipelines_10_0_10 import nix_System_IO_Pipelines_10_0_10
@@ -5298,6 +5317,9 @@ from sods_packages.imported.nix_YamlDotNet_17_1_0 import nix_YamlDotNet_17_1_0
 from sods_packages.imported.nix_YamlDotNet_18_1_0 import nix_YamlDotNet_18_1_0
 from sods_packages.imported.nix_YamlDotNet_18_1_1 import nix_YamlDotNet_18_1_1
 from sods_packages.imported.nix_YamlDotNet_9_1_0 import nix_YamlDotNet_9_1_0
+from sods_packages.imported.nix_YarnSpinner import nix_YarnSpinner
+from sods_packages.imported.nix_YarnSpinner_Compiler import nix_YarnSpinner_Compiler
+from sods_packages.imported.nix_YarnSpinner_Shared import nix_YarnSpinner_Shared
 from sods_packages.imported.nix_YoloDev_Expecto_TestSdk import nix_YoloDev_Expecto_TestSdk
 from sods_packages.imported.nix_YoutubeExplode import nix_YoutubeExplode
 from sods_packages.imported.nix_YoutubeExplode_6_5_6 import nix_YoutubeExplode_6_5_6
@@ -10507,6 +10529,7 @@ from sods_packages.imported.nix_docopt_cpp import nix_docopt_cpp
 from sods_packages.imported.nix_docopts import nix_docopts
 from sods_packages.imported.nix_docstrfmt import nix_docstrfmt
 from sods_packages.imported.nix_docstring_parser import nix_docstring_parser
+from sods_packages.imported.nix_docstring_to_markdown import nix_docstring_to_markdown
 from sods_packages.imported.nix_doctemplates import nix_doctemplates
 from sods_packages.imported.nix_doctest import nix_doctest
 from sods_packages.imported.nix_doctest_0_25_0 import nix_doctest_0_25_0
@@ -16098,6 +16121,7 @@ from sods_packages.imported.nix_jdt_language_server import nix_jdt_language_serv
 from sods_packages.imported.nix_jdupes import nix_jdupes
 from sods_packages.imported.nix_jed import nix_jed
 from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_jedi_language_server import nix_jedi_language_server
 from sods_packages.imported.nix_jedit import nix_jedit
 from sods_packages.imported.nix_jeepney import nix_jeepney
 from sods_packages.imported.nix_jefferson import nix_jefferson
@@ -24844,6 +24868,7 @@ from sods_packages.imported.nix_python_launcher import nix_python_launcher
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_linux_procfs import nix_python_linux_procfs
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
+from sods_packages.imported.nix_python_lsp_jsonrpc import nix_python_lsp_jsonrpc
 from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_magnumclient import nix_python_magnumclient
 from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclient
@@ -32413,10 +32438,30 @@ from sods_packages.imported.nix_yarn_berry_3_8_7 import nix_yarn_berry_3_8_7
 from sods_packages.imported.nix_yarn_berry_offline import nix_yarn_berry_offline
 from sods_packages.imported.nix_yarn_lock_converter import nix_yarn_lock_converter
 from sods_packages.imported.nix_yarn_zpm import nix_yarn_zpm
+from sods_packages.imported.nix_yarnspinner_console import nix_yarnspinner_console
+from sods_packages.imported.nix_yarp import nix_yarp
+from sods_packages.imported.nix_yarr import nix_yarr
+from sods_packages.imported.nix_yaru import nix_yaru
+from sods_packages.imported.nix_yaru_remix import nix_yaru_remix
+from sods_packages.imported.nix_yas import nix_yas
+from sods_packages.imported.nix_yasashisa_gothic import nix_yasashisa_gothic
 from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
+from sods_packages.imported.nix_yasr import nix_yasr
+from sods_packages.imported.nix_yatas import nix_yatas
+from sods_packages.imported.nix_yate import nix_yate
+from sods_packages.imported.nix_yatto import nix_yatto
+from sods_packages.imported.nix_yaup import nix_yaup
+from sods_packages.imported.nix_yaws import nix_yaws
+from sods_packages.imported.nix_yaxg import nix_yaxg
 from sods_packages.imported.nix_yaxmldiff import nix_yaxmldiff
+from sods_packages.imported.nix_yay import nix_yay
+from sods_packages.imported.nix_yaydl import nix_yaydl
+from sods_packages.imported.nix_yazi import nix_yazi
+from sods_packages.imported.nix_yb import nix_yb
+from sods_packages.imported.nix_ycm_cmake_modules import nix_ycm_cmake_modules
+from sods_packages.imported.nix_ycmd import nix_ycmd
 from sods_packages.imported.nix_yder import nix_yder
 from sods_packages.imported.nix_ydp_grand import nix_ydp_grand
 from sods_packages.imported.nix_yelp import nix_yelp
@@ -32607,6 +32652,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AnimatedImage.Avalonia', nix_AnimatedImage_Avalonia),
   ('AntTweakBar', nix_AntTweakBar),
   ('Antlr4.Runtime.Standard', nix_Antlr4_Runtime_Standard),
+  ('Antlr4.Runtime.Standard-4.13.1', nix_Antlr4_Runtime_Standard_4_13_1),
   ('Any-Moose', nix_Any_Moose),
   ('Any-URI-Escape', nix_Any_URI_Escape),
   ('AnyEvent', nix_AnyEvent),
@@ -33236,6 +33282,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Clone-Choose', nix_Clone_Choose),
   ('Clone-PP', nix_Clone_PP),
   ('ClosedXML', nix_ClosedXML),
+  ('ClosedXML-0.95.4', nix_ClosedXML_0_95_4),
   ('ClosedXML.Parser', nix_ClosedXML_Parser),
   ('CoCoL', nix_CoCoL),
   ('CocoR', nix_CocoR),
@@ -33312,6 +33359,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CryptX', nix_CryptX),
   ('CsvHelper', nix_CsvHelper),
   ('CsvHelper-12.1.2', nix_CsvHelper_12_1_2),
+  ('CsvHelper-12.2.2', nix_CsvHelper_12_2_2),
   ('CsvHelper-33.1.0', nix_CsvHelper_33_1_0),
   ('Curses', nix_Curses),
   ('Curses-UI', nix_Curses_UI),
@@ -33434,6 +33482,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Docker.DotNet.X509', nix_Docker_DotNet_X509),
   ('Docnet.Core', nix_Docnet_Core),
   ('DocumentFormat.OpenXml', nix_DocumentFormat_OpenXml),
+  ('DocumentFormat.OpenXml-2.7.2', nix_DocumentFormat_OpenXml_2_7_2),
   ('DocumentFormat.OpenXml-3.4.1', nix_DocumentFormat_OpenXml_3_4_1),
   ('DocumentFormat.OpenXml.Framework', nix_DocumentFormat_OpenXml_Framework),
   ('DocumentFormat.OpenXml.Framework-3.4.1', nix_DocumentFormat_OpenXml_Framework_3_4_1),
@@ -33510,6 +33559,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ExCSS-4.2.3', nix_ExCSS_4_2_3),
   ('ExCSS-4.3.0', nix_ExCSS_4_3_0),
   ('ExcelNumberFormat', nix_ExcelNumberFormat),
+  ('ExcelNumberFormat-1.0.10', nix_ExcelNumberFormat_1_0_10),
   ('Exception-Class', nix_Exception_Class),
   ('Expecto', nix_Expecto),
   ('Expecto.FsCheck', nix_Expecto_FsCheck),
@@ -33773,6 +33823,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Google.OrTools.runtime.osx-x64', nix_Google_OrTools_runtime_osx_x64),
   ('Google.OrTools.runtime.win-x64', nix_Google_OrTools_runtime_win_x64),
   ('Google.Protobuf', nix_Google_Protobuf),
+  ('Google.Protobuf-3.25.2', nix_Google_Protobuf_3_25_2),
   ('Google.Protobuf-3.25.3', nix_Google_Protobuf_3_25_3),
   ('Google.Protobuf-3.26.1', nix_Google_Protobuf_3_26_1),
   ('Google.Protobuf-3.29.3', nix_Google_Protobuf_3_29_3),
@@ -34537,6 +34588,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Build.Framework-18.7.1', nix_Microsoft_Build_Framework_18_7_1),
   ('Microsoft.Build.Locator', nix_Microsoft_Build_Locator),
   ('Microsoft.Build.Locator-1.10.2', nix_Microsoft_Build_Locator_1_10_2),
+  ('Microsoft.Build.Locator-1.4.1', nix_Microsoft_Build_Locator_1_4_1),
   ('Microsoft.Build.NoTargets', nix_Microsoft_Build_NoTargets),
   ('Microsoft.Build.NuGetSdkResolver', nix_Microsoft_Build_NuGetSdkResolver),
   ('Microsoft.Build.Runtime', nix_Microsoft_Build_Runtime),
@@ -34570,6 +34622,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.ClearScript.V8.Native.osx-arm64', nix_Microsoft_ClearScript_V8_Native_osx_arm64),
   ('Microsoft.ClearScript.V8.Native.osx-x64', nix_Microsoft_ClearScript_V8_Native_osx_x64),
   ('Microsoft.ClearScript.V8.Native.win-x64', nix_Microsoft_ClearScript_V8_Native_win_x64),
+  ('Microsoft.CodeAnalysis', nix_Microsoft_CodeAnalysis),
   ('Microsoft.CodeAnalysis.Analyzer.Testing', nix_Microsoft_CodeAnalysis_Analyzer_Testing),
   ('Microsoft.CodeAnalysis.AnalyzerUtilities', nix_Microsoft_CodeAnalysis_AnalyzerUtilities),
   ('Microsoft.CodeAnalysis.Analyzers', nix_Microsoft_CodeAnalysis_Analyzers),
@@ -34581,6 +34634,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.Analyzers-4.14.0', nix_Microsoft_CodeAnalysis_Analyzers_4_14_0),
   ('Microsoft.CodeAnalysis.Analyzers-5.0.0-1.25277.114', nix_Microsoft_CodeAnalysis_Analyzers_5_0_0_1_25277_114),
   ('Microsoft.CodeAnalysis.Analyzers-5.3.0-2.25555.17', nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25555_17),
+  ('Microsoft.CodeAnalysis.Analyzers-5.3.0-2.25625.1', nix_Microsoft_CodeAnalysis_Analyzers_5_3_0_2_25625_1),
   ('Microsoft.CodeAnalysis.Analyzers-5.9.0', nix_Microsoft_CodeAnalysis_Analyzers_5_9_0),
   ('Microsoft.CodeAnalysis.Analyzers-5.9.0-1.26328.17', nix_Microsoft_CodeAnalysis_Analyzers_5_9_0_1_26328_17),
   ('Microsoft.CodeAnalysis.BannedApiAnalyzers', nix_Microsoft_CodeAnalysis_BannedApiAnalyzers),
@@ -34607,6 +34661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.CSharp-4.9.2', nix_Microsoft_CodeAnalysis_CSharp_4_9_2),
   ('Microsoft.CodeAnalysis.CSharp-5.0.0', nix_Microsoft_CodeAnalysis_CSharp_5_0_0),
   ('Microsoft.CodeAnalysis.CSharp-5.12.0-1.26463.1', nix_Microsoft_CodeAnalysis_CSharp_5_12_0_1_26463_1),
+  ('Microsoft.CodeAnalysis.CSharp-5.3.0', nix_Microsoft_CodeAnalysis_CSharp_5_3_0),
   ('Microsoft.CodeAnalysis.CSharp-5.3.0-2.25555.17', nix_Microsoft_CodeAnalysis_CSharp_5_3_0_2_25555_17),
   ('Microsoft.CodeAnalysis.CSharp-5.9.0', nix_Microsoft_CodeAnalysis_CSharp_5_9_0),
   ('Microsoft.CodeAnalysis.CSharp.Analyzer.Testing', nix_Microsoft_CodeAnalysis_CSharp_Analyzer_Testing),
@@ -34630,6 +34685,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.CSharp.Workspaces-4.5.0', nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_5_0),
   ('Microsoft.CodeAnalysis.CSharp.Workspaces-4.8.0', nix_Microsoft_CodeAnalysis_CSharp_Workspaces_4_8_0),
   ('Microsoft.CodeAnalysis.CSharp.Workspaces-5.12.0-1.26463.1', nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_12_0_1_26463_1),
+  ('Microsoft.CodeAnalysis.CSharp.Workspaces-5.3.0', nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0),
   ('Microsoft.CodeAnalysis.CSharp.Workspaces-5.3.0-2.25555.17', nix_Microsoft_CodeAnalysis_CSharp_Workspaces_5_3_0_2_25555_17),
   ('Microsoft.CodeAnalysis.CodeFix.Testing', nix_Microsoft_CodeAnalysis_CodeFix_Testing),
   ('Microsoft.CodeAnalysis.Common', nix_Microsoft_CodeAnalysis_Common),
@@ -34649,6 +34705,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.Common-4.9.2', nix_Microsoft_CodeAnalysis_Common_4_9_2),
   ('Microsoft.CodeAnalysis.Common-5.0.0', nix_Microsoft_CodeAnalysis_Common_5_0_0),
   ('Microsoft.CodeAnalysis.Common-5.12.0-1.26463.1', nix_Microsoft_CodeAnalysis_Common_5_12_0_1_26463_1),
+  ('Microsoft.CodeAnalysis.Common-5.3.0', nix_Microsoft_CodeAnalysis_Common_5_3_0),
   ('Microsoft.CodeAnalysis.Common-5.3.0-2.25555.17', nix_Microsoft_CodeAnalysis_Common_5_3_0_2_25555_17),
   ('Microsoft.CodeAnalysis.Common-5.9.0', nix_Microsoft_CodeAnalysis_Common_5_9_0),
   ('Microsoft.CodeAnalysis.Elfie', nix_Microsoft_CodeAnalysis_Elfie),
@@ -34677,6 +34734,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.Scripting.Common-5.9.0', nix_Microsoft_CodeAnalysis_Scripting_Common_5_9_0),
   ('Microsoft.CodeAnalysis.SourceGenerators.Testing', nix_Microsoft_CodeAnalysis_SourceGenerators_Testing),
   ('Microsoft.CodeAnalysis.Testing.Verifiers.XUnit', nix_Microsoft_CodeAnalysis_Testing_Verifiers_XUnit),
+  ('Microsoft.CodeAnalysis.VisualBasic', nix_Microsoft_CodeAnalysis_VisualBasic),
+  ('Microsoft.CodeAnalysis.VisualBasic.Workspaces', nix_Microsoft_CodeAnalysis_VisualBasic_Workspaces),
   ('Microsoft.CodeAnalysis.Workspaces.Common', nix_Microsoft_CodeAnalysis_Workspaces_Common),
   ('Microsoft.CodeAnalysis.Workspaces.Common-1.0.1', nix_Microsoft_CodeAnalysis_Workspaces_Common_1_0_1),
   ('Microsoft.CodeAnalysis.Workspaces.Common-3.11.0', nix_Microsoft_CodeAnalysis_Workspaces_Common_3_11_0),
@@ -34686,9 +34745,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.Workspaces.Common-4.5.0', nix_Microsoft_CodeAnalysis_Workspaces_Common_4_5_0),
   ('Microsoft.CodeAnalysis.Workspaces.Common-4.8.0', nix_Microsoft_CodeAnalysis_Workspaces_Common_4_8_0),
   ('Microsoft.CodeAnalysis.Workspaces.Common-5.12.0-1.26463.1', nix_Microsoft_CodeAnalysis_Workspaces_Common_5_12_0_1_26463_1),
+  ('Microsoft.CodeAnalysis.Workspaces.Common-5.3.0', nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0),
   ('Microsoft.CodeAnalysis.Workspaces.Common-5.3.0-2.25555.17', nix_Microsoft_CodeAnalysis_Workspaces_Common_5_3_0_2_25555_17),
   ('Microsoft.CodeAnalysis.Workspaces.MSBuild', nix_Microsoft_CodeAnalysis_Workspaces_MSBuild),
   ('Microsoft.CodeAnalysis.Workspaces.MSBuild-5.12.0-1.26463.1', nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_12_0_1_26463_1),
+  ('Microsoft.CodeAnalysis.Workspaces.MSBuild-5.3.0', nix_Microsoft_CodeAnalysis_Workspaces_MSBuild_5_3_0),
   ('Microsoft.CodeCoverage', nix_Microsoft_CodeCoverage),
   ('Microsoft.CodeCoverage-16.6.1', nix_Microsoft_CodeCoverage_16_6_1),
   ('Microsoft.CodeCoverage-16.7.1', nix_Microsoft_CodeCoverage_16_7_1),
@@ -35607,6 +35668,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Win32.SystemEvents-10.0.13', nix_Microsoft_Win32_SystemEvents_10_0_13),
   ('Microsoft.Win32.SystemEvents-10.0.3', nix_Microsoft_Win32_SystemEvents_10_0_3),
   ('Microsoft.Win32.SystemEvents-10.0.5', nix_Microsoft_Win32_SystemEvents_10_0_5),
+  ('Microsoft.Win32.SystemEvents-4.5.0', nix_Microsoft_Win32_SystemEvents_4_5_0),
   ('Microsoft.Win32.SystemEvents-5.0.0', nix_Microsoft_Win32_SystemEvents_5_0_0),
   ('Microsoft.Win32.SystemEvents-6.0.0', nix_Microsoft_Win32_SystemEvents_6_0_0),
   ('Microsoft.Win32.SystemEvents-8.0.0', nix_Microsoft_Win32_SystemEvents_8_0_0),
@@ -37064,6 +37126,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Drawing.Common-10.0.13', nix_System_Drawing_Common_10_0_13),
   ('System.Drawing.Common-10.0.3', nix_System_Drawing_Common_10_0_3),
   ('System.Drawing.Common-10.0.5', nix_System_Drawing_Common_10_0_5),
+  ('System.Drawing.Common-4.5.0', nix_System_Drawing_Common_4_5_0),
   ('System.Drawing.Common-5.0.0', nix_System_Drawing_Common_5_0_0),
   ('System.Drawing.Common-5.0.3', nix_System_Drawing_Common_5_0_3),
   ('System.Drawing.Common-6.0.0', nix_System_Drawing_Common_6_0_0),
@@ -37118,6 +37181,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO.Hashing-9.0.2', nix_System_IO_Hashing_9_0_2),
   ('System.IO.Packaging', nix_System_IO_Packaging),
   ('System.IO.Packaging-10.0.12', nix_System_IO_Packaging_10_0_12),
+  ('System.IO.Packaging-4.0.0', nix_System_IO_Packaging_4_0_0),
   ('System.IO.Packaging-9.0.2', nix_System_IO_Packaging_9_0_2),
   ('System.IO.Pipelines', nix_System_IO_Pipelines),
   ('System.IO.Pipelines-10.0.10', nix_System_IO_Pipelines_10_0_10),
@@ -37815,6 +37879,9 @@ PACKAGES: Map[str, Package] = Map([
   ('YamlDotNet-18.1.0', nix_YamlDotNet_18_1_0),
   ('YamlDotNet-18.1.1', nix_YamlDotNet_18_1_1),
   ('YamlDotNet-9.1.0', nix_YamlDotNet_9_1_0),
+  ('YarnSpinner', nix_YarnSpinner),
+  ('YarnSpinner.Compiler', nix_YarnSpinner_Compiler),
+  ('YarnSpinner.Shared', nix_YarnSpinner_Shared),
   ('YoloDev.Expecto.TestSdk', nix_YoloDev_Expecto_TestSdk),
   ('YoutubeExplode', nix_YoutubeExplode),
   ('YoutubeExplode-6.5.6', nix_YoutubeExplode_6_5_6),
@@ -43024,6 +43091,7 @@ PACKAGES: Map[str, Package] = Map([
   ('docopts', nix_docopts),
   ('docstrfmt', nix_docstrfmt),
   ('docstring-parser', nix_docstring_parser),
+  ('docstring-to-markdown', nix_docstring_to_markdown),
   ('doctemplates', nix_doctemplates),
   ('doctest', nix_doctest),
   ('doctest-0.25.0', nix_doctest_0_25_0),
@@ -48615,6 +48683,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jdupes', nix_jdupes),
   ('jed', nix_jed),
   ('jedi', nix_jedi),
+  ('jedi-language-server', nix_jedi_language_server),
   ('jedit', nix_jedit),
   ('jeepney', nix_jeepney),
   ('jefferson', nix_jefferson),
@@ -57361,6 +57430,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-ldap', nix_python_ldap),
   ('python-linux-procfs', nix_python_linux_procfs),
   ('python-lorem', nix_python_lorem),
+  ('python-lsp-jsonrpc', nix_python_lsp_jsonrpc),
   ('python-magic', nix_python_magic),
   ('python-magnumclient', nix_python_magnumclient),
   ('python-manilaclient', nix_python_manilaclient),
@@ -64930,10 +65000,30 @@ PACKAGES: Map[str, Package] = Map([
   ('yarn-berry-offline', nix_yarn_berry_offline),
   ('yarn-lock-converter', nix_yarn_lock_converter),
   ('yarn-zpm', nix_yarn_zpm),
+  ('yarnspinner-console', nix_yarnspinner_console),
+  ('yarp', nix_yarp),
+  ('yarr', nix_yarr),
+  ('yaru', nix_yaru),
+  ('yaru-remix', nix_yaru_remix),
+  ('yas', nix_yas),
+  ('yasashisa-gothic', nix_yasashisa_gothic),
   ('yascreen', nix_yascreen),
   ('yash', nix_yash),
   ('yasm', nix_yasm),
+  ('yasr', nix_yasr),
+  ('yatas', nix_yatas),
+  ('yate', nix_yate),
+  ('yatto', nix_yatto),
+  ('yaup', nix_yaup),
+  ('yaws', nix_yaws),
+  ('yaxg', nix_yaxg),
   ('yaxmldiff', nix_yaxmldiff),
+  ('yay', nix_yay),
+  ('yaydl', nix_yaydl),
+  ('yazi', nix_yazi),
+  ('yb', nix_yb),
+  ('ycm-cmake-modules', nix_ycm_cmake_modules),
+  ('ycmd', nix_ycmd),
   ('yder', nix_yder),
   ('ydp-grand', nix_ydp_grand),
   ('yelp', nix_yelp),

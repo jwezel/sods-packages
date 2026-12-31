@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_asciidoc import nix_asciidoc
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_yash = package(
   name='yash',
@@ -24,6 +25,7 @@ nix_yash = package(
     nix_gettext,
     nix_asciidoc,
     ncurses,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Yet another POSIX-compliant shell',

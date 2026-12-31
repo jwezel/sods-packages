@@ -4,6 +4,63 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_mkdocs_table_reader_plugin import nix_mkdocs_table_reader_plugin
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_backrefs import nix_backrefs
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_mdx_breakless_lists import nix_mdx_breakless_lists
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_bracex import nix_bracex
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_mkdocs_include_markdown_plugin import nix_mkdocs_include_markdown_plugin
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_paginate import nix_paginate
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_mkdocs import nix_mkdocs
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_importlib_resources import nix_importlib_resources
+from sods_packages.imported.nix_cargo_nextest import nix_cargo_nextest
+from sods_packages.imported.nix_gnupg import nix_gnupg
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_wcmatch import nix_wcmatch
+from sods_packages.imported.nix_verspec import nix_verspec
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_openssh import nix_openssh
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_mkdocs_redirects import nix_mkdocs_redirects
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
+from sods_packages.imported.nix_mkdocs_material_extensions import nix_mkdocs_material_extensions
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
+from sods_packages.imported.nix_mike import nix_mike
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_mdx_truly_sane_lists import nix_mdx_truly_sane_lists
+from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 
 nix_jujutsu = package(
   name='jujutsu',
@@ -17,6 +74,65 @@ nix_jujutsu = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'doc'),
+  inputs=(
+    nix_mkdocs_table_reader_plugin,
+    nix_packaging,
+    nix_backrefs,
+    nix_six,
+    nix_toml,
+    nix_mdx_breakless_lists,
+    nix_pandas,
+    nix_colorama,
+    nix_markdown,
+    nix_regex,
+    nix_idna,
+    nix_bracex,
+    nix_charset_normalizer,
+    nix_mkdocs_get_deps,
+    nix_git_minimal,
+    nix_mkdocs_include_markdown_plugin,
+    nix_platformdirs,
+    nix_pygments,
+    nix_paginate,
+    nix_python_dateutil,
+    nix_mkdocs,
+    nix_nss_cacert,
+    nix_importlib_resources,
+    nix_cargo_nextest,
+    nix_gnupg,
+    nix_pyparsing,
+    nix_ghp_import,
+    nix_wcmatch,
+    nix_verspec,
+    nix_click,
+    nix_openssh,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_pathspec,
+    nix_zipp,
+    nix_mkdocs_redirects,
+    nix_rustc,
+    nix_mergedeep,
+    nix_jinja2,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_pytz,
+    nix_numpy,
+    nix_tabulate,
+    nix_tzdata,
+    nix_babel,
+    nix_watchdog,
+    nix_mkdocs_material,
+    nix_mkdocs_material_extensions,
+    nix_requests,
+    nix_python3,
+    nix_cargo,
+    nix_pyyaml_env_tag,
+    nix_mike,
+    nix_certifi,
+    nix_mdx_truly_sane_lists,
+    nix_pymdown_extensions,
+  ),
   impure_host_toolchain=True,
   synopsis='Git-compatible DVCS that is both simple and powerful',
   home_page='https://jj-vcs.dev/',

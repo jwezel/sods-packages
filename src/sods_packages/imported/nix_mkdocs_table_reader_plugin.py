@@ -12,6 +12,36 @@ from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_openpyxl import nix_openpyxl
 from sods_packages.imported.nix_tabulate import nix_tabulate
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_termcolor import nix_termcolor
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_super_collections import nix_super_collections
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_hjson import nix_hjson
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
 
 nix_mkdocs_table_reader_plugin = package(
   name='mkdocs-table-reader-plugin',
@@ -34,6 +64,36 @@ nix_mkdocs_table_reader_plugin = package(
     nix_openpyxl,
     nix_tabulate,
     nix_python3,
+    nix_termcolor,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_markdown,
+    nix_mkdocs_get_deps,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_super_collections,
+    nix_wheel,
+    nix_iniconfig,
+    nix_ghp_import,
+    nix_click,
+    nix_markupsafe,
+    nix_installer,
+    nix_pathspec,
+    nix_zipp,
+    nix_hjson,
+    nix_mergedeep,
+    nix_jinja2,
+    nix_importlib_metadata,
+    nix_pytz,
+    nix_numpy,
+    nix_tzdata,
+    nix_et_xmlfile,
+    nix_watchdog,
+    nix_pytest,
+    nix_pyyaml_env_tag,
   ),
   impure_host_toolchain=True,
   synopsis="MkDocs plugin that enables a markdown tag like {{ read_csv('table.csv') }} to directly insert various table formats into a page",
