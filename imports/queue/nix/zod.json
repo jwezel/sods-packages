@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "zod",
-  "error": "zod-engine: missing source metadata",
-  "last_triage_at": "2026-12-31T07:31:31Z",
-  "last_triage_error": "Applied systemic fix in imports/nix/eval-package.nix: fixedOutputUrlsFromDrv now extracts mirror:// URLs (as well as http/https/ftp) from structured-attrs fixed-output .drv JSON, so zod (symlinkJoin paths -> fetchzip mirror://sourceforge source) imports with source metadata. Importer now generates nix_zod_engine.py and removes the queue entry. Rewrote nix_zod_engine.py as a compact manual package building zod_src engine + map editor from the real SourceForge source hash, with inputs nix_sdl12_compat, nix_SDL_image, nix_SDL_mixer, nix_SDL_ttf, nix_mariadb_connector_c. Remaining work: `sods build zod-engine` fails during origin planning because sdl12-compat's dependency graph pulls 739 packages through sdl2-compat -> sdl3 (including netpbm source advanced-r5468, whose svn code.sf.net git fetch fails). Need to break/trim the sdl3 dependency chain (e.g. minimal SDL packages or avoid over-broad sdl3 deps) and/or fix netpbm origin, then build and compile zod with the 5 inputs, iterate on old-code gcc fixes, and run the offline pytest suite. Queue entry was removed by the importer but package is not yet buildable.",
+  "error": "zod: importer retry converts it to zod-engine, but build validation failed",
+  "last_triage_at": "2026-12-31T12:55:05Z",
+  "last_triage_error": "zod-engine is still not buildable within the session budget. Fixes applied: restored manual sods-packages/src/sods_packages/imported/nix_sdl12_compat.py (built against the minimal zero-input nix_sdl2 instead of generated sdl2-compat -> sdl3, which pulled the 739-package sdl3 graph); rewrote sods-packages/src/sods_packages/imported/nix_SDL_ttf.py to use the GitHub archive tarball origin instead of the broken git-fetch method, added nix_sdl12_compat/nix_freetype/zlib/nix_libpng_apng/nix_brotli/bzip2 inputs and --disable-sdltest, and built SDL_ttf successfully; sdl12-compat, SDL_image, SDL_mixer also build successfully. Remaining work: mariadb-connector-c's dependency chain fails building lxml-6.1.3 because lxml's extension link step cannot find -lz (missing zlib input or pkg-config transitive deps); fix lxml/mariadb-connector-c (or otherwise provide mysql client headers/lib), add the needed inputs and manual build phases to nix_zod_engine.py (patch common.cpp for #include <ctime>, build zod_src with make, install engine/map editor), build zod-engine, and run the offline pytest suite. No main-repo changes remain (the restored imports/nix/eval-package.nix mirror-URL change was left in place).",
   "metadata": {
     "attr": "zod-engine",
     "availableOnHost": true,
