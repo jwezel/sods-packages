@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "wordlists",
   "error": "wordlists: missing source metadata",
-  "last_triage_at": "2026-12-31T20:34:04Z",
-  "last_triage_error": "Time budget exhausted while fixing the nmap dependency chain. Applied fixes this session (all built successfully): nix_gtk_doc.py added meson options -Dtests=false and -Dyelp_manual=false (gtk-doc 1.36.1 built); nix_libpsl.py added a prepare phase that copies public_suffix_list.dat and test_psl.txt from the publicsuffix-list input into list/ (libpsl 0.23.3 built); nix_ngtcp2.py added -DENABLE_LIB_ONLY=ON -DENABLE_SHARED_LIB=ON -DENABLE_STATIC_LIB=OFF so the C++23 <print> examples are not built (ngtcp2 1.26.0 built). Restored fixes from the previous attempt remain in place (nix_tree.py, nix_liblinear.py, nix_seclists.py, nix_rockyou.py, nix_wfuzz.py, nix_nmap.py). Remaining work: (1) building nmap now fails in curl-8.23.0 configure with 'select TLS backend(s) or disable TLS with --without-ssl' because the selected openssl-3.5.9 outputs have an empty dev output and the out output lacks include/openssl headers (some other openssl store outputs have them); fix the openssl package/build-system output handling or openssl install so curl sees headers and pkg-config from openssl, then finish building curl and nmap; (2) create manual nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, merge each input's share/wordlists via symlinks and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove the queue entry wordlists.json, then report built.",
+  "last_triage_at": "2026-12-31T21:05:06Z",
+  "last_triage_error": "Time budget exhausted while building the nmap dependency chain. Fixes applied this session: nix_curl.py added configure_flags (--with-openssl plus pkg-config feature flags) so curl 8.23.0 builds without Nixpkgs store-path flags; main SOCS plan.py added @INPUT:<name>@ configure/make flag placeholder expansion resolved from SODS inputs; nix_XML_Parser.py added the nix_expat input and EXPATLIBPATH/EXPATINCPATH flags using the new placeholder, and XML-Parser-2.46 built successfully. Restored fixes remain in place (nix_gtk_doc.py, nix_liblinear.py, nix_libpsl.py, nix_ngtcp2.py, nix_nmap.py, nix_rockyou.py, nix_seclists.py, nix_tree.py, nix_wfuzz.py). Remaining work: (1) finish/re-run building nmap (last build ran past the 600s foreground timeout while compiling dependencies); (2) create manual nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, merge each input share/wordlists via symlinks and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove imports/queue/nix/wordlists.json, then report built.",
   "metadata": {
     "attr": "wordlists",
     "availableOnHost": true,
@@ -60,6 +60,6 @@
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
