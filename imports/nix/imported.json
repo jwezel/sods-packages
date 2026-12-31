@@ -199583,23 +199583,98 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yggstack"
   },
+  "ygot": {
+    "attr": "ygot",
+    "module": "nix_ygot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ygot"
+  },
   "yices": {
-    "attr": "dependency:/nix/store/9xia482j9j95lbmsqk1s2fdxn0am14fi-yices-2.7.0.drv",
+    "attr": "yices",
     "module": "nix_yices",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yices"
   },
+  "yj": {
+    "attr": "yj",
+    "module": "nix_yj",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yj"
+  },
+  "ykushcmd": {
+    "attr": "ykush",
+    "module": "nix_ykushcmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ykushcmd"
+  },
+  "yle-dl": {
+    "attr": "yle-dl",
+    "module": "nix_yle_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yle_dl"
+  },
+  "ympd": {
+    "attr": "ympd",
+    "module": "nix_ympd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ympd"
+  },
+  "ymuse": {
+    "attr": "ymuse",
+    "module": "nix_ymuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ymuse"
+  },
+  "ynetd": {
+    "attr": "ynetd",
+    "module": "nix_ynetd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ynetd"
+  },
+  "yo": {
+    "attr": "yo",
+    "module": "nix_yo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yo"
+  },
+  "yocto-cooker": {
+    "attr": "yocto-cooker",
+    "module": "nix_yocto_cooker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yocto_cooker"
+  },
   "yoda": {
-    "attr": "dependency:/nix/store/1kjraayxf3mmwcjrmx5b1nf6vwvl4p3c-yoda-2.1.5.drv",
+    "aliases": [
+      "yoda-with-root"
+    ],
+    "attr": "yoda",
     "module": "nix_yoda",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yoda"
   },
   "yodl": {
-    "attr": "dependency:/nix/store/vzsy6ms9ibkbs2x16slkvaaqmkwm93hm-yodl-4.05.00.drv",
+    "attr": "yodl",
     "module": "nix_yodl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yodl"
+  },
+  "yofi": {
+    "attr": "yofi",
+    "module": "nix_yofi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yofi"
+  },
+  "yoink": {
+    "attr": "yoink",
+    "module": "nix_yoink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yoink"
+  },
+  "yoinks": {
+    "attr": "yoinks",
+    "module": "nix_yoinks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yoinks"
   },
   "yojson": {
     "attr": "dependency:/nix/store/2rblkg02kic36xdigfskn4w15w1m5wb2-ocaml5.5.2-yojson-2.2.2.drv",
@@ -199619,11 +199694,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yojson_with_position"
   },
+  "yokadi": {
+    "attr": "yokadi",
+    "module": "nix_yokadi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yokadi"
+  },
+  "yopass": {
+    "attr": "yopass",
+    "module": "nix_yopass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yopass"
+  },
+  "yor": {
+    "attr": "yor",
+    "module": "nix_yor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yor"
+  },
+  "yoshimi": {
+    "attr": "yoshimi",
+    "module": "nix_yoshimi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yoshimi"
+  },
   "yosys": {
-    "attr": "dependency:/nix/store/8c4kc17yn4x0sb8iwv77m2781qaj9z3l-yosys-0.72.drv",
+    "attr": "yosys",
     "module": "nix_yosys",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yosys"
+  },
+  "yosys-bluespec": {
+    "attr": "yosys-bluespec",
+    "module": "nix_yosys_bluespec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yosys_bluespec"
+  },
+  "yosys-ghdl": {
+    "attr": "yosys-ghdl",
+    "module": "nix_yosys_ghdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yosys_ghdl"
+  },
+  "you-get": {
+    "attr": "you-get",
+    "module": "nix_you_get",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_you_get"
   },
   "youseedee": {
     "attr": "dependency:/nix/store/45szh4gad9lnx58ljmnhdfgw65z7dlml-python3.14-youseedee-0.7.0.drv",

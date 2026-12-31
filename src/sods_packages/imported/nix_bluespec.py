@@ -21,6 +21,14 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_bluespec = package(
   name='bluespec',
@@ -52,6 +60,14 @@ nix_bluespec = package(
     nix_automake,
     nix_tcl,
     which,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_freetype,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Toolchain for the Bluespec Hardware Definition Language',

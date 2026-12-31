@@ -32494,13 +32494,32 @@ from sods_packages.imported.nix_yggdrasil import nix_yggdrasil
 from sods_packages.imported.nix_yggdrasil_jumper import nix_yggdrasil_jumper
 from sods_packages.imported.nix_yggdrasil_ng import nix_yggdrasil_ng
 from sods_packages.imported.nix_yggstack import nix_yggstack
+from sods_packages.imported.nix_ygot import nix_ygot
 from sods_packages.imported.nix_yices import nix_yices
+from sods_packages.imported.nix_yj import nix_yj
+from sods_packages.imported.nix_ykushcmd import nix_ykushcmd
+from sods_packages.imported.nix_yle_dl import nix_yle_dl
+from sods_packages.imported.nix_ympd import nix_ympd
+from sods_packages.imported.nix_ymuse import nix_ymuse
+from sods_packages.imported.nix_ynetd import nix_ynetd
+from sods_packages.imported.nix_yo import nix_yo
+from sods_packages.imported.nix_yocto_cooker import nix_yocto_cooker
 from sods_packages.imported.nix_yoda import nix_yoda
 from sods_packages.imported.nix_yodl import nix_yodl
+from sods_packages.imported.nix_yofi import nix_yofi
+from sods_packages.imported.nix_yoink import nix_yoink
+from sods_packages.imported.nix_yoinks import nix_yoinks
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_yojson_3_0_0 import nix_yojson_3_0_0
 from sods_packages.imported.nix_yojson_with_position import nix_yojson_with_position
+from sods_packages.imported.nix_yokadi import nix_yokadi
+from sods_packages.imported.nix_yopass import nix_yopass
+from sods_packages.imported.nix_yor import nix_yor
+from sods_packages.imported.nix_yoshimi import nix_yoshimi
 from sods_packages.imported.nix_yosys import nix_yosys
+from sods_packages.imported.nix_yosys_bluespec import nix_yosys_bluespec
+from sods_packages.imported.nix_yosys_ghdl import nix_yosys_ghdl
+from sods_packages.imported.nix_you_get import nix_you_get
 from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_youtube_search_python import nix_youtube_search_python
 from sods_packages.imported.nix_yq import nix_yq
@@ -65077,13 +65096,32 @@ PACKAGES: Map[str, Package] = Map([
   ('yggdrasil-jumper', nix_yggdrasil_jumper),
   ('yggdrasil-ng', nix_yggdrasil_ng),
   ('yggstack', nix_yggstack),
+  ('ygot', nix_ygot),
   ('yices', nix_yices),
+  ('yj', nix_yj),
+  ('ykushcmd', nix_ykushcmd),
+  ('yle-dl', nix_yle_dl),
+  ('ympd', nix_ympd),
+  ('ymuse', nix_ymuse),
+  ('ynetd', nix_ynetd),
+  ('yo', nix_yo),
+  ('yocto-cooker', nix_yocto_cooker),
   ('yoda', nix_yoda),
   ('yodl', nix_yodl),
+  ('yofi', nix_yofi),
+  ('yoink', nix_yoink),
+  ('yoinks', nix_yoinks),
   ('yojson', nix_yojson),
   ('yojson-3.0.0', nix_yojson_3_0_0),
   ('yojson-with-position', nix_yojson_with_position),
+  ('yokadi', nix_yokadi),
+  ('yopass', nix_yopass),
+  ('yor', nix_yor),
+  ('yoshimi', nix_yoshimi),
   ('yosys', nix_yosys),
+  ('yosys-bluespec', nix_yosys_bluespec),
+  ('yosys-ghdl', nix_yosys_ghdl),
+  ('you-get', nix_you_get),
   ('youseedee', nix_youseedee),
   ('youtube-search-python', nix_youtube_search_python),
   ('yq', nix_yq),

@@ -25,6 +25,8 @@ from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_cycler import nix_cycler
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_root import nix_root
+from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 
 nix_yoda = package(
   name='yoda',
@@ -60,6 +62,8 @@ nix_yoda = package(
     nix_cycler,
     nix_automake,
     nix_tkinter,
+    nix_root,
+    nix_nlohmann_json,
   ),
   impure_host_toolchain=True,
   synopsis='Provides small set of data analysis (specifically histogramming) classes',
