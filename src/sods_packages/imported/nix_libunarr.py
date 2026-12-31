@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libunarr = package(
   name='libunarr',
@@ -14,6 +15,9 @@ nix_libunarr = package(
     url='https://github.com/selmf/unarr/releases/download/v1.2.1/unarr-1.2.1.tar.xz',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Lightweight decompression library with support for rar, tar and zip archives',
   home_page='https://github.com/selmf/unarr',

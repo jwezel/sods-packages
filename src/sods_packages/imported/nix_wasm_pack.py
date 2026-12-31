@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods.pkgs import zstd
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_wasm_pack = package(
   name='wasm-pack',
@@ -23,6 +25,8 @@ nix_wasm_pack = package(
     nix_rustc,
     zstd,
     nix_cargo_1_99_1,
+    nix_cmake,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Utility that builds rust-generated WebAssembly package',

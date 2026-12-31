@@ -1248,10 +1248,17 @@ from sods_packages.imported.nix_Google_Apis_YouTube_v3_1_77_0_4302 import nix_Go
 from sods_packages.imported.nix_Google_Cloud_Iam_V1 import nix_Google_Cloud_Iam_V1
 from sods_packages.imported.nix_Google_Cloud_Location import nix_Google_Cloud_Location
 from sods_packages.imported.nix_Google_Cloud_SecretManager_V1 import nix_Google_Cloud_SecretManager_V1
+from sods_packages.imported.nix_Google_OrTools import nix_Google_OrTools
+from sods_packages.imported.nix_Google_OrTools_runtime_linux_arm64 import nix_Google_OrTools_runtime_linux_arm64
+from sods_packages.imported.nix_Google_OrTools_runtime_linux_x64 import nix_Google_OrTools_runtime_linux_x64
+from sods_packages.imported.nix_Google_OrTools_runtime_osx_arm64 import nix_Google_OrTools_runtime_osx_arm64
+from sods_packages.imported.nix_Google_OrTools_runtime_osx_x64 import nix_Google_OrTools_runtime_osx_x64
+from sods_packages.imported.nix_Google_OrTools_runtime_win_x64 import nix_Google_OrTools_runtime_win_x64
 from sods_packages.imported.nix_Google_Protobuf import nix_Google_Protobuf
 from sods_packages.imported.nix_Google_Protobuf_3_25_3 import nix_Google_Protobuf_3_25_3
 from sods_packages.imported.nix_Google_Protobuf_3_26_1 import nix_Google_Protobuf_3_26_1
 from sods_packages.imported.nix_Google_Protobuf_3_29_3 import nix_Google_Protobuf_3_29_3
+from sods_packages.imported.nix_Google_Protobuf_3_33_1 import nix_Google_Protobuf_3_33_1
 from sods_packages.imported.nix_Google_Protobuf_3_36_2 import nix_Google_Protobuf_3_36_2
 from sods_packages.imported.nix_Graph import nix_Graph
 from sods_packages.imported.nix_GraphQL import nix_GraphQL
@@ -3860,6 +3867,7 @@ from sods_packages.imported.nix_Ryujinx_SDL2_CS import nix_Ryujinx_SDL2_CS
 from sods_packages.imported.nix_Ryujinx_Systems_Update_Common import nix_Ryujinx_Systems_Update_Common
 from sods_packages.imported.nix_Ryujinx_UpdateClient import nix_Ryujinx_UpdateClient
 from sods_packages.imported.nix_sdl2 import nix_sdl2
+from sods_packages.imported.nix_SDL2_CS_NetCore import nix_SDL2_CS_NetCore
 from sods_packages.imported.nix_SDL2_gfx import nix_SDL2_gfx
 from sods_packages.imported.nix_SDL2_image import nix_SDL2_image
 from sods_packages.imported.nix_SDL2_mixer import nix_SDL2_mixer
@@ -4047,6 +4055,7 @@ from sods_packages.imported.nix_SharpCompress_0_48_0 import nix_SharpCompress_0_
 from sods_packages.imported.nix_SharpCompress_0_48_1 import nix_SharpCompress_0_48_1
 from sods_packages.imported.nix_SharpCompress_0_49_1 import nix_SharpCompress_0_49_1
 from sods_packages.imported.nix_SharpCompress_0_50_4 import nix_SharpCompress_0_50_4
+from sods_packages.imported.nix_SharpCompress_0_50_7 import nix_SharpCompress_0_50_7
 from sods_packages.imported.nix_SharpFNT import nix_SharpFNT
 from sods_packages.imported.nix_SharpGLTF_Core import nix_SharpGLTF_Core
 from sods_packages.imported.nix_SharpGLTF_Core_1_0_7 import nix_SharpGLTF_Core_1_0_7
@@ -4583,6 +4592,7 @@ from sods_packages.imported.nix_System_IO_Hashing_10_0_0 import nix_System_IO_Ha
 from sods_packages.imported.nix_System_IO_Hashing_10_0_1 import nix_System_IO_Hashing_10_0_1
 from sods_packages.imported.nix_System_IO_Hashing_10_0_10 import nix_System_IO_Hashing_10_0_10
 from sods_packages.imported.nix_System_IO_Hashing_10_0_12 import nix_System_IO_Hashing_10_0_12
+from sods_packages.imported.nix_System_IO_Hashing_10_0_13 import nix_System_IO_Hashing_10_0_13
 from sods_packages.imported.nix_System_IO_Hashing_10_0_14 import nix_System_IO_Hashing_10_0_14
 from sods_packages.imported.nix_System_IO_Hashing_10_0_3 import nix_System_IO_Hashing_10_0_3
 from sods_packages.imported.nix_System_IO_Hashing_11_0_0 import nix_System_IO_Hashing_11_0_0
@@ -31448,6 +31458,7 @@ from sods_packages.imported.nix_windterm import nix_windterm
 from sods_packages.imported.nix_wine import nix_wine
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
+from sods_packages.imported.nix_wine_wow64_yabridge import nix_wine_wow64_yabridge
 from sods_packages.imported.nix_wine64 import nix_wine64
 from sods_packages.imported.nix_wineasio import nix_wineasio
 from sods_packages.imported.nix_winetricks import nix_winetricks
@@ -32313,8 +32324,28 @@ from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_xxhash_0_2 import nix_xxhash_0_2
 from sods_packages.imported.nix_xxhash_3_8_1 import nix_xxhash_3_8_1
 from sods_packages.imported.nix_xxkb import nix_xxkb
+from sods_packages.imported.nix_xyce import nix_xyce
+from sods_packages.imported.nix_xygrib import nix_xygrib
 from sods_packages.imported.nix_xylib import nix_xylib
 from sods_packages.imported.nix_xyzservices import nix_xyzservices
+from sods_packages.imported.nix_xzoom import nix_xzoom
+from sods_packages.imported.nix_y_cruncher import nix_y_cruncher
+from sods_packages.imported.nix_y509 import nix_y509
+from sods_packages.imported.nix_yaak import nix_yaak
+from sods_packages.imported.nix_yabasic import nix_yabasic
+from sods_packages.imported.nix_yabause import nix_yabause
+from sods_packages.imported.nix_yabridge import nix_yabridge
+from sods_packages.imported.nix_yabridgectl import nix_yabridgectl
+from sods_packages.imported.nix_yacas import nix_yacas
+from sods_packages.imported.nix_yacreader import nix_yacreader
+from sods_packages.imported.nix_yad import nix_yad
+from sods_packages.imported.nix_yadm_unresholved import nix_yadm_unresholved
+from sods_packages.imported.nix_yaegi import nix_yaegi
+from sods_packages.imported.nix_yafc_ce import nix_yafc_ce
+from sods_packages.imported.nix_yafetch import nix_yafetch
+from sods_packages.imported.nix_yaffshiv import nix_yaffshiv
+from sods_packages.imported.nix_yaft import nix_yaft
+from sods_packages.imported.nix_yai import nix_yai
 from sods_packages.imported.nix_yajl import nix_yajl
 from sods_packages.imported.nix_yajl_ruby import nix_yajl_ruby
 from sods_packages.imported.nix_yaml import nix_yaml
@@ -32419,6 +32450,7 @@ from sods_packages.imported.nix_zlib import nix_zlib
 from sods_packages.imported.nix_zlib_net_mutliplatform import nix_zlib_net_mutliplatform
 from sods_packages.imported.nix_zmij import nix_zmij
 from sods_packages.imported.nix_zmq import nix_zmq
+from sods_packages.imported.nix_zmqpp import nix_zmqpp
 from sods_packages.imported.nix_zmusic import nix_zmusic
 from sods_packages.imported.nix_zope_dottedname import nix_zope_dottedname
 from sods_packages.imported.nix_zope_event import nix_zope_event
@@ -33688,10 +33720,17 @@ PACKAGES: Map[str, Package] = Map([
   ('Google.Cloud.Iam.V1', nix_Google_Cloud_Iam_V1),
   ('Google.Cloud.Location', nix_Google_Cloud_Location),
   ('Google.Cloud.SecretManager.V1', nix_Google_Cloud_SecretManager_V1),
+  ('Google.OrTools', nix_Google_OrTools),
+  ('Google.OrTools.runtime.linux-arm64', nix_Google_OrTools_runtime_linux_arm64),
+  ('Google.OrTools.runtime.linux-x64', nix_Google_OrTools_runtime_linux_x64),
+  ('Google.OrTools.runtime.osx-arm64', nix_Google_OrTools_runtime_osx_arm64),
+  ('Google.OrTools.runtime.osx-x64', nix_Google_OrTools_runtime_osx_x64),
+  ('Google.OrTools.runtime.win-x64', nix_Google_OrTools_runtime_win_x64),
   ('Google.Protobuf', nix_Google_Protobuf),
   ('Google.Protobuf-3.25.3', nix_Google_Protobuf_3_25_3),
   ('Google.Protobuf-3.26.1', nix_Google_Protobuf_3_26_1),
   ('Google.Protobuf-3.29.3', nix_Google_Protobuf_3_29_3),
+  ('Google.Protobuf-3.33.1', nix_Google_Protobuf_3_33_1),
   ('Google.Protobuf-3.36.2', nix_Google_Protobuf_3_36_2),
   ('Graph', nix_Graph),
   ('GraphQL', nix_GraphQL),
@@ -36300,6 +36339,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Ryujinx.Systems.Update.Common', nix_Ryujinx_Systems_Update_Common),
   ('Ryujinx.UpdateClient', nix_Ryujinx_UpdateClient),
   ('SDL2', nix_sdl2),
+  ('SDL2-CS.NetCore', nix_SDL2_CS_NetCore),
   ('SDL2_gfx', nix_SDL2_gfx),
   ('SDL2_image', nix_SDL2_image),
   ('SDL2_mixer', nix_SDL2_mixer),
@@ -36487,6 +36527,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SharpCompress-0.48.1', nix_SharpCompress_0_48_1),
   ('SharpCompress-0.49.1', nix_SharpCompress_0_49_1),
   ('SharpCompress-0.50.4', nix_SharpCompress_0_50_4),
+  ('SharpCompress-0.50.7', nix_SharpCompress_0_50_7),
   ('SharpFNT', nix_SharpFNT),
   ('SharpGLTF.Core', nix_SharpGLTF_Core),
   ('SharpGLTF.Core-1.0.7', nix_SharpGLTF_Core_1_0_7),
@@ -37023,6 +37064,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO.Hashing-10.0.1', nix_System_IO_Hashing_10_0_1),
   ('System.IO.Hashing-10.0.10', nix_System_IO_Hashing_10_0_10),
   ('System.IO.Hashing-10.0.12', nix_System_IO_Hashing_10_0_12),
+  ('System.IO.Hashing-10.0.13', nix_System_IO_Hashing_10_0_13),
   ('System.IO.Hashing-10.0.14', nix_System_IO_Hashing_10_0_14),
   ('System.IO.Hashing-10.0.3', nix_System_IO_Hashing_10_0_3),
   ('System.IO.Hashing-11.0.0', nix_System_IO_Hashing_11_0_0),
@@ -63888,6 +63930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wine', nix_wine),
   ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),
+  ('wine-wow64-yabridge', nix_wine_wow64_yabridge),
   ('wine64', nix_wine64),
   ('wineasio', nix_wineasio),
   ('winetricks', nix_winetricks),
@@ -64753,8 +64796,28 @@ PACKAGES: Map[str, Package] = Map([
   ('xxhash-0.2', nix_xxhash_0_2),
   ('xxhash-3.8.1', nix_xxhash_3_8_1),
   ('xxkb', nix_xxkb),
+  ('xyce', nix_xyce),
+  ('xygrib', nix_xygrib),
   ('xylib', nix_xylib),
   ('xyzservices', nix_xyzservices),
+  ('xzoom', nix_xzoom),
+  ('y-cruncher', nix_y_cruncher),
+  ('y509', nix_y509),
+  ('yaak', nix_yaak),
+  ('yabasic', nix_yabasic),
+  ('yabause', nix_yabause),
+  ('yabridge', nix_yabridge),
+  ('yabridgectl', nix_yabridgectl),
+  ('yacas', nix_yacas),
+  ('yacreader', nix_yacreader),
+  ('yad', nix_yad),
+  ('yadm-unresholved', nix_yadm_unresholved),
+  ('yaegi', nix_yaegi),
+  ('yafc-ce', nix_yafc_ce),
+  ('yafetch', nix_yafetch),
+  ('yaffshiv', nix_yaffshiv),
+  ('yaft', nix_yaft),
+  ('yai', nix_yai),
   ('yajl', nix_yajl),
   ('yajl-ruby', nix_yajl_ruby),
   ('yaml', nix_yaml),
@@ -64859,6 +64922,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zlib.net-mutliplatform', nix_zlib_net_mutliplatform),
   ('zmij', nix_zmij),
   ('zmq', nix_zmq),
+  ('zmqpp', nix_zmqpp),
   ('zmusic', nix_zmusic),
   ('zope-dottedname', nix_zope_dottedname),
   ('zope-event', nix_zope_event),
