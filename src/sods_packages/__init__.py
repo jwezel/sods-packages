@@ -5,6 +5,7 @@ from __future__ import annotations
 from sods.core.values import Map
 from sods.pkgs.package import Package
 
+from sods_packages.imported.nix_iostruct import nix_iostruct
 from sods_packages.imported.nix_pkg_010editor import nix_pkg_010editor
 from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
@@ -32854,6 +32855,7 @@ from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zpaqd import nix_zpaqd
 from sods_packages.imported.nix_zpaqfranz import nix_zpaqfranz
 from sods_packages.imported.nix_zplug import nix_zplug
+from sods_packages.imported.nix_zpng import nix_zpng
 from sods_packages.imported.nix_zpool_auto_expand_partitions import nix_zpool_auto_expand_partitions
 from sods_packages.imported.nix_zpool_iostat_viz import nix_zpool_iostat_viz
 from sods_packages.imported.nix_zpp import nix_zpp
@@ -32910,6 +32912,7 @@ from sods_packages.imported.nix_zsnes2 import nix_zsnes2
 from sods_packages.imported.nix_zsnow import nix_zsnow
 from sods_packages.imported.nix_zssh import nix_zssh
 from sods_packages.imported.nix_zstandard import nix_zstandard
+from sods_packages.imported.nix_zsteg import nix_zsteg
 from sods_packages.imported.nix_zstxtns_utils import nix_zstxtns_utils
 from sods_packages.imported.nix_zsv import nix_zsv
 from sods_packages.imported.nix_zsync import nix_zsync
@@ -48827,6 +48830,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iortcw-sp', nix_iortcw_sp),
   ('ios-safari-remote-debug', nix_ios_safari_remote_debug),
   ('ios-webkit-debug-proxy', nix_ios_webkit_debug_proxy),
+  ('iostruct', nix_iostruct),
   ('iotas', nix_iotas),
   ('iotools', nix_iotools),
   ('iotop', nix_iotop),
@@ -65799,6 +65803,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zpaqd', nix_zpaqd),
   ('zpaqfranz', nix_zpaqfranz),
   ('zplug', nix_zplug),
+  ('zpng', nix_zpng),
   ('zpool-auto-expand-partitions', nix_zpool_auto_expand_partitions),
   ('zpool-iostat-viz', nix_zpool_iostat_viz),
   ('zpp', nix_zpp),
@@ -65855,6 +65860,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zsnow', nix_zsnow),
   ('zssh', nix_zssh),
   ('zstandard', nix_zstandard),
+  ('zsteg', nix_zsteg),
   ('zstxtns-utils', nix_zstxtns_utils),
   ('zsv', nix_zsv),
   ('zsync', nix_zsync),

@@ -97054,6 +97054,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ios_webkit_debug_proxy"
   },
+  "iostruct": {
+    "attr": "iostruct",
+    "module": "nix_iostruct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iostruct"
+  },
   "iotas": {
     "attr": "iotas",
     "module": "nix_iotas",
@@ -201818,6 +201824,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zplug"
   },
+  "zpng": {
+    "attr": "zpng",
+    "module": "nix_zpng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zpng"
+  },
   "zpool-auto-expand-partitions": {
     "attr": "zpool-auto-expand-partitions",
     "module": "nix_zpool_auto_expand_partitions",
@@ -202153,6 +202165,12 @@
     "module": "nix_zstandard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zstandard"
+  },
+  "zsteg": {
+    "attr": "zsteg",
+    "module": "nix_zsteg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsteg"
   },
   "zstxtns-utils": {
     "attr": "zstxtns-utils",
