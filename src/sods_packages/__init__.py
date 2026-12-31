@@ -25789,6 +25789,7 @@ from sods_packages.imported.nix_rfc3987 import nix_rfc3987
 from sods_packages.imported.nix_rfc3987_syntax import nix_rfc3987_syntax
 from sods_packages.imported.nix_rfdump import nix_rfdump
 from sods_packages.imported.nix_rfkill_udev import nix_rfkill_udev
+from sods_packages.imported.nix_rgb import nix_rgb
 from sods_packages.imported.nix_rgbds import nix_rgbds
 from sods_packages.imported.nix_rgl import nix_rgl
 from sods_packages.imported.nix_rgp import nix_rgp
@@ -32123,10 +32124,25 @@ from sods_packages.imported.nix_xonotic_glx_unwrapped import nix_xonotic_glx_unw
 from sods_packages.imported.nix_xonotic_sdl import nix_xonotic_sdl
 from sods_packages.imported.nix_xonotic_sdl_unwrapped import nix_xonotic_sdl_unwrapped
 from sods_packages.imported.nix_xonsh import nix_xonsh
+from sods_packages.imported.nix_xorex import nix_xorex
+from sods_packages.imported.nix_xorg_cf_files import nix_xorg_cf_files
+from sods_packages.imported.nix_xorg_docs import nix_xorg_docs
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
+from sods_packages.imported.nix_xorg_sgml_doctools import nix_xorg_sgml_doctools
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_xortool import nix_xortool
+from sods_packages.imported.nix_xoscope import nix_xoscope
+from sods_packages.imported.nix_xosd import nix_xosd
+from sods_packages.imported.nix_xosd_xft import nix_xosd_xft
+from sods_packages.imported.nix_xosview import nix_xosview
+from sods_packages.imported.nix_xosview2 import nix_xosview2
+from sods_packages.imported.nix_xournalpp import nix_xournalpp
+from sods_packages.imported.nix_xpad import nix_xpad
+from sods_packages.imported.nix_xpano import nix_xpano
 from sods_packages.imported.nix_xplanet import nix_xplanet
 from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
+from sods_packages.imported.nix_xppen_3 import nix_xppen_3
+from sods_packages.imported.nix_xppen_4 import nix_xppen_4
 from sods_packages.imported.nix_xprintidle_ng import nix_xprintidle_ng
 from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xqilla import nix_xqilla
@@ -58120,6 +58136,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rfc3987-syntax', nix_rfc3987_syntax),
   ('rfdump', nix_rfdump),
   ('rfkill-udev', nix_rfkill_udev),
+  ('rgb', nix_rgb),
   ('rgbds', nix_rgbds),
   ('rgl', nix_rgl),
   ('rgp', nix_rgp),
@@ -64454,10 +64471,25 @@ PACKAGES: Map[str, Package] = Map([
   ('xonotic-sdl', nix_xonotic_sdl),
   ('xonotic-sdl-unwrapped', nix_xonotic_sdl_unwrapped),
   ('xonsh', nix_xonsh),
+  ('xorex', nix_xorex),
+  ('xorg-cf-files', nix_xorg_cf_files),
+  ('xorg-docs', nix_xorg_docs),
   ('xorg-server', nix_xorg_server),
+  ('xorg-sgml-doctools', nix_xorg_sgml_doctools),
   ('xorgproto', nix_xorgproto),
+  ('xortool', nix_xortool),
+  ('xoscope', nix_xoscope),
+  ('xosd', nix_xosd),
+  ('xosd-xft', nix_xosd_xft),
+  ('xosview', nix_xosview),
+  ('xosview2', nix_xosview2),
+  ('xournalpp', nix_xournalpp),
+  ('xpad', nix_xpad),
+  ('xpano', nix_xpano),
   ('xplanet', nix_xplanet),
   ('xpm-pixbuf', nix_xpm_pixbuf),
+  ('xppen_3', nix_xppen_3),
+  ('xppen_4', nix_xppen_4),
   ('xprintidle-ng', nix_xprintidle_ng),
   ('xprop', nix_xprop),
   ('xqilla', nix_xqilla),

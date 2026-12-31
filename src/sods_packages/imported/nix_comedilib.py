@@ -13,6 +13,12 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_comedilib = package(
   name='comedilib',
@@ -37,6 +43,12 @@ nix_comedilib = package(
     nix_swig,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Linux Control and Measurement Device Interface Library',

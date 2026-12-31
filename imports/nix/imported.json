@@ -109135,6 +109135,9 @@
     "variable": "nix_libisds"
   },
   "libisoburn": {
+    "aliases": [
+      "xorriso"
+    ],
     "attr": "libisoburn",
     "module": "nix_libisoburn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -158221,6 +158224,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rfkill_udev"
   },
+  "rgb": {
+    "attr": "xorg-rgb",
+    "module": "nix_rgb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rgb"
+  },
   "rgbds": {
     "attr": "rgbds",
     "module": "nix_rgbds",
@@ -187592,7 +187601,8 @@
   },
   "util-macros": {
     "aliases": [
-      "utilmacros"
+      "utilmacros",
+      "xorg-autoconf"
     ],
     "attr": "util-macros",
     "module": "nix_util_macros",
@@ -197313,17 +197323,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xonsh"
   },
+  "xorex": {
+    "attr": "xorex",
+    "module": "nix_xorex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorex"
+  },
+  "xorg-cf-files": {
+    "aliases": [
+      "xorgcffiles"
+    ],
+    "attr": "xorg-cf-files",
+    "module": "nix_xorg_cf_files",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorg_cf_files"
+  },
+  "xorg-docs": {
+    "aliases": [
+      "xorgdocs"
+    ],
+    "attr": "xorg-docs",
+    "module": "nix_xorg_docs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorg_docs"
+  },
   "xorg-server": {
-    "attr": "dependency:/nix/store/2n5c4125f3k0fpxjb2wckwm4qinhz2qi-xorg-server-21.1.25.drv",
+    "aliases": [
+      "xorgserver"
+    ],
+    "attr": "xorg-server",
     "module": "nix_xorg_server",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xorg_server"
   },
+  "xorg-sgml-doctools": {
+    "aliases": [
+      "xorgsgmldoctools"
+    ],
+    "attr": "xorg-sgml-doctools",
+    "module": "nix_xorg_sgml_doctools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorg_sgml_doctools"
+  },
   "xorgproto": {
-    "attr": "dependency:local/xorgproto-2025.1",
+    "attr": "xorgproto",
     "module": "nix_xorgproto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xorgproto"
+  },
+  "xortool": {
+    "attr": "xortool",
+    "module": "nix_xortool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xortool"
+  },
+  "xoscope": {
+    "attr": "xoscope",
+    "module": "nix_xoscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xoscope"
+  },
+  "xosd": {
+    "attr": "xosd",
+    "module": "nix_xosd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xosd"
+  },
+  "xosd-xft": {
+    "attr": "xosd-xft",
+    "module": "nix_xosd_xft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xosd_xft"
+  },
+  "xosview": {
+    "attr": "xosview",
+    "module": "nix_xosview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xosview"
+  },
+  "xosview2": {
+    "attr": "xosview2",
+    "module": "nix_xosview2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xosview2"
+  },
+  "xournalpp": {
+    "attr": "xournalpp",
+    "module": "nix_xournalpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xournalpp"
+  },
+  "xpad": {
+    "attr": "xpad",
+    "module": "nix_xpad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xpad"
+  },
+  "xpano": {
+    "attr": "xpano",
+    "module": "nix_xpano",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xpano"
   },
   "xplanet": {
     "attr": "dependency:/nix/store/6hc7q578l6pa5fid0zz1i48113knpihg-xplanet-1.3.1.drv",
@@ -197336,6 +197436,18 @@
     "module": "nix_xpm_pixbuf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xpm_pixbuf"
+  },
+  "xppen_3": {
+    "attr": "xp-pen-g430-driver",
+    "module": "nix_xppen_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xppen_3"
+  },
+  "xppen_4": {
+    "attr": "xp-pen-deco-01-v2-driver",
+    "module": "nix_xppen_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xppen_4"
   },
   "xprintidle-ng": {
     "attr": "dependency:/nix/store/zsjsyrsd6qnpl5x0dh501carvs17h1i2-xprintidle-ng-0-unstable-2015-09-01.drv",
