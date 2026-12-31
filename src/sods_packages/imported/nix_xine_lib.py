@@ -28,6 +28,20 @@ from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_xine_lib = package(
   name='xine-lib',
@@ -69,6 +83,20 @@ nix_xine_lib = package(
     nix_libmng,
     nix_libxinerama,
     nix_ffmpeg,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_speexdsp,
+    nix_libcap,
+    nix_autoconf,
+    nix_libogg,
+    nix_libxau,
+    nix_lcms2,
+    nix_automake,
+    nix_xorgproto,
+    nix_libpng_apng,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance, portable and reusable multimedia playback engine',

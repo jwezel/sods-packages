@@ -13,6 +13,14 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libftdi_1_5_unstable_2023_12_21 import nix_libftdi_1_5_unstable_2023_12_21
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libftdi import nix_libftdi
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_lirc = package(
   name='lirc',
@@ -36,6 +44,14 @@ nix_lirc = package(
     nix_libftdi_1_5_unstable_2023_12_21,
     nix_systemd_minimal_libs,
     nix_alsa_lib,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libftdi,
+    nix_autoconf,
+    nix_libusb,
+    nix_automake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Allows to receive and send infrared signals',
