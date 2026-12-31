@@ -8,6 +8,7 @@ from sods_packages.imported.nix_opencv import nix_opencv
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_hidapi import nix_hidapi
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_zed_open_capture = package(
   name='zed-open-capture',
@@ -25,6 +26,7 @@ nix_zed_open_capture = package(
     nix_systemd_minimal_libs,
     nix_libusb,
     nix_hidapi,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Platform-agnostic camera and sensor capture API for the ZED 2, ZED 2i, and ZED Mini stereo cameras',

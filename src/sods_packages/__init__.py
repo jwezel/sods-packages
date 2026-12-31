@@ -5448,6 +5448,7 @@ from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
 from sods_packages.imported.nix_actool_2_2_4 import nix_actool_2_2_4
 from sods_packages.imported.nix_actor_framework import nix_actor_framework
+from sods_packages.imported.nix_actor_framework_unstable_2025_07_23_zeek import nix_actor_framework_unstable_2025_07_23_zeek
 from sods_packages.imported.nix_actual_client import nix_actual_client
 from sods_packages.imported.nix_actual_server import nix_actual_server
 from sods_packages.imported.nix_acxi import nix_acxi
@@ -7880,6 +7881,7 @@ from sods_packages.imported.nix_cardo import nix_cardo
 from sods_packages.imported.nix_cardpeek import nix_cardpeek
 from sods_packages.imported.nix_cardwire import nix_cardwire
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_cargo_1_100_0 import nix_cargo_1_100_0
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 from sods_packages.imported.nix_cargo_3ds import nix_cargo_3ds
 from sods_packages.imported.nix_cargo_about import nix_cargo_about
@@ -7901,6 +7903,7 @@ from sods_packages.imported.nix_cargo_bitbake import nix_cargo_bitbake
 from sods_packages.imported.nix_cargo_bloat import nix_cargo_bloat
 from sods_packages.imported.nix_cargo_bolero import nix_cargo_bolero
 from sods_packages.imported.nix_cargo_bootstrap import nix_cargo_bootstrap
+from sods_packages.imported.nix_cargo_bootstrap_1_100_0 import nix_cargo_bootstrap_1_100_0
 from sods_packages.imported.nix_cargo_bump import nix_cargo_bump
 from sods_packages.imported.nix_cargo_bundle import nix_cargo_bundle
 from sods_packages.imported.nix_cargo_bundle_licenses import nix_cargo_bundle_licenses
@@ -26429,7 +26432,9 @@ from sods_packages.imported.nix_rust_traverse import nix_rust_traverse
 from sods_packages.imported.nix_rust_lib_localsend_app import nix_rust_lib_localsend_app
 from sods_packages.imported.nix_rust_lib_mangayomi import nix_rust_lib_mangayomi
 from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_rustc_1_100_0 import nix_rustc_1_100_0
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
+from sods_packages.imported.nix_rustc_bootstrap_1_100_0 import nix_rustc_bootstrap_1_100_0
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
 from sods_packages.imported.nix_rustcat import nix_rustcat
 from sods_packages.imported.nix_rustdesk import nix_rustdesk
@@ -32630,9 +32635,28 @@ from sods_packages.imported.nix_zcool_qingke_huangyou import nix_zcool_qingke_hu
 from sods_packages.imported.nix_zd1211_firmware import nix_zd1211_firmware
 from sods_packages.imported.nix_zdbsp import nix_zdbsp
 from sods_packages.imported.nix_zdbspSharp import nix_zdbspSharp
+from sods_packages.imported.nix_zdelta import nix_zdelta
+from sods_packages.imported.nix_zdns import nix_zdns
+from sods_packages.imported.nix_zeal import nix_zeal
+from sods_packages.imported.nix_zecwallet_lite import nix_zecwallet_lite
 from sods_packages.imported.nix_zed import nix_zed
+from sods_packages.imported.nix_zed_discord_presence import nix_zed_discord_presence
+from sods_packages.imported.nix_zed_editor import nix_zed_editor
 from sods_packages.imported.nix_zed_open_capture import nix_zed_open_capture
+from sods_packages.imported.nix_zed_wakatime_ls import nix_zed_wakatime_ls
+from sods_packages.imported.nix_zee import nix_zee
+from sods_packages.imported.nix_zeek import nix_zeek
+from sods_packages.imported.nix_zeek_broker import nix_zeek_broker
+from sods_packages.imported.nix_zeekscript import nix_zeekscript
+from sods_packages.imported.nix_zeekstd import nix_zeekstd
+from sods_packages.imported.nix_zef import nix_zef
+from sods_packages.imported.nix_zegrapher import nix_zegrapher
 from sods_packages.imported.nix_zeitgeist import nix_zeitgeist
+from sods_packages.imported.nix_zelda64recomp import nix_zelda64recomp
+from sods_packages.imported.nix_zellij import nix_zellij
+from sods_packages.imported.nix_zellij_unwrapped import nix_zellij_unwrapped
+from sods_packages.imported.nix_zelph import nix_zelph
+from sods_packages.imported.nix_zenith import nix_zenith
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zensical import nix_zensical
 from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
@@ -38136,6 +38160,7 @@ PACKAGES: Map[str, Package] = Map([
   ('actool', nix_actool),
   ('actool-2.2.4', nix_actool_2_2_4),
   ('actor-framework', nix_actor_framework),
+  ('actor-framework-unstable-2025-07-23-zeek', nix_actor_framework_unstable_2025_07_23_zeek),
   ('actual-client', nix_actual_client),
   ('actual-server', nix_actual_server),
   ('acxi', nix_acxi),
@@ -40568,6 +40593,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cardpeek', nix_cardpeek),
   ('cardwire', nix_cardwire),
   ('cargo', nix_cargo),
+  ('cargo-1.100.0', nix_cargo_1_100_0),
   ('cargo-1.99.1', nix_cargo_1_99_1),
   ('cargo-3ds', nix_cargo_3ds),
   ('cargo-about', nix_cargo_about),
@@ -40589,6 +40615,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-bloat', nix_cargo_bloat),
   ('cargo-bolero', nix_cargo_bolero),
   ('cargo-bootstrap', nix_cargo_bootstrap),
+  ('cargo-bootstrap-1.100.0', nix_cargo_bootstrap_1_100_0),
   ('cargo-bump', nix_cargo_bump),
   ('cargo-bundle', nix_cargo_bundle),
   ('cargo-bundle-licenses', nix_cargo_bundle_licenses),
@@ -59117,7 +59144,9 @@ PACKAGES: Map[str, Package] = Map([
   ('rust_lib_localsend_app', nix_rust_lib_localsend_app),
   ('rust_lib_mangayomi', nix_rust_lib_mangayomi),
   ('rustc', nix_rustc),
+  ('rustc-1.100.0', nix_rustc_1_100_0),
   ('rustc-bootstrap', nix_rustc_bootstrap),
+  ('rustc-bootstrap-1.100.0', nix_rustc_bootstrap_1_100_0),
   ('rustc-demangle', nix_rustc_demangle),
   ('rustcat', nix_rustcat),
   ('rustdesk', nix_rustdesk),
@@ -65318,9 +65347,28 @@ PACKAGES: Map[str, Package] = Map([
   ('zd1211-firmware', nix_zd1211_firmware),
   ('zdbsp', nix_zdbsp),
   ('zdbspSharp', nix_zdbspSharp),
+  ('zdelta', nix_zdelta),
+  ('zdns', nix_zdns),
+  ('zeal', nix_zeal),
+  ('zecwallet-lite', nix_zecwallet_lite),
   ('zed', nix_zed),
+  ('zed-discord-presence', nix_zed_discord_presence),
+  ('zed-editor', nix_zed_editor),
   ('zed-open-capture', nix_zed_open_capture),
+  ('zed-wakatime-ls', nix_zed_wakatime_ls),
+  ('zee', nix_zee),
+  ('zeek', nix_zeek),
+  ('zeek-broker', nix_zeek_broker),
+  ('zeekscript', nix_zeekscript),
+  ('zeekstd', nix_zeekstd),
+  ('zef', nix_zef),
+  ('zegrapher', nix_zegrapher),
   ('zeitgeist', nix_zeitgeist),
+  ('zelda64recomp', nix_zelda64recomp),
+  ('zellij', nix_zellij),
+  ('zellij-unwrapped', nix_zellij_unwrapped),
+  ('zelph', nix_zelph),
+  ('zenith', nix_zenith),
   ('zenity', nix_zenity),
   ('zensical', nix_zensical),
   ('zensical-ui', nix_zensical_ui),
