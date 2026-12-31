@@ -32030,9 +32030,23 @@ from sods_packages.imported.nix_xlog import nix_xlog
 from sods_packages.imported.nix_xlogo import nix_xlogo
 from sods_packages.imported.nix_xlrd import nix_xlrd
 from sods_packages.imported.nix_xlsatoms import nix_xlsatoms
+from sods_packages.imported.nix_xlsclients import nix_xlsclients
+from sods_packages.imported.nix_xlsfonts import nix_xlsfonts
+from sods_packages.imported.nix_xlslib import nix_xlslib
+from sods_packages.imported.nix_xlsx2csv import nix_xlsx2csv
+from sods_packages.imported.nix_xlsxsql import nix_xlsxsql
 from sods_packages.imported.nix_xlsxwriter import nix_xlsxwriter
 from sods_packages.imported.nix_xlwt import nix_xlwt
+from sods_packages.imported.nix_xmacro import nix_xmacro
+from sods_packages.imported.nix_xmag import nix_xmag
+from sods_packages.imported.nix_xmage import nix_xmage
+from sods_packages.imported.nix_xmagnify import nix_xmagnify
+from sods_packages.imported.nix_xmake import nix_xmake
+from sods_packages.imported.nix_xmcp import nix_xmcp
+from sods_packages.imported.nix_xmedcon import nix_xmedcon
+from sods_packages.imported.nix_xmenu import nix_xmenu
 from sods_packages.imported.nix_xmessage import nix_xmessage
+from sods_packages.imported.nix_xmind import nix_xmind
 from sods_packages.imported.nix_xml import nix_xml
 from sods_packages.imported.nix_xml_conduit import nix_xml_conduit
 from sods_packages.imported.nix_xml_hamlet import nix_xml_hamlet
@@ -32040,10 +32054,16 @@ from sods_packages.imported.nix_xml_light import nix_xml_light
 from sods_packages.imported.nix_xml_security_c import nix_xml_security_c
 from sods_packages.imported.nix_xml_tooling_c import nix_xml_tooling_c
 from sods_packages.imported.nix_xml_types import nix_xml_types
+from sods_packages.imported.nix_xml2 import nix_xml2
+from sods_packages.imported.nix_xml2rfc import nix_xml2rfc
 from sods_packages.imported.nix_xmlada import nix_xmlada
+from sods_packages.imported.nix_xmlbeans import nix_xmlbeans
 from sods_packages.imported.nix_xmlbird import nix_xmlbird
+from sods_packages.imported.nix_xmlcopyeditor import nix_xmlcopyeditor
 from sods_packages.imported.nix_xmldiff import nix_xmldiff
+from sods_packages.imported.nix_xmlformat import nix_xmlformat
 from sods_packages.imported.nix_xmlgen import nix_xmlgen
+from sods_packages.imported.nix_xmlindent import nix_xmlindent
 from sods_packages.imported.nix_xmlm import nix_xmlm
 from sods_packages.imported.nix_xmlplaylist import nix_xmlplaylist
 from sods_packages.imported.nix_xmlrpc import nix_xmlrpc
@@ -64294,9 +64314,23 @@ PACKAGES: Map[str, Package] = Map([
   ('xlogo', nix_xlogo),
   ('xlrd', nix_xlrd),
   ('xlsatoms', nix_xlsatoms),
+  ('xlsclients', nix_xlsclients),
+  ('xlsfonts', nix_xlsfonts),
+  ('xlslib', nix_xlslib),
+  ('xlsx2csv', nix_xlsx2csv),
+  ('xlsxsql', nix_xlsxsql),
   ('xlsxwriter', nix_xlsxwriter),
   ('xlwt', nix_xlwt),
+  ('xmacro', nix_xmacro),
+  ('xmag', nix_xmag),
+  ('xmage', nix_xmage),
+  ('xmagnify', nix_xmagnify),
+  ('xmake', nix_xmake),
+  ('xmcp', nix_xmcp),
+  ('xmedcon', nix_xmedcon),
+  ('xmenu', nix_xmenu),
   ('xmessage', nix_xmessage),
+  ('xmind', nix_xmind),
   ('xml', nix_xml),
   ('xml-conduit', nix_xml_conduit),
   ('xml-hamlet', nix_xml_hamlet),
@@ -64304,10 +64338,16 @@ PACKAGES: Map[str, Package] = Map([
   ('xml-security-c', nix_xml_security_c),
   ('xml-tooling-c', nix_xml_tooling_c),
   ('xml-types', nix_xml_types),
+  ('xml2', nix_xml2),
+  ('xml2rfc', nix_xml2rfc),
   ('xmlada', nix_xmlada),
+  ('xmlbeans', nix_xmlbeans),
   ('xmlbird', nix_xmlbird),
+  ('xmlcopyeditor', nix_xmlcopyeditor),
   ('xmldiff', nix_xmldiff),
+  ('xmlformat', nix_xmlformat),
   ('xmlgen', nix_xmlgen),
+  ('xmlindent', nix_xmlindent),
   ('xmlm', nix_xmlm),
   ('xmlplaylist', nix_xmlplaylist),
   ('xmlrpc', nix_xmlrpc),
