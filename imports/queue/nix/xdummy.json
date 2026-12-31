@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "xdummy",
   "error": "xdummy: missing source metadata",
+  "last_triage_at": "2026-12-31T01:26:34Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
