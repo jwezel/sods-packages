@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "xdummy",
   "error": "xdummy: importer retry converts it to xdummy, but build validation failed",
-  "last_triage_at": "2026-12-31T09:42:16Z",
-  "last_triage_error": "xdummy manual package is in place and the dependency chain is still building. Applied fixes: (1) eval-package.nix/importer/buildsystems now carry static configureFlags with @OUT@ expansion (fixed libxslt configure failing with python-3.12 requirement); (2) re-imported nix_libxslt.py with its configure flags; (3) added libfontenc/freetype/brotli/libpng-apng/bzip2/zlib inputs to nix_font_cursor_misc, nix_font_misc_misc, nix_font_adobe_75dpi and nix_font_adobe_100dpi so the mkfontscale install hook finds its runtime libraries. Remaining: the xdummy dependency chain progressed past fonts and then failed building keyutils-1.6.3 (log fjzq2m59iclci3d6xq93nq9kp4m967j3-keyutils-1.6.3.drv.log); libtirpc/nix_xorg_server chain and xorg-server still need to be built and validated. Also the restored nix_libtirpc.py source URL/hash change and the manual nix_xdummy.py were kept.",
+  "last_triage_at": "2026-12-31T22:46:19Z",
+  "last_triage_error": "Progress on xdummy: removed duplicate configure_flags in nix_libxslt.py (it broke package-set loading), added nix_parameterized and nix_itstool inputs to nix_gtk_doc.py so gtk-doc's meson configure passes (previously missing python module parameterized, then missing itstool program). gtk-doc is reached via xdummy -> xorg-server -> systemd-minimal-libs -> kmod -> gtk-doc. Remaining: itstool-2.0.7 configure fails with 'Python module libxml2 is needed' (needs nix_lxml/python libxml2 input added to nix_itstool); then finish building gtk-doc, libtirpc (restored source URL/hash change still unvalidated), xorg-server, fonts packages, and xdummy itself; run the offline test suite. Also kept manual nix_xdummy.py and the restored libtirpc/font-package changes.",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
@@ -54,5 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
