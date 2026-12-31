@@ -32139,12 +32139,28 @@ from sods_packages.imported.nix_xosview2 import nix_xosview2
 from sods_packages.imported.nix_xournalpp import nix_xournalpp
 from sods_packages.imported.nix_xpad import nix_xpad
 from sods_packages.imported.nix_xpano import nix_xpano
+from sods_packages.imported.nix_xpar import nix_xpar
+from sods_packages.imported.nix_xpaste import nix_xpaste
+from sods_packages.imported.nix_xpdf import nix_xpdf
+from sods_packages.imported.nix_xpilot_ng import nix_xpilot_ng
+from sods_packages.imported.nix_xpipe import nix_xpipe
 from sods_packages.imported.nix_xplanet import nix_xplanet
+from sods_packages.imported.nix_xplr import nix_xplr
+from sods_packages.imported.nix_xplugd import nix_xplugd
 from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
+from sods_packages.imported.nix_xpointerbarrier import nix_xpointerbarrier
 from sods_packages.imported.nix_xppen_3 import nix_xppen_3
 from sods_packages.imported.nix_xppen_4 import nix_xppen_4
+from sods_packages.imported.nix_xpr import nix_xpr
+from sods_packages.imported.nix_xpra import nix_xpra
+from sods_packages.imported.nix_xpra_html5 import nix_xpra_html5
+from sods_packages.imported.nix_xprin import nix_xprin
+from sods_packages.imported.nix_xprintidle import nix_xprintidle
 from sods_packages.imported.nix_xprintidle_ng import nix_xprintidle_ng
+from sods_packages.imported.nix_xprompt import nix_xprompt
 from sods_packages.imported.nix_xprop import nix_xprop
+from sods_packages.imported.nix_xpwn import nix_xpwn
+from sods_packages.imported.nix_xq import nix_xq
 from sods_packages.imported.nix_xqilla import nix_xqilla
 from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
@@ -64486,12 +64502,28 @@ PACKAGES: Map[str, Package] = Map([
   ('xournalpp', nix_xournalpp),
   ('xpad', nix_xpad),
   ('xpano', nix_xpano),
+  ('xpar', nix_xpar),
+  ('xpaste', nix_xpaste),
+  ('xpdf', nix_xpdf),
+  ('xpilot-ng', nix_xpilot_ng),
+  ('xpipe', nix_xpipe),
   ('xplanet', nix_xplanet),
+  ('xplr', nix_xplr),
+  ('xplugd', nix_xplugd),
   ('xpm-pixbuf', nix_xpm_pixbuf),
+  ('xpointerbarrier', nix_xpointerbarrier),
   ('xppen_3', nix_xppen_3),
   ('xppen_4', nix_xppen_4),
+  ('xpr', nix_xpr),
+  ('xpra', nix_xpra),
+  ('xpra-html5', nix_xpra_html5),
+  ('xprin', nix_xprin),
+  ('xprintidle', nix_xprintidle),
   ('xprintidle-ng', nix_xprintidle_ng),
+  ('xprompt', nix_xprompt),
   ('xprop', nix_xprop),
+  ('xpwn', nix_xpwn),
+  ('xq', nix_xq),
   ('xqilla', nix_xqilla),
   ('xrandr', nix_xrandr),
   ('xrdb', nix_xrdb),
