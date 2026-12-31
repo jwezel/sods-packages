@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_functionalplus import nix_functionalplus
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_frugally_deep = package(
   name='frugally-deep',
@@ -23,6 +24,7 @@ nix_frugally_deep = package(
     nix_nlohmann_json,
     nix_functionalplus,
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Header-only library for using Keras (TensorFlow) models in C++',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_zeromq import nix_zeromq
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_zmqpp = package(
   name='zmqpp',
@@ -20,6 +21,7 @@ nix_zmqpp = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_zeromq,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ wrapper for czmq. Aims to be minimal, simple and consistent',

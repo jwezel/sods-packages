@@ -9026,6 +9026,7 @@ from sods_packages.imported.nix_complete_alias import nix_complete_alias
 from sods_packages.imported.nix_completely import nix_completely
 from sods_packages.imported.nix_complexity import nix_complexity
 from sods_packages.imported.nix_complgen import nix_complgen
+from sods_packages.imported.nix_composable_kernel import nix_composable_kernel
 from sods_packages.imported.nix_compose2nix import nix_compose2nix
 from sods_packages.imported.nix_composefs import nix_composefs
 from sods_packages.imported.nix_composer import nix_composer
@@ -14602,6 +14603,7 @@ from sods_packages.imported.nix_hakuneko import nix_hakuneko
 from sods_packages.imported.nix_hal_hardware_analyzer import nix_hal_hardware_analyzer
 from sods_packages.imported.nix_half import nix_half
 from sods_packages.imported.nix_half_0_3_3 import nix_half_0_3_3
+from sods_packages.imported.nix_half_7_2_4 import nix_half_7_2_4
 from sods_packages.imported.nix_halfempty import nix_halfempty
 from sods_packages.imported.nix_halftone import nix_halftone
 from sods_packages.imported.nix_halibut import nix_halibut
@@ -14961,6 +14963,9 @@ from sods_packages.imported.nix_hint import nix_hint
 from sods_packages.imported.nix_hipblas import nix_hipblas
 from sods_packages.imported.nix_hipblas_common import nix_hipblas_common
 from sods_packages.imported.nix_hipblaslt import nix_hipblaslt
+from sods_packages.imported.nix_hipfft import nix_hipfft
+from sods_packages.imported.nix_hipify import nix_hipify
+from sods_packages.imported.nix_hiprand import nix_hiprand
 from sods_packages.imported.nix_hipsparse import nix_hipsparse
 from sods_packages.imported.nix_hired import nix_hired
 from sods_packages.imported.nix_hiredis import nix_hiredis
@@ -20069,6 +20074,7 @@ from sods_packages.imported.nix_mintotp import nix_mintotp
 from sods_packages.imported.nix_minuspod import nix_minuspod
 from sods_packages.imported.nix_minutor import nix_minutor
 from sods_packages.imported.nix_mio import nix_mio
+from sods_packages.imported.nix_miopen import nix_miopen
 from sods_packages.imported.nix_mir import nix_mir
 from sods_packages.imported.nix_mir_qualia import nix_mir_qualia
 from sods_packages.imported.nix_miracle_wm import nix_miracle_wm
@@ -26031,6 +26037,7 @@ from sods_packages.imported.nix_roc import nix_roc
 from sods_packages.imported.nix_roc_toolkit import nix_roc_toolkit
 from sods_packages.imported.nix_rocblas import nix_rocblas
 from sods_packages.imported.nix_roccat_tools import nix_roccat_tools
+from sods_packages.imported.nix_rocfft import nix_rocfft
 from sods_packages.imported.nix_rockbox_utility import nix_rockbox_utility
 from sods_packages.imported.nix_rocket import nix_rocket
 from sods_packages.imported.nix_rocketchat_desktop import nix_rocketchat_desktop
@@ -26047,10 +26054,12 @@ from sods_packages.imported.nix_rocm_device_libs import nix_rocm_device_libs
 from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
 from sods_packages.imported.nix_rocm_smi import nix_rocm_smi
 from sods_packages.imported.nix_rocminfo import nix_rocminfo
+from sods_packages.imported.nix_rocmlir_rock import nix_rocmlir_rock
 from sods_packages.imported.nix_rocprim import nix_rocprim
 from sods_packages.imported.nix_rocprofiler_register import nix_rocprofiler_register
 from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_rocq_9_3_1 import nix_rocq_9_3_1
+from sods_packages.imported.nix_rocrand import nix_rocrand
 from sods_packages.imported.nix_rocsolver import nix_rocsolver
 from sods_packages.imported.nix_rocsparse import nix_rocsparse
 from sods_packages.imported.nix_roctracer import nix_roctracer
@@ -27331,6 +27340,7 @@ from sods_packages.imported.nix_simple_sendfile import nix_simple_sendfile
 from sods_packages.imported.nix_simple_tpm_pk11 import nix_simple_tpm_pk11
 from sods_packages.imported.nix_simple_websocket import nix_simple_websocket
 from sods_packages.imported.nix_simplebluez import nix_simplebluez
+from sods_packages.imported.nix_simplebluez_0_7_3 import nix_simplebluez_0_7_3
 from sods_packages.imported.nix_simpledbus import nix_simpledbus
 from sods_packages.imported.nix_simpleeval import nix_simpleeval
 from sods_packages.imported.nix_simplehttp2server import nix_simplehttp2server
@@ -32777,11 +32787,23 @@ from sods_packages.imported.nix_zizmor import nix_zizmor
 from sods_packages.imported.nix_zk import nix_zk
 from sods_packages.imported.nix_zkar import nix_zkar
 from sods_packages.imported.nix_zktree import nix_zktree
+from sods_packages.imported.nix_zlcompressor import nix_zlcompressor
+from sods_packages.imported.nix_zlequalizer import nix_zlequalizer
 from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
 from sods_packages.imported.nix_zlib_ng_1_0_0 import nix_zlib_ng_1_0_0
 from sods_packages.imported.nix_zlib import nix_zlib
 from sods_packages.imported.nix_zlib_net_mutliplatform import nix_zlib_net_mutliplatform
+from sods_packages.imported.nix_zlint import nix_zlint
+from sods_packages.imported.nix_zlog import nix_zlog
+from sods_packages.imported.nix_zls import nix_zls
+from sods_packages.imported.nix_zlspectrumequalizer import nix_zlspectrumequalizer
+from sods_packages.imported.nix_zlsplitter import nix_zlsplitter
+from sods_packages.imported.nix_zluda import nix_zluda
+from sods_packages.imported.nix_zmap import nix_zmap
+from sods_packages.imported.nix_zmate import nix_zmate
 from sods_packages.imported.nix_zmij import nix_zmij
+from sods_packages.imported.nix_zmk_studio import nix_zmk_studio
+from sods_packages.imported.nix_zmkbatx import nix_zmkbatx
 from sods_packages.imported.nix_zmq import nix_zmq
 from sods_packages.imported.nix_zmqpp import nix_zmqpp
 from sods_packages.imported.nix_zmusic import nix_zmusic
@@ -41831,6 +41853,7 @@ PACKAGES: Map[str, Package] = Map([
   ('completely', nix_completely),
   ('complexity', nix_complexity),
   ('complgen', nix_complgen),
+  ('composable_kernel', nix_composable_kernel),
   ('compose2nix', nix_compose2nix),
   ('composefs', nix_composefs),
   ('composer', nix_composer),
@@ -47407,6 +47430,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hal-hardware-analyzer', nix_hal_hardware_analyzer),
   ('half', nix_half),
   ('half-0.3.3', nix_half_0_3_3),
+  ('half-7.2.4', nix_half_7_2_4),
   ('halfempty', nix_halfempty),
   ('halftone', nix_halftone),
   ('halibut', nix_halibut),
@@ -47766,6 +47790,9 @@ PACKAGES: Map[str, Package] = Map([
   ('hipblas', nix_hipblas),
   ('hipblas-common', nix_hipblas_common),
   ('hipblaslt', nix_hipblaslt),
+  ('hipfft', nix_hipfft),
+  ('hipify', nix_hipify),
+  ('hiprand', nix_hiprand),
   ('hipsparse', nix_hipsparse),
   ('hired', nix_hired),
   ('hiredis', nix_hiredis),
@@ -52874,6 +52901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('minuspod', nix_minuspod),
   ('minutor', nix_minutor),
   ('mio', nix_mio),
+  ('miopen', nix_miopen),
   ('mir', nix_mir),
   ('mir.qualia', nix_mir_qualia),
   ('miracle-wm', nix_miracle_wm),
@@ -58836,6 +58864,7 @@ PACKAGES: Map[str, Package] = Map([
   ('roc-toolkit', nix_roc_toolkit),
   ('rocblas', nix_rocblas),
   ('roccat-tools', nix_roccat_tools),
+  ('rocfft', nix_rocfft),
   ('rockbox-utility', nix_rockbox_utility),
   ('rocket', nix_rocket),
   ('rocketchat-desktop', nix_rocketchat_desktop),
@@ -58852,10 +58881,12 @@ PACKAGES: Map[str, Package] = Map([
   ('rocm-runtime', nix_rocm_runtime),
   ('rocm-smi', nix_rocm_smi),
   ('rocminfo', nix_rocminfo),
+  ('rocmlir-rock', nix_rocmlir_rock),
   ('rocprim', nix_rocprim),
   ('rocprofiler-register', nix_rocprofiler_register),
   ('rocq', nix_rocq),
   ('rocq-9.3.1', nix_rocq_9_3_1),
+  ('rocrand', nix_rocrand),
   ('rocsolver', nix_rocsolver),
   ('rocsparse', nix_rocsparse),
   ('roctracer', nix_roctracer),
@@ -60136,6 +60167,7 @@ PACKAGES: Map[str, Package] = Map([
   ('simple-tpm-pk11', nix_simple_tpm_pk11),
   ('simple-websocket', nix_simple_websocket),
   ('simplebluez', nix_simplebluez),
+  ('simplebluez-0.7.3', nix_simplebluez_0_7_3),
   ('simpledbus', nix_simpledbus),
   ('simpleeval', nix_simpleeval),
   ('simplehttp2server', nix_simplehttp2server),
@@ -65582,11 +65614,23 @@ PACKAGES: Map[str, Package] = Map([
   ('zk', nix_zk),
   ('zkar', nix_zkar),
   ('zktree', nix_zktree),
+  ('zlcompressor', nix_zlcompressor),
+  ('zlequalizer', nix_zlequalizer),
   ('zlib-ng', nix_zlib_ng),
   ('zlib-ng-1.0.0', nix_zlib_ng_1_0_0),
   ('zlib-sods', nix_zlib),
   ('zlib.net-mutliplatform', nix_zlib_net_mutliplatform),
+  ('zlint', nix_zlint),
+  ('zlog', nix_zlog),
+  ('zls', nix_zls),
+  ('zlspectrumequalizer', nix_zlspectrumequalizer),
+  ('zlsplitter', nix_zlsplitter),
+  ('zluda', nix_zluda),
+  ('zmap', nix_zmap),
+  ('zmate', nix_zmate),
   ('zmij', nix_zmij),
+  ('zmk-studio', nix_zmk_studio),
+  ('zmkbatx', nix_zmkbatx),
   ('zmq', nix_zmq),
   ('zmqpp', nix_zmqpp),
   ('zmusic', nix_zmusic),

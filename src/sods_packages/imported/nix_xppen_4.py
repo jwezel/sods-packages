@@ -51,6 +51,7 @@ from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_qtwayland import nix_qtwayland
 
 nix_xppen_4 = package(
   name='xppen_4',
@@ -112,6 +113,7 @@ nix_xppen_4 = package(
     nix_qtbase,
     nix_libffi,
     nix_libjpeg_turbo,
+    nix_qtwayland,
   ),
   impure_host_toolchain=True,
   synopsis='XPPen driver',

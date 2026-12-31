@@ -51,6 +51,8 @@ from sods_packages.imported.nix_SDL2_ttf import nix_SDL2_ttf
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_widelands_unwrapped = package(
   name='widelands-unwrapped',
@@ -111,6 +113,8 @@ nix_widelands_unwrapped = package(
     nix_python3,
     nix_nghttp3,
     nix_libpng_apng,
+    nix_lua,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='RTS with multiple-goods economy (unwrapped)',
