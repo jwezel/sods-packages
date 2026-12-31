@@ -8744,6 +8744,7 @@ from sods_packages.imported.nix_coan import nix_coan
 from sods_packages.imported.nix_cobalt import nix_cobalt
 from sods_packages.imported.nix_cobang import nix_cobang
 from sods_packages.imported.nix_cobra_cli import nix_cobra_cli
+from sods_packages.imported.nix_cobs import nix_cobs
 from sods_packages.imported.nix_coc_basedpyright import nix_coc_basedpyright
 from sods_packages.imported.nix_coc_clangd import nix_coc_clangd
 from sods_packages.imported.nix_coc_css import nix_coc_css
@@ -18082,6 +18083,7 @@ from sods_packages.imported.nix_libpar2 import nix_libpar2
 from sods_packages.imported.nix_libparserutils import nix_libparserutils
 from sods_packages.imported.nix_libpass import nix_libpass
 from sods_packages.imported.nix_libpcap import nix_libpcap
+from sods_packages.imported.nix_libpcap_1_11_0b25 import nix_libpcap_1_11_0b25
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
 from sods_packages.imported.nix_libpeas_1_38_1 import nix_libpeas_1_38_1
@@ -21652,6 +21654,7 @@ from sods_packages.imported.nix_numr import nix_numr
 from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_numworks_epsilon import nix_numworks_epsilon
 from sods_packages.imported.nix_numworks_udev_rules import nix_numworks_udev_rules
+from sods_packages.imported.nix_nunavut import nix_nunavut
 from sods_packages.imported.nix_nunicode import nix_nunicode
 from sods_packages.imported.nix_nunito import nix_nunito
 from sods_packages.imported.nix_nunito_sans import nix_nunito_sans
@@ -23518,6 +23521,7 @@ from sods_packages.imported.nix_pkcs11_helper import nix_pkcs11_helper
 from sods_packages.imported.nix_pkcs11_provider import nix_pkcs11_provider
 from sods_packages.imported.nix_pkdns import nix_pkdns
 from sods_packages.imported.nix_pkg import nix_pkg
+from sods_packages.imported.nix_pkg_about import nix_pkg_about
 from sods_packages.imported.nix_pkg_config import nix_pkg_config
 from sods_packages.imported.nix_pkg_config_wrapper import nix_pkg_config_wrapper
 from sods_packages.imported.nix_pkgconf import nix_pkgconf
@@ -24571,6 +24575,7 @@ from sods_packages.imported.nix_pycryptodome_test_vectors import nix_pycryptodom
 from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
 from sods_packages.imported.nix_pycsdr import nix_pycsdr
 from sods_packages.imported.nix_pycurl import nix_pycurl
+from sods_packages.imported.nix_pycyphal import nix_pycyphal
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 from sods_packages.imported.nix_pydantic_extra_types import nix_pydantic_extra_types
@@ -24586,6 +24591,7 @@ from sods_packages.imported.nix_pydigiham import nix_pydigiham
 from sods_packages.imported.nix_pyditz import nix_pyditz
 from sods_packages.imported.nix_pydocstyle import nix_pydocstyle
 from sods_packages.imported.nix_pydocumentdb import nix_pydocumentdb
+from sods_packages.imported.nix_pydsdl import nix_pydsdl
 from sods_packages.imported.nix_pydub import nix_pydub
 from sods_packages.imported.nix_pyee import nix_pyee
 from sods_packages.imported.nix_pyelftools import nix_pyelftools
@@ -24818,6 +24824,7 @@ from sods_packages.imported.nix_python_barbicanclient import nix_python_barbican
 from sods_packages.imported.nix_python_bidi import nix_python_bidi
 from sods_packages.imported.nix_python_bitcoinlib import nix_python_bitcoinlib
 from sods_packages.imported.nix_python_caja import nix_python_caja
+from sods_packages.imported.nix_python_can import nix_python_can
 from sods_packages.imported.nix_python_cosmopolitan import nix_python_cosmopolitan
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
@@ -32349,14 +32356,35 @@ from sods_packages.imported.nix_yaft import nix_yaft
 from sods_packages.imported.nix_yai import nix_yai
 from sods_packages.imported.nix_yajl import nix_yajl
 from sods_packages.imported.nix_yajl_ruby import nix_yajl_ruby
+from sods_packages.imported.nix_yajsv import nix_yajsv
+from sods_packages.imported.nix_yakut import nix_yakut
+from sods_packages.imported.nix_yalc import nix_yalc
+from sods_packages.imported.nix_yallback import nix_yallback
+from sods_packages.imported.nix_yamale import nix_yamale
+from sods_packages.imported.nix_yambar import nix_yambar
+from sods_packages.imported.nix_yambar_hyprland_wses import nix_yambar_hyprland_wses
+from sods_packages.imported.nix_yamdi import nix_yamdi
 from sods_packages.imported.nix_yaml import nix_yaml
 from sods_packages.imported.nix_yaml_3_2_0 import nix_yaml_3_2_0
 from sods_packages.imported.nix_yaml_cpp import nix_yaml_cpp
 from sods_packages.imported.nix_yaml_filter import nix_yaml_filter
+from sods_packages.imported.nix_yaml_language_server import nix_yaml_language_server
+from sods_packages.imported.nix_yaml_merge import nix_yaml_merge
+from sods_packages.imported.nix_yaml_schema_router import nix_yaml_schema_router
 from sods_packages.imported.nix_yaml_sexp import nix_yaml_sexp
+from sods_packages.imported.nix_yaml2json import nix_yaml2json
+from sods_packages.imported.nix_yaml2nix import nix_yaml2nix
+from sods_packages.imported.nix_yamlfix import nix_yamlfix
+from sods_packages.imported.nix_yamlfmt import nix_yamlfmt
 from sods_packages.imported.nix_yamllint import nix_yamllint
 from sods_packages.imported.nix_yamlordereddictloader import nix_yamlordereddictloader
+from sods_packages.imported.nix_yamlpath import nix_yamlpath
+from sods_packages.imported.nix_yamlscript import nix_yamlscript
 from sods_packages.imported.nix_yamlx import nix_yamlx
+from sods_packages.imported.nix_yams import nix_yams
+from sods_packages.imported.nix_yandex_cloud import nix_yandex_cloud
+from sods_packages.imported.nix_yandex_disk import nix_yandex_disk
+from sods_packages.imported.nix_yandex_music import nix_yandex_music
 from sods_packages.imported.nix_yangson import nix_yangson
 from sods_packages.imported.nix_yara import nix_yara
 from sods_packages.imported.nix_yara_python import nix_yara_python
@@ -41217,6 +41245,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cobalt', nix_cobalt),
   ('cobang', nix_cobang),
   ('cobra-cli', nix_cobra_cli),
+  ('cobs', nix_cobs),
   ('coc-basedpyright', nix_coc_basedpyright),
   ('coc-clangd', nix_coc_clangd),
   ('coc-css', nix_coc_css),
@@ -50555,6 +50584,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libparserutils', nix_libparserutils),
   ('libpass', nix_libpass),
   ('libpcap', nix_libpcap),
+  ('libpcap-1.11.0b25', nix_libpcap_1_11_0b25),
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
   ('libpeas-1.38.1', nix_libpeas_1_38_1),
@@ -54125,6 +54155,7 @@ PACKAGES: Map[str, Package] = Map([
   ('numsa', nix_numsa),
   ('numworks-epsilon', nix_numworks_epsilon),
   ('numworks-udev-rules', nix_numworks_udev_rules),
+  ('nunavut', nix_nunavut),
   ('nunicode', nix_nunicode),
   ('nunito', nix_nunito),
   ('nunito-sans', nix_nunito_sans),
@@ -55991,6 +56022,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pkcs11-provider', nix_pkcs11_provider),
   ('pkdns', nix_pkdns),
   ('pkg', nix_pkg),
+  ('pkg-about', nix_pkg_about),
   ('pkg-config', nix_pkg_config),
   ('pkg-config-wrapper', nix_pkg_config_wrapper),
   ('pkgconf', nix_pkgconf),
@@ -57044,6 +57076,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pycryptodomex', nix_pycryptodomex),
   ('pycsdr', nix_pycsdr),
   ('pycurl', nix_pycurl),
+  ('pycyphal', nix_pycyphal),
   ('pydantic', nix_pydantic),
   ('pydantic-core', nix_pydantic_core),
   ('pydantic-extra-types', nix_pydantic_extra_types),
@@ -57059,6 +57092,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyditz', nix_pyditz),
   ('pydocstyle', nix_pydocstyle),
   ('pydocumentdb', nix_pydocumentdb),
+  ('pydsdl', nix_pydsdl),
   ('pydub', nix_pydub),
   ('pyee', nix_pyee),
   ('pyelftools', nix_pyelftools),
@@ -57291,6 +57325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-bidi', nix_python_bidi),
   ('python-bitcoinlib', nix_python_bitcoinlib),
   ('python-caja', nix_python_caja),
+  ('python-can', nix_python_can),
   ('python-cosmopolitan', nix_python_cosmopolitan),
   ('python-crontab', nix_python_crontab),
   ('python-daemon', nix_python_daemon),
@@ -64822,14 +64857,35 @@ PACKAGES: Map[str, Package] = Map([
   ('yai', nix_yai),
   ('yajl', nix_yajl),
   ('yajl-ruby', nix_yajl_ruby),
+  ('yajsv', nix_yajsv),
+  ('yakut', nix_yakut),
+  ('yalc', nix_yalc),
+  ('yallback', nix_yallback),
+  ('yamale', nix_yamale),
+  ('yambar', nix_yambar),
+  ('yambar-hyprland-wses', nix_yambar_hyprland_wses),
+  ('yamdi', nix_yamdi),
   ('yaml', nix_yaml),
   ('yaml-3.2.0', nix_yaml_3_2_0),
   ('yaml-cpp', nix_yaml_cpp),
   ('yaml-filter', nix_yaml_filter),
+  ('yaml-language-server', nix_yaml_language_server),
+  ('yaml-merge', nix_yaml_merge),
+  ('yaml-schema-router', nix_yaml_schema_router),
   ('yaml-sexp', nix_yaml_sexp),
+  ('yaml2json', nix_yaml2json),
+  ('yaml2nix', nix_yaml2nix),
+  ('yamlfix', nix_yamlfix),
+  ('yamlfmt', nix_yamlfmt),
   ('yamllint', nix_yamllint),
   ('yamlordereddictloader', nix_yamlordereddictloader),
+  ('yamlpath', nix_yamlpath),
+  ('yamlscript', nix_yamlscript),
   ('yamlx', nix_yamlx),
+  ('yams', nix_yams),
+  ('yandex-cloud', nix_yandex_cloud),
+  ('yandex-disk', nix_yandex_disk),
+  ('yandex-music', nix_yandex_music),
   ('yangson', nix_yangson),
   ('yara', nix_yara),
   ('yara-python', nix_yara_python),
