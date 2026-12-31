@@ -14,6 +14,7 @@ nix_icu4c = package(
     url='https://github.com/unicode-org/icu/releases/download/release-78.3/icu4c-78.3-sources.tgz',
   ),
   build_system=gnu_build_system,
+  source_root='source',
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,

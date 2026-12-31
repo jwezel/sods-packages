@@ -30771,6 +30771,7 @@ from sods_packages.imported.nix_vapor import nix_vapor
 from sods_packages.imported.nix_vaporizer2 import nix_vaporizer2
 from sods_packages.imported.nix_vapoursynth import nix_vapoursynth
 from sods_packages.imported.nix_vapoursynth_bestsource import nix_vapoursynth_bestsource
+from sods_packages.imported.nix_vapoursynth_editor import nix_vapoursynth_editor
 from sods_packages.imported.nix_vapoursynth_eedi3 import nix_vapoursynth_eedi3
 from sods_packages.imported.nix_vapoursynth_mvtools import nix_vapoursynth_mvtools
 from sods_packages.imported.nix_vapoursynth_nnedi3cl import nix_vapoursynth_nnedi3cl
@@ -63722,6 +63723,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vaporizer2', nix_vaporizer2),
   ('vapoursynth', nix_vapoursynth),
   ('vapoursynth-bestsource', nix_vapoursynth_bestsource),
+  ('vapoursynth-editor', nix_vapoursynth_editor),
   ('vapoursynth-eedi3', nix_vapoursynth_eedi3),
   ('vapoursynth-mvtools', nix_vapoursynth_mvtools),
   ('vapoursynth-nnedi3cl', nix_vapoursynth_nnedi3cl),
