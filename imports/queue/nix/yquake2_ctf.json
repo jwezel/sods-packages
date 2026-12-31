@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "yquake2-ctf",
   "error": "yquake2-ctf: missing source metadata",
+  "last_triage_at": "2026-12-31T05:51:01Z",
+  "last_triage_error": "No repository changes applied before the session budget was exhausted. yquake2-ctf is a source-less Nixpkgs wrapper (pkgs/by-name/yq/yquake2/wrapper.nix) around yquake2 plus the ctf game mod. The importer retry still fails with 'missing source metadata'. Remaining work: add a manual package nix_yquake2_ctf.py using the ctf mod origin https://github.com/yquake2/ctf/archive/CTF_1_13.tar.gz (recursive directory hash 0cxyln6ll1c3xlr9x95a1s6fzpzi867a70pj211y4ix4y4byd1p2), build its game.so with gnu_build_system/custom install phase, merge it with the nix_yquake2 input layout and install yquake2-ctf/yq2ded-ctf wrappers, register it in imported.json and src/sods_packages/__init__.py, build it, and remove the queue entry.",
   "metadata": {
     "attr": "yquake2-ctf",
     "availableOnHost": true,
