@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "x16",
   "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
-  "last_triage_at": "2026-12-30T23:50:27Z",
-  "last_triage_error": "x16 alias resolves to existing x16-emulator package; build fails while fetching sources for its 735-package transitive closure: ucx 1.23.2 origin uses git-fetch commit refs/tags/v1.23.2, but upstream openucx/ucx has no refs/tags/v1.23.2 (git fetch fails). Path: x16-emulator -> sdl2-compat -> sdl3 -> ibus -> gtk4 -> gst-plugins-bad -> spandsp -> fftw-double -> openmpi -> ucx. Several other closure sources are git-fetch origins too. No repository fixes applied yet. Remaining work: resolve the ucx source (verify Nixpkgs rev/upstream tag or correct importer origin handling), then check/build the rest of the closure and x16-emulator.",
+  "last_triage_at": "2026-12-31T03:33:13Z",
+  "last_triage_error": "Applied package fixes and verified partial progress, but could not finish the large x16-emulator closure before the session budget ran out. Fixes kept: (1) preserved x16 alias for x16-emulator in imports/nix/imported.json; (2) nix_ucx.py now fetches refs/heads/v1.23.2 (upstream moved/removed the v1.23.2 tag; branch checkout verified to match the Nixpkgs recursive source hash); (3) nix_nghttp2.py adds configure flag --disable-app so the C++23-only tools are skipped under the host gcc 13 toolchain (nghttp2 built successfully); (4) nix_numactl.py adds an autoreconf phase before configure to regenerate missing autotools aux files (numactl built successfully). Remaining work: finish building ucx (build was still running when the budget expired), resolve any further closure build failures, then build x16-emulator and run the offline pytest suite before promoting/removing queue entry x16.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "status": "needs-triage"
