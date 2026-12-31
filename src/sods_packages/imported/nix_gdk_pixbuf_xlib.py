@@ -9,6 +9,20 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gdk_pixbuf_xlib = package(
   name='gdk-pixbuf-xlib',
@@ -28,6 +42,20 @@ nix_gdk_pixbuf_xlib = package(
     nix_gtk_doc,
     nix_gdk_pixbuf,
     nix_docbook_xsl_nons,
+    nix_docbook_xml,
+    nix_gettext,
+    nix_lerc,
+    nix_libtiff,
+    nix_glib,
+    nix_xorgproto,
+    nix_meson,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Deprecated API for integrating GdkPixbuf with Xlib data types',

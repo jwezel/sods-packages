@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxcursor import nix_libxcursor
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxt import nix_libxt
 
 nix_xsetroot = package(
   name='xsetroot',
@@ -27,6 +30,9 @@ nix_xsetroot = package(
     nix_libxcursor,
     nix_libxmu,
     nix_xorgproto,
+    nix_libice,
+    nix_libsm,
+    nix_libxt,
   ),
   impure_host_toolchain=True,
   synopsis='Root window parameter setting utility for X',

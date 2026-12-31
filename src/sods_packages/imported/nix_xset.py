@@ -8,6 +8,10 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_xset = package(
   name='xset',
@@ -25,6 +29,10 @@ nix_xset = package(
     nix_libx11,
     nix_libxmu,
     nix_xorgproto,
+    nix_libice,
+    nix_libsm,
+    nix_libxt,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='User preference utility for X servers',

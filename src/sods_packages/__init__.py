@@ -32185,12 +32185,31 @@ from sods_packages.imported.nix_xsane import nix_xsane
 from sods_packages.imported.nix_xscast_unstable import nix_xscast_unstable
 from sods_packages.imported.nix_xschem import nix_xschem
 from sods_packages.imported.nix_xscope import nix_xscope
+from sods_packages.imported.nix_xscreenruler import nix_xscreenruler
+from sods_packages.imported.nix_xscreensaver import nix_xscreensaver
+from sods_packages.imported.nix_xsct import nix_xsct
+from sods_packages.imported.nix_xsecurelock import nix_xsecurelock
 from sods_packages.imported.nix_xsel import nix_xsel
+from sods_packages.imported.nix_xsensors import nix_xsensors
 from sods_packages.imported.nix_xset import nix_xset
 from sods_packages.imported.nix_xsetroot import nix_xsetroot
 from sods_packages.imported.nix_xsettingsd import nix_xsettingsd
 from sods_packages.imported.nix_xsimd import nix_xsimd
+from sods_packages.imported.nix_xskat import nix_xskat
+from sods_packages.imported.nix_xsm import nix_xsm
+from sods_packages.imported.nix_xsnow import nix_xsnow
+from sods_packages.imported.nix_xsok import nix_xsok
+from sods_packages.imported.nix_xsokoban import nix_xsokoban
+from sods_packages.imported.nix_xsos import nix_xsos
+from sods_packages.imported.nix_xspim import nix_xspim
+from sods_packages.imported.nix_xss_lock import nix_xss_lock
 from sods_packages.imported.nix_xss_sanitize import nix_xss_sanitize
+from sods_packages.imported.nix_xssearch import nix_xssearch
+from sods_packages.imported.nix_xsser import nix_xsser
+from sods_packages.imported.nix_xssproxy import nix_xssproxy
+from sods_packages.imported.nix_xssstate import nix_xssstate
+from sods_packages.imported.nix_xsstrike import nix_xsstrike
+from sods_packages.imported.nix_xst import nix_xst
 from sods_packages.imported.nix_xstatic import nix_xstatic
 from sods_packages.imported.nix_xstatic_asciinema_player import nix_xstatic_asciinema_player
 from sods_packages.imported.nix_xstatic_bootbox import nix_xstatic_bootbox
@@ -32200,6 +32219,7 @@ from sods_packages.imported.nix_xstatic_jquery import nix_xstatic_jquery
 from sods_packages.imported.nix_xstatic_jquery_file_upload import nix_xstatic_jquery_file_upload
 from sods_packages.imported.nix_xstatic_jquery_ui import nix_xstatic_jquery_ui
 from sods_packages.imported.nix_xstatic_pygments import nix_xstatic_pygments
+from sods_packages.imported.nix_xstdcmap import nix_xstdcmap
 from sods_packages.imported.nix_xterm import nix_xterm
 from sods_packages.imported.nix_xtmpl import nix_xtmpl
 from sods_packages.imported.nix_xtmpl_ppx import nix_xtmpl_ppx
@@ -64567,12 +64587,31 @@ PACKAGES: Map[str, Package] = Map([
   ('xscast-unstable', nix_xscast_unstable),
   ('xschem', nix_xschem),
   ('xscope', nix_xscope),
+  ('xscreenruler', nix_xscreenruler),
+  ('xscreensaver', nix_xscreensaver),
+  ('xsct', nix_xsct),
+  ('xsecurelock', nix_xsecurelock),
   ('xsel', nix_xsel),
+  ('xsensors', nix_xsensors),
   ('xset', nix_xset),
   ('xsetroot', nix_xsetroot),
   ('xsettingsd', nix_xsettingsd),
   ('xsimd', nix_xsimd),
+  ('xskat', nix_xskat),
+  ('xsm', nix_xsm),
+  ('xsnow', nix_xsnow),
+  ('xsok', nix_xsok),
+  ('xsokoban', nix_xsokoban),
+  ('xsos', nix_xsos),
+  ('xspim', nix_xspim),
+  ('xss-lock', nix_xss_lock),
   ('xss-sanitize', nix_xss_sanitize),
+  ('xssearch', nix_xssearch),
+  ('xsser', nix_xsser),
+  ('xssproxy', nix_xssproxy),
+  ('xssstate', nix_xssstate),
+  ('xsstrike', nix_xsstrike),
+  ('xst', nix_xst),
   ('xstatic', nix_xstatic),
   ('xstatic-asciinema-player', nix_xstatic_asciinema_player),
   ('xstatic-bootbox', nix_xstatic_bootbox),
@@ -64582,6 +64621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xstatic-jquery-file-upload', nix_xstatic_jquery_file_upload),
   ('xstatic-jquery-ui', nix_xstatic_jquery_ui),
   ('xstatic-pygments', nix_xstatic_pygments),
+  ('xstdcmap', nix_xstdcmap),
   ('xterm', nix_xterm),
   ('xtmpl', nix_xtmpl),
   ('xtmpl_ppx', nix_xtmpl_ppx),

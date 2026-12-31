@@ -9,6 +9,10 @@ from sods_packages.imported.nix_click_8_5_1 import nix_click_8_5_1
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_primp import nix_primp
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_ddgs = package(
   name='ddgs',
@@ -28,6 +32,10 @@ nix_ddgs = package(
     nix_lxml,
     nix_primp,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_click,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='A metasearch library that aggregates results from diverse web search services',

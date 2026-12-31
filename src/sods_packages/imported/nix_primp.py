@@ -8,6 +8,16 @@ from sods_packages.imported.nix_aws_lc import nix_aws_lc
 from sods.pkgs import zstd
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_primp = package(
   name='primp',
@@ -26,6 +36,16 @@ nix_primp = package(
     zstd,
     nix_pytest_asyncio,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_maturin,
+    nix_rustc,
+    nix_cargo,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis=' HTTP client that can impersonate web browsers',

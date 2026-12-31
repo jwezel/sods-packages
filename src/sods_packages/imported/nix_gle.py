@@ -12,6 +12,16 @@ from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_gle = package(
   name='gle',
@@ -34,6 +44,16 @@ nix_gle = package(
     nix_freeglut,
     nix_libxmu,
     nix_libxi,
+    nix_libtool,
+    nix_gnum4,
+    nix_libice,
+    nix_libsm,
+    nix_gettext,
+    nix_autoconf,
+    nix_libxau,
+    nix_automake,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Tubing and extrusion library',
