@@ -16,6 +16,12 @@ from sods_packages.imported.nix_luit import nix_luit
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_xterm = package(
   name='xterm',
@@ -41,6 +47,12 @@ nix_xterm = package(
     nix_fontconfig,
     ncurses,
     nix_xorgproto,
+    nix_expat,
+    nix_brotli,
+    nix_libxau,
+    nix_libxrender,
+    nix_libxmu,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Terminal emulator for the X Window System',

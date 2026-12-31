@@ -32220,13 +32220,31 @@ from sods_packages.imported.nix_xstatic_jquery_file_upload import nix_xstatic_jq
 from sods_packages.imported.nix_xstatic_jquery_ui import nix_xstatic_jquery_ui
 from sods_packages.imported.nix_xstatic_pygments import nix_xstatic_pygments
 from sods_packages.imported.nix_xstdcmap import nix_xstdcmap
+from sods_packages.imported.nix_xstow import nix_xstow
+from sods_packages.imported.nix_xsubfind3r import nix_xsubfind3r
+from sods_packages.imported.nix_xsuspender import nix_xsuspender
+from sods_packages.imported.nix_xtb import nix_xtb
+from sods_packages.imported.nix_xteddy import nix_xteddy
+from sods_packages.imported.nix_xtensor import nix_xtensor
+from sods_packages.imported.nix_xtensor_blas import nix_xtensor_blas
 from sods_packages.imported.nix_xterm import nix_xterm
+from sods_packages.imported.nix_xtermcontrol import nix_xtermcontrol
+from sods_packages.imported.nix_xteve import nix_xteve
+from sods_packages.imported.nix_xtf import nix_xtf
+from sods_packages.imported.nix_xtitle import nix_xtitle
+from sods_packages.imported.nix_xtl import nix_xtl
 from sods_packages.imported.nix_xtmpl import nix_xtmpl
 from sods_packages.imported.nix_xtmpl_ppx import nix_xtmpl_ppx
+from sods_packages.imported.nix_xtool import nix_xtool
+from sods_packages.imported.nix_xtrace import nix_xtrace
 from sods_packages.imported.nix_xtrans import nix_xtrans
+from sods_packages.imported.nix_xtris import nix_xtris
+from sods_packages.imported.nix_xtruss import nix_xtruss
+from sods_packages.imported.nix_xtuner import nix_xtuner
 from sods_packages.imported.nix_xunit import nix_xunit
 from sods_packages.imported.nix_xunit_2_4_1 import nix_xunit_2_4_1
 from sods_packages.imported.nix_xunit_2_9_3 import nix_xunit_2_9_3
+from sods_packages.imported.nix_xunit_viewer import nix_xunit_viewer
 from sods_packages.imported.nix_xunit_abstractions import nix_xunit_abstractions
 from sods_packages.imported.nix_xunit_abstractions_2_0_1 import nix_xunit_abstractions_2_0_1
 from sods_packages.imported.nix_xunit_analyzers import nix_xunit_analyzers
@@ -32267,6 +32285,10 @@ from sods_packages.imported.nix_xunit_v3_extensibility_core import nix_xunit_v3_
 from sods_packages.imported.nix_xunit_v3_mtp_v2 import nix_xunit_v3_mtp_v2
 from sods_packages.imported.nix_xunit_v3_runner_common import nix_xunit_v3_runner_common
 from sods_packages.imported.nix_xunit_v3_runner_inproc_console import nix_xunit_v3_runner_inproc_console
+from sods_packages.imported.nix_xunlei_uos import nix_xunlei_uos
+from sods_packages.imported.nix_xurlfind3r import nix_xurlfind3r
+from sods_packages.imported.nix_xurls import nix_xurls
+from sods_packages.imported.nix_xv import nix_xv
 from sods_packages.imported.nix_xvfb import nix_xvfb
 from sods_packages.imported.nix_xvfb_run import nix_xvfb_run
 from sods_packages.imported.nix_xvidcore import nix_xvidcore
@@ -64622,13 +64644,31 @@ PACKAGES: Map[str, Package] = Map([
   ('xstatic-jquery-ui', nix_xstatic_jquery_ui),
   ('xstatic-pygments', nix_xstatic_pygments),
   ('xstdcmap', nix_xstdcmap),
+  ('xstow', nix_xstow),
+  ('xsubfind3r', nix_xsubfind3r),
+  ('xsuspender', nix_xsuspender),
+  ('xtb', nix_xtb),
+  ('xteddy', nix_xteddy),
+  ('xtensor', nix_xtensor),
+  ('xtensor-blas', nix_xtensor_blas),
   ('xterm', nix_xterm),
+  ('xtermcontrol', nix_xtermcontrol),
+  ('xteve', nix_xteve),
+  ('xtf', nix_xtf),
+  ('xtitle', nix_xtitle),
+  ('xtl', nix_xtl),
   ('xtmpl', nix_xtmpl),
   ('xtmpl_ppx', nix_xtmpl_ppx),
+  ('xtool', nix_xtool),
+  ('xtrace', nix_xtrace),
   ('xtrans', nix_xtrans),
+  ('xtris', nix_xtris),
+  ('xtruss', nix_xtruss),
+  ('xtuner', nix_xtuner),
   ('xunit', nix_xunit),
   ('xunit-2.4.1', nix_xunit_2_4_1),
   ('xunit-2.9.3', nix_xunit_2_9_3),
+  ('xunit-viewer', nix_xunit_viewer),
   ('xunit.abstractions', nix_xunit_abstractions),
   ('xunit.abstractions-2.0.1', nix_xunit_abstractions_2_0_1),
   ('xunit.analyzers', nix_xunit_analyzers),
@@ -64669,6 +64709,10 @@ PACKAGES: Map[str, Package] = Map([
   ('xunit.v3.mtp-v2', nix_xunit_v3_mtp_v2),
   ('xunit.v3.runner.common', nix_xunit_v3_runner_common),
   ('xunit.v3.runner.inproc.console', nix_xunit_v3_runner_inproc_console),
+  ('xunlei-uos', nix_xunlei_uos),
+  ('xurlfind3r', nix_xurlfind3r),
+  ('xurls', nix_xurls),
+  ('xv', nix_xv),
   ('xvfb', nix_xvfb),
   ('xvfb-run', nix_xvfb_run),
   ('xvidcore', nix_xvidcore),

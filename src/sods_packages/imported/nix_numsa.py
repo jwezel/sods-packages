@@ -8,6 +8,10 @@ from sods_packages.imported.nix_mctc_lib import nix_mctc_lib
 from sods_packages.imported.nix_test_drive import nix_test_drive
 from sods_packages.imported.nix_mstore import nix_mstore
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_jonquil import nix_jonquil
+from sods_packages.imported.nix_toml_f import nix_toml_f
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_numsa = package(
   name='numsa',
@@ -26,6 +30,10 @@ nix_numsa = package(
     nix_test_drive,
     nix_mstore,
     nix_python3,
+    nix_jonquil,
+    nix_toml_f,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Solvent accessible surface area calculation',
