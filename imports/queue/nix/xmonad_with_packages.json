@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "xmonad-with-packages",
   "error": "xmonad-with-packages: missing source metadata",
+  "last_triage_at": "2026-12-31T01:36:57Z",
+  "last_triage_error": "xmonad-with-packages is a source-less Nixpkgs wrapper (pkgs/applications/window-managers/xmonad/wrapper.nix) whose buildCommand only installs a man page and makeWrapper script around ghcWithPackages (GHC 9.12.4 with xmonad and xmonad-contrib). It has no upstream source of its own, and SODS has no GHC 9.12.4 / Haskell package set to provide that environment.",
   "metadata": {
     "attr": "xmonad-with-packages",
     "availableOnHost": true,
@@ -51,5 +54,5 @@
     "version": "9.12.4.20261102"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
