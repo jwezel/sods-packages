@@ -32162,10 +32162,29 @@ from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xpwn import nix_xpwn
 from sods_packages.imported.nix_xq import nix_xq
 from sods_packages.imported.nix_xqilla import nix_xqilla
+from sods_packages.imported.nix_xr_chaperone import nix_xr_chaperone
+from sods_packages.imported.nix_xr_hardware import nix_xr_hardware
 from sods_packages.imported.nix_xrandr import nix_xrandr
+from sods_packages.imported.nix_xrandr_invert_colors import nix_xrandr_invert_colors
+from sods_packages.imported.nix_xray import nix_xray
+from sods_packages.imported.nix_xray_rules_dat import nix_xray_rules_dat
 from sods_packages.imported.nix_xrdb import nix_xrdb
+from sods_packages.imported.nix_xre import nix_xre
 from sods_packages.imported.nix_xreader import nix_xreader
+from sods_packages.imported.nix_xrectsel import nix_xrectsel
+from sods_packages.imported.nix_xrefresh import nix_xrefresh
+from sods_packages.imported.nix_xremap import nix_xremap
+from sods_packages.imported.nix_xrestop import nix_xrestop
+from sods_packages.imported.nix_xrgears import nix_xrgears
+from sods_packages.imported.nix_xrizer import nix_xrizer
+from sods_packages.imported.nix_xroar import nix_xroar
 from sods_packages.imported.nix_xrootd import nix_xrootd
+from sods_packages.imported.nix_xrq import nix_xrq
+from sods_packages.imported.nix_xrsh import nix_xrsh
+from sods_packages.imported.nix_xsane import nix_xsane
+from sods_packages.imported.nix_xscast_unstable import nix_xscast_unstable
+from sods_packages.imported.nix_xschem import nix_xschem
+from sods_packages.imported.nix_xscope import nix_xscope
 from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
 from sods_packages.imported.nix_xsetroot import nix_xsetroot
@@ -64525,10 +64544,29 @@ PACKAGES: Map[str, Package] = Map([
   ('xpwn', nix_xpwn),
   ('xq', nix_xq),
   ('xqilla', nix_xqilla),
+  ('xr-chaperone', nix_xr_chaperone),
+  ('xr-hardware', nix_xr_hardware),
   ('xrandr', nix_xrandr),
+  ('xrandr-invert-colors', nix_xrandr_invert_colors),
+  ('xray', nix_xray),
+  ('xray-rules-dat', nix_xray_rules_dat),
   ('xrdb', nix_xrdb),
+  ('xre', nix_xre),
   ('xreader', nix_xreader),
+  ('xrectsel', nix_xrectsel),
+  ('xrefresh', nix_xrefresh),
+  ('xremap', nix_xremap),
+  ('xrestop', nix_xrestop),
+  ('xrgears', nix_xrgears),
+  ('xrizer', nix_xrizer),
+  ('xroar', nix_xroar),
   ('xrootd', nix_xrootd),
+  ('xrq', nix_xrq),
+  ('xrsh', nix_xrsh),
+  ('xsane', nix_xsane),
+  ('xscast-unstable', nix_xscast_unstable),
+  ('xschem', nix_xschem),
+  ('xscope', nix_xscope),
   ('xsel', nix_xsel),
   ('xset', nix_xset),
   ('xsetroot', nix_xsetroot),
