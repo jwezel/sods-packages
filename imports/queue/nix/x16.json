@@ -2,9 +2,10 @@
   "attempts": 2,
   "attr": "x16",
   "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
-  "last_triage_at": "2026-12-31T03:33:13Z",
-  "last_triage_error": "Applied package fixes and verified partial progress, but could not finish the large x16-emulator closure before the session budget ran out. Fixes kept: (1) preserved x16 alias for x16-emulator in imports/nix/imported.json; (2) nix_ucx.py now fetches refs/heads/v1.23.2 (upstream moved/removed the v1.23.2 tag; branch checkout verified to match the Nixpkgs recursive source hash); (3) nix_nghttp2.py adds configure flag --disable-app so the C++23-only tools are skipped under the host gcc 13 toolchain (nghttp2 built successfully); (4) nix_numactl.py adds an autoreconf phase before configure to regenerate missing autotools aux files (numactl built successfully). Remaining work: finish building ucx (build was still running when the budget expired), resolve any further closure build failures, then build x16-emulator and run the offline pytest suite before promoting/removing queue entry x16.",
+  "last_triage_at": "2026-12-31T21:34:04Z",
+  "last_triage_error": "Continued the x16-emulator dependency closure; session budget expired while building ucx after resolving several dependency build failures. Fixes kept: (1) imports/nix/imported.json keeps the x16 alias for x16-emulator; (2) nix_ucx.py fetches refs/heads/v1.23.2; (3) nix_nghttp2.py now has a single configure_flags tuple (--disable-examples, --disable-app); (4) nix_numactl.py adds autoreconf before configure; (5) nix_gtk_doc.py adds Meson flags -Dtests=false and -Dyelp_manual=false matching Nixpkgs; (6) nix_libpsl.py adds a pre-configure phase copying public_suffix_list.dat from the publicsuffix-list input; (7) nix_XML_Parser.py adds the expat input so its Makefile.PL finds libexpat; (8) nix_ngtcp2.py adds ENABLE_LIB_ONLY=ON/ENABLE_SHARED_LIB=ON/ENABLE_STATIC_LIB=OFF to skip C++23 examples under host gcc 13. gtk-doc, libpsl, XML-Parser, and ngtcp2 now build. Remaining work: fix the curl-8.23.0 build failure (log: /home/j/sods-import/triage/logs/builds/5lbgfa9baprkqkhkkyy2s83b9hj7rk8h-curl-8.23.0.drv.log), finish ucx and the remaining closure, build x16-emulator, run the offline pytest suite, then promote and remove queue entry x16.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
