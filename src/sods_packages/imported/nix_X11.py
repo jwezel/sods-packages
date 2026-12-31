@@ -12,6 +12,9 @@ from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_libxscrnsaver import nix_libxscrnsaver
 from sods_packages.imported.nix_data_default_class import nix_data_default_class
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_X11 = package(
   name='X11',
@@ -32,6 +35,9 @@ nix_X11 = package(
     nix_libxscrnsaver,
     nix_data_default_class,
     nix_libxinerama,
+    nix_data_default,
+    nix_libxau,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='A binding to the X11 graphics library',

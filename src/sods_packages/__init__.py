@@ -5230,11 +5230,13 @@ from sods_packages.imported.nix_WmiLight import nix_WmiLight
 from sods_packages.imported.nix_X11 import nix_X11
 from sods_packages.imported.nix_X11_Protocol import nix_X11_Protocol
 from sods_packages.imported.nix_X11_XCB import nix_X11_XCB
+from sods_packages.imported.nix_X11_xft import nix_X11_xft
 from sods_packages.imported.nix_XD import nix_XD
 from sods_packages.imported.nix_XIVLauncher import nix_XIVLauncher
 from sods_packages.imported.nix_XML_DOM import nix_XML_DOM
 from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
 from sods_packages.imported.nix_XML_Filter_BufferText import nix_XML_Filter_BufferText
+from sods_packages.imported.nix_XML_Filter_Sort import nix_XML_Filter_Sort
 from sods_packages.imported.nix_XML_LibXML import nix_XML_LibXML
 from sods_packages.imported.nix_XML_LibXML_Simple import nix_XML_LibXML_Simple
 from sods_packages.imported.nix_XML_LibXSLT import nix_XML_LibXSLT
@@ -5721,9 +5723,11 @@ from sods_packages.imported.nix_alpine_make_vm_image import nix_alpine_make_vm_i
 from sods_packages.imported.nix_alpnpass import nix_alpnpass
 from sods_packages.imported.nix_alps import nix_alps
 from sods_packages.imported.nix_alsa import nix_alsa
+from sods_packages.imported.nix_alsa_core import nix_alsa_core
 from sods_packages.imported.nix_alsa_firmware import nix_alsa_firmware
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_alsa_lib_with_plugins import nix_alsa_lib_with_plugins
+from sods_packages.imported.nix_alsa_mixer import nix_alsa_mixer
 from sods_packages.imported.nix_alsa_oss import nix_alsa_oss
 from sods_packages.imported.nix_alsa_plugins import nix_alsa_plugins
 from sods_packages.imported.nix_alsa_plugins_wrapper import nix_alsa_plugins_wrapper
@@ -13417,6 +13421,7 @@ from sods_packages.imported.nix_glfw import nix_glfw
 from sods_packages.imported.nix_glfw_2_7_9 import nix_glfw_2_7_9
 from sods_packages.imported.nix_glfw_minecraft import nix_glfw_minecraft
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_0_13_12_0 import nix_glib_0_13_12_0
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods_packages.imported.nix_glib_testing import nix_glib_testing
@@ -15967,6 +15972,7 @@ from sods_packages.imported.nix_iw4x_launcher import nix_iw4x_launcher
 from sods_packages.imported.nix_iwd import nix_iwd
 from sods_packages.imported.nix_iwe import nix_iwe
 from sods_packages.imported.nix_iwgtk import nix_iwgtk
+from sods_packages.imported.nix_iwlib import nix_iwlib
 from sods_packages.imported.nix_iwmenu import nix_iwmenu
 from sods_packages.imported.nix_iwona import nix_iwona
 from sods_packages.imported.nix_iwqr import nix_iwqr
@@ -17947,6 +17953,7 @@ from sods_packages.imported.nix_libmpack import nix_libmpack
 from sods_packages.imported.nix_libmpc import nix_libmpc
 from sods_packages.imported.nix_libmpcdec import nix_libmpcdec
 from sods_packages.imported.nix_libmpd import nix_libmpd
+from sods_packages.imported.nix_libmpd_0_10_0_1 import nix_libmpd_0_10_0_1
 from sods_packages.imported.nix_libmpdclient import nix_libmpdclient
 from sods_packages.imported.nix_libmpeg2 import nix_libmpeg2
 from sods_packages.imported.nix_libmpg123 import nix_libmpg123
@@ -22804,6 +22811,7 @@ from sods_packages.imported.nix_pandora_launcher import nix_pandora_launcher
 from sods_packages.imported.nix_pandora_launcher_unwrapped import nix_pandora_launcher_unwrapped
 from sods_packages.imported.nix_panflute import nix_panflute
 from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_pango_0_13_12_0 import nix_pango_0_13_12_0
 from sods_packages.imported.nix_pangolin import nix_pangolin
 from sods_packages.imported.nix_pangolin_cli import nix_pangolin_cli
 from sods_packages.imported.nix_pangomm import nix_pangomm
@@ -22891,6 +22899,7 @@ from sods_packages.imported.nix_parse_type import nix_parse_type
 from sods_packages.imported.nix_parseable import nix_parseable
 from sods_packages.imported.nix_parsec_bin import nix_parsec_bin
 from sods_packages.imported.nix_parsec_class import nix_parsec_class
+from sods_packages.imported.nix_parsec_numbers import nix_parsec_numbers
 from sods_packages.imported.nix_parsedmarc import nix_parsedmarc
 from sods_packages.imported.nix_parsel import nix_parsel
 from sods_packages.imported.nix_parser import nix_parser
@@ -32065,6 +32074,7 @@ from sods_packages.imported.nix_xmlformat import nix_xmlformat
 from sods_packages.imported.nix_xmlgen import nix_xmlgen
 from sods_packages.imported.nix_xmlindent import nix_xmlindent
 from sods_packages.imported.nix_xmlm import nix_xmlm
+from sods_packages.imported.nix_xmloscopy import nix_xmloscopy
 from sods_packages.imported.nix_xmlplaylist import nix_xmlplaylist
 from sods_packages.imported.nix_xmlrpc import nix_xmlrpc
 from sods_packages.imported.nix_xmlrpc_c import nix_xmlrpc_c
@@ -32074,8 +32084,20 @@ from sods_packages.imported.nix_xmlsec_1_3_17 import nix_xmlsec_1_3_17
 from sods_packages.imported.nix_xmlstarlet import nix_xmlstarlet
 from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_xmltoman import nix_xmltoman
+from sods_packages.imported.nix_xmobar import nix_xmobar
 from sods_packages.imported.nix_xmod import nix_xmod
 from sods_packages.imported.nix_xmodmap import nix_xmodmap
+from sods_packages.imported.nix_xmoji import nix_xmoji
+from sods_packages.imported.nix_xmonad_log import nix_xmonad_log
+from sods_packages.imported.nix_xmonad_log_applet import nix_xmonad_log_applet
+from sods_packages.imported.nix_xmonadctl import nix_xmonadctl
+from sods_packages.imported.nix_xmore import nix_xmore
+from sods_packages.imported.nix_xmoto import nix_xmoto
+from sods_packages.imported.nix_xmountains import nix_xmountains
+from sods_packages.imported.nix_xmousepasteblock import nix_xmousepasteblock
+from sods_packages.imported.nix_xmp import nix_xmp
+from sods_packages.imported.nix_xmpp_dns import nix_xmpp_dns
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xplanet import nix_xplanet
@@ -37514,11 +37536,13 @@ PACKAGES: Map[str, Package] = Map([
   ('X11', nix_X11),
   ('X11-Protocol', nix_X11_Protocol),
   ('X11-XCB', nix_X11_XCB),
+  ('X11-xft', nix_X11_xft),
   ('XD', nix_XD),
   ('XIVLauncher', nix_XIVLauncher),
   ('XML-DOM', nix_XML_DOM),
   ('XML-Descent', nix_XML_Descent),
   ('XML-Filter-BufferText', nix_XML_Filter_BufferText),
+  ('XML-Filter-Sort', nix_XML_Filter_Sort),
   ('XML-LibXML', nix_XML_LibXML),
   ('XML-LibXML-Simple', nix_XML_LibXML_Simple),
   ('XML-LibXSLT', nix_XML_LibXSLT),
@@ -38005,9 +38029,11 @@ PACKAGES: Map[str, Package] = Map([
   ('alpnpass', nix_alpnpass),
   ('alps', nix_alps),
   ('alsa', nix_alsa),
+  ('alsa-core', nix_alsa_core),
   ('alsa-firmware', nix_alsa_firmware),
   ('alsa-lib', nix_alsa_lib),
   ('alsa-lib-with-plugins', nix_alsa_lib_with_plugins),
+  ('alsa-mixer', nix_alsa_mixer),
   ('alsa-oss', nix_alsa_oss),
   ('alsa-plugins', nix_alsa_plugins),
   ('alsa-plugins-wrapper', nix_alsa_plugins_wrapper),
@@ -45701,6 +45727,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glfw-2.7.9', nix_glfw_2_7_9),
   ('glfw-minecraft', nix_glfw_minecraft),
   ('glib', nix_glib),
+  ('glib-0.13.12.0', nix_glib_0_13_12_0),
   ('glib-2.90.1', nix_glib_2_90_1),
   ('glib-networking', nix_glib_networking),
   ('glib-testing', nix_glib_testing),
@@ -48251,6 +48278,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iwd', nix_iwd),
   ('iwe', nix_iwe),
   ('iwgtk', nix_iwgtk),
+  ('iwlib', nix_iwlib),
   ('iwmenu', nix_iwmenu),
   ('iwona', nix_iwona),
   ('iwqr', nix_iwqr),
@@ -50231,6 +50259,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmpc', nix_libmpc),
   ('libmpcdec', nix_libmpcdec),
   ('libmpd', nix_libmpd),
+  ('libmpd-0.10.0.1', nix_libmpd_0_10_0_1),
   ('libmpdclient', nix_libmpdclient),
   ('libmpeg2', nix_libmpeg2),
   ('libmpg123', nix_libmpg123),
@@ -55088,6 +55117,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pandora-launcher-unwrapped', nix_pandora_launcher_unwrapped),
   ('panflute', nix_panflute),
   ('pango', nix_pango),
+  ('pango-0.13.12.0', nix_pango_0_13_12_0),
   ('pangolin', nix_pangolin),
   ('pangolin-cli', nix_pangolin_cli),
   ('pangomm', nix_pangomm),
@@ -55175,6 +55205,7 @@ PACKAGES: Map[str, Package] = Map([
   ('parseable', nix_parseable),
   ('parsec-bin', nix_parsec_bin),
   ('parsec-class', nix_parsec_class),
+  ('parsec-numbers', nix_parsec_numbers),
   ('parsedmarc', nix_parsedmarc),
   ('parsel', nix_parsel),
   ('parser', nix_parser),
@@ -64349,6 +64380,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xmlgen', nix_xmlgen),
   ('xmlindent', nix_xmlindent),
   ('xmlm', nix_xmlm),
+  ('xmloscopy', nix_xmloscopy),
   ('xmlplaylist', nix_xmlplaylist),
   ('xmlrpc', nix_xmlrpc),
   ('xmlrpc-c', nix_xmlrpc_c),
@@ -64358,8 +64390,20 @@ PACKAGES: Map[str, Package] = Map([
   ('xmlstarlet', nix_xmlstarlet),
   ('xmlto', nix_xmlto),
   ('xmltodict', nix_xmltodict),
+  ('xmltoman', nix_xmltoman),
+  ('xmobar', nix_xmobar),
   ('xmod', nix_xmod),
   ('xmodmap', nix_xmodmap),
+  ('xmoji', nix_xmoji),
+  ('xmonad-log', nix_xmonad_log),
+  ('xmonad-log-applet', nix_xmonad_log_applet),
+  ('xmonadctl', nix_xmonadctl),
+  ('xmore', nix_xmore),
+  ('xmoto', nix_xmoto),
+  ('xmountains', nix_xmountains),
+  ('xmousepasteblock', nix_xmousepasteblock),
+  ('xmp', nix_xmp),
+  ('xmpp-dns', nix_xmpp_dns),
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xplanet', nix_xplanet),

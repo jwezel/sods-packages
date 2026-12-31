@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gnome_menus = package(
   name='gnome-menus',
@@ -22,6 +23,7 @@ nix_gnome_menus = package(
     nix_gobject_introspection_wrapped,
     nix_gettext,
     nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis="Library that implements freedesktops's Desktop Menu Specification in GNOME",

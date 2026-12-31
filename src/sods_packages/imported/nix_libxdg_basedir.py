@@ -4,6 +4,11 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libxdg_basedir = package(
   name='libxdg-basedir',
@@ -17,6 +22,13 @@ nix_libxdg_basedir = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+  ),
   impure_host_toolchain=True,
   synopsis='Implementation of the XDG Base Directory specification',
   home_page='https://github.com/devnev/libxdg-basedir',

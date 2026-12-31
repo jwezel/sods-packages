@@ -1,0 +1,55 @@
+{
+  "attr": "xmonad-with-packages",
+  "error": "xmonad-with-packages: missing source metadata",
+  "metadata": {
+    "attr": "xmonad-with-packages",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/x8zhwmnfswpzayk4n7r31adl2y82cf85-xmonad-with-packages-9.12.4.20261102.drv": {
+        "attr": "xmonad-with-packages",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/x8zhwmnfswpzayk4n7r31adl2y82cf85-xmonad-with-packages-9.12.4.20261102.drv",
+        "homepage": "",
+        "license": "",
+        "name": "xmonad-with-packages-9.12.4.20261102",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "xmonad-with-packages",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "9.12.4.20261102"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/x8zhwmnfswpzayk4n7r31adl2y82cf85-xmonad-with-packages-9.12.4.20261102.drv",
+    "homepage": "",
+    "license": "",
+    "name": "xmonad-with-packages-9.12.4.20261102",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "xmonad-with-packages",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "9.12.4.20261102"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
