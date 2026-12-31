@@ -196141,23 +196141,141 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xkbmon"
   },
+  "xkbprint": {
+    "attr": "xkbprint",
+    "module": "nix_xkbprint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkbprint"
+  },
+  "xkbset": {
+    "attr": "xkbset",
+    "module": "nix_xkbset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkbset"
+  },
   "xkbutils": {
-    "attr": "dependency:/nix/store/hdghdcw2kimk65d3g9dk08bfcyrb7hwb-xkbutils-1.0.7.drv",
+    "attr": "xkbutils",
     "module": "nix_xkbutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xkbutils"
   },
+  "xkcd-font": {
+    "attr": "xkcd-font",
+    "module": "nix_xkcd_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkcd_font"
+  },
+  "xkcdpass": {
+    "attr": "xkcdpass",
+    "module": "nix_xkcdpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkcdpass"
+  },
   "xkeyboard-config": {
-    "attr": "dependency:/nix/store/hrpf2k7ljfvxcbfd2qwfmwwg98dj831k-xkeyboard-config-2.49.drv",
+    "aliases": [
+      "xkeyboard_config",
+      "xkeyboardconfig"
+    ],
+    "attr": "xkeyboard-config",
     "module": "nix_xkeyboard_config",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xkeyboard_config"
+  },
+  "xkeysnail": {
+    "attr": "xkeysnail",
+    "module": "nix_xkeysnail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkeysnail"
+  },
+  "xkill": {
+    "attr": "xkill",
+    "module": "nix_xkill",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xkill"
+  },
+  "xl2tpd": {
+    "attr": "xl2tpd",
+    "module": "nix_xl2tpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xl2tpd"
+  },
+  "xla": {
+    "attr": "xla",
+    "module": "nix_xla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xla"
+  },
+  "xlayoutdisplay": {
+    "attr": "xlayoutdisplay",
+    "module": "nix_xlayoutdisplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlayoutdisplay"
+  },
+  "xleak": {
+    "attr": "xleak",
+    "module": "nix_xleak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xleak"
+  },
+  "xlibinput-calibrator": {
+    "attr": "xlibinput-calibrator",
+    "module": "nix_xlibinput_calibrator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlibinput_calibrator"
+  },
+  "xlife": {
+    "attr": "xlife",
+    "module": "nix_xlife",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlife"
+  },
+  "xlights": {
+    "attr": "xlights",
+    "module": "nix_xlights",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlights"
+  },
+  "xlink": {
+    "attr": "xlink",
+    "module": "nix_xlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlink"
+  },
+  "xload": {
+    "attr": "xload",
+    "module": "nix_xload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xload"
+  },
+  "xlockmore": {
+    "attr": "xlockmore",
+    "module": "nix_xlockmore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlockmore"
+  },
+  "xlog": {
+    "attr": "xlog",
+    "module": "nix_xlog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlog"
+  },
+  "xlogo": {
+    "attr": "xlogo",
+    "module": "nix_xlogo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlogo"
   },
   "xlrd": {
     "attr": "dependency:/nix/store/3k3f9cb5wx9blv5fwdk3lhhbsfbd7y51-python3.14-xlrd-2.0.2.drv",
     "module": "nix_xlrd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xlrd"
+  },
+  "xlsatoms": {
+    "attr": "xlsatoms",
+    "module": "nix_xlsatoms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xlsatoms"
   },
   "xlsxwriter": {
     "attr": "dependency:/nix/store/4riz3g3z9mgxwsqhwpvbxbhk56cdfi81-python3.14-xlsxwriter-3.2.9.drv",

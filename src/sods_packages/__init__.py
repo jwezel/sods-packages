@@ -31930,9 +31930,28 @@ from sods_packages.imported.nix_xkbd import nix_xkbd
 from sods_packages.imported.nix_xkbevd import nix_xkbevd
 from sods_packages.imported.nix_xkblayout_state import nix_xkblayout_state
 from sods_packages.imported.nix_xkbmon import nix_xkbmon
+from sods_packages.imported.nix_xkbprint import nix_xkbprint
+from sods_packages.imported.nix_xkbset import nix_xkbset
 from sods_packages.imported.nix_xkbutils import nix_xkbutils
+from sods_packages.imported.nix_xkcd_font import nix_xkcd_font
+from sods_packages.imported.nix_xkcdpass import nix_xkcdpass
 from sods_packages.imported.nix_xkeyboard_config import nix_xkeyboard_config
+from sods_packages.imported.nix_xkeysnail import nix_xkeysnail
+from sods_packages.imported.nix_xkill import nix_xkill
+from sods_packages.imported.nix_xl2tpd import nix_xl2tpd
+from sods_packages.imported.nix_xla import nix_xla
+from sods_packages.imported.nix_xlayoutdisplay import nix_xlayoutdisplay
+from sods_packages.imported.nix_xleak import nix_xleak
+from sods_packages.imported.nix_xlibinput_calibrator import nix_xlibinput_calibrator
+from sods_packages.imported.nix_xlife import nix_xlife
+from sods_packages.imported.nix_xlights import nix_xlights
+from sods_packages.imported.nix_xlink import nix_xlink
+from sods_packages.imported.nix_xload import nix_xload
+from sods_packages.imported.nix_xlockmore import nix_xlockmore
+from sods_packages.imported.nix_xlog import nix_xlog
+from sods_packages.imported.nix_xlogo import nix_xlogo
 from sods_packages.imported.nix_xlrd import nix_xlrd
+from sods_packages.imported.nix_xlsatoms import nix_xlsatoms
 from sods_packages.imported.nix_xlsxwriter import nix_xlsxwriter
 from sods_packages.imported.nix_xlwt import nix_xlwt
 from sods_packages.imported.nix_xmessage import nix_xmessage
@@ -64097,9 +64116,28 @@ PACKAGES: Map[str, Package] = Map([
   ('xkbevd', nix_xkbevd),
   ('xkblayout-state', nix_xkblayout_state),
   ('xkbmon', nix_xkbmon),
+  ('xkbprint', nix_xkbprint),
+  ('xkbset', nix_xkbset),
   ('xkbutils', nix_xkbutils),
+  ('xkcd-font', nix_xkcd_font),
+  ('xkcdpass', nix_xkcdpass),
   ('xkeyboard-config', nix_xkeyboard_config),
+  ('xkeysnail', nix_xkeysnail),
+  ('xkill', nix_xkill),
+  ('xl2tpd', nix_xl2tpd),
+  ('xla', nix_xla),
+  ('xlayoutdisplay', nix_xlayoutdisplay),
+  ('xleak', nix_xleak),
+  ('xlibinput-calibrator', nix_xlibinput_calibrator),
+  ('xlife', nix_xlife),
+  ('xlights', nix_xlights),
+  ('xlink', nix_xlink),
+  ('xload', nix_xload),
+  ('xlockmore', nix_xlockmore),
+  ('xlog', nix_xlog),
+  ('xlogo', nix_xlogo),
   ('xlrd', nix_xlrd),
+  ('xlsatoms', nix_xlsatoms),
   ('xlsxwriter', nix_xlsxwriter),
   ('xlwt', nix_xlwt),
   ('xmessage', nix_xmessage),
