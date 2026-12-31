@@ -32943,7 +32943,11 @@ from sods_packages.imported.nix_zxpy import nix_zxpy
 from sods_packages.imported.nix_zxtune import nix_zxtune
 from sods_packages.imported.nix_zycore import nix_zycore
 from sods_packages.imported.nix_zydis import nix_zydis
+from sods_packages.imported.nix_zynaddsubfx import nix_zynaddsubfx
 from sods_packages.imported.nix_zziplib import nix_zziplib
+from sods_packages.imported.nix_zztgo import nix_zztgo
+from sods_packages.imported.nix_zzuf import nix_zzuf
+from sods_packages.imported.nix_zzz import nix_zzz
 
 PACKAGES: Map[str, Package] = Map([
   ('010editor', nix_pkg_010editor),
@@ -65884,7 +65888,11 @@ PACKAGES: Map[str, Package] = Map([
   ('zxtune', nix_zxtune),
   ('zycore', nix_zycore),
   ('zydis', nix_zydis),
+  ('zynaddsubfx', nix_zynaddsubfx),
   ('zziplib', nix_zziplib),
+  ('zztgo', nix_zztgo),
+  ('zzuf', nix_zzuf),
+  ('zzz', nix_zzz),
 ])
 
 __all__ = ['PACKAGES']
