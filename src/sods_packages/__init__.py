@@ -11295,6 +11295,7 @@ from sods_packages.imported.nix_enum import nix_enum
 from sods_packages.imported.nix_enum4linux import nix_enum4linux
 from sods_packages.imported.nix_enum4linux_ng import nix_enum4linux_ng
 from sods_packages.imported.nix_enumer import nix_enumer
+from sods_packages.imported.nix_enumerable_statistics import nix_enumerable_statistics
 from sods_packages.imported.nix_enumerepo import nix_enumerepo
 from sods_packages.imported.nix_env_locale import nix_env_locale
 from sods_packages.imported.nix_envchain import nix_envchain
@@ -30400,6 +30401,7 @@ from sods_packages.imported.nix_unicode_sequence_name import nix_unicode_sequenc
 from sods_packages.imported.nix_unicode_transforms import nix_unicode_transforms
 from sods_packages.imported.nix_unicode_types import nix_unicode_types
 from sods_packages.imported.nix_unicode_version import nix_unicode_version
+from sods_packages.imported.nix_unicode_plot import nix_unicode_plot
 from sods_packages.imported.nix_unicodecsv import nix_unicodecsv
 from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_unicodeit import nix_unicodeit
@@ -32542,6 +32544,7 @@ from sods_packages.imported.nix_yosys_bluespec import nix_yosys_bluespec
 from sods_packages.imported.nix_yosys_ghdl import nix_yosys_ghdl
 from sods_packages.imported.nix_you_get import nix_you_get
 from sods_packages.imported.nix_youki import nix_youki
+from sods_packages.imported.nix_youplot import nix_youplot
 from sods_packages.imported.nix_your_editor import nix_your_editor
 from sods_packages.imported.nix_your_spotify_server import nix_your_spotify_server
 from sods_packages.imported.nix_yourkit_java import nix_yourkit_java
@@ -44034,6 +44037,7 @@ PACKAGES: Map[str, Package] = Map([
   ('enum4linux', nix_enum4linux),
   ('enum4linux-ng', nix_enum4linux_ng),
   ('enumer', nix_enumer),
+  ('enumerable-statistics', nix_enumerable_statistics),
   ('enumerepo', nix_enumerepo),
   ('env-locale', nix_env_locale),
   ('envchain', nix_envchain),
@@ -63139,6 +63143,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unicode-transforms', nix_unicode_transforms),
   ('unicode-types', nix_unicode_types),
   ('unicode-version', nix_unicode_version),
+  ('unicode_plot', nix_unicode_plot),
   ('unicodecsv', nix_unicodecsv),
   ('unicodedata2', nix_unicodedata2),
   ('unicodeit', nix_unicodeit),
@@ -65281,6 +65286,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yosys-ghdl', nix_yosys_ghdl),
   ('you-get', nix_you_get),
   ('youki', nix_youki),
+  ('youplot', nix_youplot),
   ('your-editor', nix_your_editor),
   ('your_spotify_server', nix_your_spotify_server),
   ('yourkit-java', nix_yourkit_java),

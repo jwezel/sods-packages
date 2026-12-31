@@ -68651,6 +68651,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_enumer"
   },
+  "enumerable-statistics": {
+    "attr": "enumerable-statistics",
+    "module": "nix_enumerable_statistics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enumerable_statistics"
+  },
   "enumerepo": {
     "attr": "enumerepo",
     "module": "nix_enumerepo",
@@ -186583,6 +186589,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unicode_version"
   },
+  "unicode_plot": {
+    "attr": "unicode_plot",
+    "module": "nix_unicode_plot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unicode_plot"
+  },
   "unicodecsv": {
     "attr": "dependency:/nix/store/n2wf8350bgc9hg8qz39zc7gcdcd7k2vq-python3.14-unicodecsv-0.14.2.drv",
     "module": "nix_unicodecsv",
@@ -199876,6 +199888,12 @@
     "module": "nix_youki",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_youki"
+  },
+  "youplot": {
+    "attr": "youplot",
+    "module": "nix_youplot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youplot"
   },
   "your-editor": {
     "attr": "your-editor",
