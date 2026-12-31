@@ -2,17 +2,21 @@
   "attempts": 2,
   "attr": "wordlists",
   "error": "wordlists: missing source metadata",
-  "last_triage_at": "2026-12-31T02:58:00Z",
-  "last_triage_error": "Applied fixes in sods-packages: nix_tree.py custom install phase (restored, builds); nix_liblinear.py custom lib/predict/train make targets and install phase for bin/dev/out outputs (builds); nix_seclists.py trivial install phase reading $src uppercase dirs, completed and registered the interrupted SecLists 2026.1 source (builds); nix_rockyou.py extracts rockyou.txt from seclists input (builds); nix_wfuzz.py post-build phase copies wordlist into share/wordlists/wfuzz (builds); nix_nmap.py added --without-liblua/--without-ndiff/--without-zenmap configure flags and install phase adding share/wordlists/nmap.lst and removing share/ncat. Remaining work: (1) nmap build is blocked while building an input's dependency nghttp2-1.70.0 (log logs/builds/8i11xpqzdxaskriw938094a4zdch3vym-nghttp2-1.70.0.drv.log): its app daemons fail compiling <print>/std::expected with the host GCC (C++23), so fix nghttp2's build (for example disable examples/app with --disable-examples/--disable-app or use the right C++ standard) and trace/verify the nmap input chain, then build nmap; (2) create manual nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, merge each input's share/wordlists via symlinks and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run offline pytest suite, remove queue entry wordlists.json, then report built.",
+  "last_triage_at": "2026-12-31T20:34:04Z",
+  "last_triage_error": "Time budget exhausted while fixing the nmap dependency chain. Applied fixes this session (all built successfully): nix_gtk_doc.py added meson options -Dtests=false and -Dyelp_manual=false (gtk-doc 1.36.1 built); nix_libpsl.py added a prepare phase that copies public_suffix_list.dat and test_psl.txt from the publicsuffix-list input into list/ (libpsl 0.23.3 built); nix_ngtcp2.py added -DENABLE_LIB_ONLY=ON -DENABLE_SHARED_LIB=ON -DENABLE_STATIC_LIB=OFF so the C++23 <print> examples are not built (ngtcp2 1.26.0 built). Restored fixes from the previous attempt remain in place (nix_tree.py, nix_liblinear.py, nix_seclists.py, nix_rockyou.py, nix_wfuzz.py, nix_nmap.py). Remaining work: (1) building nmap now fails in curl-8.23.0 configure with 'select TLS backend(s) or disable TLS with --without-ssl' because the selected openssl-3.5.9 outputs have an empty dev output and the out output lacks include/openssl headers (some other openssl store outputs have them); fix the openssl package/build-system output handling or openssl install so curl sees headers and pkg-config from openssl, then finish building curl and nmap; (2) create manual nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, merge each input's share/wordlists via symlinks and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove the queue entry wordlists.json, then report built.",
   "metadata": {
     "attr": "wordlists",
     "availableOnHost": true,
     "buildSystem": "gnu",
+    "cmakeFlags": [],
+    "configureFlags": [],
     "dependencyGraph": {
       "/nix/store/4c6pdwygnbyaaw5cdq1xd9kx4kylsqac-wordlists-27.05.drv": {
         "attr": "wordlists",
         "availableOnHost": true,
         "buildSystem": "gnu",
+        "cmakeFlags": [],
+        "configureFlags": [],
         "dependencies": [],
         "description": "Collection of wordlists useful for security testing",
         "doCheck": false,
@@ -21,6 +25,7 @@
         "drvPath": "/nix/store/4c6pdwygnbyaaw5cdq1xd9kx4kylsqac-wordlists-27.05.drv",
         "homepage": "",
         "license": "",
+        "mesonFlags": [],
         "name": "wordlists-27.05",
         "outputs": [
           "out"
@@ -41,6 +46,7 @@
     "drvPath": "/nix/store/4c6pdwygnbyaaw5cdq1xd9kx4kylsqac-wordlists-27.05.drv",
     "homepage": "",
     "license": "",
+    "mesonFlags": [],
     "name": "wordlists-27.05",
     "outputs": [
       "out"
@@ -54,5 +60,6 @@
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
