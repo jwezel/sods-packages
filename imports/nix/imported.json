@@ -6302,6 +6302,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Fare"
   },
+  "FastHashSet": {
+    "attr": "dependency:/nix/store/r8c365wpv4w1fk4n3sc133is4nx2yjlz-FastHashSet-0.1.0-alpha.2.drv",
+    "module": "nix_FastHashSet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_FastHashSet"
+  },
   "FftFlat": {
     "attr": "dependency:/nix/store/54f7j1zp3x75a88n8byxi9g5i8rrqvvd-FftFlat-1.0.1.drv",
     "module": "nix_FftFlat",
@@ -10735,6 +10741,12 @@
     "module": "nix_MSBuild_StructuredLogger",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MSBuild_StructuredLogger"
+  },
+  "MSBuildTasks": {
+    "attr": "dependency:/nix/store/3574k57br404ngmnbdhzgn6p0qpkdvdr-MSBuildTasks-1.5.0.235.drv",
+    "module": "nix_MSBuildTasks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MSBuildTasks"
   },
   "MSTest": {
     "attr": "dependency:/nix/store/2aayakzwhyfl7snbmcx7mv2qaf4xi0qz-MSTest-3.8.2.drv",
@@ -22997,6 +23009,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ReactiveUI_SourceGenerators_Analyzers_CodeFixes"
   },
+  "ReadLine": {
+    "attr": "dependency:/nix/store/mc2zyha3sqivxxsh0bifr77vb60ngwam-ReadLine-2.0.1.drv",
+    "module": "nix_ReadLine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ReadLine"
+  },
   "ReadSharp.Ports.SgmlReader.Core": {
     "attr": "dependency:/nix/store/hqzmzv1m9qiqrmndgpxnfq5bqkipl1jb-ReadSharp.Ports.SgmlReader.Core-1.0.0.drv",
     "module": "nix_ReadSharp_Ports_SgmlReader_Core",
@@ -23476,6 +23494,12 @@
     "module": "nix_SDL_sixel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL_sixel"
+  },
+  "SDL_sixel-0-unstable-2016-02-06": {
+    "attr": "dependency:/nix/store/fmkrfznaqkbcwzn374wpf8xj19wmpav3-SDL_sixel-0-unstable-2016-02-06.drv",
+    "module": "nix_SDL_sixel_0_unstable_2016_02_06",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SDL_sixel_0_unstable_2016_02_06"
   },
   "SDL_sound": {
     "attr": "SDL_sound",
@@ -200955,6 +200979,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zgrab2"
   },
+  "zgrviewer": {
+    "attr": "zgrviewer",
+    "module": "nix_zgrviewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zgrviewer"
+  },
+  "zgv": {
+    "attr": "zgv",
+    "module": "nix_zgv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zgv"
+  },
+  "zi": {
+    "attr": "zi",
+    "module": "nix_zi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zi"
+  },
   "zict": {
     "attr": "dependency:/nix/store/v5bkrrnp57cxrxiqbwcs06flf0gcb7af-python3.14-zict-3.0.0.drv",
     "module": "nix_zict",
@@ -200962,7 +201004,12 @@
     "variable": "nix_zict"
   },
   "zig": {
-    "attr": "dependency:/nix/store/56kd01yjj2d6drgj7wka7ykbzlm9bp41-zig-0.15.2.drv",
+    "aliases": [
+      "zig_0_14",
+      "zig_0_15",
+      "zig_0_17"
+    ],
+    "attr": "zig",
     "module": "nix_zig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zig"
@@ -200985,14 +201032,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zig_0_17_1"
   },
+  "zig-shell-completions": {
+    "attr": "zig-shell-completions",
+    "module": "nix_zig_shell_completions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zig_shell_completions"
+  },
   "zig-toolchain": {
     "attr": "zig_0_16",
     "module": "nix_zig_toolchain",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zig_toolchain"
   },
+  "zig-zlint": {
+    "attr": "zig-zlint",
+    "module": "nix_zig_zlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zig_zlint"
+  },
+  "zigbee2mqtt": {
+    "aliases": [
+      "zigbee2mqtt_2"
+    ],
+    "attr": "zigbee2mqtt",
+    "module": "nix_zigbee2mqtt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zigbee2mqtt"
+  },
+  "zigfetch": {
+    "attr": "zigfetch",
+    "module": "nix_zigfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zigfetch"
+  },
+  "ziggity": {
+    "attr": "ziggity",
+    "module": "nix_ziggity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ziggity"
+  },
+  "zigimports": {
+    "attr": "zigimports",
+    "module": "nix_zigimports",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zigimports"
+  },
+  "ziglint": {
+    "attr": "ziglint",
+    "module": "nix_ziglint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ziglint"
+  },
+  "zigpy-cli": {
+    "attr": "zigpy-cli",
+    "module": "nix_zigpy_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zigpy_cli"
+  },
+  "zigscient": {
+    "attr": "zigscient",
+    "module": "nix_zigscient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zigscient"
+  },
+  "zile": {
+    "attr": "zile",
+    "module": "nix_zile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zile"
+  },
+  "zilf": {
+    "attr": "zilf",
+    "module": "nix_zilf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zilf"
+  },
+  "zilla-slab": {
+    "attr": "zilla-slab",
+    "module": "nix_zilla_slab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zilla_slab"
+  },
+  "zim": {
+    "attr": "zim",
+    "module": "nix_zim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zim"
+  },
+  "zim-tools": {
+    "attr": "zim-tools",
+    "module": "nix_zim_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zim_tools"
+  },
+  "zimfw": {
+    "attr": "zimfw",
+    "module": "nix_zimfw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zimfw"
+  },
   "zimg": {
-    "attr": "dependency:/nix/store/804nqvvml5392vndqs13jcc1qc4y96zh-zimg-3.0.6.drv",
+    "attr": "zimg",
     "module": "nix_zimg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zimg"

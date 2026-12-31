@@ -6,6 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_lld import nix_lld
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_zig = package(
   name='zig',
@@ -22,6 +27,11 @@ nix_zig = package(
   inputs=(
     zlib,
     nix_libxml2,
+    nix_clang,
+    nix_llvm,
+    nix_cmake,
+    nix_lld,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software',

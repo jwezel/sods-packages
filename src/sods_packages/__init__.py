@@ -1053,6 +1053,7 @@ from sods_packages.imported.nix_FSharpPlus import nix_FSharpPlus
 from sods_packages.imported.nix_FSharpx_Collections import nix_FSharpx_Collections
 from sods_packages.imported.nix_FakeItEasy import nix_FakeItEasy
 from sods_packages.imported.nix_Fare import nix_Fare
+from sods_packages.imported.nix_FastHashSet import nix_FastHashSet
 from sods_packages.imported.nix_FftFlat import nix_FftFlat
 from sods_packages.imported.nix_Fido2 import nix_Fido2
 from sods_packages.imported.nix_Fido2_AspNet import nix_Fido2_AspNet
@@ -1789,6 +1790,7 @@ from sods_packages.imported.nix_MP3Sharp import nix_MP3Sharp
 from sods_packages.imported.nix_MQTTnet import nix_MQTTnet
 from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
 from sods_packages.imported.nix_MSBuild_StructuredLogger import nix_MSBuild_StructuredLogger
+from sods_packages.imported.nix_MSBuildTasks import nix_MSBuildTasks
 from sods_packages.imported.nix_MSTest import nix_MSTest
 from sods_packages.imported.nix_MSTest_Analyzers import nix_MSTest_Analyzers
 from sods_packages.imported.nix_MSTest_Analyzers_3_10_4 import nix_MSTest_Analyzers_3_10_4
@@ -3830,6 +3832,7 @@ from sods_packages.imported.nix_ReactiveUI_Primitives_Core_8_2_0 import nix_Reac
 from sods_packages.imported.nix_ReactiveUI_SourceGenerators import nix_ReactiveUI_SourceGenerators
 from sods_packages.imported.nix_ReactiveUI_SourceGenerators_3_2_0 import nix_ReactiveUI_SourceGenerators_3_2_0
 from sods_packages.imported.nix_ReactiveUI_SourceGenerators_Analyzers_CodeFixes import nix_ReactiveUI_SourceGenerators_Analyzers_CodeFixes
+from sods_packages.imported.nix_ReadLine import nix_ReadLine
 from sods_packages.imported.nix_ReadSharp_Ports_SgmlReader_Core import nix_ReadSharp_Ports_SgmlReader_Core
 from sods_packages.imported.nix_Readonly import nix_Readonly
 from sods_packages.imported.nix_Readonly_XS import nix_Readonly_XS
@@ -3910,6 +3913,7 @@ from sods_packages.imported.nix_SDL_mixer import nix_SDL_mixer
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
 from sods_packages.imported.nix_SDL_net_1_2_8_unstable_2026_05_27 import nix_SDL_net_1_2_8_unstable_2026_05_27
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
+from sods_packages.imported.nix_SDL_sixel_0_unstable_2016_02_06 import nix_SDL_sixel_0_unstable_2016_02_06
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
@@ -32717,12 +32721,30 @@ from sods_packages.imported.nix_zfsnap import nix_zfsnap
 from sods_packages.imported.nix_zfstools import nix_zfstools
 from sods_packages.imported.nix_zfxtop import nix_zfxtop
 from sods_packages.imported.nix_zgrab2 import nix_zgrab2
+from sods_packages.imported.nix_zgrviewer import nix_zgrviewer
+from sods_packages.imported.nix_zgv import nix_zgv
+from sods_packages.imported.nix_zi import nix_zi
 from sods_packages.imported.nix_zict import nix_zict
 from sods_packages.imported.nix_zig import nix_zig
 from sods_packages.imported.nix_zig_0_14_1 import nix_zig_0_14_1
 from sods_packages.imported.nix_zig_0_16_0 import nix_zig_0_16_0
 from sods_packages.imported.nix_zig_0_17_1 import nix_zig_0_17_1
+from sods_packages.imported.nix_zig_shell_completions import nix_zig_shell_completions
 from sods_packages.imported.nix_zig_toolchain import nix_zig_toolchain
+from sods_packages.imported.nix_zig_zlint import nix_zig_zlint
+from sods_packages.imported.nix_zigbee2mqtt import nix_zigbee2mqtt
+from sods_packages.imported.nix_zigfetch import nix_zigfetch
+from sods_packages.imported.nix_ziggity import nix_ziggity
+from sods_packages.imported.nix_zigimports import nix_zigimports
+from sods_packages.imported.nix_ziglint import nix_ziglint
+from sods_packages.imported.nix_zigpy_cli import nix_zigpy_cli
+from sods_packages.imported.nix_zigscient import nix_zigscient
+from sods_packages.imported.nix_zile import nix_zile
+from sods_packages.imported.nix_zilf import nix_zilf
+from sods_packages.imported.nix_zilla_slab import nix_zilla_slab
+from sods_packages.imported.nix_zim import nix_zim
+from sods_packages.imported.nix_zim_tools import nix_zim_tools
+from sods_packages.imported.nix_zimfw import nix_zimfw
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zint import nix_zint
 from sods_packages.imported.nix_zinza import nix_zinza
@@ -33816,6 +33838,7 @@ PACKAGES: Map[str, Package] = Map([
   ('FSharpx.Collections', nix_FSharpx_Collections),
   ('FakeItEasy', nix_FakeItEasy),
   ('Fare', nix_Fare),
+  ('FastHashSet', nix_FastHashSet),
   ('FftFlat', nix_FftFlat),
   ('Fido2', nix_Fido2),
   ('Fido2.AspNet', nix_Fido2_AspNet),
@@ -34552,6 +34575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MQTTnet', nix_MQTTnet),
   ('MRO-Compat', nix_MRO_Compat),
   ('MSBuild.StructuredLogger', nix_MSBuild_StructuredLogger),
+  ('MSBuildTasks', nix_MSBuildTasks),
   ('MSTest', nix_MSTest),
   ('MSTest.Analyzers', nix_MSTest_Analyzers),
   ('MSTest.Analyzers-3.10.4', nix_MSTest_Analyzers_3_10_4),
@@ -36593,6 +36617,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ReactiveUI.SourceGenerators', nix_ReactiveUI_SourceGenerators),
   ('ReactiveUI.SourceGenerators-3.2.0', nix_ReactiveUI_SourceGenerators_3_2_0),
   ('ReactiveUI.SourceGenerators.Analyzers.CodeFixes', nix_ReactiveUI_SourceGenerators_Analyzers_CodeFixes),
+  ('ReadLine', nix_ReadLine),
   ('ReadSharp.Ports.SgmlReader.Core', nix_ReadSharp_Ports_SgmlReader_Core),
   ('Readonly', nix_Readonly),
   ('Readonly-XS', nix_Readonly_XS),
@@ -36673,6 +36698,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_net', nix_SDL_net),
   ('SDL_net-1.2.8-unstable-2026-05-27', nix_SDL_net_1_2_8_unstable_2026_05_27),
   ('SDL_sixel', nix_SDL_sixel),
+  ('SDL_sixel-0-unstable-2016-02-06', nix_SDL_sixel_0_unstable_2016_02_06),
   ('SDL_sound', nix_SDL_sound),
   ('SDL_stretch', nix_SDL_stretch),
   ('SDL_ttf', nix_SDL_ttf),
@@ -65480,12 +65506,30 @@ PACKAGES: Map[str, Package] = Map([
   ('zfstools', nix_zfstools),
   ('zfxtop', nix_zfxtop),
   ('zgrab2', nix_zgrab2),
+  ('zgrviewer', nix_zgrviewer),
+  ('zgv', nix_zgv),
+  ('zi', nix_zi),
   ('zict', nix_zict),
   ('zig', nix_zig),
   ('zig-0.14.1', nix_zig_0_14_1),
   ('zig-0.16.0', nix_zig_0_16_0),
   ('zig-0.17.1', nix_zig_0_17_1),
+  ('zig-shell-completions', nix_zig_shell_completions),
   ('zig-toolchain', nix_zig_toolchain),
+  ('zig-zlint', nix_zig_zlint),
+  ('zigbee2mqtt', nix_zigbee2mqtt),
+  ('zigfetch', nix_zigfetch),
+  ('ziggity', nix_ziggity),
+  ('zigimports', nix_zigimports),
+  ('ziglint', nix_ziglint),
+  ('zigpy-cli', nix_zigpy_cli),
+  ('zigscient', nix_zigscient),
+  ('zile', nix_zile),
+  ('zilf', nix_zilf),
+  ('zilla-slab', nix_zilla_slab),
+  ('zim', nix_zim),
+  ('zim-tools', nix_zim_tools),
+  ('zimfw', nix_zimfw),
   ('zimg', nix_zimg),
   ('zint', nix_zint),
   ('zinza', nix_zinza),
