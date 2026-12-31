@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "xdummy",
-  "error": "xdummy: missing source metadata",
-  "last_triage_at": "2026-12-31T01:26:34Z",
-  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
+  "error": "xdummy: importer retry converts it to xdummy, but build validation failed",
+  "last_triage_at": "2026-12-31T09:42:16Z",
+  "last_triage_error": "xdummy manual package is in place and the dependency chain is still building. Applied fixes: (1) eval-package.nix/importer/buildsystems now carry static configureFlags with @OUT@ expansion (fixed libxslt configure failing with python-3.12 requirement); (2) re-imported nix_libxslt.py with its configure flags; (3) added libfontenc/freetype/brotli/libpng-apng/bzip2/zlib inputs to nix_font_cursor_misc, nix_font_misc_misc, nix_font_adobe_75dpi and nix_font_adobe_100dpi so the mkfontscale install hook finds its runtime libraries. Remaining: the xdummy dependency chain progressed past fonts and then failed building keyutils-1.6.3 (log fjzq2m59iclci3d6xq93nq9kp4m967j3-keyutils-1.6.3.drv.log); libtirpc/nix_xorg_server chain and xorg-server still need to be built and validated. Also the restored nix_libtirpc.py source URL/hash change and the manual nix_xdummy.py were kept.",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
