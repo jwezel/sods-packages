@@ -79477,6 +79477,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gevent_eventemitter"
   },
+  "gevent-websocket": {
+    "attr": "dependency:/nix/store/9agrr9y97b62aa2wpdh48qmcbxywc1gr-python3.14-gevent-websocket-0.10.1.drv",
+    "module": "nix_gevent_websocket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gevent_websocket"
+  },
   "geventhttpclient": {
     "attr": "dependency:/nix/store/w5hklymskiwifz73ln7smvswqjsiy6j6-python3.14-geventhttpclient-2.5.1.drv",
     "module": "nix_geventhttpclient",
@@ -121349,6 +121355,12 @@
     "module": "nix_merkaartor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_merkaartor"
+  },
+  "merkletools": {
+    "attr": "dependency:/nix/store/qk6zhnax6y2m08ah62kzy5yvkzmazw6g-python3.14-merkletools-1.0.3.drv",
+    "module": "nix_merkletools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merkletools"
   },
   "merlin-extend": {
     "attr": "dependency:/nix/store/49z6y0yn8h8p5wqwprzb3sjynm549f6n-ocaml5.5.2-merlin-extend-0.6.2.drv",
@@ -200800,29 +200812,148 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zerofree"
   },
+  "zerofs": {
+    "attr": "zerofs",
+    "module": "nix_zerofs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zerofs"
+  },
   "zeromq": {
-    "attr": "dependency:/nix/store/92hx6aibn99a02ash5hyfmz92dj8wfjb-zeromq-4.3.5.drv",
+    "attr": "zeromq",
     "module": "nix_zeromq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zeromq"
   },
+  "zeronet-conservancy": {
+    "attr": "zeronet-conservancy",
+    "module": "nix_zeronet_conservancy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zeronet_conservancy"
+  },
+  "zeronsd": {
+    "attr": "zeronsd",
+    "module": "nix_zeronsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zeronsd"
+  },
+  "zerotierone": {
+    "attr": "zerotierone",
+    "module": "nix_zerotierone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zerotierone"
+  },
+  "zesarux": {
+    "attr": "zesarux",
+    "module": "nix_zesarux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zesarux"
+  },
+  "zet": {
+    "attr": "zet",
+    "module": "nix_zet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zet"
+  },
+  "zettlr": {
+    "attr": "zettlr",
+    "module": "nix_zettlr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zettlr"
+  },
+  "zexy": {
+    "attr": "zexy",
+    "module": "nix_zexy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zexy"
+  },
+  "zeyple": {
+    "attr": "zeyple",
+    "module": "nix_zeyple",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zeyple"
+  },
+  "zf": {
+    "attr": "zf",
+    "module": "nix_zf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zf"
+  },
+  "zfind": {
+    "attr": "zfind",
+    "module": "nix_zfind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfind"
+  },
   "zfp": {
-    "attr": "dependency:/nix/store/x3q40vfk76pdjvdkx04p4gpzg53rwqf2-zfp-1.0.1.drv",
+    "attr": "zfp",
     "module": "nix_zfp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zfp"
   },
   "zfs": {
-    "attr": "dependency:/nix/store/xirgzpmxzpdl98pwblaaz6fkzdclfcmh-zfs-user-2.4.5.drv",
+    "aliases": [
+      "zfs_2_3",
+      "zfs_2_4",
+      "zfs_unstable"
+    ],
+    "attr": "zfs",
     "module": "nix_zfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zfs"
+  },
+  "zfs-autobackup": {
+    "attr": "zfs-autobackup",
+    "module": "nix_zfs_autobackup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfs_autobackup"
+  },
+  "zfs-prune-snapshots": {
+    "attr": "zfs-prune-snapshots",
+    "module": "nix_zfs_prune_snapshots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfs_prune_snapshots"
   },
   "zfs_exporter": {
     "attr": "prometheus-zfs-exporter",
     "module": "nix_zfs_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zfs_exporter"
+  },
+  "zfs_replicate": {
+    "attr": "zfs-replicate",
+    "module": "nix_zfs_replicate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfs_replicate"
+  },
+  "zfsbackup": {
+    "attr": "zfsbackup",
+    "module": "nix_zfsbackup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfsbackup"
+  },
+  "zfsnap": {
+    "attr": "zfsnap",
+    "module": "nix_zfsnap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfsnap"
+  },
+  "zfstools": {
+    "attr": "zfstools",
+    "module": "nix_zfstools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfstools"
+  },
+  "zfxtop": {
+    "attr": "zfxtop",
+    "module": "nix_zfxtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zfxtop"
+  },
+  "zgrab2": {
+    "attr": "zgrab2",
+    "module": "nix_zgrab2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zgrab2"
   },
   "zict": {
     "attr": "dependency:/nix/store/v5bkrrnp57cxrxiqbwcs06flf0gcb7af-python3.14-zict-3.0.0.drv",

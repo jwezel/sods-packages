@@ -13020,6 +13020,7 @@ from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 from sods_packages.imported.nix_getxbook import nix_getxbook
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_gevent_eventemitter import nix_gevent_eventemitter
+from sods_packages.imported.nix_gevent_websocket import nix_gevent_websocket
 from sods_packages.imported.nix_geventhttpclient import nix_geventhttpclient
 from sods_packages.imported.nix_gex import nix_gex
 from sods_packages.imported.nix_gexiv2 import nix_gexiv2
@@ -19790,6 +19791,7 @@ from sods_packages.imported.nix_mergerfs_tools import nix_mergerfs_tools
 from sods_packages.imported.nix_mergiraf import nix_mergiraf
 from sods_packages.imported.nix_meritous import nix_meritous
 from sods_packages.imported.nix_merkaartor import nix_merkaartor
+from sods_packages.imported.nix_merkletools import nix_merkletools
 from sods_packages.imported.nix_merlin_extend import nix_merlin_extend
 from sods_packages.imported.nix_merlin_lib import nix_merlin_lib
 from sods_packages.imported.nix_mermaid_cli import nix_mermaid_cli
@@ -32692,10 +32694,29 @@ from sods_packages.imported.nix_zeroc_ice import nix_zeroc_ice
 from sods_packages.imported.nix_zeroclaw import nix_zeroclaw
 from sods_packages.imported.nix_zeroconf import nix_zeroconf
 from sods_packages.imported.nix_zerofree import nix_zerofree
+from sods_packages.imported.nix_zerofs import nix_zerofs
 from sods_packages.imported.nix_zeromq import nix_zeromq
+from sods_packages.imported.nix_zeronet_conservancy import nix_zeronet_conservancy
+from sods_packages.imported.nix_zeronsd import nix_zeronsd
+from sods_packages.imported.nix_zerotierone import nix_zerotierone
+from sods_packages.imported.nix_zesarux import nix_zesarux
+from sods_packages.imported.nix_zet import nix_zet
+from sods_packages.imported.nix_zettlr import nix_zettlr
+from sods_packages.imported.nix_zexy import nix_zexy
+from sods_packages.imported.nix_zeyple import nix_zeyple
+from sods_packages.imported.nix_zf import nix_zf
+from sods_packages.imported.nix_zfind import nix_zfind
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
+from sods_packages.imported.nix_zfs_autobackup import nix_zfs_autobackup
+from sods_packages.imported.nix_zfs_prune_snapshots import nix_zfs_prune_snapshots
 from sods_packages.imported.nix_zfs_exporter import nix_zfs_exporter
+from sods_packages.imported.nix_zfs_replicate import nix_zfs_replicate
+from sods_packages.imported.nix_zfsbackup import nix_zfsbackup
+from sods_packages.imported.nix_zfsnap import nix_zfsnap
+from sods_packages.imported.nix_zfstools import nix_zfstools
+from sods_packages.imported.nix_zfxtop import nix_zfxtop
+from sods_packages.imported.nix_zgrab2 import nix_zgrab2
 from sods_packages.imported.nix_zict import nix_zict
 from sods_packages.imported.nix_zig import nix_zig
 from sods_packages.imported.nix_zig_0_14_1 import nix_zig_0_14_1
@@ -45762,6 +45783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('getxbook', nix_getxbook),
   ('gevent', nix_gevent),
   ('gevent-eventemitter', nix_gevent_eventemitter),
+  ('gevent-websocket', nix_gevent_websocket),
   ('geventhttpclient', nix_geventhttpclient),
   ('gex', nix_gex),
   ('gexiv2', nix_gexiv2),
@@ -52532,6 +52554,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mergiraf', nix_mergiraf),
   ('meritous', nix_meritous),
   ('merkaartor', nix_merkaartor),
+  ('merkletools', nix_merkletools),
   ('merlin-extend', nix_merlin_extend),
   ('merlin-lib', nix_merlin_lib),
   ('mermaid-cli', nix_mermaid_cli),
@@ -65434,10 +65457,29 @@ PACKAGES: Map[str, Package] = Map([
   ('zeroclaw', nix_zeroclaw),
   ('zeroconf', nix_zeroconf),
   ('zerofree', nix_zerofree),
+  ('zerofs', nix_zerofs),
   ('zeromq', nix_zeromq),
+  ('zeronet-conservancy', nix_zeronet_conservancy),
+  ('zeronsd', nix_zeronsd),
+  ('zerotierone', nix_zerotierone),
+  ('zesarux', nix_zesarux),
+  ('zet', nix_zet),
+  ('zettlr', nix_zettlr),
+  ('zexy', nix_zexy),
+  ('zeyple', nix_zeyple),
+  ('zf', nix_zf),
+  ('zfind', nix_zfind),
   ('zfp', nix_zfp),
   ('zfs', nix_zfs),
+  ('zfs-autobackup', nix_zfs_autobackup),
+  ('zfs-prune-snapshots', nix_zfs_prune_snapshots),
   ('zfs_exporter', nix_zfs_exporter),
+  ('zfs_replicate', nix_zfs_replicate),
+  ('zfsbackup', nix_zfsbackup),
+  ('zfsnap', nix_zfsnap),
+  ('zfstools', nix_zfstools),
+  ('zfxtop', nix_zfxtop),
+  ('zgrab2', nix_zgrab2),
   ('zict', nix_zict),
   ('zig', nix_zig),
   ('zig-0.14.1', nix_zig_0_14_1),
