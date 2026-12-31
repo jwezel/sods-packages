@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "yquake2-the-reckoning",
   "error": "yquake2-the-reckoning: missing source metadata",
+  "last_triage_at": "2026-12-31T07:00:01Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "yquake2-the-reckoning",
     "availableOnHost": true,
