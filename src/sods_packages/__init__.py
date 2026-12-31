@@ -42,6 +42,7 @@ from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
 from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
 from sods_packages.imported.nix_pkg_7zip_zstd_rar import nix_pkg_7zip_zstd_rar
 from sods_packages.imported.nix_pkg_7zz import nix_pkg_7zz
+from sods_packages.imported.nix_pkg_7zz_26_06 import nix_pkg_7zz_26_06
 from sods_packages.imported.nix_pkg_7zz_rar import nix_pkg_7zz_rar
 from sods_packages.imported.nix_pkg_8086tiny import nix_pkg_8086tiny
 from sods_packages.imported.nix_pkg_81voltd import nix_pkg_81voltd
@@ -32385,18 +32386,33 @@ from sods_packages.imported.nix_yams import nix_yams
 from sods_packages.imported.nix_yandex_cloud import nix_yandex_cloud
 from sods_packages.imported.nix_yandex_disk import nix_yandex_disk
 from sods_packages.imported.nix_yandex_music import nix_yandex_music
+from sods_packages.imported.nix_yaneuraou import nix_yaneuraou
 from sods_packages.imported.nix_yangson import nix_yangson
+from sods_packages.imported.nix_yanic import nix_yanic
+from sods_packages.imported.nix_yank import nix_yank
+from sods_packages.imported.nix_yanone_kaffeesatz import nix_yanone_kaffeesatz
+from sods_packages.imported.nix_yaookctl import nix_yaookctl
+from sods_packages.imported.nix_yap import nix_yap
+from sods_packages.imported.nix_yapesdl import nix_yapesdl
+from sods_packages.imported.nix_yapf import nix_yapf
 from sods_packages.imported.nix_yara import nix_yara
 from sods_packages.imported.nix_yara_python import nix_yara_python
 from sods_packages.imported.nix_yara_x import nix_yara_x
+from sods_packages.imported.nix_yaralyzer import nix_yaralyzer
 from sods_packages.imported.nix_yard import nix_yard
 from sods_packages.imported.nix_yard_activesupport_concern import nix_yard_activesupport_concern
 from sods_packages.imported.nix_yard_solargraph import nix_yard_solargraph
+from sods_packages.imported.nix_yardstick import nix_yardstick
+from sods_packages.imported.nix_yarg import nix_yarg
+from sods_packages.imported.nix_yargen import nix_yargen
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
+from sods_packages.imported.nix_yarn_bash_completion import nix_yarn_bash_completion
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
 from sods_packages.imported.nix_yarn_berry_3_8_7 import nix_yarn_berry_3_8_7
 from sods_packages.imported.nix_yarn_berry_offline import nix_yarn_berry_offline
+from sods_packages.imported.nix_yarn_lock_converter import nix_yarn_lock_converter
+from sods_packages.imported.nix_yarn_zpm import nix_yarn_zpm
 from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
@@ -32543,6 +32559,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7zip-zstd', nix_pkg_7zip_zstd),
   ('7zip-zstd-rar', nix_pkg_7zip_zstd_rar),
   ('7zz', nix_pkg_7zz),
+  ('7zz-26.06', nix_pkg_7zz_26_06),
   ('7zz-rar', nix_pkg_7zz_rar),
   ('8086tiny', nix_pkg_8086tiny),
   ('81voltd', nix_pkg_81voltd),
@@ -64886,18 +64903,33 @@ PACKAGES: Map[str, Package] = Map([
   ('yandex-cloud', nix_yandex_cloud),
   ('yandex-disk', nix_yandex_disk),
   ('yandex-music', nix_yandex_music),
+  ('yaneuraou', nix_yaneuraou),
   ('yangson', nix_yangson),
+  ('yanic', nix_yanic),
+  ('yank', nix_yank),
+  ('yanone-kaffeesatz', nix_yanone_kaffeesatz),
+  ('yaookctl', nix_yaookctl),
+  ('yap', nix_yap),
+  ('yapesdl', nix_yapesdl),
+  ('yapf', nix_yapf),
   ('yara', nix_yara),
   ('yara-python', nix_yara_python),
   ('yara-x', nix_yara_x),
+  ('yaralyzer', nix_yaralyzer),
   ('yard', nix_yard),
   ('yard-activesupport-concern', nix_yard_activesupport_concern),
   ('yard-solargraph', nix_yard_solargraph),
+  ('yardstick', nix_yardstick),
+  ('yarg', nix_yarg),
+  ('yargen', nix_yargen),
   ('yarl', nix_yarl),
   ('yarn', nix_yarn),
+  ('yarn-bash-completion', nix_yarn_bash_completion),
   ('yarn-berry', nix_yarn_berry),
   ('yarn-berry-3.8.7', nix_yarn_berry_3_8_7),
   ('yarn-berry-offline', nix_yarn_berry_offline),
+  ('yarn-lock-converter', nix_yarn_lock_converter),
+  ('yarn-zpm', nix_yarn_zpm),
   ('yascreen', nix_yascreen),
   ('yash', nix_yash),
   ('yasm', nix_yasm),

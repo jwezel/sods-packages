@@ -1,0 +1,55 @@
+{
+  "attr": "yarnBuildHook",
+  "error": "yarn-build-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "yarn-build-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/gxih9sl15frcpbmld1i5fr62j61c2xkl-yarn-build-hook.drv": {
+        "attr": "yarn-build-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Run yarn build in buildPhase",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/gxih9sl15frcpbmld1i5fr62j61c2xkl-yarn-build-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "yarn-build-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "yarn-build-hook",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Run yarn build in buildPhase",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/gxih9sl15frcpbmld1i5fr62j61c2xkl-yarn-build-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "yarn-build-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "yarn-build-hook",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

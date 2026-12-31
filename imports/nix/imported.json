@@ -221,6 +221,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_7zz"
   },
+  "7zz-26.06": {
+    "attr": "dependency:/nix/store/05m415dg3fi43qq3mpmpvjcpcif6mvvj-7zz-26.06.drv",
+    "module": "nix_pkg_7zz_26_06",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7zz_26_06"
+  },
   "7zz-rar": {
     "attr": "_7zz-rar",
     "module": "nix_pkg_7zz_rar",
@@ -198922,14 +198928,62 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yandex_music"
   },
+  "yaneuraou": {
+    "attr": "yaneuraou",
+    "module": "nix_yaneuraou",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yaneuraou"
+  },
   "yangson": {
     "attr": "dependency:/nix/store/15jydq1v97i2dnc2ipbfca2jk57dhlca-python3.14-yangson-1.7.8.drv",
     "module": "nix_yangson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yangson"
   },
+  "yanic": {
+    "attr": "yanic",
+    "module": "nix_yanic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yanic"
+  },
+  "yank": {
+    "attr": "yank",
+    "module": "nix_yank",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yank"
+  },
+  "yanone-kaffeesatz": {
+    "attr": "yanone-kaffeesatz",
+    "module": "nix_yanone_kaffeesatz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yanone_kaffeesatz"
+  },
+  "yaookctl": {
+    "attr": "yaookctl",
+    "module": "nix_yaookctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yaookctl"
+  },
+  "yap": {
+    "attr": "yap",
+    "module": "nix_yap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yap"
+  },
+  "yapesdl": {
+    "attr": "yapesdl",
+    "module": "nix_yapesdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yapesdl"
+  },
+  "yapf": {
+    "attr": "yapf",
+    "module": "nix_yapf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yapf"
+  },
   "yara": {
-    "attr": "dependency:/nix/store/n2j3dqlidkh6bdafcsvcxb2r8i24sakr-yara-4.5.7.drv",
+    "attr": "yara",
     "module": "nix_yara",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yara"
@@ -198941,10 +198995,16 @@
     "variable": "nix_yara_python"
   },
   "yara-x": {
-    "attr": "dependency:/nix/store/lk7yvl76xd74lj1qy3plyragb8wi771i-yara-x-1.25.0.drv",
+    "attr": "yara-x",
     "module": "nix_yara_x",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yara_x"
+  },
+  "yaralyzer": {
+    "attr": "yaralyzer",
+    "module": "nix_yaralyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yaralyzer"
   },
   "yard": {
     "attr": "dependency:/nix/store/cbby8apw433ig8kb1nx6wjnpghzqf6f9-ruby3.4-yard-0.9.37.drv",
@@ -198964,6 +199024,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yard_solargraph"
   },
+  "yardstick": {
+    "attr": "yardstick",
+    "module": "nix_yardstick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yardstick"
+  },
+  "yarg": {
+    "attr": "yarg",
+    "module": "nix_yarg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarg"
+  },
+  "yargen": {
+    "attr": "yargen",
+    "module": "nix_yargen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yargen"
+  },
   "yarl": {
     "attr": "dependency:/nix/store/qa96x5jwbyjjca1kc2ij194pn5naf1kk-python3.14-yarl-1.25.1.drv",
     "module": "nix_yarl",
@@ -198971,13 +199049,23 @@
     "variable": "nix_yarl"
   },
   "yarn": {
-    "attr": "dependency:/nix/store/nkjjhpms88nh7p8c5dikwnswmn50armr-yarn-1.22.22.drv",
+    "attr": "yarn",
     "module": "nix_yarn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yarn"
   },
+  "yarn-bash-completion": {
+    "attr": "yarn-bash-completion",
+    "module": "nix_yarn_bash_completion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarn_bash_completion"
+  },
   "yarn-berry": {
-    "attr": "dependency:/nix/store/dmxqlf32y5ipawhk9j5y8vm4p2kdlqr1-yarn-berry-4.19.0.drv",
+    "aliases": [
+      "yarn-berry_3",
+      "yarn-berry_4"
+    ],
+    "attr": "yarn-berry",
     "module": "nix_yarn_berry",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yarn_berry"
@@ -198993,6 +199081,18 @@
     "module": "nix_yarn_berry_offline",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yarn_berry_offline"
+  },
+  "yarn-lock-converter": {
+    "attr": "yarn-lock-converter",
+    "module": "nix_yarn_lock_converter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarn_lock_converter"
+  },
+  "yarn-zpm": {
+    "attr": "yarn-zpm",
+    "module": "nix_yarn_zpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarn_zpm"
   },
   "yascreen": {
     "attr": "dependency:/nix/store/llkx2vqb49bln4ylip1dkyjj80a6nj1y-yascreen-2.14.drv",

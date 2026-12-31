@@ -13,6 +13,20 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_minio = package(
   name='minio',
@@ -36,6 +50,20 @@ nix_minio = package(
     nix_python3,
     nix_argon2_cffi,
     nix_certifi,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_cffi,
+    nix_argon2_cffi_bindings,
+    nix_tzdata,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Simple APIs to access any Amazon S3 compatible object storage server',

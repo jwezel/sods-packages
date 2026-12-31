@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cargo_c import nix_cargo_c
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_yara_x = package(
   name='yara-x',
@@ -23,6 +24,7 @@ nix_yara_x = package(
     nix_cargo_c,
     nix_rustc,
     nix_cargo_1_99_1,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Tool to do pattern matching for malware research',
