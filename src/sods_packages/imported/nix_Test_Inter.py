@@ -8,6 +8,12 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Pod import nix_Test_Pod
 from sods_packages.imported.nix_Test_Pod_Coverage import nix_Test_Pod_Coverage
 from sods_packages.imported.nix_File_Find_Rule import nix_File_Find_Rule
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
+from sods_packages.imported.nix_Text_Glob import nix_Text_Glob
+from sods_packages.imported.nix_Devel_Symdump import nix_Devel_Symdump
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_Pod_Coverage import nix_Pod_Coverage
 
 nix_Test_Inter = package(
   name='Test-Inter',
@@ -25,6 +31,12 @@ nix_Test_Inter = package(
     nix_Test_Pod,
     nix_Test_Pod_Coverage,
     nix_File_Find_Rule,
+    nix_libxcrypt,
+    nix_Number_Compare,
+    nix_Text_Glob,
+    nix_Devel_Symdump,
+    nix_Pod_Parser,
+    nix_Pod_Coverage,
   ),
   impure_host_toolchain=True,
   synopsis='Framework for more readable interactive test scripts',

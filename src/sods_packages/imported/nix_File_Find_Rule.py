@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
 from sods_packages.imported.nix_Text_Glob import nix_Text_Glob
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_File_Find_Rule = package(
   name='File-Find-Rule',
@@ -23,6 +24,7 @@ nix_File_Find_Rule = package(
     nix_perl,
     nix_Number_Compare,
     nix_Text_Glob,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='File::Find::Rule is a friendlier interface to File::Find',

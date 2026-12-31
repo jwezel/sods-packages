@@ -9,6 +9,8 @@ from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_zmusic = package(
   name='zmusic',
@@ -28,6 +30,8 @@ nix_zmusic = package(
     nix_libsndfile,
     nix_fluidsynth,
     nix_alsa_lib,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis="GZDoom's music system as a standalone library",

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Text_ParseWords import nix_Text_ParseWords
 from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Module_ScanDeps = package(
   name='Module-ScanDeps',
@@ -25,6 +26,7 @@ nix_Module_ScanDeps = package(
     nix_Text_ParseWords,
     nix_IPC_Run3,
     nix_Test_Requires,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Recursively scan Perl code for dependencies',

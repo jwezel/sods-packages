@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_List_Compare = package(
   name='List-Compare',
@@ -21,6 +22,7 @@ nix_List_Compare = package(
   inputs=(
     nix_Capture_Tiny,
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Compare elements of two or more lists',

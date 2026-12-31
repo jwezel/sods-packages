@@ -10,6 +10,32 @@ from sods_packages.imported.nix_Crypt_Rijndael import nix_Crypt_Rijndael
 from sods_packages.imported.nix_Crypt_URandom import nix_Crypt_URandom
 from sods_packages.imported.nix_Devel_Deprecate import nix_Devel_Deprecate
 from sods_packages.imported.nix_Data_Float import nix_Data_Float
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
+from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Specio import nix_Specio
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_namespace_autoclean import nix_namespace_autoclean
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_B_Hooks_EndOfScope import nix_B_Hooks_EndOfScope
+from sods_packages.imported.nix_Params_ValidationCompiler import nix_Params_ValidationCompiler
+from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_DateTime_Locale import nix_DateTime_Locale
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_DateTime import nix_DateTime
+from sods_packages.imported.nix_DateTime_TimeZone import nix_DateTime_TimeZone
 
 nix_Data_Entropy = package(
   name='Data-Entropy',
@@ -29,6 +55,32 @@ nix_Data_Entropy = package(
     nix_Crypt_URandom,
     nix_Devel_Deprecate,
     nix_Data_Float,
+    nix_Class_Data_Inheritable,
+    nix_Exception_Class,
+    nix_namespace_clean,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_Sub_Identify,
+    nix_Role_Tiny,
+    nix_Specio,
+    nix_Sub_Exporter_Progressive,
+    nix_Class_Singleton,
+    nix_Try_Tiny,
+    nix_namespace_autoclean,
+    nix_Dist_CheckConflicts,
+    nix_MRO_Compat,
+    nix_Devel_StackTrace,
+    nix_Sub_Quote,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_B_Hooks_EndOfScope,
+    nix_Params_ValidationCompiler,
+    nix_Eval_Closure,
+    nix_File_ShareDir,
+    nix_DateTime_Locale,
+    nix_Module_Implementation,
+    nix_DateTime,
+    nix_DateTime_TimeZone,
   ),
   impure_host_toolchain=True,
   synopsis='Entropy (randomness) management',

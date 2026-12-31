@@ -11,6 +11,9 @@ from sods_packages.imported.nix_Net_IDN_Encode import nix_Net_IDN_Encode
 from sods_packages.imported.nix_Data_Validate_IP import nix_Data_Validate_IP
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Data_Validate_Domain import nix_Data_Validate_Domain
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Net_Domain_TLD import nix_Net_Domain_TLD
+from sods_packages.imported.nix_NetAddr_IP import nix_NetAddr_IP
 
 nix_JSON_Validator = package(
   name='JSON-Validator',
@@ -31,6 +34,9 @@ nix_JSON_Validator = package(
     nix_Data_Validate_IP,
     nix_Test_Deep,
     nix_Data_Validate_Domain,
+    nix_libxcrypt,
+    nix_Net_Domain_TLD,
+    nix_NetAddr_IP,
   ),
   impure_host_toolchain=True,
   synopsis='Validate data against a JSON schema',

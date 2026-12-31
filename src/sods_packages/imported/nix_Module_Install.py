@@ -9,6 +9,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_ScanDeps import nix_Module_ScanDeps
 from sods_packages.imported.nix_File_Remove import nix_File_Remove
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Text_ParseWords import nix_Text_ParseWords
 
 nix_Module_Install = package(
   name='Module-Install',
@@ -27,6 +29,8 @@ nix_Module_Install = package(
     nix_Module_ScanDeps,
     nix_File_Remove,
     nix_Module_Build,
+    nix_libxcrypt,
+    nix_Text_ParseWords,
   ),
   impure_host_toolchain=True,
   synopsis='Standalone, extensible Perl module installer',

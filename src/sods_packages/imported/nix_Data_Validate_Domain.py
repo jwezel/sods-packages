@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Net_Domain_TLD import nix_Net_Domain_TLD
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
 
 nix_Data_Validate_Domain = package(
   name='Data-Validate-Domain',
@@ -23,6 +29,12 @@ nix_Data_Validate_Domain = package(
     nix_perl,
     nix_Net_Domain_TLD,
     nix_Test2_Suite,
+    nix_libxcrypt,
+    nix_Module_Pluggable,
+    nix_Scope_Guard,
+    nix_Term_Table,
+    nix_Importer,
+    nix_Sub_Info,
   ),
   impure_host_toolchain=True,
   synopsis='Domain and host name validation',
