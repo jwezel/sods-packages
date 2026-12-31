@@ -1,0 +1,59 @@
+{
+  "attr": "youtrack",
+  "error": "youtrack: missing source metadata",
+  "metadata": {
+    "attr": "youtrack",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/1ra6qdv66wyf36pflpyfs3wk3k765h30-youtrack-2026.2.19656.drv": {
+        "attr": "youtrack",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Issue tracking and project management tool for developers",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/1ra6qdv66wyf36pflpyfs3wk3k765h30-youtrack-2026.2.19656.drv",
+        "homepage": "",
+        "license": "",
+        "name": "youtrack-2026.2.19656",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "youtrack",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2026.2.19656"
+      }
+    },
+    "description": "Issue tracking and project management tool for developers",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/1ra6qdv66wyf36pflpyfs3wk3k765h30-youtrack-2026.2.19656.drv",
+    "homepage": "",
+    "license": "",
+    "name": "youtrack-2026.2.19656",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "youtrack",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2026.2.19656"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

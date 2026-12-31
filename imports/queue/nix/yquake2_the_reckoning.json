@@ -1,0 +1,55 @@
+{
+  "attr": "yquake2-the-reckoning",
+  "error": "yquake2-the-reckoning: missing source metadata",
+  "metadata": {
+    "attr": "yquake2-the-reckoning",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/af1jbg2jg5ys76z9xb94xr3qdlgbw4rq-yquake2-the-reckoning-8.70.drv": {
+        "attr": "yquake2-the-reckoning",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "'The Reckoning' for Yamagi Quake II",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/af1jbg2jg5ys76z9xb94xr3qdlgbw4rq-yquake2-the-reckoning-8.70.drv",
+        "homepage": "",
+        "license": "",
+        "name": "yquake2-the-reckoning-8.70",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "yquake2-the-reckoning",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "8.70"
+      }
+    },
+    "description": "'The Reckoning' for Yamagi Quake II",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/af1jbg2jg5ys76z9xb94xr3qdlgbw4rq-yquake2-the-reckoning-8.70.drv",
+    "homepage": "",
+    "license": "",
+    "name": "yquake2-the-reckoning-8.70",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "yquake2-the-reckoning",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "8.70"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

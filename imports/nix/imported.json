@@ -31479,6 +31479,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_WWW_RobotRules"
   },
+  "WWW-YoutubeViewer": {
+    "attr": "youtube-viewer",
+    "module": "nix_WWW_YoutubeViewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_WWW_YoutubeViewer"
+  },
   "WanaKana-net": {
     "attr": "dependency:/nix/store/lx2m570i2dap2hnq25awqpk0kk892rnh-WanaKana-net-1.0.0.drv",
     "module": "nix_WanaKana_net",
@@ -142113,6 +142119,9 @@
     "variable": "nix_peakperf"
   },
   "pear-desktop": {
+    "aliases": [
+      "youtube-music"
+    ],
     "attr": "pear-desktop",
     "module": "nix_pear_desktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -199742,11 +199751,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_you_get"
   },
+  "youki": {
+    "attr": "youki",
+    "module": "nix_youki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youki"
+  },
+  "your-editor": {
+    "attr": "your-editor",
+    "module": "nix_your_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_your_editor"
+  },
+  "your_spotify_server": {
+    "attr": "your_spotify",
+    "module": "nix_your_spotify_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_your_spotify_server"
+  },
+  "yourkit-java": {
+    "attr": "yourkit-java",
+    "module": "nix_yourkit_java",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yourkit_java"
+  },
   "youseedee": {
     "attr": "dependency:/nix/store/45szh4gad9lnx58ljmnhdfgw65z7dlml-python3.14-youseedee-0.7.0.drv",
     "module": "nix_youseedee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_youseedee"
+  },
+  "youtrack-cli": {
+    "attr": "youtrack-cli",
+    "module": "nix_youtrack_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youtrack_cli"
   },
   "youtube-search-python": {
     "attr": "dependency:/nix/store/qjgplci0r2k6kjw9v63p28kv72maymv7-python3.14-youtube-search-python-1.6.6.drv",
@@ -199754,20 +199793,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_youtube_search_python"
   },
+  "youtube-tui": {
+    "attr": "youtube-tui",
+    "module": "nix_youtube_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youtube_tui"
+  },
+  "youtubedr": {
+    "attr": "youtubedr",
+    "module": "nix_youtubedr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youtubedr"
+  },
+  "youtubeuploader": {
+    "attr": "youtubeuploader",
+    "module": "nix_youtubeuploader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_youtubeuploader"
+  },
+  "ypbind-mt": {
+    "attr": "ypbind-mt",
+    "module": "nix_ypbind_mt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ypbind_mt"
+  },
   "yq": {
-    "attr": "dependency:/nix/store/1f44pmq4r02j44mxnsf52dak7ag1xl5w-python3.14-yq-3.4.3.drv",
+    "attr": "yq",
     "module": "nix_yq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yq"
   },
   "yq-go": {
-    "attr": "dependency:/nix/store/26zv3dynvh2jdkq1s6qqxbya2zc96g0g-yq-go-4.54.1.drv",
+    "attr": "yq-go",
     "module": "nix_yq_go",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yq_go"
   },
+  "yquake2": {
+    "attr": "yquake2",
+    "module": "nix_yquake2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yquake2"
+  },
+  "yscan": {
+    "attr": "yscan",
+    "module": "nix_yscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yscan"
+  },
+  "ysfx": {
+    "attr": "ysfx",
+    "module": "nix_ysfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ysfx"
+  },
+  "yt-dlg": {
+    "attr": "yt-dlg",
+    "module": "nix_yt_dlg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yt_dlg"
+  },
   "yt-dlp": {
-    "attr": "dependency:/nix/store/3ib0nw8phkspk4zdznrl0fgvp0kn8mgv-yt-dlp-2026.12.12.drv",
+    "aliases": [
+      "yt-dlp-light"
+    ],
+    "attr": "yt-dlp",
     "module": "nix_yt_dlp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yt_dlp"

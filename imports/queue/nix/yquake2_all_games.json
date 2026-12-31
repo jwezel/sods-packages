@@ -1,0 +1,55 @@
+{
+  "attr": "yquake2-all-games",
+  "error": "yquake2-all-games: missing source metadata",
+  "metadata": {
+    "attr": "yquake2-all-games",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/vx04z24ywvhs0b2g1lkl5lh8084084bp-yquake2-all-games-8.70.drv": {
+        "attr": "yquake2-all-games",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Yamagi Quake II with all add-on games",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/vx04z24ywvhs0b2g1lkl5lh8084084bp-yquake2-all-games-8.70.drv",
+        "homepage": "",
+        "license": "",
+        "name": "yquake2-all-games-8.70",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "yquake2-all-games",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "8.70"
+      }
+    },
+    "description": "Yamagi Quake II with all add-on games",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/vx04z24ywvhs0b2g1lkl5lh8084084bp-yquake2-all-games-8.70.drv",
+    "homepage": "",
+    "license": "",
+    "name": "yquake2-all-games-8.70",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "yquake2-all-games",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "8.70"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

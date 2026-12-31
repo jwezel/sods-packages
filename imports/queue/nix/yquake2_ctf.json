@@ -1,0 +1,55 @@
+{
+  "attr": "yquake2-ctf",
+  "error": "yquake2-ctf: missing source metadata",
+  "metadata": {
+    "attr": "yquake2-ctf",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/26lwl0vd8glafrjcscn9l13bd8qay78z-yquake2-ctf-8.70.drv": {
+        "attr": "yquake2-ctf",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "'Capture The Flag' for Yamagi Quake II",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/26lwl0vd8glafrjcscn9l13bd8qay78z-yquake2-ctf-8.70.drv",
+        "homepage": "",
+        "license": "",
+        "name": "yquake2-ctf-8.70",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "yquake2-ctf",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "8.70"
+      }
+    },
+    "description": "'Capture The Flag' for Yamagi Quake II",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/26lwl0vd8glafrjcscn9l13bd8qay78z-yquake2-ctf-8.70.drv",
+    "homepage": "",
+    "license": "",
+    "name": "yquake2-ctf-8.70",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "yquake2-ctf",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "8.70"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

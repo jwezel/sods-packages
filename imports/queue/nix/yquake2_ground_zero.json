@@ -1,0 +1,55 @@
+{
+  "attr": "yquake2-ground-zero",
+  "error": "yquake2-ground-zero: missing source metadata",
+  "metadata": {
+    "attr": "yquake2-ground-zero",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/l2pnpy76g6cb2hyvis54yc9x3j74vdnx-yquake2-ground-zero-8.70.drv": {
+        "attr": "yquake2-ground-zero",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "'Ground Zero' for Yamagi Quake II",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/l2pnpy76g6cb2hyvis54yc9x3j74vdnx-yquake2-ground-zero-8.70.drv",
+        "homepage": "",
+        "license": "",
+        "name": "yquake2-ground-zero-8.70",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "yquake2-ground-zero",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "8.70"
+      }
+    },
+    "description": "'Ground Zero' for Yamagi Quake II",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/l2pnpy76g6cb2hyvis54yc9x3j74vdnx-yquake2-ground-zero-8.70.drv",
+    "homepage": "",
+    "license": "",
+    "name": "yquake2-ground-zero-8.70",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "yquake2-ground-zero",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "8.70"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

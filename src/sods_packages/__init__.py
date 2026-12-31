@@ -5240,6 +5240,7 @@ from sods_packages.imported.nix_VueCliMiddleware import nix_VueCliMiddleware
 from sods_packages.imported.nix_WWW_Form_UrlEncoded import nix_WWW_Form_UrlEncoded
 from sods_packages.imported.nix_WWW_Mechanize import nix_WWW_Mechanize
 from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_WWW_YoutubeViewer import nix_WWW_YoutubeViewer
 from sods_packages.imported.nix_WanaKana_net import nix_WanaKana_net
 from sods_packages.imported.nix_Wasmtime import nix_Wasmtime
 from sods_packages.imported.nix_WaylandNET import nix_WaylandNET
@@ -32520,10 +32521,23 @@ from sods_packages.imported.nix_yosys import nix_yosys
 from sods_packages.imported.nix_yosys_bluespec import nix_yosys_bluespec
 from sods_packages.imported.nix_yosys_ghdl import nix_yosys_ghdl
 from sods_packages.imported.nix_you_get import nix_you_get
+from sods_packages.imported.nix_youki import nix_youki
+from sods_packages.imported.nix_your_editor import nix_your_editor
+from sods_packages.imported.nix_your_spotify_server import nix_your_spotify_server
+from sods_packages.imported.nix_yourkit_java import nix_yourkit_java
 from sods_packages.imported.nix_youseedee import nix_youseedee
+from sods_packages.imported.nix_youtrack_cli import nix_youtrack_cli
 from sods_packages.imported.nix_youtube_search_python import nix_youtube_search_python
+from sods_packages.imported.nix_youtube_tui import nix_youtube_tui
+from sods_packages.imported.nix_youtubedr import nix_youtubedr
+from sods_packages.imported.nix_youtubeuploader import nix_youtubeuploader
+from sods_packages.imported.nix_ypbind_mt import nix_ypbind_mt
 from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
+from sods_packages.imported.nix_yquake2 import nix_yquake2
+from sods_packages.imported.nix_yscan import nix_yscan
+from sods_packages.imported.nix_ysfx import nix_ysfx
+from sods_packages.imported.nix_yt_dlg import nix_yt_dlg
 from sods_packages.imported.nix_yt_dlp import nix_yt_dlp
 from sods_packages.imported.nix_yt_dlp_ejs import nix_yt_dlp_ejs
 from sods_packages.imported.nix_yubihsm_connector import nix_yubihsm_connector
@@ -37842,6 +37856,7 @@ PACKAGES: Map[str, Package] = Map([
   ('WWW-Form-UrlEncoded', nix_WWW_Form_UrlEncoded),
   ('WWW-Mechanize', nix_WWW_Mechanize),
   ('WWW-RobotRules', nix_WWW_RobotRules),
+  ('WWW-YoutubeViewer', nix_WWW_YoutubeViewer),
   ('WanaKana-net', nix_WanaKana_net),
   ('Wasmtime', nix_Wasmtime),
   ('WaylandNET', nix_WaylandNET),
@@ -65122,10 +65137,23 @@ PACKAGES: Map[str, Package] = Map([
   ('yosys-bluespec', nix_yosys_bluespec),
   ('yosys-ghdl', nix_yosys_ghdl),
   ('you-get', nix_you_get),
+  ('youki', nix_youki),
+  ('your-editor', nix_your_editor),
+  ('your_spotify_server', nix_your_spotify_server),
+  ('yourkit-java', nix_yourkit_java),
   ('youseedee', nix_youseedee),
+  ('youtrack-cli', nix_youtrack_cli),
   ('youtube-search-python', nix_youtube_search_python),
+  ('youtube-tui', nix_youtube_tui),
+  ('youtubedr', nix_youtubedr),
+  ('youtubeuploader', nix_youtubeuploader),
+  ('ypbind-mt', nix_ypbind_mt),
   ('yq', nix_yq),
   ('yq-go', nix_yq_go),
+  ('yquake2', nix_yquake2),
+  ('yscan', nix_yscan),
+  ('ysfx', nix_ysfx),
+  ('yt-dlg', nix_yt_dlg),
   ('yt-dlp', nix_yt_dlp),
   ('yt-dlp-ejs', nix_yt_dlp_ejs),
   ('yubihsm-connector', nix_yubihsm_connector),

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_pnpm import nix_pnpm
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_pear_desktop = package(
   name='pear-desktop',
@@ -24,6 +25,7 @@ nix_pear_desktop = package(
     nix_pnpm,
     nix_python3,
     nix_nodejs_24_22_3,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Electron wrapper around YouTube Music',
