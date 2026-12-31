@@ -32856,6 +32856,7 @@ from sods_packages.imported.nix_zoxide import nix_zoxide
 from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zpaqd import nix_zpaqd
 from sods_packages.imported.nix_zpaqfranz import nix_zpaqfranz
+from sods_packages.imported.nix_zpix_pixel_font import nix_zpix_pixel_font
 from sods_packages.imported.nix_zplug import nix_zplug
 from sods_packages.imported.nix_zpng import nix_zpng
 from sods_packages.imported.nix_zpool_auto_expand_partitions import nix_zpool_auto_expand_partitions
@@ -65806,6 +65807,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zpaq', nix_zpaq),
   ('zpaqd', nix_zpaqd),
   ('zpaqfranz', nix_zpaqfranz),
+  ('zpix-pixel-font', nix_zpix_pixel_font),
   ('zplug', nix_zplug),
   ('zpng', nix_zpng),
   ('zpool-auto-expand-partitions', nix_zpool_auto_expand_partitions),

@@ -201830,6 +201830,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zpaqfranz"
   },
+  "zpix-pixel-font": {
+    "attr": "zpix-pixel-font",
+    "module": "nix_zpix_pixel_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zpix_pixel_font"
+  },
   "zplug": {
     "attr": "zplug",
     "module": "nix_zplug",
