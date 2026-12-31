@@ -111,6 +111,7 @@ from sods_packages.imported.nix_Ardalis_GuardClauses import nix_Ardalis_GuardCla
 from sods_packages.imported.nix_Argu import nix_Argu
 from sods_packages.imported.nix_Array_Diff import nix_Array_Diff
 from sods_packages.imported.nix_Artalk_Xmpp import nix_Artalk_Xmpp
+from sods_packages.imported.nix_Asm_Preproc import nix_Asm_Preproc
 from sods_packages.imported.nix_AsmResolver import nix_AsmResolver
 from sods_packages.imported.nix_AsmResolver_6_0_0_beta_1 import nix_AsmResolver_6_0_0_beta_1
 from sods_packages.imported.nix_AsmResolver_DotNet import nix_AsmResolver_DotNet
@@ -669,6 +670,7 @@ from sods_packages.imported.nix_COSTA import nix_COSTA
 from sods_packages.imported.nix_CPAN_DistnameInfo import nix_CPAN_DistnameInfo
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CPANPLUS import nix_CPANPLUS
+from sods_packages.imported.nix_CPU_Z80_Assembler import nix_CPU_Z80_Assembler
 from sods_packages.imported.nix_CSharp_OperationResult import nix_CSharp_OperationResult
 from sods_packages.imported.nix_CSharpier import nix_CSharpier
 from sods_packages.imported.nix_CSharpier_MsBuild import nix_CSharpier_MsBuild
@@ -825,6 +827,7 @@ from sods_packages.imported.nix_Data_Dump import nix_Data_Dump
 from sods_packages.imported.nix_Data_Dumper_Concise import nix_Data_Dumper_Concise
 from sods_packages.imported.nix_Data_Entropy import nix_Data_Entropy
 from sods_packages.imported.nix_Data_Float import nix_Data_Float
+from sods_packages.imported.nix_Data_HexDump import nix_Data_HexDump
 from sods_packages.imported.nix_Data_Hexdumper import nix_Data_Hexdumper
 from sods_packages.imported.nix_Data_IEEE754 import nix_Data_IEEE754
 from sods_packages.imported.nix_Data_Integer import nix_Data_Integer
@@ -1645,6 +1648,8 @@ from sods_packages.imported.nix_Irihi_Avalonia_Shared import nix_Irihi_Avalonia_
 from sods_packages.imported.nix_IronPython import nix_IronPython
 from sods_packages.imported.nix_IronPython_StdLib import nix_IronPython_StdLib
 from sods_packages.imported.nix_IsExternalInit import nix_IsExternalInit
+from sods_packages.imported.nix_Iterator_Simple import nix_Iterator_Simple
+from sods_packages.imported.nix_Iterator_Simple_Lookahead import nix_Iterator_Simple_Lookahead
 from sods_packages.imported.nix_J2N import nix_J2N
 from sods_packages.imported.nix_JAGS import nix_JAGS
 from sods_packages.imported.nix_JMusicBot import nix_JMusicBot
@@ -3138,6 +3143,7 @@ from sods_packages.imported.nix_ModelContextProtocol import nix_ModelContextProt
 from sods_packages.imported.nix_ModelContextProtocol_2_3_0 import nix_ModelContextProtocol_2_3_0
 from sods_packages.imported.nix_ModelContextProtocol_Core import nix_ModelContextProtocol_Core
 from sods_packages.imported.nix_ModelContextProtocol_Core_2_3_0 import nix_ModelContextProtocol_Core_2_3_0
+from sods_packages.imported.nix_Modern_Perl import nix_Modern_Perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
 from sods_packages.imported.nix_Module_Build_XSUtil import nix_Module_Build_XSUtil
@@ -3548,6 +3554,7 @@ from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
 from sods_packages.imported.nix_Object_Accessor import nix_Object_Accessor
 from sods_packages.imported.nix_Object_Realize_Later import nix_Object_Realize_Later
+from sods_packages.imported.nix_Object_Tiny_RW import nix_Object_Tiny_RW
 from sods_packages.imported.nix_ObservableCollections import nix_ObservableCollections
 from sods_packages.imported.nix_ObservableCollections_3_3_4 import nix_ObservableCollections_3_3_4
 from sods_packages.imported.nix_OctoPrint import nix_OctoPrint
@@ -5026,6 +5033,7 @@ from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_Test_File import nix_Test_File
 from sods_packages.imported.nix_Test_File_ShareDir import nix_Test_File_ShareDir
 from sods_packages.imported.nix_Test_Fork import nix_Test_Fork
+from sods_packages.imported.nix_Test_HexDifferences import nix_Test_HexDifferences
 from sods_packages.imported.nix_Test_Inter import nix_Test_Inter
 from sods_packages.imported.nix_Test_Kwalitee import nix_Test_Kwalitee
 from sods_packages.imported.nix_Test_LeakTrace import nix_Test_LeakTrace
@@ -28007,6 +28015,7 @@ from sods_packages.imported.nix_sqlite_utils import nix_sqlite_utils
 from sods_packages.imported.nix_sqlite_vec import nix_sqlite_vec
 from sods_packages.imported.nix_sqlite_vss import nix_sqlite_vss
 from sods_packages.imported.nix_sqlite_web import nix_sqlite_web
+from sods_packages.imported.nix_sqlite_zandronum import nix_sqlite_zandronum
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
 from sods_packages.imported.nix_sqlite3_2_5_0 import nix_sqlite3_2_5_0
 from sods_packages.imported.nix_sqlite3_2_7_5 import nix_sqlite3_2_7_5
@@ -32565,15 +32574,36 @@ from sods_packages.imported.nix_yubikey_manager import nix_yubikey_manager
 from sods_packages.imported.nix_yubikey_personalization import nix_yubikey_personalization
 from sods_packages.imported.nix_yubikey_touch_detector import nix_yubikey_touch_detector
 from sods_packages.imported.nix_yubioath_flutter import nix_yubioath_flutter
+from sods_packages.imported.nix_yudit import nix_yudit
 from sods_packages.imported.nix_yuge import nix_yuge
+from sods_packages.imported.nix_yuhaiin import nix_yuhaiin
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
+from sods_packages.imported.nix_yunfaavatar import nix_yunfaavatar
+from sods_packages.imported.nix_yutto import nix_yutto
+from sods_packages.imported.nix_yuview import nix_yuview
+from sods_packages.imported.nix_yx import nix_yx
 from sods_packages.imported.nix_yyjson import nix_yyjson
+from sods_packages.imported.nix_z_library_desktop import nix_z_library_desktop
+from sods_packages.imported.nix_z_lua import nix_z_lua
+from sods_packages.imported.nix_z13ctl import nix_z13ctl
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_z3_4_14_0 import nix_z3_4_14_0
 from sods_packages.imported.nix_z440_atl_core import nix_z440_atl_core
 from sods_packages.imported.nix_z440_atl_core_5_25_0 import nix_z440_atl_core_5_25_0
 from sods_packages.imported.nix_z440_atl_core_6_14_0 import nix_z440_atl_core_6_14_0
+from sods_packages.imported.nix_z64decompress import nix_z64decompress
 from sods_packages.imported.nix_z80e import nix_z80e
+from sods_packages.imported.nix_z88dk import nix_z88dk
+from sods_packages.imported.nix_zabbix_cli import nix_zabbix_cli
+from sods_packages.imported.nix_zabbixctl import nix_zabbixctl
+from sods_packages.imported.nix_zafiro_icons import nix_zafiro_icons
+from sods_packages.imported.nix_zalgo import nix_zalgo
+from sods_packages.imported.nix_zam_plugins import nix_zam_plugins
+from sods_packages.imported.nix_zandronum import nix_zandronum
+from sods_packages.imported.nix_zandronum_server import nix_zandronum_server
+from sods_packages.imported.nix_zap import nix_zap
+from sods_packages.imported.nix_zap_chip import nix_zap_chip
+from sods_packages.imported.nix_zaparoo import nix_zaparoo
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zarr import nix_zarr
 from sods_packages.imported.nix_zbar import nix_zbar
@@ -32749,6 +32779,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Argu', nix_Argu),
   ('Array-Diff', nix_Array_Diff),
   ('Artalk.Xmpp', nix_Artalk_Xmpp),
+  ('Asm-Preproc', nix_Asm_Preproc),
   ('AsmResolver', nix_AsmResolver),
   ('AsmResolver-6.0.0-beta.1', nix_AsmResolver_6_0_0_beta_1),
   ('AsmResolver.DotNet', nix_AsmResolver_DotNet),
@@ -33307,6 +33338,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CPAN-DistnameInfo', nix_CPAN_DistnameInfo),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CPANPLUS', nix_CPANPLUS),
+  ('CPU-Z80-Assembler', nix_CPU_Z80_Assembler),
   ('CSharp.OperationResult', nix_CSharp_OperationResult),
   ('CSharpier', nix_CSharpier),
   ('CSharpier.MsBuild', nix_CSharpier_MsBuild),
@@ -33463,6 +33495,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Data-Dumper-Concise', nix_Data_Dumper_Concise),
   ('Data-Entropy', nix_Data_Entropy),
   ('Data-Float', nix_Data_Float),
+  ('Data-HexDump', nix_Data_HexDump),
   ('Data-Hexdumper', nix_Data_Hexdumper),
   ('Data-IEEE754', nix_Data_IEEE754),
   ('Data-Integer', nix_Data_Integer),
@@ -34283,6 +34316,8 @@ PACKAGES: Map[str, Package] = Map([
   ('IronPython', nix_IronPython),
   ('IronPython.StdLib', nix_IronPython_StdLib),
   ('IsExternalInit', nix_IsExternalInit),
+  ('Iterator-Simple', nix_Iterator_Simple),
+  ('Iterator-Simple-Lookahead', nix_Iterator_Simple_Lookahead),
   ('J2N', nix_J2N),
   ('JAGS', nix_JAGS),
   ('JMusicBot', nix_JMusicBot),
@@ -35776,6 +35811,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ModelContextProtocol-2.3.0', nix_ModelContextProtocol_2_3_0),
   ('ModelContextProtocol.Core', nix_ModelContextProtocol_Core),
   ('ModelContextProtocol.Core-2.3.0', nix_ModelContextProtocol_Core_2_3_0),
+  ('Modern-Perl', nix_Modern_Perl),
   ('Module-Build', nix_Module_Build),
   ('Module-Build-Tiny', nix_Module_Build_Tiny),
   ('Module-Build-XSUtil', nix_Module_Build_XSUtil),
@@ -36186,6 +36222,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMFFull', nix_OVMFFull),
   ('Object-Accessor', nix_Object_Accessor),
   ('Object-Realize-Later', nix_Object_Realize_Later),
+  ('Object-Tiny-RW', nix_Object_Tiny_RW),
   ('ObservableCollections', nix_ObservableCollections),
   ('ObservableCollections-3.3.4', nix_ObservableCollections_3_3_4),
   ('OctoPrint', nix_OctoPrint),
@@ -37664,6 +37701,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-File', nix_Test_File),
   ('Test-File-ShareDir', nix_Test_File_ShareDir),
   ('Test-Fork', nix_Test_Fork),
+  ('Test-HexDifferences', nix_Test_HexDifferences),
   ('Test-Inter', nix_Test_Inter),
   ('Test-Kwalitee', nix_Test_Kwalitee),
   ('Test-LeakTrace', nix_Test_LeakTrace),
@@ -60645,6 +60683,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlite-vec', nix_sqlite_vec),
   ('sqlite-vss', nix_sqlite_vss),
   ('sqlite-web', nix_sqlite_web),
+  ('sqlite-zandronum', nix_sqlite_zandronum),
   ('sqlite3', nix_sqlite3),
   ('sqlite3-2.5.0', nix_sqlite3_2_5_0),
   ('sqlite3-2.7.5', nix_sqlite3_2_7_5),
@@ -65203,15 +65242,36 @@ PACKAGES: Map[str, Package] = Map([
   ('yubikey-personalization', nix_yubikey_personalization),
   ('yubikey-touch-detector', nix_yubikey_touch_detector),
   ('yubioath-flutter', nix_yubioath_flutter),
+  ('yudit', nix_yudit),
   ('yuge', nix_yuge),
+  ('yuhaiin', nix_yuhaiin),
   ('yuicompressor', nix_yuicompressor),
+  ('yunfaavatar', nix_yunfaavatar),
+  ('yutto', nix_yutto),
+  ('yuview', nix_yuview),
+  ('yx', nix_yx),
   ('yyjson', nix_yyjson),
+  ('z-library-desktop', nix_z_library_desktop),
+  ('z-lua', nix_z_lua),
+  ('z13ctl', nix_z13ctl),
   ('z3', nix_z3),
   ('z3-4.14.0', nix_z3_4_14_0),
   ('z440.atl.core', nix_z440_atl_core),
   ('z440.atl.core-5.25.0', nix_z440_atl_core_5_25_0),
   ('z440.atl.core-6.14.0', nix_z440_atl_core_6_14_0),
+  ('z64decompress', nix_z64decompress),
   ('z80e', nix_z80e),
+  ('z88dk', nix_z88dk),
+  ('zabbix-cli', nix_zabbix_cli),
+  ('zabbixctl', nix_zabbixctl),
+  ('zafiro-icons', nix_zafiro_icons),
+  ('zalgo', nix_zalgo),
+  ('zam-plugins', nix_zam_plugins),
+  ('zandronum', nix_zandronum),
+  ('zandronum-server', nix_zandronum_server),
+  ('zap', nix_zap),
+  ('zap-chip', nix_zap_chip),
+  ('zaparoo', nix_zaparoo),
   ('zarchive', nix_zarchive),
   ('zarr', nix_zarr),
   ('zbar', nix_zbar),
