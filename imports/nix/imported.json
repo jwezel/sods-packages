@@ -180831,6 +180831,9 @@
     "variable": "nix_tinyxml2"
   },
   "tinyxxd": {
+    "aliases": [
+      "xxd"
+    ],
     "attr": "tinyxxd",
     "module": "nix_tinyxxd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -198331,38 +198334,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xv"
   },
+  "xva-img": {
+    "attr": "xva-img",
+    "module": "nix_xva_img",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xva_img"
+  },
   "xvfb": {
-    "attr": "dependency:/nix/store/ddffg4x4s4bf4y3g2aq060n7cbx2dmkf-xvfb-21.1.25.drv",
+    "attr": "xvfb",
     "module": "nix_xvfb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xvfb"
   },
   "xvfb-run": {
-    "attr": "dependency:/nix/store/4xv1yxmjn1pfy7yjzq9prp4x5l82n1vx-xvfb-run-1+g87f6705.drv",
+    "attr": "xvfb-run",
     "module": "nix_xvfb_run",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xvfb_run"
   },
   "xvidcore": {
-    "attr": "dependency:/nix/store/6jy2imfvp1i44i5224h8kinbzkz130ak-xvidcore-1.3.7.drv",
+    "attr": "xvidcore",
     "module": "nix_xvidcore",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xvidcore"
   },
+  "xviewer": {
+    "attr": "xviewer",
+    "module": "nix_xviewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xviewer"
+  },
+  "xvinfo": {
+    "attr": "xvinfo",
+    "module": "nix_xvinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xvinfo"
+  },
+  "xvkbd": {
+    "attr": "xvkbd",
+    "module": "nix_xvkbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xvkbd"
+  },
+  "xwallpaper": {
+    "attr": "xwallpaper",
+    "module": "nix_xwallpaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwallpaper"
+  },
+  "xwax": {
+    "attr": "xwax",
+    "module": "nix_xwax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwax"
+  },
   "xwayland": {
-    "attr": "dependency:/nix/store/iyjbd7zx91df7cg50mk01jvllyldax3l-xwayland-26.1.0.drv",
+    "attr": "xwayland",
     "module": "nix_xwayland",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xwayland"
   },
+  "xwayland-run": {
+    "attr": "xwayland-run",
+    "module": "nix_xwayland_run",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwayland_run"
+  },
+  "xwayland-satellite": {
+    "attr": "xwayland-satellite",
+    "module": "nix_xwayland_satellite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwayland_satellite"
+  },
+  "xwd": {
+    "attr": "xwd",
+    "module": "nix_xwd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwd"
+  },
+  "xwiimote": {
+    "attr": "xwiimote",
+    "module": "nix_xwiimote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwiimote"
+  },
+  "xwin": {
+    "attr": "xwin",
+    "module": "nix_xwin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwin"
+  },
   "xwininfo": {
-    "attr": "dependency:/nix/store/bjlvcqjfkk2lagjx26l0vc5zhsmrlbws-xwininfo-1.1.6.drv",
+    "attr": "xwininfo",
     "module": "nix_xwininfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xwininfo"
   },
+  "xwinwrap": {
+    "attr": "xwinwrap",
+    "module": "nix_xwinwrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwinwrap"
+  },
+  "xwud": {
+    "attr": "xwud",
+    "module": "nix_xwud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xwud"
+  },
+  "xxdiff": {
+    "aliases": [
+      "xxdiff-tip"
+    ],
+    "attr": "xxdiff",
+    "module": "nix_xxdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xxdiff"
+  },
+  "xxh": {
+    "attr": "xxh",
+    "module": "nix_xxh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xxh"
+  },
   "xxhash": {
-    "attr": "dependency:/nix/store/pc10nc0971296kff4ci51i9ah9vdbd8n-xxhash-0.8.4.drv",
+    "aliases": [
+      "xxHash"
+    ],
+    "attr": "xxhash",
     "module": "nix_xxhash",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xxhash"
@@ -198378,6 +198477,12 @@
     "module": "nix_xxhash_3_8_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xxhash_3_8_1"
+  },
+  "xxkb": {
+    "attr": "xxkb",
+    "module": "nix_xxkb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xxkb"
   },
   "xylib": {
     "attr": "dependency:/nix/store/sxfcwgq2l3h52v820drlmxx9bwpdiqsm-xylib-1.6.drv",

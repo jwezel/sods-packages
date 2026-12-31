@@ -32289,14 +32289,30 @@ from sods_packages.imported.nix_xunlei_uos import nix_xunlei_uos
 from sods_packages.imported.nix_xurlfind3r import nix_xurlfind3r
 from sods_packages.imported.nix_xurls import nix_xurls
 from sods_packages.imported.nix_xv import nix_xv
+from sods_packages.imported.nix_xva_img import nix_xva_img
 from sods_packages.imported.nix_xvfb import nix_xvfb
 from sods_packages.imported.nix_xvfb_run import nix_xvfb_run
 from sods_packages.imported.nix_xvidcore import nix_xvidcore
+from sods_packages.imported.nix_xviewer import nix_xviewer
+from sods_packages.imported.nix_xvinfo import nix_xvinfo
+from sods_packages.imported.nix_xvkbd import nix_xvkbd
+from sods_packages.imported.nix_xwallpaper import nix_xwallpaper
+from sods_packages.imported.nix_xwax import nix_xwax
 from sods_packages.imported.nix_xwayland import nix_xwayland
+from sods_packages.imported.nix_xwayland_run import nix_xwayland_run
+from sods_packages.imported.nix_xwayland_satellite import nix_xwayland_satellite
+from sods_packages.imported.nix_xwd import nix_xwd
+from sods_packages.imported.nix_xwiimote import nix_xwiimote
+from sods_packages.imported.nix_xwin import nix_xwin
 from sods_packages.imported.nix_xwininfo import nix_xwininfo
+from sods_packages.imported.nix_xwinwrap import nix_xwinwrap
+from sods_packages.imported.nix_xwud import nix_xwud
+from sods_packages.imported.nix_xxdiff import nix_xxdiff
+from sods_packages.imported.nix_xxh import nix_xxh
 from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_xxhash_0_2 import nix_xxhash_0_2
 from sods_packages.imported.nix_xxhash_3_8_1 import nix_xxhash_3_8_1
+from sods_packages.imported.nix_xxkb import nix_xxkb
 from sods_packages.imported.nix_xylib import nix_xylib
 from sods_packages.imported.nix_xyzservices import nix_xyzservices
 from sods_packages.imported.nix_yajl import nix_yajl
@@ -64713,14 +64729,30 @@ PACKAGES: Map[str, Package] = Map([
   ('xurlfind3r', nix_xurlfind3r),
   ('xurls', nix_xurls),
   ('xv', nix_xv),
+  ('xva-img', nix_xva_img),
   ('xvfb', nix_xvfb),
   ('xvfb-run', nix_xvfb_run),
   ('xvidcore', nix_xvidcore),
+  ('xviewer', nix_xviewer),
+  ('xvinfo', nix_xvinfo),
+  ('xvkbd', nix_xvkbd),
+  ('xwallpaper', nix_xwallpaper),
+  ('xwax', nix_xwax),
   ('xwayland', nix_xwayland),
+  ('xwayland-run', nix_xwayland_run),
+  ('xwayland-satellite', nix_xwayland_satellite),
+  ('xwd', nix_xwd),
+  ('xwiimote', nix_xwiimote),
+  ('xwin', nix_xwin),
   ('xwininfo', nix_xwininfo),
+  ('xwinwrap', nix_xwinwrap),
+  ('xwud', nix_xwud),
+  ('xxdiff', nix_xxdiff),
+  ('xxh', nix_xxh),
   ('xxhash', nix_xxhash),
   ('xxhash-0.2', nix_xxhash_0_2),
   ('xxhash-3.8.1', nix_xxhash_3_8_1),
+  ('xxkb', nix_xxkb),
   ('xylib', nix_xylib),
   ('xyzservices', nix_xyzservices),
   ('yajl', nix_yajl),
