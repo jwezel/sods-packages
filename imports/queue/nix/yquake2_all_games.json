@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "yquake2-all-games",
   "error": "yquake2-all-games: missing source metadata",
+  "last_triage_at": "2026-12-31T05:20:07Z",
+  "last_triage_error": "Added manual SODS package nix_yquake2_all_games.py (plus manifest and registry entries) that builds the three yquake2 add-on game modules from their upstream GitHub archives and reproduces the Nix wrapper launchers. Remaining: sods build yquake2-all-games currently aborts with 'advanced-r5468: git fetch failed' before building even though advanced-r5468 is not in the yquake2 closure; need to determine why an unrelated package source is being fetched, then build the 738-package yquake2 closure and verify the output.",
   "metadata": {
     "attr": "yquake2-all-games",
     "availableOnHost": true,
