@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_pugixml import nix_pugixml
 from sods_packages.imported.nix_nsplist import nix_nsplist
 from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_plistcpp = package(
   name='plistcpp',
@@ -23,6 +24,7 @@ nix_plistcpp = package(
     nix_pugixml,
     nix_nsplist,
     nix_boost,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='CPP bindings for Plist',

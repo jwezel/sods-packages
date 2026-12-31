@@ -5967,6 +5967,7 @@ from sods_packages.imported.nix_apery import nix_apery
 from sods_packages.imported.nix_apfel import nix_apfel
 from sods_packages.imported.nix_apfel_3_1_1 import nix_apfel_3_1_1
 from sods_packages.imported.nix_apfelgrid import nix_apfelgrid
+from sods_packages.imported.nix_apfelgrid_1_0_1 import nix_apfelgrid_1_0_1
 from sods_packages.imported.nix_apfs_fuse import nix_apfs_fuse
 from sods_packages.imported.nix_apfsprogs import nix_apfsprogs
 from sods_packages.imported.nix_apftool_rs import nix_apftool_rs
@@ -21485,6 +21486,7 @@ from sods_packages.imported.nix_nss_3_135 import nix_nss_3_135
 from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 from sods_packages.imported.nix_nss_mdns import nix_nss_mdns
 from sods_packages.imported.nix_nss_pam_ldapd import nix_nss_pam_ldapd
+from sods_packages.imported.nix_nss_xhosts import nix_nss_xhosts
 from sods_packages.imported.nix_nss_ldap import nix_nss_ldap
 from sods_packages.imported.nix_nss_wrapper import nix_nss_wrapper
 from sods_packages.imported.nix_nsss import nix_nsss
@@ -31857,9 +31859,30 @@ from sods_packages.imported.nix_xfdesktop import nix_xfdesktop
 from sods_packages.imported.nix_xfe import nix_xfe
 from sods_packages.imported.nix_xfel import nix_xfel
 from sods_packages.imported.nix_xfig import nix_xfig
+from sods_packages.imported.nix_xfitter import nix_xfitter
+from sods_packages.imported.nix_xflr5 import nix_xflr5
+from sods_packages.imported.nix_xfmpc import nix_xfmpc
+from sods_packages.imported.nix_xfontsel import nix_xfontsel
+from sods_packages.imported.nix_xfr import nix_xfr
+from sods_packages.imported.nix_xfractint import nix_xfractint
+from sods_packages.imported.nix_xfs import nix_xfs
+from sods_packages.imported.nix_xfs_undelete import nix_xfs_undelete
+from sods_packages.imported.nix_xfsdump import nix_xfsdump
+from sods_packages.imported.nix_xfsinfo import nix_xfsinfo
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
+from sods_packages.imported.nix_xfstests import nix_xfstests
+from sods_packages.imported.nix_xfwm4 import nix_xfwm4
+from sods_packages.imported.nix_xfwm4_themes import nix_xfwm4_themes
+from sods_packages.imported.nix_xgalaga import nix_xgalaga
+from sods_packages.imported.nix_xgamma import nix_xgamma
 from sods_packages.imported.nix_xgandalf import nix_xgandalf
+from sods_packages.imported.nix_xgboost import nix_xgboost
+from sods_packages.imported.nix_xgc import nix_xgc
+from sods_packages.imported.nix_xgeometry_select import nix_xgeometry_select
 from sods_packages.imported.nix_xgrammar import nix_xgrammar
+from sods_packages.imported.nix_xh import nix_xh
+from sods_packages.imported.nix_xhost import nix_xhost
+from sods_packages.imported.nix_xib2nib import nix_xib2nib
 from sods_packages.imported.nix_xine_lib import nix_xine_lib
 from sods_packages.imported.nix_xine_ui import nix_xine_ui
 from sods_packages.imported.nix_xinput import nix_xinput
@@ -38069,6 +38092,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apfel', nix_apfel),
   ('apfel-3.1.1', nix_apfel_3_1_1),
   ('apfelgrid', nix_apfelgrid),
+  ('apfelgrid-1.0.1', nix_apfelgrid_1_0_1),
   ('apfs-fuse', nix_apfs_fuse),
   ('apfsprogs', nix_apfsprogs),
   ('apftool-rs', nix_apftool_rs),
@@ -53587,6 +53611,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nss-cacert', nix_nss_cacert),
   ('nss-mdns', nix_nss_mdns),
   ('nss-pam-ldapd', nix_nss_pam_ldapd),
+  ('nss-xhosts', nix_nss_xhosts),
   ('nss_ldap', nix_nss_ldap),
   ('nss_wrapper', nix_nss_wrapper),
   ('nsss', nix_nsss),
@@ -63959,9 +63984,30 @@ PACKAGES: Map[str, Package] = Map([
   ('xfe', nix_xfe),
   ('xfel', nix_xfel),
   ('xfig', nix_xfig),
+  ('xfitter', nix_xfitter),
+  ('xflr5', nix_xflr5),
+  ('xfmpc', nix_xfmpc),
+  ('xfontsel', nix_xfontsel),
+  ('xfr', nix_xfr),
+  ('xfractint', nix_xfractint),
+  ('xfs', nix_xfs),
+  ('xfs_undelete', nix_xfs_undelete),
+  ('xfsdump', nix_xfsdump),
+  ('xfsinfo', nix_xfsinfo),
   ('xfsprogs', nix_xfsprogs),
+  ('xfstests', nix_xfstests),
+  ('xfwm4', nix_xfwm4),
+  ('xfwm4-themes', nix_xfwm4_themes),
+  ('xgalaga++', nix_xgalaga),
+  ('xgamma', nix_xgamma),
   ('xgandalf', nix_xgandalf),
+  ('xgboost', nix_xgboost),
+  ('xgc', nix_xgc),
+  ('xgeometry-select', nix_xgeometry_select),
   ('xgrammar', nix_xgrammar),
+  ('xh', nix_xh),
+  ('xhost', nix_xhost),
+  ('xib2nib', nix_xib2nib),
   ('xine-lib', nix_xine_lib),
   ('xine-ui', nix_xine_ui),
   ('xinput', nix_xinput),

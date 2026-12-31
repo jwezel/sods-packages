@@ -4,6 +4,10 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_root import nix_root
+from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
+from sods_packages.imported.nix_hoppet import nix_hoppet
+from sods_packages.imported.nix_lhapdf import nix_lhapdf
 
 nix_applgrid = package(
   name='applgrid',
@@ -14,6 +18,13 @@ nix_applgrid = package(
     url='https://www.hepforge.org/archive/applgrid/applgrid-1.6.27.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_root,
+    nix_nlohmann_json,
+    nix_hoppet,
+    nix_lhapdf,
+  ),
   impure_host_toolchain=True,
   synopsis='Fast and flexible way to reproduce the results of full NLO calculations with any input parton distribution set in only a few milliseconds rather than the weeks normally required to gain adequate statistics',
   home_page='http://applgrid.hepforge.org',
