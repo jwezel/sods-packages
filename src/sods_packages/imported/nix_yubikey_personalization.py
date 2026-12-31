@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_libyubikey import nix_libyubikey
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 
 nix_yubikey_personalization = package(
   name='yubikey-personalization',
@@ -21,6 +22,7 @@ nix_yubikey_personalization = package(
     nix_json_c,
     nix_libusb,
     nix_libyubikey,
+    nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
   synopsis='Library and command line tool to personalize YubiKeys',

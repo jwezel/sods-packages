@@ -25,6 +25,7 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
 from sods.pkgs import zstd
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_yubihsm_shell = package(
   name='yubihsm-shell',
@@ -59,6 +60,7 @@ nix_yubihsm_shell = package(
     nix_libedit,
     zstd,
     nix_nghttp3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Thin wrapper around libyubihsm providing both an interactive and command-line interface to a YubiHSM',

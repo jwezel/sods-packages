@@ -72804,6 +72804,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_file_picker_12_3_0"
   },
+  "file_picker-13.3.0": {
+    "attr": "dependency:/nix/store/dxjbsqh4ii2b724xnsw4viqqkldybnp8-file_picker-13.3.0.drv",
+    "module": "nix_file_picker_13_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_file_picker_13_3_0"
+  },
   "file_picker-13.3.3": {
     "attr": "dependency:/nix/store/apmg1qgl9j33mxc0lkvdn4ihkzpacv1d-file_picker-13.3.3.drv",
     "module": "nix_file_picker_13_3_3",
@@ -199868,23 +199874,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yt_dlp_ejs"
   },
+  "ytDownloader": {
+    "attr": "ytdownloader",
+    "module": "nix_ytDownloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytDownloader"
+  },
+  "ytalk": {
+    "attr": "ytalk",
+    "module": "nix_ytalk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytalk"
+  },
+  "ytarchive": {
+    "attr": "ytarchive",
+    "module": "nix_ytarchive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytarchive"
+  },
+  "ytcast": {
+    "attr": "ytcast",
+    "module": "nix_ytcast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytcast"
+  },
+  "ytcc": {
+    "attr": "ytcc",
+    "module": "nix_ytcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytcc"
+  },
+  "ytdl-sub": {
+    "attr": "ytdl-sub",
+    "module": "nix_ytdl_sub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytdl_sub"
+  },
+  "ytermusic": {
+    "attr": "ytermusic",
+    "module": "nix_ytermusic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytermusic"
+  },
+  "ytfzf": {
+    "attr": "ytfzf",
+    "module": "nix_ytfzf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytfzf"
+  },
+  "ytmdesktop": {
+    "attr": "ytmdesktop",
+    "module": "nix_ytmdesktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytmdesktop"
+  },
+  "ytmdl": {
+    "attr": "ytmdl",
+    "module": "nix_ytmdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytmdl"
+  },
+  "ytree": {
+    "attr": "ytree",
+    "module": "nix_ytree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytree"
+  },
+  "ytsub": {
+    "attr": "ytsub",
+    "module": "nix_ytsub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytsub"
+  },
+  "ytt": {
+    "attr": "ytt",
+    "module": "nix_ytt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytt"
+  },
+  "ytui-music": {
+    "attr": "ytui-music",
+    "module": "nix_ytui_music",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ytui_music"
+  },
+  "yubico-pam": {
+    "attr": "yubico-pam",
+    "module": "nix_yubico_pam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubico_pam"
+  },
+  "yubico-piv-tool": {
+    "attr": "yubico-piv-tool",
+    "module": "nix_yubico_piv_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubico_piv_tool"
+  },
   "yubihsm-connector": {
-    "attr": "dependency:/nix/store/166w723g4wnz226lva1isf84m5vwbm8m-yubihsm-connector-3.0.7.drv",
+    "attr": "yubihsm-connector",
     "module": "nix_yubihsm_connector",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yubihsm_connector"
   },
+  "yubihsm-setup": {
+    "attr": "yubihsm-setup",
+    "module": "nix_yubihsm_setup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubihsm_setup"
+  },
   "yubihsm-shell": {
-    "attr": "dependency:/nix/store/4z7ifaxrshsgizlngjag9i70djk674wg-yubihsm-shell-2.8.0.drv",
+    "attr": "yubihsm-shell",
     "module": "nix_yubihsm_shell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yubihsm_shell"
   },
+  "yubikey-agent": {
+    "attr": "yubikey-agent",
+    "module": "nix_yubikey_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubikey_agent"
+  },
+  "yubikey-manager": {
+    "attr": "yubikey-manager",
+    "module": "nix_yubikey_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubikey_manager"
+  },
   "yubikey-personalization": {
-    "attr": "dependency:/nix/store/hxffa4alzgq0axsvcqcwr86rzidrys7x-yubikey-personalization-1.20.0.drv",
+    "attr": "yubikey-personalization",
     "module": "nix_yubikey_personalization",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yubikey_personalization"
+  },
+  "yubikey-touch-detector": {
+    "attr": "yubikey-touch-detector",
+    "module": "nix_yubikey_touch_detector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubikey_touch_detector"
+  },
+  "yubioath-flutter": {
+    "attr": "yubioath-flutter",
+    "module": "nix_yubioath_flutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubioath_flutter"
   },
   "yuge": {
     "attr": "alephone-yuge",

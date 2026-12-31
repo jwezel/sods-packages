@@ -11966,6 +11966,7 @@ from sods_packages.imported.nix_file_picker_10_3_2 import nix_file_picker_10_3_2
 from sods_packages.imported.nix_file_picker_11_0_2 import nix_file_picker_11_0_2
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
+from sods_packages.imported.nix_file_picker_13_3_0 import nix_file_picker_13_3_0
 from sods_packages.imported.nix_file_picker_13_3_3 import nix_file_picker_13_3_3
 from sods_packages.imported.nix_file_picker_8_1_4 import nix_file_picker_8_1_4
 from sods_packages.imported.nix_file_picker_8_3_7 import nix_file_picker_8_3_7
@@ -32540,9 +32541,30 @@ from sods_packages.imported.nix_ysfx import nix_ysfx
 from sods_packages.imported.nix_yt_dlg import nix_yt_dlg
 from sods_packages.imported.nix_yt_dlp import nix_yt_dlp
 from sods_packages.imported.nix_yt_dlp_ejs import nix_yt_dlp_ejs
+from sods_packages.imported.nix_ytDownloader import nix_ytDownloader
+from sods_packages.imported.nix_ytalk import nix_ytalk
+from sods_packages.imported.nix_ytarchive import nix_ytarchive
+from sods_packages.imported.nix_ytcast import nix_ytcast
+from sods_packages.imported.nix_ytcc import nix_ytcc
+from sods_packages.imported.nix_ytdl_sub import nix_ytdl_sub
+from sods_packages.imported.nix_ytermusic import nix_ytermusic
+from sods_packages.imported.nix_ytfzf import nix_ytfzf
+from sods_packages.imported.nix_ytmdesktop import nix_ytmdesktop
+from sods_packages.imported.nix_ytmdl import nix_ytmdl
+from sods_packages.imported.nix_ytree import nix_ytree
+from sods_packages.imported.nix_ytsub import nix_ytsub
+from sods_packages.imported.nix_ytt import nix_ytt
+from sods_packages.imported.nix_ytui_music import nix_ytui_music
+from sods_packages.imported.nix_yubico_pam import nix_yubico_pam
+from sods_packages.imported.nix_yubico_piv_tool import nix_yubico_piv_tool
 from sods_packages.imported.nix_yubihsm_connector import nix_yubihsm_connector
+from sods_packages.imported.nix_yubihsm_setup import nix_yubihsm_setup
 from sods_packages.imported.nix_yubihsm_shell import nix_yubihsm_shell
+from sods_packages.imported.nix_yubikey_agent import nix_yubikey_agent
+from sods_packages.imported.nix_yubikey_manager import nix_yubikey_manager
 from sods_packages.imported.nix_yubikey_personalization import nix_yubikey_personalization
+from sods_packages.imported.nix_yubikey_touch_detector import nix_yubikey_touch_detector
+from sods_packages.imported.nix_yubioath_flutter import nix_yubioath_flutter
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
 from sods_packages.imported.nix_yyjson import nix_yyjson
@@ -44582,6 +44604,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker-11.0.2', nix_file_picker_11_0_2),
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
+  ('file_picker-13.3.0', nix_file_picker_13_3_0),
   ('file_picker-13.3.3', nix_file_picker_13_3_3),
   ('file_picker-8.1.4', nix_file_picker_8_1_4),
   ('file_picker-8.3.7', nix_file_picker_8_3_7),
@@ -65156,9 +65179,30 @@ PACKAGES: Map[str, Package] = Map([
   ('yt-dlg', nix_yt_dlg),
   ('yt-dlp', nix_yt_dlp),
   ('yt-dlp-ejs', nix_yt_dlp_ejs),
+  ('ytDownloader', nix_ytDownloader),
+  ('ytalk', nix_ytalk),
+  ('ytarchive', nix_ytarchive),
+  ('ytcast', nix_ytcast),
+  ('ytcc', nix_ytcc),
+  ('ytdl-sub', nix_ytdl_sub),
+  ('ytermusic', nix_ytermusic),
+  ('ytfzf', nix_ytfzf),
+  ('ytmdesktop', nix_ytmdesktop),
+  ('ytmdl', nix_ytmdl),
+  ('ytree', nix_ytree),
+  ('ytsub', nix_ytsub),
+  ('ytt', nix_ytt),
+  ('ytui-music', nix_ytui_music),
+  ('yubico-pam', nix_yubico_pam),
+  ('yubico-piv-tool', nix_yubico_piv_tool),
   ('yubihsm-connector', nix_yubihsm_connector),
+  ('yubihsm-setup', nix_yubihsm_setup),
   ('yubihsm-shell', nix_yubihsm_shell),
+  ('yubikey-agent', nix_yubikey_agent),
+  ('yubikey-manager', nix_yubikey_manager),
   ('yubikey-personalization', nix_yubikey_personalization),
+  ('yubikey-touch-detector', nix_yubikey_touch_detector),
+  ('yubioath-flutter', nix_yubioath_flutter),
   ('yuge', nix_yuge),
   ('yuicompressor', nix_yuicompressor),
   ('yyjson', nix_yyjson),
