@@ -9,6 +9,11 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_qcheck import nix_qcheck
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_containers import nix_containers
+from sods_packages.imported.nix_ounit2 import nix_ounit2
+from sods_packages.imported.nix_either import nix_either
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
+from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
 
 nix_oseq = package(
   name='oseq',
@@ -28,6 +33,11 @@ nix_oseq = package(
     nix_qcheck,
     nix_ocaml5_5_2_findlib,
     nix_containers,
+    nix_ounit2,
+    nix_either,
+    nix_stdlib_shims,
+    nix_qcheck_core,
+    nix_qcheck_ounit,
   ),
   impure_host_toolchain=True,
   synopsis='Purely functional iterators compatible with standard `seq`',

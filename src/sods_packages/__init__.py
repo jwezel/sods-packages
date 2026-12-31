@@ -32746,17 +32746,37 @@ from sods_packages.imported.nix_zim import nix_zim
 from sods_packages.imported.nix_zim_tools import nix_zim_tools
 from sods_packages.imported.nix_zimfw import nix_zimfw
 from sods_packages.imported.nix_zimg import nix_zimg
+from sods_packages.imported.nix_zincsearch import nix_zincsearch
+from sods_packages.imported.nix_zine import nix_zine
+from sods_packages.imported.nix_zinit import nix_zinit
+from sods_packages.imported.nix_zinnia import nix_zinnia
 from sods_packages.imported.nix_zint import nix_zint
+from sods_packages.imported.nix_zint_qt import nix_zint_qt
 from sods_packages.imported.nix_zinza import nix_zinza
 from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_zip_archive import nix_zip_archive
+from sods_packages.imported.nix_zip2hashcat import nix_zip2hashcat
+from sods_packages.imported.nix_zipkin_server import nix_zipkin_server
+from sods_packages.imported.nix_zipline import nix_zipline
 from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_zipperposition import nix_zipperposition
 from sods_packages.imported.nix_zipremove import nix_zipremove
 from sods_packages.imported.nix_zipstream_ng import nix_zipstream_ng
+from sods_packages.imported.nix_zircolite import nix_zircolite
+from sods_packages.imported.nix_zita_ajbridge import nix_zita_ajbridge
 from sods_packages.imported.nix_zita_alsa_pcmi import nix_zita_alsa_pcmi
+from sods_packages.imported.nix_zita_at1 import nix_zita_at1
 from sods_packages.imported.nix_zita_convolver import nix_zita_convolver
+from sods_packages.imported.nix_zita_lv2 import nix_zita_lv2
+from sods_packages.imported.nix_zita_njbridge import nix_zita_njbridge
 from sods_packages.imported.nix_zita_resampler import nix_zita_resampler
+from sods_packages.imported.nix_zitadel import nix_zitadel
+from sods_packages.imported.nix_zitadel_tools import nix_zitadel_tools
 from sods_packages.imported.nix_zix import nix_zix
+from sods_packages.imported.nix_zizmor import nix_zizmor
+from sods_packages.imported.nix_zk import nix_zk
+from sods_packages.imported.nix_zkar import nix_zkar
+from sods_packages.imported.nix_zktree import nix_zktree
 from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
 from sods_packages.imported.nix_zlib_ng_1_0_0 import nix_zlib_ng_1_0_0
 from sods_packages.imported.nix_zlib import nix_zlib
@@ -65531,17 +65551,37 @@ PACKAGES: Map[str, Package] = Map([
   ('zim-tools', nix_zim_tools),
   ('zimfw', nix_zimfw),
   ('zimg', nix_zimg),
+  ('zincsearch', nix_zincsearch),
+  ('zine', nix_zine),
+  ('zinit', nix_zinit),
+  ('zinnia', nix_zinnia),
   ('zint', nix_zint),
+  ('zint-qt', nix_zint_qt),
   ('zinza', nix_zinza),
   ('zip', nix_zip),
   ('zip-archive', nix_zip_archive),
+  ('zip2hashcat', nix_zip2hashcat),
+  ('zipkin-server', nix_zipkin_server),
+  ('zipline', nix_zipline),
   ('zipp', nix_zipp),
+  ('zipperposition', nix_zipperposition),
   ('zipremove', nix_zipremove),
   ('zipstream-ng', nix_zipstream_ng),
+  ('zircolite', nix_zircolite),
+  ('zita-ajbridge', nix_zita_ajbridge),
   ('zita-alsa-pcmi', nix_zita_alsa_pcmi),
+  ('zita-at1', nix_zita_at1),
   ('zita-convolver', nix_zita_convolver),
+  ('zita-lv2', nix_zita_lv2),
+  ('zita-njbridge', nix_zita_njbridge),
   ('zita-resampler', nix_zita_resampler),
+  ('zitadel', nix_zitadel),
+  ('zitadel-tools', nix_zitadel_tools),
   ('zix', nix_zix),
+  ('zizmor', nix_zizmor),
+  ('zk', nix_zk),
+  ('zkar', nix_zkar),
+  ('zktree', nix_zktree),
   ('zlib-ng', nix_zlib_ng),
   ('zlib-ng-1.0.0', nix_zlib_ng_1_0_0),
   ('zlib-sods', nix_zlib),

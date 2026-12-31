@@ -13,6 +13,16 @@ from sods_packages.imported.nix_containers import nix_containers
 from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
 from sods_packages.imported.nix_gen import nix_gen
 from sods_packages.imported.nix_iter import nix_iter
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_ocaml_version import nix_ocaml_version
+from sods_packages.imported.nix_either import nix_either
+from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_containers_data = package(
   name='containers-data',
@@ -36,6 +46,16 @@ nix_containers_data = package(
     nix_qcheck_core,
     nix_gen,
     nix_iter,
+    nix_logs,
+    nix_cmdliner,
+    nix_result,
+    nix_ocaml_version,
+    nix_either,
+    nix_camlp_streams,
+    nix_ocaml5_5_2_fmt,
+    nix_ocaml5_5_2_astring,
+    nix_re,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Set of advanced datatypes for containers',
