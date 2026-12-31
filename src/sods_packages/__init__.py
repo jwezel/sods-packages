@@ -24944,6 +24944,7 @@ from sods_packages.imported.nix_python_watcherclient import nix_python_watchercl
 from sods_packages.imported.nix_python_wayland_extra import nix_python_wayland_extra
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
 from sods_packages.imported.nix_python_yubico import nix_python_yubico
+from sods_packages.imported.nix_python_zunclient import nix_python_zunclient
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
 from sods_packages.imported.nix_python3_3_12_16 import nix_python3_3_12_16
@@ -32919,14 +32920,27 @@ from sods_packages.imported.nix_ztools import nix_ztools
 from sods_packages.imported.nix_zuban import nix_zuban
 from sods_packages.imported.nix_zug import nix_zug
 from sods_packages.imported.nix_zulip import nix_zulip
+from sods_packages.imported.nix_zulip_term import nix_zulip_term
 from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
 from sods_packages.imported.nix_zulu_ca_jdk import nix_zulu_ca_jdk
+from sods_packages.imported.nix_zunit import nix_zunit
+from sods_packages.imported.nix_zuo import nix_zuo
+from sods_packages.imported.nix_zuse import nix_zuse
+from sods_packages.imported.nix_zutty import nix_zutty
 from sods_packages.imported.nix_zvbi import nix_zvbi
+from sods_packages.imported.nix_zvm import nix_zvm
+from sods_packages.imported.nix_zwave_js_server import nix_zwave_js_server
+from sods_packages.imported.nix_zwave_js_ui import nix_zwave_js_ui
+from sods_packages.imported.nix_zx import nix_zx
 from sods_packages.imported.nix_zxcvbn import nix_zxcvbn
 from sods_packages.imported.nix_zxcvbn_c import nix_zxcvbn_c
 from sods_packages.imported.nix_zxcvbn_rs_py import nix_zxcvbn_rs_py
+from sods_packages.imported.nix_zxfer_unresholved import nix_zxfer_unresholved
+from sods_packages.imported.nix_zxing import nix_zxing
 from sods_packages.imported.nix_zxing_cpp import nix_zxing_cpp
 from sods_packages.imported.nix_zxing_cpp_1_4_0_unstable_2026_08_08 import nix_zxing_cpp_1_4_0_unstable_2026_08_08
+from sods_packages.imported.nix_zxpy import nix_zxpy
+from sods_packages.imported.nix_zxtune import nix_zxtune
 from sods_packages.imported.nix_zycore import nix_zycore
 from sods_packages.imported.nix_zydis import nix_zydis
 from sods_packages.imported.nix_zziplib import nix_zziplib
@@ -57871,6 +57885,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-wayland-extra', nix_python_wayland_extra),
   ('python-xlib', nix_python_xlib),
   ('python-yubico', nix_python_yubico),
+  ('python-zunclient', nix_python_zunclient),
   ('python3', nix_python3),
   ('python3-3.11.18', nix_python3_3_11_18),
   ('python3-3.12.16', nix_python3_3_12_16),
@@ -65846,14 +65861,27 @@ PACKAGES: Map[str, Package] = Map([
   ('zuban', nix_zuban),
   ('zug', nix_zug),
   ('zulip', nix_zulip),
+  ('zulip-term', nix_zulip_term),
   ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),
   ('zulu-ca-jdk', nix_zulu_ca_jdk),
+  ('zunit', nix_zunit),
+  ('zuo', nix_zuo),
+  ('zuse', nix_zuse),
+  ('zutty', nix_zutty),
   ('zvbi', nix_zvbi),
+  ('zvm', nix_zvm),
+  ('zwave-js-server', nix_zwave_js_server),
+  ('zwave-js-ui', nix_zwave_js_ui),
+  ('zx', nix_zx),
   ('zxcvbn', nix_zxcvbn),
   ('zxcvbn-c', nix_zxcvbn_c),
   ('zxcvbn-rs-py', nix_zxcvbn_rs_py),
+  ('zxfer-unresholved', nix_zxfer_unresholved),
+  ('zxing', nix_zxing),
   ('zxing-cpp', nix_zxing_cpp),
   ('zxing-cpp-1.4.0-unstable-2026-08-08', nix_zxing_cpp_1_4_0_unstable_2026_08_08),
+  ('zxpy', nix_zxpy),
+  ('zxtune', nix_zxtune),
   ('zycore', nix_zycore),
   ('zydis', nix_zydis),
   ('zziplib', nix_zziplib),
