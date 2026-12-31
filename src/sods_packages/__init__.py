@@ -23944,6 +23944,7 @@ from sods_packages.imported.nix_powercap import nix_powercap
 from sods_packages.imported.nix_powerdns_admin import nix_powerdns_admin
 from sods_packages.imported.nix_powerhub import nix_powerhub
 from sods_packages.imported.nix_powerjoular import nix_powerjoular
+from sods_packages.imported.nix_powerlevel10k import nix_powerlevel10k
 from sods_packages.imported.nix_powerline import nix_powerline
 from sods_packages.imported.nix_powerline_fonts import nix_powerline_fonts
 from sods_packages.imported.nix_powerline_go import nix_powerline_go
@@ -32871,6 +32872,29 @@ from sods_packages.imported.nix_zsh_abbr import nix_zsh_abbr
 from sods_packages.imported.nix_zsh_ai import nix_zsh_ai
 from sods_packages.imported.nix_zsh_artisan import nix_zsh_artisan
 from sods_packages.imported.nix_zsh_autocomplete import nix_zsh_autocomplete
+from sods_packages.imported.nix_zsh_autoenv import nix_zsh_autoenv
+from sods_packages.imported.nix_zsh_autopair import nix_zsh_autopair
+from sods_packages.imported.nix_zsh_autosuggestions import nix_zsh_autosuggestions
+from sods_packages.imported.nix_zsh_autosuggestions_abbreviations_strategy import nix_zsh_autosuggestions_abbreviations_strategy
+from sods_packages.imported.nix_zsh_bd import nix_zsh_bd
+from sods_packages.imported.nix_zsh_better_npm_completion import nix_zsh_better_npm_completion
+from sods_packages.imported.nix_zsh_command_time import nix_zsh_command_time
+from sods_packages.imported.nix_zsh_completion_sync import nix_zsh_completion_sync
+from sods_packages.imported.nix_zsh_completions import nix_zsh_completions
+from sods_packages.imported.nix_zsh_defer import nix_zsh_defer
+from sods_packages.imported.nix_zsh_edit import nix_zsh_edit
+from sods_packages.imported.nix_zsh_f_sy_h import nix_zsh_f_sy_h
+from sods_packages.imported.nix_zsh_fast_syntax_highlighting import nix_zsh_fast_syntax_highlighting
+from sods_packages.imported.nix_zsh_forgit import nix_zsh_forgit
+from sods_packages.imported.nix_zsh_fzf_history_search import nix_zsh_fzf_history_search
+from sods_packages.imported.nix_zsh_fzf_tab import nix_zsh_fzf_tab
+from sods_packages.imported.nix_zsh_histdb import nix_zsh_histdb
+from sods_packages.imported.nix_zsh_history_search_multi_word import nix_zsh_history_search_multi_word
+from sods_packages.imported.nix_zsh_history_substring_search import nix_zsh_history_substring_search
+from sods_packages.imported.nix_zsh_history_to_fish import nix_zsh_history_to_fish
+from sods_packages.imported.nix_zsh_navigation_tools import nix_zsh_navigation_tools
+from sods_packages.imported.nix_zsh_nix_shell import nix_zsh_nix_shell
+from sods_packages.imported.nix_zsh_patina import nix_zsh_patina
 from sods_packages.imported.nix_zstandard import nix_zstandard
 from sods_packages.imported.nix_zug import nix_zug
 from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
@@ -56825,6 +56849,7 @@ PACKAGES: Map[str, Package] = Map([
   ('powerdns-admin', nix_powerdns_admin),
   ('powerhub', nix_powerhub),
   ('powerjoular', nix_powerjoular),
+  ('powerlevel10k', nix_powerlevel10k),
   ('powerline', nix_powerline),
   ('powerline-fonts', nix_powerline_fonts),
   ('powerline-go', nix_powerline_go),
@@ -65752,6 +65777,29 @@ PACKAGES: Map[str, Package] = Map([
   ('zsh-ai', nix_zsh_ai),
   ('zsh-artisan', nix_zsh_artisan),
   ('zsh-autocomplete', nix_zsh_autocomplete),
+  ('zsh-autoenv', nix_zsh_autoenv),
+  ('zsh-autopair', nix_zsh_autopair),
+  ('zsh-autosuggestions', nix_zsh_autosuggestions),
+  ('zsh-autosuggestions-abbreviations-strategy', nix_zsh_autosuggestions_abbreviations_strategy),
+  ('zsh-bd', nix_zsh_bd),
+  ('zsh-better-npm-completion', nix_zsh_better_npm_completion),
+  ('zsh-command-time', nix_zsh_command_time),
+  ('zsh-completion-sync', nix_zsh_completion_sync),
+  ('zsh-completions', nix_zsh_completions),
+  ('zsh-defer', nix_zsh_defer),
+  ('zsh-edit', nix_zsh_edit),
+  ('zsh-f-sy-h', nix_zsh_f_sy_h),
+  ('zsh-fast-syntax-highlighting', nix_zsh_fast_syntax_highlighting),
+  ('zsh-forgit', nix_zsh_forgit),
+  ('zsh-fzf-history-search', nix_zsh_fzf_history_search),
+  ('zsh-fzf-tab', nix_zsh_fzf_tab),
+  ('zsh-histdb', nix_zsh_histdb),
+  ('zsh-history-search-multi-word', nix_zsh_history_search_multi_word),
+  ('zsh-history-substring-search', nix_zsh_history_substring_search),
+  ('zsh-history-to-fish', nix_zsh_history_to_fish),
+  ('zsh-navigation-tools', nix_zsh_navigation_tools),
+  ('zsh-nix-shell', nix_zsh_nix_shell),
+  ('zsh-patina', nix_zsh_patina),
   ('zstandard', nix_zstandard),
   ('zug', nix_zug),
   ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),

@@ -146949,6 +146949,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_powerjoular"
   },
+  "powerlevel10k": {
+    "attr": "zsh-powerlevel10k",
+    "module": "nix_powerlevel10k",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerlevel10k"
+  },
   "powerline": {
     "attr": "powerline",
     "module": "nix_powerline",
@@ -201919,6 +201925,144 @@
     "module": "nix_zsh_autocomplete",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zsh_autocomplete"
+  },
+  "zsh-autoenv": {
+    "attr": "zsh-autoenv",
+    "module": "nix_zsh_autoenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_autoenv"
+  },
+  "zsh-autopair": {
+    "attr": "zsh-autopair",
+    "module": "nix_zsh_autopair",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_autopair"
+  },
+  "zsh-autosuggestions": {
+    "attr": "zsh-autosuggestions",
+    "module": "nix_zsh_autosuggestions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_autosuggestions"
+  },
+  "zsh-autosuggestions-abbreviations-strategy": {
+    "attr": "zsh-autosuggestions-abbreviations-strategy",
+    "module": "nix_zsh_autosuggestions_abbreviations_strategy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_autosuggestions_abbreviations_strategy"
+  },
+  "zsh-bd": {
+    "attr": "zsh-bd",
+    "module": "nix_zsh_bd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_bd"
+  },
+  "zsh-better-npm-completion": {
+    "attr": "zsh-better-npm-completion",
+    "module": "nix_zsh_better_npm_completion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_better_npm_completion"
+  },
+  "zsh-command-time": {
+    "attr": "zsh-command-time",
+    "module": "nix_zsh_command_time",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_command_time"
+  },
+  "zsh-completion-sync": {
+    "attr": "zsh-completion-sync",
+    "module": "nix_zsh_completion_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_completion_sync"
+  },
+  "zsh-completions": {
+    "attr": "zsh-completions",
+    "module": "nix_zsh_completions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_completions"
+  },
+  "zsh-defer": {
+    "attr": "zsh-defer",
+    "module": "nix_zsh_defer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_defer"
+  },
+  "zsh-edit": {
+    "attr": "zsh-edit",
+    "module": "nix_zsh_edit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_edit"
+  },
+  "zsh-f-sy-h": {
+    "attr": "zsh-f-sy-h",
+    "module": "nix_zsh_f_sy_h",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_f_sy_h"
+  },
+  "zsh-fast-syntax-highlighting": {
+    "attr": "zsh-fast-syntax-highlighting",
+    "module": "nix_zsh_fast_syntax_highlighting",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_fast_syntax_highlighting"
+  },
+  "zsh-forgit": {
+    "attr": "zsh-forgit",
+    "module": "nix_zsh_forgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_forgit"
+  },
+  "zsh-fzf-history-search": {
+    "attr": "zsh-fzf-history-search",
+    "module": "nix_zsh_fzf_history_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_fzf_history_search"
+  },
+  "zsh-fzf-tab": {
+    "attr": "zsh-fzf-tab",
+    "module": "nix_zsh_fzf_tab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_fzf_tab"
+  },
+  "zsh-histdb": {
+    "attr": "zsh-histdb",
+    "module": "nix_zsh_histdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_histdb"
+  },
+  "zsh-history-search-multi-word": {
+    "attr": "zsh-history-search-multi-word",
+    "module": "nix_zsh_history_search_multi_word",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_history_search_multi_word"
+  },
+  "zsh-history-substring-search": {
+    "attr": "zsh-history-substring-search",
+    "module": "nix_zsh_history_substring_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_history_substring_search"
+  },
+  "zsh-history-to-fish": {
+    "attr": "zsh-history-to-fish",
+    "module": "nix_zsh_history_to_fish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_history_to_fish"
+  },
+  "zsh-navigation-tools": {
+    "attr": "zsh-navigation-tools",
+    "module": "nix_zsh_navigation_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_navigation_tools"
+  },
+  "zsh-nix-shell": {
+    "attr": "zsh-nix-shell",
+    "module": "nix_zsh_nix_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_nix_shell"
+  },
+  "zsh-patina": {
+    "attr": "zsh-patina",
+    "module": "nix_zsh_patina",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zsh_patina"
   },
   "zstandard": {
     "attr": "dependency:/nix/store/1k50704jw1gd4vzwhzk8w4bqf3d1c3n2-python3.14-zstandard-0.25.0.drv",
