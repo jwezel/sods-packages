@@ -8046,6 +8046,7 @@ from sods_packages.imported.nix_caribou import nix_caribou
 from sods_packages.imported.nix_cariddi import nix_cariddi
 from sods_packages.imported.nix_carl import nix_carl
 from sods_packages.imported.nix_carla import nix_carla
+from sods_packages.imported.nix_carla_unstable_2024_04_26 import nix_carla_unstable_2024_04_26
 from sods_packages.imported.nix_carlito import nix_carlito
 from sods_packages.imported.nix_caroline import nix_caroline
 from sods_packages.imported.nix_carps_cups import nix_carps_cups
@@ -32847,8 +32848,29 @@ from sods_packages.imported.nix_zotero import nix_zotero
 from sods_packages.imported.nix_zotero_translation_server import nix_zotero_translation_server
 from sods_packages.imported.nix_zoxide import nix_zoxide
 from sods_packages.imported.nix_zpaq import nix_zpaq
+from sods_packages.imported.nix_zpaqd import nix_zpaqd
+from sods_packages.imported.nix_zpaqfranz import nix_zpaqfranz
+from sods_packages.imported.nix_zplug import nix_zplug
+from sods_packages.imported.nix_zpool_auto_expand_partitions import nix_zpool_auto_expand_partitions
+from sods_packages.imported.nix_zpool_iostat_viz import nix_zpool_iostat_viz
 from sods_packages.imported.nix_zpp import nix_zpp
+from sods_packages.imported.nix_zprint import nix_zprint
+from sods_packages.imported.nix_zps import nix_zps
+from sods_packages.imported.nix_zram_generator import nix_zram_generator
+from sods_packages.imported.nix_zrc import nix_zrc
+from sods_packages.imported.nix_zrepl import nix_zrepl
+from sods_packages.imported.nix_zrok import nix_zrok
+from sods_packages.imported.nix_zrythm import nix_zrythm
+from sods_packages.imported.nix_zs import nix_zs
+from sods_packages.imported.nix_zs_apc_spdu_ctl import nix_zs_apc_spdu_ctl
+from sods_packages.imported.nix_zs_wait4host import nix_zs_wait4host
+from sods_packages.imported.nix_zsa_udev_rules import nix_zsa_udev_rules
+from sods_packages.imported.nix_zscaler_cacert import nix_zscaler_cacert
 from sods_packages.imported.nix_zsh import nix_zsh
+from sods_packages.imported.nix_zsh_abbr import nix_zsh_abbr
+from sods_packages.imported.nix_zsh_ai import nix_zsh_ai
+from sods_packages.imported.nix_zsh_artisan import nix_zsh_artisan
+from sods_packages.imported.nix_zsh_autocomplete import nix_zsh_autocomplete
 from sods_packages.imported.nix_zstandard import nix_zstandard
 from sods_packages.imported.nix_zug import nix_zug
 from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
@@ -40905,6 +40927,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cariddi', nix_cariddi),
   ('carl', nix_carl),
   ('carla', nix_carla),
+  ('carla-unstable-2024-04-26', nix_carla_unstable_2024_04_26),
   ('carlito', nix_carlito),
   ('caroline', nix_caroline),
   ('carps-cups', nix_carps_cups),
@@ -65706,8 +65729,29 @@ PACKAGES: Map[str, Package] = Map([
   ('zotero-translation-server', nix_zotero_translation_server),
   ('zoxide', nix_zoxide),
   ('zpaq', nix_zpaq),
+  ('zpaqd', nix_zpaqd),
+  ('zpaqfranz', nix_zpaqfranz),
+  ('zplug', nix_zplug),
+  ('zpool-auto-expand-partitions', nix_zpool_auto_expand_partitions),
+  ('zpool-iostat-viz', nix_zpool_iostat_viz),
   ('zpp', nix_zpp),
+  ('zprint', nix_zprint),
+  ('zps', nix_zps),
+  ('zram-generator', nix_zram_generator),
+  ('zrc', nix_zrc),
+  ('zrepl', nix_zrepl),
+  ('zrok', nix_zrok),
+  ('zrythm', nix_zrythm),
+  ('zs', nix_zs),
+  ('zs-apc-spdu-ctl', nix_zs_apc_spdu_ctl),
+  ('zs-wait4host', nix_zs_wait4host),
+  ('zsa-udev-rules', nix_zsa_udev_rules),
+  ('zscaler-cacert', nix_zscaler_cacert),
   ('zsh', nix_zsh),
+  ('zsh-abbr', nix_zsh_abbr),
+  ('zsh-ai', nix_zsh_ai),
+  ('zsh-artisan', nix_zsh_artisan),
+  ('zsh-autocomplete', nix_zsh_autocomplete),
   ('zstandard', nix_zstandard),
   ('zug', nix_zug),
   ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),
