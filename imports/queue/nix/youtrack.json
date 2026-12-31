@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "youtrack",
   "error": "youtrack: missing source metadata",
+  "last_triage_at": "2026-12-31T04:41:13Z",
+  "last_triage_error": "youtrack 2026.2.19656 is a source-less binary Docker image recipe: its Nixpkgs src is dockerTools.exportImage over dockerTools.pullImage of jetbrains/youtrack (tag 2026.2.19656, digest sha256:0cf928db7fc51b096a9757a369b0cd0b01b90920bed833cd67cab1865eac9b2f, ~2 GB amd64 image). The upstream standalone tarball URL returns HTTP 404, and SODS has no dockerTools/pullImage build system or registry-auth fetcher to obtain the image, so no real fetchable origin URL/hash exists to write a compact manual package.",
   "metadata": {
     "attr": "youtrack",
     "availableOnHost": true,
@@ -55,5 +58,5 @@
     "version": "2026.2.19656"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
