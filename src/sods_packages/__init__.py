@@ -9558,6 +9558,7 @@ from sods_packages.imported.nix_cuda_compat import nix_cuda_compat
 from sods_packages.imported.nix_cuda_crt import nix_cuda_crt
 from sods_packages.imported.nix_cuda_cudart import nix_cuda_cudart
 from sods_packages.imported.nix_cuda_nvcc import nix_cuda_nvcc
+from sods_packages.imported.nix_cuda_nvrtc import nix_cuda_nvrtc
 from sods_packages.imported.nix_cudatext import nix_cudatext
 from sods_packages.imported.nix_cudd import nix_cudd
 from sods_packages.imported.nix_cue import nix_cue
@@ -32098,6 +32099,30 @@ from sods_packages.imported.nix_xmountains import nix_xmountains
 from sods_packages.imported.nix_xmousepasteblock import nix_xmousepasteblock
 from sods_packages.imported.nix_xmp import nix_xmp
 from sods_packages.imported.nix_xmpp_dns import nix_xmpp_dns
+from sods_packages.imported.nix_xmppc import nix_xmppc
+from sods_packages.imported.nix_xmrig import nix_xmrig
+from sods_packages.imported.nix_xmrig_cuda import nix_xmrig_cuda
+from sods_packages.imported.nix_xmrig_cuda_mo import nix_xmrig_cuda_mo
+from sods_packages.imported.nix_xmrig_mo import nix_xmrig_mo
+from sods_packages.imported.nix_xmrig_proxy import nix_xmrig_proxy
+from sods_packages.imported.nix_xnbd import nix_xnbd
+from sods_packages.imported.nix_xnconvert import nix_xnconvert
+from sods_packages.imported.nix_xnec2c import nix_xnec2c
+from sods_packages.imported.nix_xnee import nix_xnee
+from sods_packages.imported.nix_xnldorker import nix_xnldorker
+from sods_packages.imported.nix_xnlinkfinder import nix_xnlinkfinder
+from sods_packages.imported.nix_xnotify import nix_xnotify
+from sods_packages.imported.nix_xnviewmp import nix_xnviewmp
+from sods_packages.imported.nix_xob import nix_xob
+from sods_packages.imported.nix_xone_dongle_firmware import nix_xone_dongle_firmware
+from sods_packages.imported.nix_xonotic_0_8_6_data import nix_xonotic_0_8_6_data
+from sods_packages.imported.nix_xonotic_dedicated import nix_xonotic_dedicated
+from sods_packages.imported.nix_xonotic_dedicated_unwrapped import nix_xonotic_dedicated_unwrapped
+from sods_packages.imported.nix_xonotic_glx import nix_xonotic_glx
+from sods_packages.imported.nix_xonotic_glx_unwrapped import nix_xonotic_glx_unwrapped
+from sods_packages.imported.nix_xonotic_sdl import nix_xonotic_sdl
+from sods_packages.imported.nix_xonotic_sdl_unwrapped import nix_xonotic_sdl_unwrapped
+from sods_packages.imported.nix_xonsh import nix_xonsh
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xplanet import nix_xplanet
@@ -41864,6 +41889,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cuda_crt', nix_cuda_crt),
   ('cuda_cudart', nix_cuda_cudart),
   ('cuda_nvcc', nix_cuda_nvcc),
+  ('cuda_nvrtc', nix_cuda_nvrtc),
   ('cudatext', nix_cudatext),
   ('cudd', nix_cudd),
   ('cue', nix_cue),
@@ -64404,6 +64430,30 @@ PACKAGES: Map[str, Package] = Map([
   ('xmousepasteblock', nix_xmousepasteblock),
   ('xmp', nix_xmp),
   ('xmpp-dns', nix_xmpp_dns),
+  ('xmppc', nix_xmppc),
+  ('xmrig', nix_xmrig),
+  ('xmrig-cuda', nix_xmrig_cuda),
+  ('xmrig-cuda-mo', nix_xmrig_cuda_mo),
+  ('xmrig-mo', nix_xmrig_mo),
+  ('xmrig-proxy', nix_xmrig_proxy),
+  ('xnbd', nix_xnbd),
+  ('xnconvert', nix_xnconvert),
+  ('xnec2c', nix_xnec2c),
+  ('xnee', nix_xnee),
+  ('xnldorker', nix_xnldorker),
+  ('xnlinkfinder', nix_xnlinkfinder),
+  ('xnotify', nix_xnotify),
+  ('xnviewmp', nix_xnviewmp),
+  ('xob', nix_xob),
+  ('xone-dongle-firmware', nix_xone_dongle_firmware),
+  ('xonotic-0.8.6-data', nix_xonotic_0_8_6_data),
+  ('xonotic-dedicated', nix_xonotic_dedicated),
+  ('xonotic-dedicated-unwrapped', nix_xonotic_dedicated_unwrapped),
+  ('xonotic-glx', nix_xonotic_glx),
+  ('xonotic-glx-unwrapped', nix_xonotic_glx_unwrapped),
+  ('xonotic-sdl', nix_xonotic_sdl),
+  ('xonotic-sdl-unwrapped', nix_xonotic_sdl_unwrapped),
+  ('xonsh', nix_xonsh),
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xplanet', nix_xplanet),

@@ -57971,6 +57971,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cuda_nvcc"
   },
+  "cuda_nvrtc": {
+    "attr": "dependency:/nix/store/25k7dq549fn5qydk71f1w53y9635yi31-cuda13.5-cuda_nvrtc-13.5.79.drv",
+    "module": "nix_cuda_nvrtc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cuda_nvrtc"
+  },
   "cudatext": {
     "aliases": [
       "cudatext-gtk",
@@ -197162,6 +197168,150 @@
     "module": "nix_xmpp_dns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xmpp_dns"
+  },
+  "xmppc": {
+    "attr": "xmppc",
+    "module": "nix_xmppc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmppc"
+  },
+  "xmrig": {
+    "attr": "xmrig",
+    "module": "nix_xmrig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmrig"
+  },
+  "xmrig-cuda": {
+    "attr": "xmrig-cuda",
+    "module": "nix_xmrig_cuda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmrig_cuda"
+  },
+  "xmrig-cuda-mo": {
+    "attr": "xmrig-cuda-mo",
+    "module": "nix_xmrig_cuda_mo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmrig_cuda_mo"
+  },
+  "xmrig-mo": {
+    "attr": "xmrig-mo",
+    "module": "nix_xmrig_mo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmrig_mo"
+  },
+  "xmrig-proxy": {
+    "attr": "xmrig-proxy",
+    "module": "nix_xmrig_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmrig_proxy"
+  },
+  "xnbd": {
+    "attr": "xnbd",
+    "module": "nix_xnbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnbd"
+  },
+  "xnconvert": {
+    "attr": "xnconvert",
+    "module": "nix_xnconvert",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnconvert"
+  },
+  "xnec2c": {
+    "attr": "xnec2c",
+    "module": "nix_xnec2c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnec2c"
+  },
+  "xnee": {
+    "attr": "xnee",
+    "module": "nix_xnee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnee"
+  },
+  "xnldorker": {
+    "attr": "xnldorker",
+    "module": "nix_xnldorker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnldorker"
+  },
+  "xnlinkfinder": {
+    "attr": "xnlinkfinder",
+    "module": "nix_xnlinkfinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnlinkfinder"
+  },
+  "xnotify": {
+    "attr": "xnotify",
+    "module": "nix_xnotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnotify"
+  },
+  "xnviewmp": {
+    "attr": "xnviewmp",
+    "module": "nix_xnviewmp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xnviewmp"
+  },
+  "xob": {
+    "attr": "xob",
+    "module": "nix_xob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xob"
+  },
+  "xone-dongle-firmware": {
+    "attr": "xone-dongle-firmware",
+    "module": "nix_xone_dongle_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xone_dongle_firmware"
+  },
+  "xonotic-0.8.6-data": {
+    "attr": "xonotic-data",
+    "module": "nix_xonotic_0_8_6_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_0_8_6_data"
+  },
+  "xonotic-dedicated": {
+    "attr": "xonotic-dedicated",
+    "module": "nix_xonotic_dedicated",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_dedicated"
+  },
+  "xonotic-dedicated-unwrapped": {
+    "attr": "xonotic-dedicated-unwrapped",
+    "module": "nix_xonotic_dedicated_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_dedicated_unwrapped"
+  },
+  "xonotic-glx": {
+    "attr": "xonotic-glx",
+    "module": "nix_xonotic_glx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_glx"
+  },
+  "xonotic-glx-unwrapped": {
+    "attr": "xonotic-glx-unwrapped",
+    "module": "nix_xonotic_glx_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_glx_unwrapped"
+  },
+  "xonotic-sdl": {
+    "attr": "xonotic-sdl",
+    "module": "nix_xonotic_sdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_sdl"
+  },
+  "xonotic-sdl-unwrapped": {
+    "attr": "xonotic-sdl-unwrapped",
+    "module": "nix_xonotic_sdl_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonotic_sdl_unwrapped"
+  },
+  "xonsh": {
+    "attr": "xonsh",
+    "module": "nix_xonsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xonsh"
   },
   "xorg-server": {
     "attr": "dependency:/nix/store/2n5c4125f3k0fpxjb2wckwm4qinhz2qi-xorg-server-21.1.25.drv",
