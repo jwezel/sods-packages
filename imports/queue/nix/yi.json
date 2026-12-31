@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "yi",
   "error": "yi-custom: missing source metadata",
+  "last_triage_at": "2026-12-31T03:46:46Z",
+  "last_triage_error": "yi resolves to the source-less yi-custom wrapper (pkgs/by-name/yi/yi/package.nix) that only wraps haskellPackages.yi in buildCommand with dontUnpack = true; the importer retry still reports missing source metadata and building the actual Yi editor from Hackage requires the Haskell/GHC toolchain (no source for the wrapper itself).",
   "metadata": {
     "attr": "yi-custom",
     "availableOnHost": true,
@@ -213,5 +216,5 @@
     "version": "0.19.3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
