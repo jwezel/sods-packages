@@ -20,7 +20,8 @@ nix_spideroak = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Secure online backup and synchronization',
   home_page='https://spideroak.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

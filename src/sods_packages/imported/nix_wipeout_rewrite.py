@@ -28,7 +28,8 @@ nix_wipeout_rewrite = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Re-implementation of the 1995 PSX game wipEout',
   home_page='https://github.com/phoboslab/wipeout-rewrite',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

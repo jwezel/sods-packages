@@ -25,7 +25,8 @@ nix_bink_player = package(
     nix_p7zip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Play videos in the Bink format',
   home_page='https://www.radgametools.com/bnkmain.htm',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

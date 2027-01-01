@@ -22,7 +22,8 @@ nix_evolis_card_printer = package(
     nix_cups,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Evolis printer drivers, for Pebble, Badgy, Dualys, Primacy, Quantum, Securion, Tattoo, Tatoo2 and Zenus card printers',
   home_page='https://myplace.evolis.com/s/product/pebble-4/01t5p00000CXScZAAX?language=en_US&tabset-100fe=2',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

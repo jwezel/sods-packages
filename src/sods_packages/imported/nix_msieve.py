@@ -26,7 +26,8 @@ nix_msieve = package(
     nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='C library implementing a suite of algorithms to factor large integers',
   home_page='http://msieve.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

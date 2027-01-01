@@ -17,7 +17,8 @@ nix_cargo_toml_lint = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple linter for Cargo.toml manifests',
   home_page='https://github.com/fuellabs/cargo-toml-lint',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

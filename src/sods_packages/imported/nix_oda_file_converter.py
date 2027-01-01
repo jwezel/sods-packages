@@ -22,7 +22,8 @@ nix_oda_file_converter = package(
     nix_qtbase_6_12_1,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='For converting between different versions of .dwg and .dxf',
   home_page='https://www.opendesign.com/guestfiles/oda_file_converter',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

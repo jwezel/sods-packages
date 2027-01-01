@@ -19,7 +19,8 @@ nix_anytype_heart = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Shared library for Anytype clients',
   home_page='https://anytype.io/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

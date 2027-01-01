@@ -16,7 +16,8 @@ nix_volanta = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Easy-to-use smart flight tracker that integrates all your flight data across all major flightsims',
   home_page='https://volanta.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

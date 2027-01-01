@@ -20,7 +20,8 @@ nix_colemak_dh = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Colemak mod for more comfortable typing',
   home_page='https://colemakmods.github.io/mod-dh',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

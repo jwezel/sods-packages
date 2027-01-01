@@ -24,7 +24,8 @@ nix_cups_brother_hll3230cdw = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother HL-L3230CDW printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

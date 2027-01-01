@@ -30,7 +30,8 @@ nix_cider_2 = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Powerful music player that allows you listen to your favorite tracks with style',
   home_page='https://cider.sh',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -46,7 +46,8 @@ nix_binaryninja_free = package(
     nix_fontconfig,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Interactive decompiler, disassembler, debugger',
   home_page='https://binary.ninja/',
-  license='',
+  license='LicenseRef-nixos-binary-ninja',
 )

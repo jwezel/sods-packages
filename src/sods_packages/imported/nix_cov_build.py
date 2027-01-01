@@ -32,7 +32,8 @@ nix_cov_build = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Coverity Scan build tools',
   home_page='https://scan.coverity.com',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

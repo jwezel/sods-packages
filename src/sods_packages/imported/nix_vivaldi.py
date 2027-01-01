@@ -238,7 +238,8 @@ nix_vivaldi = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Browser for our Friends, powerful and personal',
   home_page='https://vivaldi.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

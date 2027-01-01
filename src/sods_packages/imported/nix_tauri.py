@@ -23,7 +23,8 @@ nix_tauri = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Build smaller, faster, and more secure desktop applications with a web frontend',
   home_page='https://tauri.app/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

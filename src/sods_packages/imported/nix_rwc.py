@@ -18,7 +18,8 @@ nix_rwc = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Report when files are changed',
   home_page='https://github.com/leahneukirchen/rwc',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

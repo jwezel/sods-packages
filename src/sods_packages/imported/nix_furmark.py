@@ -24,7 +24,8 @@ nix_furmark = package(
     nix_p7zip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='OpenGL and Vulkan Benchmark and Stress Test',
   home_page='https://www.geeks3d.com/furmark/v2/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

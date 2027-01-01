@@ -33,7 +33,8 @@ nix_legends_of_equestria = package(
     nix_cairo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free-to-play MMORPG',
   home_page='https://www.legendsofequestria.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

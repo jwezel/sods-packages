@@ -17,7 +17,8 @@ nix_helvetica_neue_lt_std = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Helvetica Neue LT Std font',
   home_page='https://web.archive.org/web/20190926040940/http://www.ephifonts.com/free-helvetica-font-helvetica-neue-lt-std.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

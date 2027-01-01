@@ -104,7 +104,8 @@ nix_wemeet = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tencent Video Conferencing',
   home_page='https://wemeet.qq.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

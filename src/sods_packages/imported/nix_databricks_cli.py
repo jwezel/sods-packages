@@ -23,7 +23,8 @@ nix_databricks_cli = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Databricks CLI',
   home_page='https://github.com/databricks/cli',
-  license='',
+  license='LicenseRef-nixos-databricks',
 )

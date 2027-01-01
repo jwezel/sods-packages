@@ -16,7 +16,8 @@ nix_everdo = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform GTD app with focus on privacy',
   home_page='https://everdo.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

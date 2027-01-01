@@ -17,7 +17,8 @@ nix_cargo_guppy = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line frontend for guppy',
   home_page='https://github.com/guppy-rs/guppy/tree/main/cargo-guppy',
-  license='',
+  license='MIT OR Apache-2.0',
 )

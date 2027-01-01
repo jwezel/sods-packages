@@ -72,7 +72,8 @@ nix_debian_devscripts = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Debian package maintenance scripts',
   home_page='https://salsa.debian.org/debian/devscripts',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -22,7 +22,8 @@ nix_copilot_language_server = package(
     nix_nodejs_slim,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Use GitHub Copilot with any editor or IDE via the Language Server Protocol',
   home_page='https://github.com/features/copilot',
-  license='',
+  license='LicenseRef-nixos-GitHub-Copilot-License',
 )

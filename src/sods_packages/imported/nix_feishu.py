@@ -44,7 +44,8 @@ nix_feishu = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one collaboration suite',
   home_page='https://www.feishu.cn/en/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

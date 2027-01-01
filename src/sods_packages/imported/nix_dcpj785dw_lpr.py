@@ -28,7 +28,8 @@ nix_dcpj785dw_lpr = package(
     gawk,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother dcpj785dw printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

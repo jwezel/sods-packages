@@ -240,7 +240,8 @@ nix_vrcvideocacher = package(
     nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cache VRChat videos locally and fix YouTube videos that fail to load',
   home_page='https://github.com/EllyVR/VRCVideoCacher',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

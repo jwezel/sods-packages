@@ -24,7 +24,8 @@ nix_ngrep = package(
     nix_libpcap,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Network packet analyzer',
   home_page='https://github.com/jpr5/ngrep/',
-  license='',
+  license='ngrep AND BSD-3-Clause',
 )

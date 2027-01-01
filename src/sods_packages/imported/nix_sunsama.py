@@ -16,7 +16,8 @@ nix_sunsama = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Digital daily planner that helps you feel calm and stay focused',
   home_page='https://sunsama.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

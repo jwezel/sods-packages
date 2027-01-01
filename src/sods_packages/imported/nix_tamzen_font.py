@@ -21,7 +21,8 @@ nix_tamzen_font = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Bitmapped programming font based on Tamsyn',
   home_page='https://github.com/sunaku/tamzen-font',
-  license='',
+  license='LicenseRef-nixos-free',
 )

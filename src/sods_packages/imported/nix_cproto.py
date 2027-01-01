@@ -22,7 +22,8 @@ nix_cproto = package(
     bison,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to generate C function prototypes from C source code',
   home_page='https://invisible-island.net/cproto/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -16,7 +16,8 @@ nix_par = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Paragraph reflow for email',
   home_page='http://www.nicemice.net/par/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

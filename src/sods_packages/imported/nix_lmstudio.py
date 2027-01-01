@@ -16,7 +16,8 @@ nix_lmstudio = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='LM Studio is an easy to use desktop app for experimenting with local and open-source Large Language Models (LLMs)',
   home_page='https://lmstudio.ai/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

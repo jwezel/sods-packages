@@ -25,7 +25,8 @@ nix_font_bh_lucidatypewriter_75dpi = package(
     nix_font_util,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Lucida Sans Typewriter 75dpi pcf fonts',
   home_page='https://gitlab.freedesktop.org/xorg/font/bh-lucidatypewriter-75dpi',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

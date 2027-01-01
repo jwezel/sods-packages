@@ -18,7 +18,8 @@ nix_ncompress = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fast, simple LZW file compressor',
   home_page='https://vapier.github.io/ncompress/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

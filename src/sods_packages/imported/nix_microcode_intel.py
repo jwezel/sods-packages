@@ -22,7 +22,8 @@ nix_microcode_intel = package(
     nix_libarchive,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Microcode for Intel processors',
   home_page='https://www.intel.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

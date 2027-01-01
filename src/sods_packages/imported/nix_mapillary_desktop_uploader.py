@@ -16,7 +16,8 @@ nix_mapillary_desktop_uploader = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Upload imagery to the Mapillary platform',
   home_page='https://www.mapillary.com/desktop-uploader',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

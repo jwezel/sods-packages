@@ -17,7 +17,8 @@ nix_cargo_sort = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to check that your Cargo.toml dependencies are sorted alphabetically',
   home_page='https://github.com/devinr528/cargo-sort',
-  license='',
+  license='MIT OR Apache-2.0',
 )

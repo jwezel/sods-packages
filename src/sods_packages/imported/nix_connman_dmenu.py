@@ -24,7 +24,8 @@ nix_connman_dmenu = package(
     nix_dmenu,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Dmenu wrapper for connmann',
   home_page='https://github.com/march-linux/connman_dmenu',
-  license='',
+  license='LicenseRef-nixos-free',
 )

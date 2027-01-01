@@ -19,7 +19,8 @@ nix_b43_firmware = package(
     nix_b43_fwcutter,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Firmware for cards supported by the b43 kernel module',
   home_page='https://wireless.wiki.kernel.org/en/users/drivers/b43',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

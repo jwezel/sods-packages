@@ -17,7 +17,8 @@ nix_sea_orm_cli = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line utility for SeaORM',
   home_page='https://www.sea-ql.org/SeaORM',
-  license='',
+  license='MIT OR Apache-2.0',
 )

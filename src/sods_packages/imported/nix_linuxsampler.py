@@ -40,7 +40,8 @@ nix_linuxsampler = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sampler backend',
   home_page='http://www.linuxsampler.org',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

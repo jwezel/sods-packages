@@ -16,7 +16,8 @@ nix_quake3_pointrelease = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Quake 3 Arena point release',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

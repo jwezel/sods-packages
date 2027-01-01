@@ -45,7 +45,8 @@ nix_bitcomet = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='BitTorrent download client',
   home_page='https://www.bitcomet.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -74,7 +74,8 @@ nix_tonelib_metal = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ToneLib Metal – Guitar amp simulator targeted at metal players',
   home_page='https://tonelib.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

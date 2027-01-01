@@ -22,7 +22,8 @@ nix_gprojector = package(
     nix_openjdk,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='G.Projector transforms an input map image into any of about 200 global and regional map projections',
   home_page='https://www.giss.nasa.gov/tools/gprojector/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

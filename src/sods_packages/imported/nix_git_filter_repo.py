@@ -17,7 +17,8 @@ nix_git_filter_repo = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Quickly rewrite git repository history',
   home_page='https://github.com/newren/git-filter-repo',
-  license='',
+  license='MIT OR GPL-2.0-or-later',
 )

@@ -160,7 +160,8 @@ nix_snes9x_gtk = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Super Nintendo Entertainment System (SNES) emulator, GTK version',
   home_page='https://www.snes9x.com',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

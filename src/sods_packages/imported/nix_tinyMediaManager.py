@@ -150,7 +150,8 @@ nix_tinyMediaManager = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Media management tool',
   home_page='https://www.tinymediamanager.org/',
-  license='',
+  license='Apache-2.0 AND LicenseRef-nixos-unfree',
 )

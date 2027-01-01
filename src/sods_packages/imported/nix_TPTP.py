@@ -29,7 +29,8 @@ nix_TPTP = package(
     nix_swi_prolog,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Thousands of problems for theorem provers and tools',
   home_page='https://tptp.org/TPTP/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

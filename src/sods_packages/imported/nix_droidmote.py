@@ -17,7 +17,8 @@ nix_droidmote = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Control your computer from your couch',
   home_page='https://www.videomap.it/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

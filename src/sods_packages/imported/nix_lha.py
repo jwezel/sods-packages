@@ -18,7 +18,8 @@ nix_lha = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Archiver and compressor using the LZSS and Huffman encoding compression algorithms',
   home_page='https://github.com/jca02266/lha',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

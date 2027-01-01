@@ -16,7 +16,8 @@ nix_ocis_5_bin = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ownCloud Infinite Scale Stack',
   home_page='https://owncloud.dev/ocis/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

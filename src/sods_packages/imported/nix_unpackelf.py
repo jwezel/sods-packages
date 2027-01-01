@@ -18,7 +18,8 @@ nix_unpackelf = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to unpack Sony ELF kernel format image variants',
   home_page='https://github.com/osm0sis/unpackelf',
-  license='',
+  license='LicenseRef-nixos-free',
 )

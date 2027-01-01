@@ -16,7 +16,8 @@ nix_dbvisualizer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Universal database tool',
   home_page='https://www.dbvis.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

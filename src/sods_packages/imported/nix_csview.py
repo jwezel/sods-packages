@@ -17,7 +17,8 @@ nix_csview = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='High performance csv viewer with cjk/emoji support',
   home_page='https://github.com/wfxr/csview',
-  license='',
+  license='MIT OR Apache-2.0',
 )

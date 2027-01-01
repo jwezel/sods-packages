@@ -17,7 +17,8 @@ nix_sofka = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Kubernetes TUI, reimagined in Rust',
   home_page='https://github.com/nklmilojevic/sofka',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -17,7 +17,8 @@ nix_jellyfin_mpv_shim = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Allows casting of videos to MPV via the jellyfin mobile and web app',
   home_page='https://github.com/jellyfin/jellyfin-mpv-shim',
-  license='',
+  license='GPL-3.0-or-later AND MIT AND LGPL-3.0-or-later AND Unlicense',
 )

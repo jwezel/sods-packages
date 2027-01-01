@@ -31,7 +31,8 @@ nix_EZminc = package(
     nix_bicpl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of Perl and shell scripts for processing MINC files',
   home_page='https://github.com/BIC-MNI/EZminc',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -170,7 +170,8 @@ nix_windterm = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Professional cross-platform SSH/Sftp/Shell/Telnet/Serial terminal',
   home_page='https://github.com/kingToolbox/WindTerm',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -34,7 +34,8 @@ nix_cnijfilter2 = package(
     nix_libxml2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Canon InkJet printer drivers for many Pixma series printers',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

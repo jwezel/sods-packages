@@ -22,7 +22,8 @@ nix_popa3d = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tiny POP3 daemon with security as the primary goal',
   home_page='http://www.openwall.com/popa3d/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

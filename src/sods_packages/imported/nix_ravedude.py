@@ -17,7 +17,8 @@ nix_ravedude = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to easily flash code onto an AVR microcontroller with avrdude',
   home_page='https://crates.io/crates/ravedude',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -21,7 +21,8 @@ nix_jhead = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Exif Jpeg header manipulation tool',
   home_page='https://www.sentex.net/~mwandel/jhead/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

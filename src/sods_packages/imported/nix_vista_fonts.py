@@ -22,7 +22,8 @@ nix_vista_fonts = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Some TrueType fonts from Microsoft Windows Vista (Calibri, Cambria, Candara, Consolas, Constantia, Corbel)',
   home_page='http://www.microsoft.com/typography/ClearTypeFonts.mspx',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

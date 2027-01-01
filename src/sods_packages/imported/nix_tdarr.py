@@ -18,7 +18,8 @@ nix_tdarr = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Distributed transcode automation using FFmpeg/HandBrake (includes both server and node)',
   home_page='https://tdarr.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

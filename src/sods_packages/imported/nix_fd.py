@@ -17,7 +17,8 @@ nix_fd = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple, fast and user-friendly alternative to find',
   home_page='https://github.com/sharkdp/fd',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

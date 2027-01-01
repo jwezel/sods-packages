@@ -24,7 +24,8 @@ nix_flashprint = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Slicer for the FlashForge 3D printers',
   home_page='https://www.flashforge.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

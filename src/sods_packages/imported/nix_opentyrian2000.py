@@ -24,7 +24,8 @@ nix_opentyrian2000 = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open source port of the game "Tyrian 2000"',
   home_page='https://github.com/KScl/opentyrian2000',
-  license='',
+  license='GPL-2.0-or-later AND LicenseRef-nixos-unfree',
 )

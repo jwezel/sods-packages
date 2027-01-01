@@ -16,7 +16,8 @@ nix_minecraft_server = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Minecraft Server',
   home_page='https://minecraft.net',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

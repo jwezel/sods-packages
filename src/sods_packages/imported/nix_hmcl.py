@@ -22,7 +22,8 @@ nix_hmcl = package(
     nix_openjdk,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Minecraft Launcher which is multi-functional, cross-platform and popular',
   home_page='https://hmcl.huangyuhui.net',
-  license='',
+  license='GPL-3.0-or-later WITH LicenseRef-nixos-AdditionRef-HMCL',
 )

@@ -37,7 +37,8 @@ nix_quiver_launcher_unwrapped = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Launcher for downloading, installing, and running apps from GitHub and GitLab releases',
   home_page='https://quiverlauncher.com',
-  license='',
+  license='BUSL-1.1 AND LicenseRef-nixos-unfreeRedistributable',
 )

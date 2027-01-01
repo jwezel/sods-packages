@@ -17,7 +17,8 @@ nix_hyperfine = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line benchmarking tool',
   home_page='https://github.com/sharkdp/hyperfine',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

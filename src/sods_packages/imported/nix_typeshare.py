@@ -25,7 +25,8 @@ nix_typeshare = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command Line Tool for generating language files with typeshare',
   home_page='https://github.com/1password/typeshare',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

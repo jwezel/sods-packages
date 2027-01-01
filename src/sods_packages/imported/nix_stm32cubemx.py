@@ -18,7 +18,8 @@ nix_stm32cubemx = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Graphical tool for configuring STM32 microcontrollers and microprocessors',
   home_page='https://www.st.com/en/development-tools/stm32cubemx.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

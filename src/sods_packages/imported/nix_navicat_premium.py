@@ -56,7 +56,8 @@ nix_navicat_premium = package(
     nix_libgpg_error,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Database development tool that allows you to simultaneously connect to many databases',
   home_page='https://www.navicat.com/products/navicat-premium',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

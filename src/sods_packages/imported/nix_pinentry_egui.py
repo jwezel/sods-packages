@@ -17,7 +17,8 @@ nix_pinentry_egui = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Modern, native Wayland pinentry implementation for GPG using egui',
   home_page='https://github.com/dsociative/pinentry-egui',
-  license='',
+  license='MIT OR Apache-2.0',
 )

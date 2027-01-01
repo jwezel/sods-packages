@@ -15,7 +15,8 @@ nix_antigravity_hub = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop environment for managing multiple autonomous agents across independent projects',
   home_page='https://antigravity.google',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

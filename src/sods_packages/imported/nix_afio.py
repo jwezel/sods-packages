@@ -19,7 +19,8 @@ nix_afio = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fault tolerant cpio archiver targeting backups',
   home_page='https://github.com/kholtman/afio',
-  license='',
+  license='LicenseRef-nixos-free',
 )

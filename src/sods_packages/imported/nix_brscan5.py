@@ -28,7 +28,8 @@ nix_brscan5 = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother brscan5 sane backend driver',
   home_page='https://www.brother.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

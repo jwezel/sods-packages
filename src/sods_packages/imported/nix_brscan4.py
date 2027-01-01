@@ -24,7 +24,8 @@ nix_brscan4 = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother brscan4 sane backend driver',
   home_page='http://www.brother.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

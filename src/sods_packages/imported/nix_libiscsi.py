@@ -30,7 +30,8 @@ nix_libiscsi = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='iSCSI client library and utilities',
   home_page='https://github.com/sahlberg/libiscsi',
-  license='',
+  license='LGPL-2.1-or-later AND GPL-2.0-or-later',
 )

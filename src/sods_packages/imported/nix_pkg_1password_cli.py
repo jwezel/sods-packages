@@ -33,7 +33,8 @@ nix_pkg_1password_cli = package(
     ),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='1Password command-line tool',
   home_page='https://developer.1password.com/docs/cli/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

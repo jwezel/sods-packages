@@ -18,7 +18,8 @@ nix_eurofurence = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Family of geometric rounded sans serif fonts',
   home_page='https://web.archive.org/web/20200131023120/http://eurofurence.net/eurofurence.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

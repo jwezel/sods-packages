@@ -74,7 +74,8 @@ nix_tonelib_noisereducer = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ToneLib NoiseReducer – two-unit noise reduction rack effect plugin',
   home_page='https://tonelib.net/tl-noisereducer.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

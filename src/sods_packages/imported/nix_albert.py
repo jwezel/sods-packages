@@ -19,7 +19,8 @@ nix_albert = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fast and flexible keyboard launcher',
   home_page='https://albertlauncher.github.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

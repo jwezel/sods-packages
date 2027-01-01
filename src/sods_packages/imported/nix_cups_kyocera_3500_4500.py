@@ -29,7 +29,8 @@ nix_cups_kyocera_3500_4500 = package(
     nix_pypdf3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for Kyocera ECOSYS MA3500cix, MA3500cifx, MA4000cix, MA4000cifx, PA3500cx, PA4000cx and PA4500cx, for Kyocera CS MA4500ci and PA4500ci, and for Kyocera TASKalfa MA3500ci, MA4500ci and PI4500ci printers',
   home_page='https://www.kyoceradocumentsolutions.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

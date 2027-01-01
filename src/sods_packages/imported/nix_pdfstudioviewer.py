@@ -16,7 +16,8 @@ nix_pdfstudioviewer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Easy to use, full-featured PDF editing software',
   home_page='https://www.qoppa.com/pdfstudioviewer/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

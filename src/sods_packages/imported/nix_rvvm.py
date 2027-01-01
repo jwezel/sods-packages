@@ -22,7 +22,8 @@ nix_rvvm = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='RISC-V Virtual Machine',
   home_page='https://github.com/LekKit/RVVM',
-  license='',
+  license='GPL-3.0 OR MPL-2.0',
 )

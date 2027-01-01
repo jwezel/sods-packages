@@ -41,7 +41,8 @@ nix_rns = package(
     nix_pycparser,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cryptography-based networking stack for wide-area networks',
   home_page='https://reticulum.network',
-  license='',
+  license='LicenseRef-nixos-reticulum',
 )

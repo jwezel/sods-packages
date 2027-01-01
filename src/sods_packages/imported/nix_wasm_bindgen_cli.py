@@ -25,7 +25,8 @@ nix_wasm_bindgen_cli = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Facilitating high-level interactions between wasm modules and JavaScript',
   home_page='https://wasm-bindgen.github.io/wasm-bindgen/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

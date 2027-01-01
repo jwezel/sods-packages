@@ -20,7 +20,8 @@ nix_scmccid = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='PCSC drivers for linux, for the SCM SCR3310 v2.0 card and others',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

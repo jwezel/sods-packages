@@ -26,7 +26,8 @@ nix_cups_brother_dcp1610wlpr = package(
     nix_a2ps,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother DCP-1610W printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -16,7 +16,8 @@ nix_xnconvert = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fast, powerful and free cross-platform batch image converter',
   home_page='https://www.xnview.com/en/xnconvert',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

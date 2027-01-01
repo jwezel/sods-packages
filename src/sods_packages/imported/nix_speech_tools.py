@@ -25,7 +25,8 @@ nix_speech_tools = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Text-to-speech engine',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

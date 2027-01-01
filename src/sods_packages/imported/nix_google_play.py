@@ -21,7 +21,8 @@ nix_google_play = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI app to download APK from Google Play or send API requests',
   home_page='https://github.com/UlyssesZh/google-play',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -16,7 +16,8 @@ nix_nosql_booster = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GUI tool for MongoDB Server',
   home_page='https://nosqlbooster.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

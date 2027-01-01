@@ -36,7 +36,8 @@ nix_xearth = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Set the X root window to an image of the Earth',
   home_page='https://xearth.org',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

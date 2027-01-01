@@ -16,7 +16,8 @@ nix_timeular = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Timetracking by flipping 8-sided dice',
   home_page='https://timeular.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

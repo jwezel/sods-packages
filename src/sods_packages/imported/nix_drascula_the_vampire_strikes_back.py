@@ -20,7 +20,8 @@ nix_drascula_the_vampire_strikes_back = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Spanish 2D classic point & click style adventure with tons of humor and an easy interface',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

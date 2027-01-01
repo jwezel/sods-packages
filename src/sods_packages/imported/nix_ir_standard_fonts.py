@@ -18,7 +18,8 @@ nix_ir_standard_fonts = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Iran Supreme Council of Information and Communication Technology (SCICT) standard Persian fonts series',
   home_page='https://github.com/morealaz/ir-standard-fonts',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

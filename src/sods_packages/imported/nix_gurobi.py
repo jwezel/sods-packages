@@ -17,7 +17,8 @@ nix_gurobi = package(
   phases=gnu_build_system.phases.skip('check'),
   source_root='gurobi1400/linux64',
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Optimization solver for mathematical programming',
   home_page='https://www.gurobi.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

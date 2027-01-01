@@ -36,7 +36,8 @@ nix_unifi_endpoint = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ubiquiti UniFi Endpoint client for UniFi Identity VPN, WiFi and credential access',
   home_page='https://ui.com/download/app/identity-desktop',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

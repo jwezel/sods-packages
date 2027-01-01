@@ -16,7 +16,8 @@ nix_deezer_desktop = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unofficial Linux port of the music streaming application',
   home_page='https://github.com/aunetx/deezer-linux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

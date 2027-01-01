@@ -17,7 +17,8 @@ nix_sniffnet = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cross-platform application to monitor your network traffic with ease',
   home_page='https://github.com/gyulyvgc/sniffnet',
-  license='',
+  license='MIT OR Apache-2.0',
 )

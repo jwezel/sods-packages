@@ -37,7 +37,8 @@ nix_arma3_unix_launcher = package(
     nix_spdlog,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Clean, intuitive Arma 3 Launcher',
   home_page='https://github.com/muttleyxd/arma3-unix-launcher/',
-  license='',
+  license='MIT AND LicenseRef-nixos-valveSDK',
 )

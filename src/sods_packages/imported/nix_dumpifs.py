@@ -28,7 +28,8 @@ nix_dumpifs = package(
     nix_lz4,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for those who are interested in hacking MIB2 firmware',
   home_page='https://github.com/askac/dumpifs',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

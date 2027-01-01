@@ -16,7 +16,8 @@ nix_rnxcmp = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Compression/restoration of RINEX observation files developed by Y. Hatanaka of GSI',
   home_page='https://terras.gsi.go.jp/ja/crx2rnx.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

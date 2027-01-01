@@ -25,7 +25,8 @@ nix_gifticlib = package(
     zlib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Medical imaging geometry format C API',
   home_page='https://www.nitrc.org/projects/gifti',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

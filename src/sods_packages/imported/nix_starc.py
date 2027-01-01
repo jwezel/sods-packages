@@ -16,7 +16,8 @@ nix_starc = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Intuitive screenwriting app that streamlines the writing process',
   home_page='https://starc.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

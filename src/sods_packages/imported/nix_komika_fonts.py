@@ -17,7 +17,8 @@ nix_komika_fonts = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='First ever comic lettering super family',
   home_page='https://pedroreina.net/apostrophiclab/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

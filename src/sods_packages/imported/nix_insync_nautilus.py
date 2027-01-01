@@ -23,7 +23,8 @@ nix_insync_nautilus = package(
     nix_nautilus_python,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='This package contains the Python extension and icons for integrating Insync with Nautilus',
   home_page='https://www.insynchq.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

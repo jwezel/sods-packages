@@ -18,7 +18,8 @@ nix_rust_analyzer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Language server for the Rust language',
   home_page='https://rust-analyzer.github.io',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -20,7 +20,8 @@ nix_openmono_nerd = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenMono font with single-cell Nerd Fonts icons for terminals',
   home_page='https://github.com/anomalyco/openmono',
-  license='',
+  license='OFL-1.1 AND MIT AND Bitstream-Vera AND CC-BY-4.0 AND Unlicense AND Apache-2.0',
 )

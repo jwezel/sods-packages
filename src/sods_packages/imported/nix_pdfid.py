@@ -22,7 +22,8 @@ nix_pdfid = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Scan a file to look for certain PDF keywords',
   home_page='https://blog.didierstevens.com/programs/pdf-tools/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

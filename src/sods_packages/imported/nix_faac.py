@@ -17,7 +17,8 @@ nix_faac = package(
   ),
   build_system=meson_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open source MPEG-4 and MPEG-2 AAC encoder',
   home_page='https://github.com/knik0/faac',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

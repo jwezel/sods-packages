@@ -14,7 +14,8 @@ nix_vst2_sdk = package(
     recursive=True,
     directory=True,
   ),
+  license_free=False,
   synopsis='VST2 source development kit',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

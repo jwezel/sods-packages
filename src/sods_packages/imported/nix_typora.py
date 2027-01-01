@@ -129,7 +129,8 @@ nix_typora = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='A minimal Markdown editor and reader.',
   home_page='https://typora.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

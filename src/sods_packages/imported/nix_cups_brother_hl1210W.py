@@ -26,7 +26,8 @@ nix_cups_brother_hl1210W = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother HL1210W printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -168,7 +168,8 @@ nix_devin_desktop = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Agentic IDE powered by AI Flow paradigm',
   home_page='https://devin.ai/desktop',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

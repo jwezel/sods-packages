@@ -25,7 +25,8 @@ nix_flamerobin = package(
     nix_firebird,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Database administration tool for Firebird RDBMS',
   home_page='https://github.com/mariuz/flamerobin',
-  license='',
+  license='MIT AND LicenseRef-nixos-ibpp AND LGPL-2.0-only',
 )

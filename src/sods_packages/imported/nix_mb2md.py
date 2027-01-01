@@ -20,7 +20,8 @@ nix_mb2md = package(
     nix_perl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='mbox to maildir tool',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

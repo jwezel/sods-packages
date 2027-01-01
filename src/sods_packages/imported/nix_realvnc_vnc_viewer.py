@@ -16,7 +16,8 @@ nix_realvnc_vnc_viewer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='VNC remote desktop client software by RealVNC',
   home_page='https://www.realvnc.com/en/connect/download/viewer/',
-  license='',
+  license='LicenseRef-nixos-vncConnect',
 )

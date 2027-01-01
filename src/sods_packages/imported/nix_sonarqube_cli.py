@@ -20,7 +20,8 @@ nix_sonarqube_cli = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line companion for SonarQube Cloud and SonarQube Server',
   home_page='https://www.sonarsource.com/sonarqube/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_llr = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Primality proving program for numbers of the form N = k*b^n +/- 1, (k < b^n)',
   home_page='http://jpenne.free.fr/index2.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_obsidian = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Powerful knowledge base that works on top of a local folder of plain text Markdown files',
   home_page='https://obsidian.md',
-  license='',
+  license='LicenseRef-nixos-obsidian',
 )

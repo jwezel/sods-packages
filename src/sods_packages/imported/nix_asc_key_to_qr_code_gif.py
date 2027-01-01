@@ -17,7 +17,8 @@ nix_asc_key_to_qr_code_gif = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Convert ASCII-armored PGP keys to animated QR code',
   home_page='https://github.com/yishilin14/asc-key-to-qr-code-gif',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

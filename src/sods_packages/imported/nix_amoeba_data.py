@@ -28,7 +28,8 @@ nix_amoeba_data = package(
     Phase('install', (_INSTALL,)),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fast-paced, polished OpenGL demonstration by Excess (data files)',
   home_page='https://packages.qa.debian.org/a/amoeba-data.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

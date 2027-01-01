@@ -36,7 +36,8 @@ nix_lunacy = package(
     nix_fontconfig,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free design software that keeps your flow with AI tools and built-in graphics',
   home_page='https://icons8.com/lunacy',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

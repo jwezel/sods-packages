@@ -27,7 +27,8 @@ nix_grayjay_libcurlshim = package(
     nix_curl_impersonate,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='curl-impersonate shim used by Grayjay',
   home_page='https://grayjay.app/desktop/',
-  license='',
+  license='LicenseRef-nixos-sfl',
 )

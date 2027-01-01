@@ -16,7 +16,8 @@ nix_box_cli = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI for Ascii Box cloud sandboxes',
   home_page='https://ascii.dev',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

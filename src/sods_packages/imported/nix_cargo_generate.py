@@ -17,7 +17,8 @@ nix_cargo_generate = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to generate a new Rust project by leveraging a pre-existing git repository as a template',
   home_page='https://github.com/cargo-generate/cargo-generate',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

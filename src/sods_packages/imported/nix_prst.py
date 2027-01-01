@@ -25,7 +25,8 @@ nix_prst = package(
     nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Primality testing utility written in C++',
   home_page='https://github.com/patnashev/prst',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

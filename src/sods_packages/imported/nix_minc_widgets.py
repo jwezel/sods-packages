@@ -33,7 +33,8 @@ nix_minc_widgets = package(
     nix_octave,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of Perl and shell scripts for processing MINC files',
   home_page='https://github.com/BIC-MNI/minc-widgets',
-  license='',
+  license='LicenseRef-nixos-free',
 )

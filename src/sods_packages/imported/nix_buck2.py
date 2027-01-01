@@ -22,7 +22,8 @@ nix_buck2 = package(
     zstd,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fast, hermetic, multi-language build system',
   home_page='https://buck2.build',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

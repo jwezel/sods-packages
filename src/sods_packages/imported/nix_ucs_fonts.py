@@ -26,7 +26,8 @@ nix_ucs_fonts = package(
     nix_libfaketime,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Unicode bitmap fonts',
   home_page='https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

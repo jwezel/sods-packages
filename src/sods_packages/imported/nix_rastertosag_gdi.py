@@ -24,7 +24,8 @@ nix_rastertosag_gdi = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CUPS driver for Ricoh Aficio SP 1000S and SP 1100S printers',
   home_page='https://www.openprinting.org/driver/rastertosag-gdi/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

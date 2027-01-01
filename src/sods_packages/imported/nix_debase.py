@@ -25,7 +25,8 @@ nix_debase = package(
     nix_libgit2,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='TUI for drag-and-drop manipulation of git commits',
   home_page='https://toaster.llc/debase',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

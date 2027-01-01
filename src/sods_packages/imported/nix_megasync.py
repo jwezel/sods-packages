@@ -73,7 +73,8 @@ nix_megasync = package(
     nix_crypto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Easy automated syncing between your computers and your MEGA Cloud Drive',
   home_page='https://mega.nz/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

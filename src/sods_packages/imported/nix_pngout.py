@@ -16,7 +16,8 @@ nix_pngout = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool that aggressively optimizes the sizes of PNG images',
   home_page='http://advsys.net/ken/utils.htm',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

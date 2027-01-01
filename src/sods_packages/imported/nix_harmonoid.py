@@ -34,7 +34,8 @@ nix_harmonoid = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Plays & manages your music library',
   home_page='https://harmonoid.com/',
-  license='',
+  license='LicenseRef-nixos-polyFormStrict100',
 )

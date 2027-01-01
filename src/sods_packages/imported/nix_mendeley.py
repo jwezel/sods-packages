@@ -16,7 +16,8 @@ nix_mendeley = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Reference manager and academic social network',
   home_page='https://www.mendeley.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

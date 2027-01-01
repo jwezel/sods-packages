@@ -16,7 +16,8 @@ nix_sprite = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command Line Interactive for sprites, stateful sandbox environments with checkpoint & restore',
   home_page='https://sprites.dev',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

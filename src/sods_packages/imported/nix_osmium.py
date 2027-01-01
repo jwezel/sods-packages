@@ -54,7 +54,8 @@ nix_osmium = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Globally distributed community messaging and voice/video platform',
   home_page='https://osmium.chat/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

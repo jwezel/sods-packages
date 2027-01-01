@@ -25,7 +25,8 @@ nix_hdf5_external_filter_plugins = package(
     nix_hdf5_cpp,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Dynamically loadable (compression) filters for HDF5',
   home_page='https://github.com/nexusformat/HDF5-External-Filter-Plugins',
-  license='',
+  license='LicenseRef-nixos-hdf5-plugins AND MIT',
 )

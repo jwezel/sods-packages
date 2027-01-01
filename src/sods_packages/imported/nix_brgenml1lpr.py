@@ -28,7 +28,8 @@ nix_brgenml1lpr = package(
     nix_ghostscript_with_X,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother BrGenML1 LPR driver',
   home_page='http://www.brother.com',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -49,7 +49,8 @@ nix_keyguard = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Third-party client for the Bitwarden platform and KeePass databases',
   home_page='https://github.com/AChep/keyguard-app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

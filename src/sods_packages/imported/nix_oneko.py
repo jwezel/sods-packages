@@ -28,7 +28,8 @@ nix_oneko = package(
     nix_libx11,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Creates a cute cat chasing around your mouse cursor',
   home_page='https://github.com/IreneKnapp/oneko',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

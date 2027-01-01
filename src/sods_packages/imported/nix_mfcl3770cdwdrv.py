@@ -20,7 +20,8 @@ nix_mfcl3770cdwdrv = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother MFCL3770CDW driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

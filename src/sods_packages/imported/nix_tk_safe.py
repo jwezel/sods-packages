@@ -137,7 +137,8 @@ nix_tk_safe = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Electronic medical record (ePA) by Techniker Krankenkasse (TK)',
   home_page='https://snapcraft.io/tk-safe',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

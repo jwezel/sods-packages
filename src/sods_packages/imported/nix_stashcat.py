@@ -144,7 +144,8 @@ nix_stashcat = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Stashcat Desktop Messenger',
   home_page='https://stashcat.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

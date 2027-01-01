@@ -22,7 +22,8 @@ nix_msp_debug_stack_bin = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unfree binary release of the TI MSP430 FET debug driver',
   home_page='https://www.ti.com/tool/MSPDS',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

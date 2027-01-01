@@ -17,7 +17,8 @@ nix_replace = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to replace verbatim strings',
   home_page='https://replace.richardlloyd.org.uk/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

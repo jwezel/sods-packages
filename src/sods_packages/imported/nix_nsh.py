@@ -17,7 +17,8 @@ nix_nsh = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line shell like fish, but POSIX compatible',
   home_page='https://github.com/nuta/nsh',
-  license='',
+  license='CC0-1.0 OR MIT',
 )

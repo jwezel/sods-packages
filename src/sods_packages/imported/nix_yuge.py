@@ -15,7 +15,8 @@ nix_yuge = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='30 level Marathon scenario, plus 225 secret levels for many extra hours of gameplay',
   home_page='https://lochnits.com/marathon/yuge/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -74,7 +74,8 @@ nix_aseprite = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Animated sprite editor & pixel art tool',
   home_page='https://www.aseprite.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -23,7 +23,8 @@ nix_font_jis_misc = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='JIS X 9051: 1984 pcf font',
   home_page='https://gitlab.freedesktop.org/xorg/font/jis-misc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

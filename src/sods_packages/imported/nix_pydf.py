@@ -17,7 +17,8 @@ nix_pydf = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Colourised df(1)-clone',
   home_page='http://kassiopeia.juls.savba.sk/~garabik/software/pydf/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -16,7 +16,8 @@ nix_samsung_unified_linux_driver = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Samsung's Linux printing drivers; includes binaries without source code",
   home_page='http://www.samsung.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

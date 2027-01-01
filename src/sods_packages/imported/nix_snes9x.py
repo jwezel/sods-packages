@@ -53,7 +53,8 @@ nix_snes9x = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Super Nintendo Entertainment System (SNES) emulator, X11 version',
   home_page='https://www.snes9x.com',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

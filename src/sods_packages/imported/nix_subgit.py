@@ -20,7 +20,8 @@ nix_subgit = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for a smooth, stress-free SVN to Git migration',
   home_page='https://subgit.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

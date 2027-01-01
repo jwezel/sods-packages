@@ -18,7 +18,8 @@ nix_wild_unwrapped_wrapper = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Very fast linker for Linux (wrapper script)',
   home_page='https://github.com/wild-linker/wild',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -20,7 +20,8 @@ nix_nippon_safes_inc = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Comedy point-and-click adventure game set in a futuristic Japan',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

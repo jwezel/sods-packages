@@ -32,7 +32,8 @@ nix_chuck = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Programming language for real-time sound synthesis and music creation',
   home_page='http://chuck.cs.princeton.edu',
-  license='',
+  license='GPL-2.0-or-later OR MIT',
 )

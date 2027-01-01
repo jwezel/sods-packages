@@ -78,7 +78,8 @@ nix_franz = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Free messaging app that combines chat & messaging services into one application',
   home_page='https://meetfranz.com',
-  license='',
+  license='LicenseRef-nixos-free',
 )

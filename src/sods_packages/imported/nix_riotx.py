@@ -22,7 +22,8 @@ nix_riotx = package(
     nix_openjdk_headless,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Data integration tool for Redis Cloud and Redis Software',
   home_page='https://redis.github.io/riotx',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -21,7 +21,8 @@ nix_upower_notify = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple tool to give you Desktop Notifications about your battery',
   home_page='https://github.com/omeid/upower-notify',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

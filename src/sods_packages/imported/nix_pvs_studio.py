@@ -18,7 +18,8 @@ nix_pvs_studio = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Static analyzer for C and C++',
   home_page='https://pvs-studio.com/en/pvs-studio',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

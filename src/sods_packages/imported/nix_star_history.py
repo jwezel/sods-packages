@@ -17,7 +17,8 @@ nix_star_history = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line program to generate a graph showing number of GitHub stars of a user, org or repo over time',
   home_page='https://github.com/dtolnay/star-history',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

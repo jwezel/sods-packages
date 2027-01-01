@@ -86,10 +86,11 @@ nix_aws_workspaces = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis=(
     'Client for Amazon WorkSpaces, a managed, secure Desktop-as-a-Service '
     '(DaaS) solution'
   ),
   home_page='https://clients.amazonworkspaces.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

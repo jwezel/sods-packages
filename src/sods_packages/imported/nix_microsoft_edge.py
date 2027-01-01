@@ -32,7 +32,8 @@ nix_microsoft_edge = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Web browser from Microsoft',
   home_page='https://www.microsoft.com/en-us/edge',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

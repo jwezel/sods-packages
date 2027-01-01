@@ -17,7 +17,8 @@ nix_introspectme = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for introspecting and analyzing GraphQL field suggestion errors',
   home_page='https://github.com/bountyyfi/IntrospectMe',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -29,7 +29,8 @@ nix_wasm_pack = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Utility that builds rust-generated WebAssembly package',
   home_page='https://github.com/wasm-bindgen/wasm-pack',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

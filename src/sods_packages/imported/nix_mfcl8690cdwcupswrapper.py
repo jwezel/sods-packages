@@ -20,7 +20,8 @@ nix_mfcl8690cdwcupswrapper = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother MFC-L8690CDW CUPS wrapper driver',
   home_page='https://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

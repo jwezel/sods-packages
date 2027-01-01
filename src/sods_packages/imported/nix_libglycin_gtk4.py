@@ -100,7 +100,8 @@ nix_libglycin_gtk4 = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='C-Bindings to convert glycin frames to GDK Textures',
   home_page='https://gitlab.gnome.org/GNOME/glycin',
-  license='',
+  license='MPL-2.0 OR LGPL-2.1-or-later',
 )

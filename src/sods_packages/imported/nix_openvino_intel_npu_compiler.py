@@ -30,7 +30,8 @@ nix_openvino_intel_npu_compiler = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenVINO Intel NPU Compiler (VPUXCompilerL0)',
   home_page='https://github.com/openvinotoolkit/npu_compiler',
-  license='',
+  license='Apache-2.0 AND (Apache-2.0 WITH LLVM-exception)',
 )

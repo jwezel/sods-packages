@@ -85,7 +85,8 @@ nix_sunvox = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Small, fast and powerful modular synthesizer with pattern-based sequencer',
   home_page='https://www.warmplace.ru/soft/sunvox/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

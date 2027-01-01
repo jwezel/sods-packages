@@ -124,7 +124,8 @@ nix_uppaal = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Integrated tool environment for modeling, validation and verification of real-time systems',
   home_page='https://uppaal.org/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

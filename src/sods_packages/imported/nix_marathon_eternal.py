@@ -15,7 +15,8 @@ nix_marathon_eternal = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Picking up from the end of the Marathon trilogy, you find yourself suddenly ninety-four years in the future, in the year 2905',
   home_page='http://eternal.bungie.org/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -16,7 +16,8 @@ nix_segger_jlink = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='J-Link Software and Documentation pack',
   home_page='https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

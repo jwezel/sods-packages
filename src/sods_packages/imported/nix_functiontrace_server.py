@@ -17,7 +17,8 @@ nix_functiontrace_server = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Server for FunctionTrace, a graphical Python profiler',
   home_page='https://functiontrace.com',
-  license='',
+  license='LicenseRef-nixos-prosperity30',
 )

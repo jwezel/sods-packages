@@ -22,7 +22,8 @@ nix_spooles = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for solving sparse real and complex linear systems of equations',
   home_page='http://www.netlib.org/linalg/spooles/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

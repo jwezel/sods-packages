@@ -40,7 +40,8 @@ nix_freeoffice = package(
     nix_libxmu,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Office suite with a word processor, spreadsheet and presentation program',
   home_page='https://www.softmaker.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

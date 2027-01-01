@@ -26,7 +26,8 @@ nix_avalanche_cli = package(
     nix_libusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command line tool that gives developers access to everything Avalanche',
   home_page='https://github.com/ava-labs/avalanche-cli',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

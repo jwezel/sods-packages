@@ -17,7 +17,8 @@ nix_cargo_spellcheck = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Checks rust documentation for spelling and grammar mistakes',
   home_page='https://github.com/drahnr/cargo-spellcheck',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

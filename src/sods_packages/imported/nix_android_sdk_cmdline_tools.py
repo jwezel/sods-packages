@@ -94,7 +94,8 @@ nix_android_sdk_cmdline_tools = package(
     nix_openjdk_bin_alda,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Android SDK tools, packaged in Nixpkgs',
   home_page='https://developer.android.com/tools',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

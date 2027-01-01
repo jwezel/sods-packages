@@ -21,7 +21,8 @@ nix_graphqlmaker = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to find graphql queries in Javascript files',
   home_page='https://github.com/xssdoctor/graphqlMaker',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

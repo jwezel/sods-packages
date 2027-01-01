@@ -17,7 +17,8 @@ nix_ghosthound = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='BloodHound OpenGraph extension that surfaces Active Directory',
   home_page='https://github.com/JVBotelho/ghosthound',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

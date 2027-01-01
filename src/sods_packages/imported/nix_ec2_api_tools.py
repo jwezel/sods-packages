@@ -20,7 +20,8 @@ nix_ec2_api_tools = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line tools to create and manage Amazon EC2 virtual machines',
   home_page='http://developer.amazonwebservices.com/connect/entry.jspa?externalID=351',
-  license='',
+  license='LicenseRef-nixos-amazonsl',
 )

@@ -16,7 +16,8 @@ nix_roomeqwizard = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Room Acoustics Software',
   home_page='https://www.roomeqwizard.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -29,7 +29,8 @@ nix_lld = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='LLVM linker (unwrapped)',
   home_page='https://lld.llvm.org/',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

@@ -17,7 +17,8 @@ nix_martin = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Blazing fast and lightweight PostGIS vector tiles server',
   home_page='https://martin.maplibre.org/',
-  license='',
+  license='MIT OR Apache-2.0',
 )

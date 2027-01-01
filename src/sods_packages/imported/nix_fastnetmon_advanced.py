@@ -20,7 +20,8 @@ nix_fastnetmon_advanced = package(
     bzip2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High performance DDoS detector / sensor - commercial edition',
   home_page='https://fastnetmon.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

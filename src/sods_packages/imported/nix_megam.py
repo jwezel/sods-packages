@@ -22,7 +22,8 @@ nix_megam = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='MEGA Model Optimization Package',
   home_page='http://www.umiacs.umd.edu/~hal/megam',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

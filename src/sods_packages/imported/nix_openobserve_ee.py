@@ -16,7 +16,8 @@ nix_openobserve_ee = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cloud-native observability platform built specifically for logs, metrics, traces, analytics & realtime user-monitoring',
   home_page='https://openobserve.ai/',
-  license='',
+  license='LicenseRef-nixos-openObserveEE',
 )

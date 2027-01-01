@@ -17,7 +17,8 @@ nix_cargo_bisect_rustc = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Bisects rustc, either nightlies or CI artifacts',
   home_page='https://github.com/rust-lang/cargo-bisect-rustc',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

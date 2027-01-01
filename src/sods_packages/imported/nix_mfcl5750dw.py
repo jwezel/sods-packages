@@ -22,7 +22,8 @@ nix_mfcl5750dw = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother MFCL5750DW CUPS driver',
   home_page='https://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

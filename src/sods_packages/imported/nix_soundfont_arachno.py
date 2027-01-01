@@ -20,7 +20,8 @@ nix_soundfont_arachno = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='General MIDI-compliant bank, aimed at enhancing the realism of your MIDI files and arrangements',
   home_page='http://www.arachnosoft.com/main/soundfont.php',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

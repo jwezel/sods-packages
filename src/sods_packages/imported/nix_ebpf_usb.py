@@ -26,7 +26,8 @@ nix_ebpf_usb = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Python script for USB monitoring using eBPF',
   home_page='https://github.com/francisrstokes/ebpf-usb',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

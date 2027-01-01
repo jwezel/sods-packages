@@ -16,7 +16,8 @@ nix_clouddrive2 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Multi-cloud drives management tool supporting mounting cloud drives locally',
   home_page='https://www.clouddrive2.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

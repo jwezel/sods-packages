@@ -17,7 +17,8 @@ nix_stalwart_cli = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Stalwart Command Line Interface',
   home_page='https://github.com/stalwartlabs/cli',
-  license='',
+  license='AGPL-3.0-only OR LicenseRef-nixos-stalwart',
 )

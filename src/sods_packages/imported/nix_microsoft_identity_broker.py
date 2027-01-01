@@ -56,7 +56,8 @@ nix_microsoft_identity_broker = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Microsoft Authentication Broker for Linux',
   home_page='https://www.microsoft.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

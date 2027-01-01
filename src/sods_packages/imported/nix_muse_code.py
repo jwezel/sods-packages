@@ -16,7 +16,8 @@ nix_muse_code = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Coding agent for complex coding workstreams',
   home_page='https://developer.meta.com/ai/products/muse-code/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

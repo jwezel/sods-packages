@@ -20,7 +20,8 @@ nix_sauce_connect = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Secure tunneling app for executing tests securely when testing behind firewalls',
   home_page='https://docs.saucelabs.com/secure-connections/sauce-connect-5/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

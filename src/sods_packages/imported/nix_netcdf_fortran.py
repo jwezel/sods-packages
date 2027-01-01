@@ -25,7 +25,8 @@ nix_netcdf_fortran = package(
     nix_hdf5_cpp,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fortran API to manipulate netcdf files',
   home_page='https://www.unidata.ucar.edu/software/netcdf/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

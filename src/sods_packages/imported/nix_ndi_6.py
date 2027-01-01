@@ -16,7 +16,8 @@ nix_ndi_6 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='NDI Software Developer Kit',
   home_page='https://ndi.video/ndi-sdk/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

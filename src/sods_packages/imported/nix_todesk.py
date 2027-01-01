@@ -36,7 +36,8 @@ nix_todesk = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Remote Desktop Application',
   home_page='https://www.todesk.com/linux.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

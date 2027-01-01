@@ -25,7 +25,8 @@ nix_hidapi = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for communicating with USB and Bluetooth HID devices',
   home_page='https://github.com/libusb/hidapi',
-  license='',
+  license='BSD-3-Clause OR GPL-3.0-only',
 )

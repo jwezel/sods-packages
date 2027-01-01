@@ -17,7 +17,8 @@ nix_cargo_llvm_lines = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Count the number of lines of LLVM IR across all instantiations of a generic function',
   home_page='https://github.com/dtolnay/cargo-llvm-lines',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

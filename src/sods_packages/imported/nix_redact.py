@@ -16,7 +16,8 @@ nix_redact = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Only platform that allows you to automatically clean up your old posts from services like Twitter, Reddit, Facebook, Discord, and more, all in one place',
   home_page='https://redact.dev/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

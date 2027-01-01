@@ -22,7 +22,8 @@ nix_chez_matchable = package(
     nix_chez_scheme,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for ChezScheme providing the portable hygienic pattern matcher by Alex Shinn',
   home_page='https://github.com/fedeinthemix/chez-matchable/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

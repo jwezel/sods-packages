@@ -124,7 +124,8 @@ nix_wordwarvi = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Retro-styled side scrolling shoot'em up arcade game",
   home_page='https://smcameron.github.io/wordwarvi/',
-  license='',
+  license='GPL-2.0-or-later AND CC-BY-3.0 AND CC-BY-SA-3.0',
 )

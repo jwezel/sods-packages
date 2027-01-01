@@ -16,7 +16,8 @@ nix_brakeman = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Static analysis security scanner for Ruby on Rails',
   home_page='https://brakemanscanner.org/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

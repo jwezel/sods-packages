@@ -25,7 +25,8 @@ nix_ceptre = package(
     nix_mlton,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Linear logic programming language for modeling generative interactive systems',
   home_page='https://github.com/chrisamaphone/interactive-lp',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

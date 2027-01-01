@@ -74,7 +74,8 @@ nix_clion = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='C/C++ IDE from JetBrains',
   home_page='https://www.jetbrains.com/clion/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

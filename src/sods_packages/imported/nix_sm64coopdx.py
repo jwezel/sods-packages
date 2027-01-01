@@ -76,7 +76,8 @@ nix_sm64coopdx = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Multiplayer fork of the Super Mario 64 decompilation',
   home_page='https://sm64coopdx.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

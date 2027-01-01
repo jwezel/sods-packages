@@ -35,7 +35,8 @@ nix_qbittorrent_nox = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Featureful free software BitTorrent client',
   home_page='https://www.qbittorrent.org',
-  license='',
+  license='GPL-2.0-or-later AND GPL-3.0-or-later',
 )

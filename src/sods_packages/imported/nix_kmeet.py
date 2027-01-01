@@ -16,7 +16,8 @@ nix_kmeet = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Organise secure online meetings via your web browser, your mobile, your tablet or your computer',
   home_page='https://www.infomaniak.com/en/apps/download-kmeet',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

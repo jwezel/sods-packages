@@ -27,7 +27,8 @@ nix_mobile_broadband_provider_info = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Mobile broadband service provider database',
   home_page='https://gitlab.gnome.org/GNOME/mobile-broadband-provider-info',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

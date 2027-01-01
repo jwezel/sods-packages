@@ -17,7 +17,8 @@ nix_ratspeak = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Reticulum and LXMF client with messaging, file sharing, voice calls and LoRa support',
   home_page='https://github.com/ratspeak/Ratspeak',
-  license='',
+  license='LicenseRef-nixos-reticulum AND MIT AND LicenseRef-nixos-unfreeRedistributable',
 )

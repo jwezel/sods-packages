@@ -28,7 +28,8 @@ nix_libsciter = package(
     nix_cairo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Embeddable HTML/CSS/JavaScript engine for modern UI development',
   home_page='https://sciter.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -20,7 +20,8 @@ nix_libstatgrab = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library that provides cross platforms access to statistics about the running system',
   home_page='https://www.i-scream.org/libstatgrab/',
-  license='',
+  license='LGPL-2.1-or-later AND GPL-2.0-or-later',
 )

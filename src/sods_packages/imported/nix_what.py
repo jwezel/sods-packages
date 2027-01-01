@@ -19,7 +19,8 @@ nix_what = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Show what versions were used to construct an object file',
   home_page='https://opensource.apple.com/releases/',
-  license='',
+  license='APSL-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-4-Clause-UC AND LicenseRef-nixos-publicDomain',
 )

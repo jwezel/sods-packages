@@ -40,7 +40,8 @@ nix_nxwitness_client = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop Client for Nx Witness Video Systems',
   home_page='https://nxvms.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

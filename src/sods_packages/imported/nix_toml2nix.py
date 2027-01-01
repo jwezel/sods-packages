@@ -17,7 +17,8 @@ nix_toml2nix = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to convert TOML files to Nix expressions',
   home_page='https://crates.io/crates/toml2nix',
-  license='',
+  license='MIT OR Apache-2.0',
 )

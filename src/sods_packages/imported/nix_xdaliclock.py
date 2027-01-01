@@ -118,7 +118,8 @@ nix_xdaliclock = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Clock application that morphs digits when they are changed',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

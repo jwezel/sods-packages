@@ -15,7 +15,8 @@ nix_qprint = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Encode and decode Quoted-Printable files',
   home_page='https://www.fourmilab.ch/webtools/qprint/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -18,7 +18,8 @@ nix_reap = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Run process until all its spawned processes are dead',
   home_page='https://github.com/leahneukirchen/reap',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

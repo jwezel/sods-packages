@@ -23,7 +23,8 @@ nix_nifticlib = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Medical imaging format C API',
   home_page='https://nifti-imaging.github.io',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

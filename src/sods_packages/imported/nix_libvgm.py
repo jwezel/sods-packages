@@ -32,7 +32,8 @@ nix_libvgm = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='More modular rewrite of most components from VGMPlay',
   home_page='https://github.com/ValleyBell/libvgm',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_brill = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='In-house serif typeface for the publishing house Brill, designed by John Hudson; free for non-commercial use',
   home_page='https://brill.com/page/BrillFont/brill-typeface',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

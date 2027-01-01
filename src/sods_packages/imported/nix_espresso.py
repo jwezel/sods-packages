@@ -18,7 +18,8 @@ nix_espresso = package(
   build_system=cmake_build_system,
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Multi-valued PLA minimization',
   home_page='https://github.com/chipsalliance/espresso',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

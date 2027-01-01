@@ -47,7 +47,8 @@ nix_art_standalone = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Art and dependencies with modifications to make it work on Linux',
   home_page='https://gitlab.com/android_translation_layer/art_standalone',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

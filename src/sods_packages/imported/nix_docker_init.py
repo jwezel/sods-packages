@@ -20,7 +20,8 @@ nix_docker_init = package(
     zstd,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Creates Docker-related starter files for your project',
   home_page='https://docs.docker.com/reference/cli/docker/init',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

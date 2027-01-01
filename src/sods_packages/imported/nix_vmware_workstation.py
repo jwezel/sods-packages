@@ -100,7 +100,8 @@ nix_vmware_workstation = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Industry standard desktop hypervisor for x86-64 architecture',
   home_page='https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

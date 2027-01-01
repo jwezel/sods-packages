@@ -44,7 +44,8 @@ nix_picoscope = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Oscilloscope application that works with all PicoScope models',
   home_page='https://www.picotech.com/downloads/linux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

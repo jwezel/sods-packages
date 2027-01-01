@@ -17,7 +17,8 @@ nix_andagii = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unicode Plane 1 Osmanya script font',
   home_page='http://www.i18nguy.com/unicode/unicode-font.html',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

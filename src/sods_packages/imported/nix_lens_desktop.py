@@ -16,7 +16,8 @@ nix_lens_desktop = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Kubernetes IDE',
   home_page='https://k8slens.dev/',
-  license='',
+  license='LicenseRef-nixos-lens',
 )

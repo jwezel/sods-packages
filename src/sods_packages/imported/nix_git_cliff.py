@@ -17,7 +17,8 @@ nix_git_cliff = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Highly customizable Changelog Generator that follows Conventional Commit specifications',
   home_page='https://github.com/orhun/git-cliff',
-  license='',
+  license='MIT OR Apache-2.0',
 )

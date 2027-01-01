@@ -32,7 +32,8 @@ nix_llvm_manpages = package(
     nix_libffi,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='man pages for LLVM 21.1.8',
   home_page='https://github.com/llvm/llvm-project',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

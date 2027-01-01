@@ -22,7 +22,8 @@ nix_resilio_sync = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Automatically sync files via secure, distributed technology',
   home_page='https://www.resilio.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

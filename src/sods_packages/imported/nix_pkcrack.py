@@ -17,7 +17,8 @@ nix_pkcrack = package(
   phases=gnu_build_system.phases.skip('check'),
   source_root='src',
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Breaking PkZip-encryption',
   home_page='https://www.unix-ag.uni-kl.de/~conrad/krypto/pkcrack.html',
-  license='',
+  license='LicenseRef-nixos-pkcrack',
 )

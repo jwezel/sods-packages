@@ -18,7 +18,8 @@ nix_craft_fonts = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Shared font bundle for the ArtCraft application suite (CRAFT_FONTS_DIR)',
   home_page='https://github.com/storytold/craft-fonts',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1',
 )

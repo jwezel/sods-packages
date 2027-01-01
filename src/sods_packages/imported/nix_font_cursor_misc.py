@@ -23,7 +23,8 @@ nix_font_cursor_misc = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='X Cursor as a pcf font',
   home_page='https://gitlab.freedesktop.org/xorg/font/cursor-misc',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

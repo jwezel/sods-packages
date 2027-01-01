@@ -17,7 +17,8 @@ nix_my_b_bscan = package(
   ),
   build_system=setuptools_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Scans plugins directory for possible vulnerable plugins',
   home_page='https://github.com/0xB9/MyBBscan',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

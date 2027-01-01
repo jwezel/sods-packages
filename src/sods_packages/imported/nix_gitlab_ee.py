@@ -26,7 +26,8 @@ nix_gitlab_ee = package(
     nix_net_tools,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GitLab Enterprise Edition',
   home_page='http://www.gitlab.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -22,7 +22,8 @@ nix_unclutter = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Hides mouse pointer while not in use',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -28,7 +28,8 @@ nix_dcp9020cdw_lpr = package(
     gawk,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother dcp9020cdw printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_nsf_ordlista = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Wordlist from the Norwegian Scrabble Federation',
   home_page='https://www2.scrabbleforbundet.no/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

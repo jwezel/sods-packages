@@ -164,7 +164,8 @@ nix_webex = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one app to call, meet, message, and get work done',
   home_page='https://webex.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

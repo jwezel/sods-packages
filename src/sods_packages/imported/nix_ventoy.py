@@ -62,7 +62,8 @@ nix_ventoy = package(
     nix_lvm2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='New Bootable USB Solution',
   home_page='https://www.ventoy.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

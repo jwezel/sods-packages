@@ -17,7 +17,8 @@ nix_cargo_flamegraph = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Easy flamegraphs for Rust projects and everything else, without Perl or pipes <3',
   home_page='https://github.com/flamegraph-rs/flamegraph',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

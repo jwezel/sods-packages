@@ -41,7 +41,8 @@ nix_ja2_stracciatella = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Jagged Alliance 2, with community fixes',
   home_page='https://ja2-stracciatella.github.io/',
-  license='',
+  license='LicenseRef-nixos-strategyFirst',
 )

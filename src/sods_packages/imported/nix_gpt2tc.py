@@ -16,7 +16,8 @@ nix_gpt2tc = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Text completion and compression using GPT-2',
   home_page='https://bellard.org/libnc/gpt2tc.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

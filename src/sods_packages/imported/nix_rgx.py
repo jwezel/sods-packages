@@ -17,7 +17,8 @@ nix_rgx = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Terminal regex tester with real-time matching and multi-engine support',
   home_page='https://github.com/brevity1swos/rgx',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

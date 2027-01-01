@@ -17,7 +17,8 @@ nix_cargo_minimal_versions = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand for proper use of -Z minimal-versions and -Z direct-minimal-versions',
   home_page='https://github.com/taiki-e/cargo-minimal-versions',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

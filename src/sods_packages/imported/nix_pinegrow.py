@@ -30,7 +30,8 @@ nix_pinegrow = package(
     nix_gsettings_desktop_schemas,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='UI Web Editor',
   home_page='https://pinegrow.com',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

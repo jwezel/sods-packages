@@ -18,7 +18,8 @@ nix_unarc = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Unpacker for ArC (FreeArc) archives ('ArC\\1' header)",
   home_page='https://github.com/xredor/unarc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

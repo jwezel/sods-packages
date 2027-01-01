@@ -19,7 +19,8 @@ nix_alienarena = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free, stand-alone first-person shooter computer game',
   home_page='https://alienarena.org',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -20,7 +20,8 @@ nix_wasmi = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Efficient and versatile WebAssembly interpreter for embedded systems',
   home_page='https://github.com/wasmi-labs/wasmi',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

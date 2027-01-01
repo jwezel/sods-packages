@@ -29,7 +29,8 @@ nix_gazelle_origin = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for generating origin files using the API of Gazelle-based torrent trackers',
   home_page='https://github.com/spinfast319/gazelle-origin',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

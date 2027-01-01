@@ -26,7 +26,8 @@ nix_bsd_games = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Ports of all the games from NetBSD-current that are free',
   home_page='https://t2linux.com/packages/bsd-games.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

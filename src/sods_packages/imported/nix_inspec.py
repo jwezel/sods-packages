@@ -16,7 +16,8 @@ nix_inspec = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open-source testing framework for infrastructure with a human- and machine-readable language for specifying compliance, security and policy requirements',
   home_page='https://inspec.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

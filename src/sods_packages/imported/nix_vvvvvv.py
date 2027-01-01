@@ -80,7 +80,8 @@ nix_vvvvvv = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Retro-styled platform game',
   home_page='https://thelettervsixtim.es',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

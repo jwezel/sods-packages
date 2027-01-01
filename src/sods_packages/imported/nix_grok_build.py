@@ -16,7 +16,8 @@ nix_grok_build = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line coding agent by xAI',
   home_page='https://docs.x.ai/build/overview',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

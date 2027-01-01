@@ -23,7 +23,8 @@ nix_crabz = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cross platform, fast, compression and decompression tool',
   home_page='https://github.com/sstadick/crabz',
-  license='',
+  license='Unlicense OR MIT',
 )

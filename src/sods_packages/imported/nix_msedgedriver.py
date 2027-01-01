@@ -28,7 +28,8 @@ nix_msedgedriver = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='WebDriver implementation that controls an Edge browser running on the local machine',
   home_page='https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

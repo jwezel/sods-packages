@@ -27,7 +27,8 @@ nix_butterfly = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Note taking app where your ideas come first',
   home_page='https://github.com/LinwoodDev/Butterfly',
-  license='',
+  license='AGPL-3.0-only AND CC-BY-SA-4.0 AND Apache-2.0',
 )

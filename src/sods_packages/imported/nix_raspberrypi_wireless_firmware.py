@@ -18,7 +18,8 @@ nix_raspberrypi_wireless_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Firmware for builtin Wifi/Bluetooth devices in the Raspberry Pi 3+ and Zero W',
   home_page='https://github.com/RPi-Distro/firmware-nonfree',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

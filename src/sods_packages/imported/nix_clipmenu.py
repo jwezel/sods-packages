@@ -24,7 +24,8 @@ nix_clipmenu = package(
     nix_xsel,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Clipboard management using dmenu',
   home_page='https://github.com/cdown/clipmenu',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

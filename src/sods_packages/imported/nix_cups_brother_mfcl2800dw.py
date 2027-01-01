@@ -24,7 +24,8 @@ nix_cups_brother_mfcl2800dw = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother MFC-L2750DW printer driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

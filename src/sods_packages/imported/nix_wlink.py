@@ -17,7 +17,8 @@ nix_wlink = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="WCH-Link flash tool for WCH's RISC-V MCUs(CH32V, CH56X, CH57X, CH58X, CH59X, CH32L103, CH32X035, CH641, CH643)",
   home_page='https://github.com/ch32-rs/wlink',
-  license='',
+  license='MIT OR Apache-2.0',
 )

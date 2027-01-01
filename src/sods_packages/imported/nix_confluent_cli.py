@@ -16,7 +16,8 @@ nix_confluent_cli = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Confluent CLI',
   home_page='https://docs.confluent.io/confluent-cli/current/overview.html',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

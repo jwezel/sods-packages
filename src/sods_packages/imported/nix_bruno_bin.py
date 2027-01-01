@@ -16,7 +16,8 @@ nix_bruno_bin = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Prebuilt Bruno API client, including the proprietary features of the official build',
   home_page='https://www.usebruno.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

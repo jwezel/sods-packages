@@ -24,7 +24,8 @@ nix_fxlinuxprint = package(
     nix_cups,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fuji Xerox Linux Printer Driver',
   home_page='https://support-fb.fujifilm.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

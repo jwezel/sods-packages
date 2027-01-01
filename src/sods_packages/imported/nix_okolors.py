@@ -17,7 +17,8 @@ nix_okolors = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Generate a color palette from an image using k-means clustering in the Oklab color space',
   home_page='https://github.com/IanManske/Okolors',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

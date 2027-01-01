@@ -23,7 +23,8 @@ nix_jack_passthrough = package(
     nix_fmt_9_1_0,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple app to help with JACK apps that behave strangely',
   home_page='https://github.com/guysherman/jack-passthrough',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_upki = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Platform-independent browser-grade certificate infrastructure',
   home_page='https://github.com/rustls/upki',
-  license='',
+  license='MIT OR Apache-2.0',
 )

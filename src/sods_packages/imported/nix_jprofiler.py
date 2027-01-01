@@ -16,7 +16,8 @@ nix_jprofiler = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Java profiler for deep JVM analysis',
   home_page='https://www.ej-technologies.com/products/jprofiler/overview.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

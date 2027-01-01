@@ -21,7 +21,8 @@ nix_drone_runner_docker = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Drone pipeline runner that executes builds inside Docker containers',
   home_page='https://github.com/drone-runners/drone-runner-docker',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

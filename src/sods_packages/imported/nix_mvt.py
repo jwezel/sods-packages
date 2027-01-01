@@ -18,7 +18,8 @@ nix_mvt = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to facilitate the consensual forensic analysis of Android and iOS devices',
   home_page='https://docs.mvt.re/en/latest/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

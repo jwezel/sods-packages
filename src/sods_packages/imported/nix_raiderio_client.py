@@ -16,7 +16,8 @@ nix_raiderio_client = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='RaiderIO Desktop Client for World of Warcraft',
   home_page='https://raider.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

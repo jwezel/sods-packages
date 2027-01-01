@@ -17,7 +17,8 @@ nix_cargo_deadlinks = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand to check rust documentation for broken links',
   home_page='https://github.com/deadlinks/cargo-deadlinks',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

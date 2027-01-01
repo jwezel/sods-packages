@@ -17,7 +17,8 @@ nix_vectorcraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Vector illustration, a native Illustrator-style editor for SVG and PDF',
   home_page='https://github.com/storytold/vectorcraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1',
 )

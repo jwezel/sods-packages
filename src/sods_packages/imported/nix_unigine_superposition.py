@@ -16,7 +16,8 @@ nix_unigine_superposition = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unigine Superposition GPU benchmarking tool',
   home_page='https://benchmark.unigine.com/superposition',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

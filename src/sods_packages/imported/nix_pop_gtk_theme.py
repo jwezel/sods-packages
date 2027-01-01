@@ -25,7 +25,8 @@ nix_pop_gtk_theme = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='System76 Pop GTK theme',
   home_page='https://github.com/pop-os/gtk-theme',
-  license='',
+  license='GPL-3.0-or-later AND LGPL-2.1-or-later AND CC-BY-SA-4.0',
 )

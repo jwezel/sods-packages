@@ -16,7 +16,8 @@ nix_wootility = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Customization and management software for Wooting keyboards',
   home_page='https://wooting.io/wootility',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

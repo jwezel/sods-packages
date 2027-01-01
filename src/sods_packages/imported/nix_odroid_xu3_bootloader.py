@@ -18,7 +18,8 @@ nix_odroid_xu3_bootloader = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Secure boot enabled boot loader for ODROID-XU{3,4}',
   home_page='https://github.com/hardkernel/u-boot',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

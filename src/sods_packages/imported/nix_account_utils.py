@@ -39,7 +39,8 @@ nix_account_utils = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Services, utilities and PAM modules, which allow authentication and account management on systems with the NoNewPrivs flag set (no setuid/setgid binaries)',
   home_page='https://github.com/thkukuk/account-utils',
-  license='',
+  license='GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause',
 )

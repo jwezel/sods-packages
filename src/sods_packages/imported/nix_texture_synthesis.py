@@ -17,7 +17,8 @@ nix_texture_synthesis = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Example-based texture synthesis written in Rust',
   home_page='https://github.com/embarkstudios/texture-synthesis',
-  license='',
+  license='MIT OR Apache-2.0',
 )

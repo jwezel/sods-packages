@@ -17,7 +17,8 @@ nix_cargo_clean_recursive = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cleans all projects under specified directory',
   home_page='https://github.com/IgaguriMK/cargo-clean-recursive',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

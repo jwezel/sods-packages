@@ -26,7 +26,8 @@ nix_ntp = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Implementation of the Network Time Protocol',
   home_page='https://www.ntp.org/',
-  license='',
+  license='NTP AND BSD-2-Clause',
 )

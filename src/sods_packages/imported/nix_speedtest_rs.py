@@ -17,7 +17,8 @@ nix_speedtest_rs = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line internet speedtest tool written in rust',
   home_page='https://github.com/nelsonjchen/speedtest-rs',
-  license='',
+  license='MIT OR Apache-2.0',
 )

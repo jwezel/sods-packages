@@ -50,7 +50,8 @@ nix_google_chrome = package(
   phases=Phases.of(Phase('install', (_INSTALL,))),
   needs_source_dir=False,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Freeware web browser developed by Google',
   home_page='https://www.google.com/chrome/browser/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

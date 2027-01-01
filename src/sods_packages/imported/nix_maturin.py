@@ -23,7 +23,8 @@ nix_maturin = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Build and publish Rust crates Python packages',
   home_page='https://github.com/PyO3/maturin',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -16,7 +16,8 @@ nix_nosql_workbench = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Visual tool that provides data modeling, data visualization, and query development features to help you design, create, query, and manage DynamoDB tables',
   home_page='https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

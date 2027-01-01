@@ -33,7 +33,8 @@ nix_edit = package(
     nix_cwebbin,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Relaxing mix of Vi and ACME',
   home_page='https://c9x.me/edit',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

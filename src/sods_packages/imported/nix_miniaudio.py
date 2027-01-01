@@ -42,7 +42,8 @@ nix_miniaudio = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Single header audio playback and capture library written in C',
   home_page='https://github.com/mackron/miniaudio',
-  license='',
+  license='Unlicense OR MIT-0',
 )

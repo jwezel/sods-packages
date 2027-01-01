@@ -17,7 +17,8 @@ nix_photocraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Open-source, native image editor with layered PSD/PSB support',
   home_page='https://github.com/storytold/photocraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1 AND ISC AND CC-BY-3.0 AND CC0-1.0 AND BSD-3-Clause',
 )

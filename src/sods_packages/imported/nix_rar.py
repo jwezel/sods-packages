@@ -22,7 +22,8 @@ nix_rar = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Utility for RAR archives',
   home_page='https://www.rarlab.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

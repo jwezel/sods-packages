@@ -28,7 +28,8 @@ nix_cups_idprt_sp900 = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS driver for the iDPRT SP900',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

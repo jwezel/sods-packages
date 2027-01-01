@@ -16,7 +16,8 @@ nix_losslessaudiochecker = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Utility to check whether audio is truly lossless or not',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

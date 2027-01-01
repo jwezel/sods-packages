@@ -18,7 +18,8 @@ nix_rhino = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Implementation of JavaScript written in Java',
   home_page='https://rhino.github.io/',
-  license='',
+  license='MPL-1.1 OR GPL-2.0-or-later',
 )

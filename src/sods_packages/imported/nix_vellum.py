@@ -17,7 +17,8 @@ nix_vellum = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Live screen annotation overlay for Wayland',
   home_page='https://github.com/greyxp1/vellum',
-  license='',
+  license='ISC AND MIT',
 )

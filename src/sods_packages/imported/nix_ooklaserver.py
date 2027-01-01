@@ -20,7 +20,8 @@ nix_ooklaserver = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ookla TCP based server daemon that provides standalone testing',
   home_page='https://www.speedtest.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

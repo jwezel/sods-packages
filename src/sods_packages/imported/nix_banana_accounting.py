@@ -34,7 +34,8 @@ nix_banana_accounting = package(
     nix_cairo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Accounting Software for small companies, associations and individuals',
   home_page='https://www.banana.ch',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

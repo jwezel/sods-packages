@@ -18,7 +18,8 @@ nix_appfire_cli = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Integrated family of CLIs for Atlassian, Atlassian-related, and other applications',
   home_page='https://support.appfire.com/space/ACLI/60555464/Appfire+Command+Line+Interface+(CLI)',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -50,7 +50,8 @@ nix_apotheosis_x = package(
   ),
   inputs=(nix_unzip,),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Total conversion for Marathon Infinity running on the Aleph One engine',
   home_page='https://simplici7y.com/items/apotheosis-x-5',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

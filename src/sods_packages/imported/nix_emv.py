@@ -16,7 +16,8 @@ nix_emv = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Editor Move: Rename files with your favourite text editor',
   home_page='http://www.i0i0.de/toolchest/emv',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

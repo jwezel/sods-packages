@@ -26,7 +26,8 @@ nix_linux_firmware = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Binary firmware collection packaged by kernel.org',
   home_page='https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

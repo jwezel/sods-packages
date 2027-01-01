@@ -22,7 +22,8 @@ nix_rosenpass_tools = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Rosenpass tool `rp`, which is a script that wraps the `rosenpass` binary',
   home_page='https://rosenpass.eu/',
-  license='',
+  license='MIT OR Apache-2.0',
 )

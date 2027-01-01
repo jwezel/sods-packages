@@ -25,7 +25,8 @@ nix_blitz = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fast multi-dimensional array library for C++',
   home_page='https://sourceforge.net/projects/blitz/',
-  license='',
+  license='Artistic-2.0 OR BSD-3-Clause OR LGPL-3.0-or-later',
 )

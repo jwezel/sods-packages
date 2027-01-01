@@ -42,7 +42,8 @@ nix_pcloud = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Secure and simple to use cloud storage for your files; pCloud Drive, Electron Edition',
   home_page='https://www.pcloud.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

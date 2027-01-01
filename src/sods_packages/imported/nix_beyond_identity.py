@@ -57,7 +57,8 @@ nix_beyond_identity = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Passwordless MFA identities for workforces, customers, and developers',
   home_page='https://www.beyondidentity.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

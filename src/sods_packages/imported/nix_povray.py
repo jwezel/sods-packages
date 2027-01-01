@@ -42,7 +42,8 @@ nix_povray = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Persistence of Vision Raytracer',
   home_page='http://www.povray.org/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

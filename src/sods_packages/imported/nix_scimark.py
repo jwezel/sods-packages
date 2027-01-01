@@ -20,7 +20,8 @@ nix_scimark = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Scientific and numerical computing benchmark (ANSI C version)',
   home_page='https://math.nist.gov/scimark2/index.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -37,7 +37,8 @@ nix_masterpdfeditor = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Master PDF Editor',
   home_page='https://code-industry.net/free-pdf-editor/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -20,7 +20,8 @@ nix_flight_of_the_amazon_queen = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='2D point-and-click adventure game set in the 1940s',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

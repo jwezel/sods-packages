@@ -22,7 +22,8 @@ nix_mg = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Micro GNU/emacs, a portable version of the mg maintained by the OpenBSD team',
   home_page='https://man.openbsd.org/OpenBSD-current/man1/mg.1',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

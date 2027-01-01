@@ -20,7 +20,8 @@ nix_jdiskreport = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Graphical utility to visualize disk usage',
   home_page='http://www.jgoodies.com/freeware/jdiskreport/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

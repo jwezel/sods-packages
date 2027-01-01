@@ -15,7 +15,8 @@ nix_unidings = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Glyphs and Icons for blocks of The Unicode Standard',
   home_page='https://dn-works.com/ufas/',
-  license='',
+  license='LicenseRef-nixos-dourosFreeFont',
 )

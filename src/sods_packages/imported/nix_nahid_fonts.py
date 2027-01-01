@@ -17,7 +17,8 @@ nix_nahid_fonts = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Persian (Farsi) Font - قلم (فونت) فارسی ناهید',
   home_page='https://github.com/rastikerdar/nahid-font',
-  license='',
+  license='LicenseRef-nixos-free',
 )

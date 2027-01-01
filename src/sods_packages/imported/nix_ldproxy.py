@@ -17,7 +17,8 @@ nix_ldproxy = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Linker Proxy: a simple tool to forward linker arguments to the actual linker executable',
   home_page='https://github.com/esp-rs/embuild',
-  license='',
+  license='MIT OR Apache-2.0',
 )

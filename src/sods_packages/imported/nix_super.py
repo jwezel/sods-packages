@@ -21,7 +21,8 @@ nix_super = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Analytics database that puts JSON and relational tables on equal footing',
   home_page='https://superdb.org',
-  license='',
+  license='LicenseRef-nixos-superDB10',
 )

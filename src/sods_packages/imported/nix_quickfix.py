@@ -26,7 +26,8 @@ nix_quickfix = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='C++ Fix Engine Library',
   home_page='http://www.quickfixengine.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

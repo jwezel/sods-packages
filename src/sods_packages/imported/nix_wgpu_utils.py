@@ -37,7 +37,8 @@ nix_wgpu_utils = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Safe and portable GPU abstraction in Rust, implementing WebGPU API',
   home_page='https://wgpu.rs/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

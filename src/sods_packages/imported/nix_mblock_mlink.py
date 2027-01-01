@@ -20,7 +20,8 @@ nix_mblock_mlink = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Driver for mBlock web version',
   home_page='https://mblock.makeblock.com/en-us/download/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

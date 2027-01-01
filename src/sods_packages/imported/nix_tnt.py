@@ -20,7 +20,8 @@ nix_tnt = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Template Numerical Toolkit: C++ headers for array and matrices',
   home_page='https://math.nist.gov/tnt/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

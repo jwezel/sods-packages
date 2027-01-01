@@ -17,7 +17,8 @@ nix_ipw2200_firmware = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Firmware for Intel 2200BG cards',
   home_page='https://ipw2200.sourceforge.net/firmware.php',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

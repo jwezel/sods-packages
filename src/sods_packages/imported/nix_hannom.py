@@ -18,7 +18,8 @@ nix_hannom = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='UNICODE Han Nom Font Set',
   home_page='https://vietunicode.sourceforge.net/fonts/fonts_hannom.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

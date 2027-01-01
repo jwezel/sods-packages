@@ -25,7 +25,8 @@ nix_tmarkdown = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Markdown parser of cmark-gfm in safe Rust, for Telegram Desktop',
   home_page='https://github.com/desktop-app/tmarkdown',
-  license='',
+  license='MIT AND BSD-2-Clause',
 )

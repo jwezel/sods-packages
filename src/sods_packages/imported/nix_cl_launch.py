@@ -16,7 +16,8 @@ nix_cl_launch = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Common Lisp launcher script',
   home_page='',
-  license='',
+  license='(LGPL-2.1-only WITH LLGPL) OR Bugroff',
 )

@@ -19,7 +19,8 @@ nix_pkg_7z2hashcat = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Extract hashcat hashes from password-protected .7z archives (and .sfx files)',
   home_page='https://github.com/philsmd/7z2hashcat',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

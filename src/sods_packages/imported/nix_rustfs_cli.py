@@ -17,7 +17,8 @@ nix_rustfs_cli = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='A S3-compatible command-line client written in Rust',
   home_page='https://github.com/rustfs/cli',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

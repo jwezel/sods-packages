@@ -17,7 +17,8 @@ nix_cargo_ndk = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo extension for building Android NDK projects',
   home_page='https://github.com/bbqsrc/cargo-ndk',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

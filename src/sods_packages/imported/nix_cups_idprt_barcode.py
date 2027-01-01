@@ -22,7 +22,8 @@ nix_cups_idprt_barcode = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for iDPRT barcode printers (iD2P, iD2X, iD4P, iD4S, iE2P, iE2X, iE4P, iE4S, iT4B, iT4E, iT4P, iT4S, iT4X, iX4E, iX4L, iX4P, iX4E, iX6P)',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

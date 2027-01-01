@@ -24,7 +24,8 @@ nix_widevine_cdm = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Widevine Content Decryption Module',
   home_page='https://www.widevine.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

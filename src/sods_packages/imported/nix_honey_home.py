@@ -29,7 +29,8 @@ nix_honey_home = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='A game where you save the bees, Ludum Dare 38 Game Jam winner',
   home_page='https://github.com/dvdfu/ld38',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

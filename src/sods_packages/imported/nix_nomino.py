@@ -17,7 +17,8 @@ nix_nomino = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Batch rename utility for developers',
   home_page='https://github.com/yaa110/nomino',
-  license='',
+  license='MIT OR Apache-2.0',
 )

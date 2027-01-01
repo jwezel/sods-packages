@@ -16,7 +16,8 @@ nix_capacities = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Calm place to make sense of the world and create amazing things',
   home_page='https://capacities.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

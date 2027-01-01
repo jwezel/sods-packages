@@ -21,7 +21,8 @@ nix_dwarf2json = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Convert ELF/DWARF symbol and type information into vol3's intermediate JSON",
   home_page='https://github.com/volatilityfoundation/dwarf2json',
-  license='',
+  license='LicenseRef-nixos-vol-sl',
 )

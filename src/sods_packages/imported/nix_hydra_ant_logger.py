@@ -24,7 +24,8 @@ nix_hydra_ant_logger = package(
     nix_ant,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='',
   home_page='https://github.com/NixOS/hydra-ant-logger',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

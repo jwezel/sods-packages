@@ -22,7 +22,8 @@ nix_kryoflux = package(
     nix_fmt_9_1_0,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software UI to accompany KryoFlux, the renowned forensic floppy controller',
   home_page='https://kryoflux.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

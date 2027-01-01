@@ -28,7 +28,8 @@ nix_mprime = package(
     nix_hwloc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Mersenne prime search / System stability tester',
   home_page='https://www.mersenne.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -78,7 +78,8 @@ nix_vital = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Spectral warping wavetable synth',
   home_page='https://vital.audio/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

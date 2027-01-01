@@ -16,7 +16,8 @@ nix_clockify = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free time tracker and timesheet app that lets you track work hours across projects',
   home_page='https://clockify.me',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

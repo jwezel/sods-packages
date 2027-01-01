@@ -22,7 +22,8 @@ nix_libfprint_2_tod1_goodix_550a = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Goodix 550a driver module for libfprint-2-tod Touch OEM Driver (from Lenovo)',
   home_page='https://support.lenovo.com/us/en/downloads/ds560884-goodix-fingerprint-driver-for-linux-thinkpad-e14-gen-4-e15-gen-4',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

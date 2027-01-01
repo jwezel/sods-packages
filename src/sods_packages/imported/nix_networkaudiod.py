@@ -24,7 +24,8 @@ nix_networkaudiod = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Network Audio Adapter daemon',
   home_page='https://www.signalyst.com/index.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_sqlboiler_crbd = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CockroachDB generator for usage with SQLBoiler',
   home_page='https://github.com/glerchundi/sqlboiler-crdb/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

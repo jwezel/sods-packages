@@ -20,7 +20,8 @@ nix_hubstaff = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Time tracking software',
   home_page='https://hubstaff.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

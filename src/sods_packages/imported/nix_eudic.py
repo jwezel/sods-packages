@@ -56,7 +56,8 @@ nix_eudic = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Authoritative English Dictionary Software Essential Tools for English Learners',
   home_page='https://www.eudic.net/v4/en/app/eudic',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

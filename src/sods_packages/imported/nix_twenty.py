@@ -24,7 +24,8 @@ nix_twenty = package(
     nix_nodejs_26_15_0,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='The open alternative to Salesforce, designed for AI',
   home_page='https://twenty.com',
-  license='',
+  license='AGPL-3.0-only AND MIT',
 )

@@ -118,7 +118,8 @@ nix_sublimetext4_bin = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sophisticated text editor for code, markup and prose',
   home_page='https://www.sublimetext.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -20,7 +20,8 @@ nix_enpass = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Well known password manager',
   home_page='https://www.enpass.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

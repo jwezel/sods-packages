@@ -24,7 +24,8 @@ nix_ratmen = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Minimalistic X11 menu creator',
   home_page='http://www.update.uu.se/~zrajm/programs/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

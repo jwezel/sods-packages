@@ -36,7 +36,8 @@ nix_pkg_010editor = package(
   build_system=copy_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Text and hex editor',
   home_page='https://www.sweetscape.com/010editor/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

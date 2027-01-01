@@ -24,7 +24,8 @@ nix_keymapp = package(
     nix_libusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Application for ZSA keyboards',
   home_page='https://www.zsa.io/flash/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_terraria_server = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dedicated server for Terraria, a 2D action-adventure sandbox',
   home_page='https://terraria.org',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_surfraw = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Provides a fast unix command line interface to a variety of popular WWW search engines and other artifacts of power',
   home_page='https://gitlab.com/surfraw/Surfraw',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

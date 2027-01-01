@@ -18,7 +18,8 @@ nix_ttf_envy_code_r = package(
   build_system=font_build_system,
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free scalable coding font by DamienG',
   home_page='https://damieng.com/typography/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -136,7 +136,8 @@ nix_ticktick = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Powerful to-do & task management app with seamless cloud synchronization across all your devices',
   home_page='https://ticktick.com/home/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

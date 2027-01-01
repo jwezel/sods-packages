@@ -78,7 +78,8 @@ nix_qqmusic = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tencent QQ Music',
   home_page='https://y.qq.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

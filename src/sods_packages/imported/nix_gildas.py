@@ -33,7 +33,8 @@ nix_gildas = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Radioastronomy data analysis software',
   home_page='https://www.iram.fr/IRAMFR/GILDAS/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

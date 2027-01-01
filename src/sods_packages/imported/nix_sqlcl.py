@@ -20,7 +20,8 @@ nix_sqlcl = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Oracle's Oracle DB CLI client",
   home_page='https://www.oracle.com/database/sqldeveloper/technologies/sqlcl/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

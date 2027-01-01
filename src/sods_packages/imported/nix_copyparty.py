@@ -16,7 +16,8 @@ nix_copyparty = package(
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='turn almost any device into a file server over http(s), webdav, ftp(s), and tftp',
   home_page='https://github.com/9001/copyparty',
-  license='',
+  license='MIT AND (Apache-2.0 OR MPL-2.0) AND CC-BY-4.0 AND OFL-1.1 AND ISC AND BSD-3-Clause',
 )

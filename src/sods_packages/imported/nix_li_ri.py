@@ -25,7 +25,8 @@ nix_li_ri = package(
     nix_simpleini,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Drive a toy wood engine and collect all the coaches to win',
   home_page='https://github.com/petitlapin/Li-Ri',
-  license='',
+  license='(GPL-2.0-only OR GPL-2.0-or-later) AND CC0-1.0',
 )

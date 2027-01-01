@@ -58,7 +58,8 @@ nix_fastmail_desktop = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (Shell(_INSTALL),))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dedicated desktop app for Fastmail',
   home_page='https://www.fastmail.com/blog/desktop-app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

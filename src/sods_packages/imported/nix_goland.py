@@ -64,7 +64,8 @@ nix_goland = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Go IDE from JetBrains',
   home_page='https://www.jetbrains.com/go/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

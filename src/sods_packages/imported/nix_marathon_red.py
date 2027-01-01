@@ -15,7 +15,8 @@ nix_marathon_red = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Survival horror-esque Marathon conversion',
   home_page='https://alephone.lhowon.org/scenarios.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

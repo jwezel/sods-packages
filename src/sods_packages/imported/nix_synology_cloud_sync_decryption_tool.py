@@ -106,7 +106,8 @@ nix_synology_cloud_sync_decryption_tool = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop tool to decrypt data encrypted by Cloud Sync',
   home_page='https://kb.synology.com/en-global/DSM/help/SynologyCloudSyncDecryptionTool/synologycloudsyncdecryptiontool',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

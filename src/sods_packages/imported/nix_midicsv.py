@@ -16,7 +16,8 @@ nix_midicsv = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Losslessly translate MIDI to CSV and back',
   home_page='https://www.fourmilab.ch/webtools/midicsv/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

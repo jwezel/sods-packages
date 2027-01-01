@@ -15,7 +15,8 @@ nix_amp_cli = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI for Amp, an agentic coding agent in research preview from Sourcegraph',
   home_page='https://ampcode.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

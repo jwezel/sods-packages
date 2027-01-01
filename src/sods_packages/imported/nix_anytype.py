@@ -19,7 +19,8 @@ nix_anytype = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='P2P note-taking tool',
   home_page='https://anytype.io/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

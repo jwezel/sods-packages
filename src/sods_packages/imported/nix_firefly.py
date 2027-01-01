@@ -21,7 +21,8 @@ nix_firefly = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Black box fuzzer for web applications',
   home_page='https://github.com/Brum3ns/firefly',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

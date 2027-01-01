@@ -40,7 +40,8 @@ nix_easyroam_connect_desktop = package(
     nix_cairo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Manage and install your easyroam WiFi profiles',
   home_page='https://easyroam.de',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

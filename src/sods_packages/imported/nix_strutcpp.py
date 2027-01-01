@@ -25,7 +25,8 @@ nix_strutcpp = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of string utilities',
   home_page='https://github.com/Grumbel/strutcpp',
-  license='',
+  license='LicenseRef-nixos-free',
 )

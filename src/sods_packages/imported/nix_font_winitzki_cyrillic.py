@@ -23,7 +23,8 @@ nix_font_winitzki_cyrillic = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Winitzki Proof Cyrillic pcf font',
   home_page='https://gitlab.freedesktop.org/xorg/font/winitzki-cyrillic',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

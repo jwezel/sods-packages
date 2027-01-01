@@ -30,7 +30,8 @@ nix_viennarna = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Prediction and comparison of RNA secondary structures',
   home_page='https://www.tbi.univie.ac.at/RNA/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

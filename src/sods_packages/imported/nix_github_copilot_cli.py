@@ -25,7 +25,8 @@ nix_github_copilot_cli = package(
     nix_libsecret,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI client for GitHub Copilot',
   home_page='https://github.com/github/copilot-cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

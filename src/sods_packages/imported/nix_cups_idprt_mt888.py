@@ -22,7 +22,8 @@ nix_cups_idprt_mt888 = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS driver for the iDPRT MT888',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

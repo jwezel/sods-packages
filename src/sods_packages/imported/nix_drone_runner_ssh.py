@@ -21,7 +21,8 @@ nix_drone_runner_ssh = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Experimental Drone runner that executes a pipeline on a remote machine',
   home_page='https://github.com/drone-runners/drone-runner-ssh',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

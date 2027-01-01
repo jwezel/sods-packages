@@ -16,7 +16,8 @@ nix_molotov = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='French TV service',
   home_page='https://www.molotov.tv/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

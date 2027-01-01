@@ -29,7 +29,8 @@ nix_pc_ble_driver = package(
     nix_spdlog,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop library for Bluetooth low energy development',
   home_page='https://github.com/NordicSemiconductor/pc-ble-driver',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

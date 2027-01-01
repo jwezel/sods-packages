@@ -48,7 +48,8 @@ nix_ripcord = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop chat client for Slack and Discord',
   home_page='https://cancel.fm/ripcord/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

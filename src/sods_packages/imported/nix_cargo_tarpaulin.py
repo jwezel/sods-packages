@@ -17,7 +17,8 @@ nix_cargo_tarpaulin = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Code coverage tool for Rust projects',
   home_page='https://github.com/xd009642/tarpaulin',
-  license='',
+  license='MIT OR Apache-2.0',
 )

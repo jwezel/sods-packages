@@ -15,7 +15,8 @@ nix_antigravity_acp = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Google's AI coding agent. Official ACP server powered by Antigravity",
   home_page='https://antigravity.google/docs/ide/extensions',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

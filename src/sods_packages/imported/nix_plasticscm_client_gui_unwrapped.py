@@ -18,7 +18,8 @@ nix_plasticscm_client_gui_unwrapped = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='SCM by Unity for game development',
   home_page='https://www.plasticscm.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

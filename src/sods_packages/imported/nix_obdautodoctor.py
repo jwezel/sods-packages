@@ -26,7 +26,8 @@ nix_obdautodoctor = package(
     nix_bluez,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Diagnose problems, reset the Check Engine Light, and monitor your car's performance with ease",
   home_page='https://www.obdautodoctor.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_exomizer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Compress archives that can still be unpacked by 8-bit systems',
   home_page='https://bitbucket.org/magli143/exomizer/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

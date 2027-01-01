@@ -24,7 +24,8 @@ nix_libbpf = package(
     nix_elfutils,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for loading eBPF programs and reading and manipulating eBPF objects from user-space',
   home_page='https://github.com/libbpf/libbpf',
-  license='',
+  license='LGPL-2.1 OR BSD-2-Clause',
 )

@@ -19,7 +19,8 @@ nix_ilbc_rfc3951 = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

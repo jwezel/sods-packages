@@ -20,7 +20,8 @@ nix_pk2cmd = package(
     nix_libusb_compat,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Microchip PIC programming software for the PICKit2 programmer',
   home_page='https://www.microchip.com/pickit2',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_ortie = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI to manage OAuth 2.0 tokens',
   home_page='https://github.com/pimalaya/ortie',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

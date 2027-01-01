@@ -62,7 +62,8 @@ nix_googleearth_pro = package(
     nix_libxi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='World sphere viewer',
   home_page='https://www.google.com/earth/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

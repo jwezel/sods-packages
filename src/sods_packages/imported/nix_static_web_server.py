@@ -17,7 +17,8 @@ nix_static_web_server = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='A cross-platform, high-performance and asynchronous web server for static files-serving',
   home_page='https://static-web-server.net/',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -106,7 +106,8 @@ nix_rust_rover = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Rust IDE from JetBrains',
   home_page='https://www.jetbrains.com/rust/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

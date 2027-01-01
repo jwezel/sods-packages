@@ -17,7 +17,8 @@ nix_jumpy = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tactical 2D shooter played by up to 4 players online or on a shared screen',
   home_page='https://fishfolk.org/games/jumpy',
-  license='',
+  license='(MIT OR Apache-2.0) AND CC-BY-NC-4.0',
 )

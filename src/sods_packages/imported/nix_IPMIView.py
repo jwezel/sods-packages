@@ -20,7 +20,8 @@ nix_IPMIView = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

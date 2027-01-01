@@ -20,7 +20,8 @@ nix_pcsc_scm_scl = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='SCM Microsystems SCL011 chipcard reader user space driver',
   home_page='https://www.scm-pc-card.de/index.php?lang=en&page=product&function=show_product&product_id=630',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

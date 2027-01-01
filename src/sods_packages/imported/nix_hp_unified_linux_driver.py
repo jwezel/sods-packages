@@ -16,7 +16,8 @@ nix_hp_unified_linux_driver = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Drivers for HP printers that are actually Samsung printers',
   home_page='http://www.hp.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

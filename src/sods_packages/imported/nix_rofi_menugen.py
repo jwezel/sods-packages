@@ -18,7 +18,8 @@ nix_rofi_menugen = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Generates menu based applications using rofi',
   home_page='https://github.com/octotep/menugen',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

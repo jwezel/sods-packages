@@ -18,7 +18,8 @@ nix_icalendar_anonymizer = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Privacy-focused iCalendar file anonymizer',
   home_page='https://docs.icalendar-anonymizer.com/stable/index.html',
-  license='',
+  license='AGPL-3.0-or-later AND BSD-3-Clause',
 )

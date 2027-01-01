@@ -27,7 +27,8 @@ nix_oracle_instantclient = package(
     nix_unixodbc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Oracle instant client libraries and sqlplus CLI',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

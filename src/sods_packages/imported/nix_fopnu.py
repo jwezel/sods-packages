@@ -22,7 +22,8 @@ nix_fopnu = package(
     nix_dbus_glib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='P2P file sharing system',
   home_page='https://fopnu.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

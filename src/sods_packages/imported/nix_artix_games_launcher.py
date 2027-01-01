@@ -15,7 +15,8 @@ nix_artix_games_launcher = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Launcher for games by Artix Entertainment',
   home_page='https://www.artix.com/downloads/artixlauncher',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

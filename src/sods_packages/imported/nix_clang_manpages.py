@@ -31,7 +31,8 @@ nix_clang_manpages = package(
     nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='man page for Clang 21.1.8',
   home_page='https://github.com/llvm/llvm-project',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

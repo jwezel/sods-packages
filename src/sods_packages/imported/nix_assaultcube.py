@@ -35,7 +35,8 @@ nix_assaultcube = package(
     nix_SDL2_image,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fast and fun first-person-shooter based on the Cube fps',
   home_page='https://assault.cubers.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

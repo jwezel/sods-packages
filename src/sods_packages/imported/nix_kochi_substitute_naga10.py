@@ -19,7 +19,8 @@ nix_kochi_substitute_naga10 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Japanese font, non-free replacement for MS Gothic and MS Mincho',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

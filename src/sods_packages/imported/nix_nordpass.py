@@ -16,7 +16,8 @@ nix_nordpass = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Secure and simple password manager for a stress-free online experience',
   home_page='https://nordpass.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -15,7 +15,8 @@ nix_vintagestory = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='In-development indie sandbox game about innovation and exploration',
   home_page='https://www.vintagestory.at/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

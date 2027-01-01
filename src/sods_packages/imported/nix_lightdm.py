@@ -57,7 +57,8 @@ nix_lightdm = package(
     nix_gtk_doc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cross-desktop display manager',
   home_page='https://github.com/ubuntu/lightdm',
-  license='',
+  license='GPL-3.0-or-later AND (LGPL-2.0-only OR LGPL-3.0-only)',
 )

@@ -20,7 +20,8 @@ nix_sslmate_agent = package(
     nix_dpkg_1_23_7,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Daemon for managing SSL/TLS certificates on a server',
   home_page='https://sslmate.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

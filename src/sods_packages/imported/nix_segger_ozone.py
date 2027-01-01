@@ -50,7 +50,8 @@ nix_segger_ozone = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='J-Link Debugger and Performance Analyzer',
   home_page='https://www.segger.com/products/development-tools/ozone-j-link-debugger',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

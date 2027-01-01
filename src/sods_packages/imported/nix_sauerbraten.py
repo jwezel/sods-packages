@@ -60,7 +60,8 @@ nix_sauerbraten = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free multiplayer & singleplayer first person shooter, the successor of the Cube FPS',
   home_page='http://sauerbraten.org',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

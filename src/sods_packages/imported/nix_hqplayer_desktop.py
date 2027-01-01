@@ -51,7 +51,8 @@ nix_hqplayer_desktop = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-end upsampling multichannel software HD-audio player',
   home_page='https://www.signalyst.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

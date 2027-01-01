@@ -201,8 +201,9 @@ nix_foomatic_db_ppds = package(
     nix_libxml2,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenPrinting ppd files',
   home_page='https://openprinting.github.io/projects/02-foomatic/',
-  license='',
+  license='LicenseRef-nixos-free',
   needs_source_dir=False,
 )

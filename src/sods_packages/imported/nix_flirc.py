@@ -26,7 +26,8 @@ nix_flirc = package(
     nix_hidapi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Use any Remote with your Media Center',
   home_page='https://flirc.tv/more/flirc-usb',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

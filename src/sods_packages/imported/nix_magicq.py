@@ -56,7 +56,8 @@ nix_magicq = package(
     nix_kissfft_float,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='MagicQ Lighting Console Software',
   home_page='https://chamsyslighting.com/product/magicq-software/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

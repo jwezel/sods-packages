@@ -26,7 +26,8 @@ nix_hopper = package(
     nix_libbsd,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='MacOS and Linux Disassembler',
   home_page='https://www.hopperapp.com/index.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

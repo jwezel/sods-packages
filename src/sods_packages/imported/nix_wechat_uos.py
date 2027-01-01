@@ -16,7 +16,8 @@ nix_wechat_uos = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Messaging app',
   home_page='https://weixin.qq.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

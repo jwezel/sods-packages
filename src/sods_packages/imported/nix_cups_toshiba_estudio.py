@@ -20,7 +20,8 @@ nix_cups_toshiba_estudio = package(
     nix_perl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Printer only driver for the Toshiba e-STUDIO class of printers',
   home_page='https://business.toshiba.com/support/downloads/index.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

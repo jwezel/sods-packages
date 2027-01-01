@@ -19,7 +19,8 @@ nix_agneyastra = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Firebase Misconfiguration Detection Toolkit',
   home_page='https://github.com/JA3G3R/agneyastra',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

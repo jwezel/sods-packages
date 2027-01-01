@@ -17,7 +17,8 @@ nix_browsers = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Open the right browser at the right time',
   home_page='https://browsers.software',
-  license='',
+  license='MIT OR Apache-2.0',
 )

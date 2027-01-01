@@ -33,7 +33,8 @@ nix_vgmplay_libvgm = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='New VGMPlay, based on libvgm',
   home_page='https://github.com/ValleyBell/vgmplay-libvgm',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

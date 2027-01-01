@@ -17,7 +17,8 @@ nix_repgrep = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Interactive replacer for ripgrep that makes it easy to find and replace across files on the command line',
   home_page='https://github.com/acheronfail/repgrep',
-  license='',
+  license='MIT OR Apache-2.0 OR Unlicense',
 )

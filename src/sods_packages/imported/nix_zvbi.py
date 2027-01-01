@@ -30,7 +30,8 @@ nix_zvbi = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Vertical Blanking Interval (VBI) utilities',
   home_page='https://github.com/zapping-vbi/zvbi',
-  license='',
+  license='BSD-2-Clause AND (BSD-3-Clause OR GPL-2.0-or-later) AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND MIT',
 )

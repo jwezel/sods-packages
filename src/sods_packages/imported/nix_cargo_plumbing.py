@@ -17,7 +17,8 @@ nix_cargo_plumbing = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Proposed plumbing commands for cargo',
   home_page='https://github.com/crate-ci/cargo-plumbing',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

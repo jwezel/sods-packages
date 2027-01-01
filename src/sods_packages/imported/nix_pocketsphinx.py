@@ -86,7 +86,8 @@ nix_pocketsphinx = package(
     nix_pycparser,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Small speech recognizer',
   home_page='https://github.com/cmusphinx/pocketsphinx',
-  license='',
+  license='BSD-2-Clause AND BSD-3-Clause AND MIT',
 )

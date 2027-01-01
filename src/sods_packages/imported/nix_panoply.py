@@ -16,7 +16,8 @@ nix_panoply = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='netCDF, HDF and GRIB Data Viewer',
   home_page='https://www.giss.nasa.gov/tools/panoply',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

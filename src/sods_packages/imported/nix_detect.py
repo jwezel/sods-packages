@@ -17,7 +17,8 @@ nix_detect = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Expression-based file search combining name, content, metadata, and structured data predicates',
   home_page='https://github.com/inanna-malick/detect/',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -45,7 +45,8 @@ nix_lxmf = package(
     nix_rns,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Lightweight Extensible Message Format for Reticulum',
   home_page='https://github.com/markqvist/lxmf',
-  license='',
+  license='LicenseRef-nixos-reticulum',
 )

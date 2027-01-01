@@ -24,7 +24,8 @@ nix_debian_archive_keyring = package(
     nix_jetring,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GnuPG archive keys of the Debian archive',
   home_page='https://salsa.debian.org/release-team/debian-archive-keyring',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

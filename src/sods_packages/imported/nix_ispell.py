@@ -22,7 +22,8 @@ nix_ispell = package(
     bison,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Interactive spell-checking program for Unix',
   home_page='https://www.cs.hmc.edu/~geoff/ispell.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -24,7 +24,8 @@ nix_sdrplay = package(
     nix_libusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='SDRplay API',
   home_page='https://www.sdrplay.com/downloads/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

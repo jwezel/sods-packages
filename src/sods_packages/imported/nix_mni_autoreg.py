@@ -27,7 +27,8 @@ nix_mni_autoreg = package(
     nix_MNI_Perllib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tools for automated registration using the MINC image format',
   home_page='https://github.com/BIC-MNI/mni_autoreg',
-  license='',
+  license='LicenseRef-nixos-free',
 )

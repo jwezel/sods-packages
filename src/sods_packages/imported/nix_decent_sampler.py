@@ -98,7 +98,8 @@ nix_decent_sampler = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Audio sample player',
   home_page='https://www.decentsamples.com/product/decent-sampler-plugin/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

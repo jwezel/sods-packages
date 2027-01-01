@@ -25,7 +25,8 @@ nix_parmetis = package(
     nix_gklib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Parallel Graph Partitioning and Fill-reducing Matrix Ordering',
   home_page='https://github.com/KarypisLab/ParMETIS',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -41,7 +41,8 @@ nix_gfxstream = package(
     nix_aemu,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Graphics Streaming Kit',
   home_page='https://android.googlesource.com/platform/hardware/google/gfxstream',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -17,7 +17,8 @@ nix_proximity_sort = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple command-line utility for sorting inputs by proximity to a path argument',
   home_page='https://github.com/jonhoo/proximity-sort',
-  license='',
+  license='MIT OR Apache-2.0',
 )

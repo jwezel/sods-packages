@@ -20,7 +20,8 @@ nix_urserver = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='One-and-only remote for your computer',
   home_page='https://www.unifiedremote.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

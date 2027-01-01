@@ -32,7 +32,8 @@ nix_mbedtls = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Portable cryptographic and TLS library, formerly known as PolarSSL',
   home_page='https://www.trustedfirmware.org/projects/mbed-tls/',
-  license='',
+  license='Apache-2.0 OR GPL-2.0-or-later',
 )

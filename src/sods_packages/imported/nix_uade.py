@@ -36,7 +36,8 @@ nix_uade = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Plays old Amiga tunes through UAE emulation and cloned m68k-assembler Eagleplayer API',
   home_page='https://zakalwe.fi/uade/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

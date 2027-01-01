@@ -20,7 +20,8 @@ nix_varscan = package(
     nix_openjdk,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Variant calling and somatic mutation/CNV detection for next-generation sequencing data',
   home_page='https://github.com/dkoboldt/varscan',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

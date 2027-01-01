@@ -26,7 +26,8 @@ nix_masterpdfeditor4 = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Master PDF Editor - version 4, without watermark',
   home_page='https://code-industry.net/free-pdf-editor/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

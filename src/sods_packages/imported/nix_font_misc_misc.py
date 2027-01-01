@@ -25,7 +25,8 @@ nix_font_misc_misc = package(
     nix_font_util,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Misc pcf fonts in different sizes',
   home_page='https://gitlab.freedesktop.org/xorg/font/misc-misc',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

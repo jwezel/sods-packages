@@ -74,7 +74,8 @@ nix_bitwig_studio6 = package(
     nix_libxcb_util,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Digital audio workstation',
   home_page='https://www.bitwig.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_proxy = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Multi-protocol e-mail migration proxy',
   home_page='https://github.com/stalwartlabs/proxy',
-  license='',
+  license='AGPL-3.0-only OR LicenseRef-nixos-stalwart',
 )

@@ -80,7 +80,8 @@ nix_chatgpt = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop application for ChatGPT',
   home_page='https://developers.openai.com/codex/app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

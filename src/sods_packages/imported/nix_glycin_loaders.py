@@ -83,7 +83,8 @@ nix_glycin_loaders = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Glycin loaders for several formats',
   home_page='https://gitlab.gnome.org/GNOME/glycin',
-  license='',
+  license='MPL-2.0 OR LGPL-2.1-or-later',
 )

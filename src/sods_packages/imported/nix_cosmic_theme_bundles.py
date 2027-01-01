@@ -24,7 +24,8 @@ nix_cosmic_theme_bundles = package(
     nix_just,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Theme bundles for the COSMIC Desktop Environment',
   home_page='https://github.com/pop-os/cosmic-theme-bundles',
-  license='',
+  license='CC-BY-SA-4.0 AND GPL-3.0-only',
 )

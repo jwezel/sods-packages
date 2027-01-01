@@ -17,7 +17,8 @@ nix_fst = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Represent large sets and maps compactly with finite state transducers',
   home_page='https://github.com/BurntSushi/fst',
-  license='',
+  license='Unlicense OR MIT',
 )

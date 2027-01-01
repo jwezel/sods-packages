@@ -134,7 +134,8 @@ nix_rovium = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Integrated Development Environment for ROS and Robotics',
   home_page='https://rovium.dev',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

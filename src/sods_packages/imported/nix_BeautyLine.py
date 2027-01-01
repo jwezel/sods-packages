@@ -32,7 +32,8 @@ nix_BeautyLine = package(
     nix_jdupes,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='BeautyLine icon theme',
   home_page='https://www.gnome-look.org/p/1425426/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

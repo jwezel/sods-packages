@@ -20,7 +20,8 @@ nix_cosmic_wallpapers = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Wallpapers for the COSMIC Desktop Environment',
   home_page='https://system76.com/cosmic',
-  license='',
+  license='CC-BY-4.0 AND LicenseRef-nixos-publicDomain',
 )

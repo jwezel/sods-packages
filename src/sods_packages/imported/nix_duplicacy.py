@@ -22,7 +22,8 @@ nix_duplicacy = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='New generation cloud backup tool',
   home_page='https://duplicacy.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

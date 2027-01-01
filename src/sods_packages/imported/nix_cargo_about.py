@@ -23,7 +23,8 @@ nix_cargo_about = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo plugin to generate list of all licenses for a crate',
   home_page='https://github.com/EmbarkStudios/cargo-about',
-  license='',
+  license='MIT OR Apache-2.0',
 )

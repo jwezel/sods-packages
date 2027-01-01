@@ -16,7 +16,8 @@ nix_lunarclient = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free Minecraft client with mods, cosmetics, and performance boost',
   home_page='https://www.lunarclient.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_cups_kyocera_ecosys_m552x_p502x = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='PPD files for Kyocera ECOSYS M5521cdn/M5521cdw/M5526cdn/M5526cdw/P5021cdn/P5021cdw/P5026cdn/P5026cdw',
   home_page='https://www.kyoceradocumentsolutions.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

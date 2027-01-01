@@ -36,7 +36,8 @@ nix_kent = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="UCSC Genome Bioinformatics Group's suite of biological analysis tools, i.e. the kent utilities",
   home_page='http://genome.ucsc.edu',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

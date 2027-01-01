@@ -17,7 +17,8 @@ nix_stremio_linux_shell = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Client for Stremio on Linux',
   home_page='https://www.stremio.com/',
-  license='',
+  license='GPL-3.0-only AND LicenseRef-nixos-unfree',
 )

@@ -34,7 +34,8 @@ nix_critiq = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Native Git client for code review',
   home_page='https://getcritiq.dev',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

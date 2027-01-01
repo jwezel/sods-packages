@@ -26,7 +26,8 @@ nix_das_watchdog = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='General watchdog for the linux operating system',
   home_page='https://github.com/kmatheussen/das_watchdog',
-  license='',
+  license='LicenseRef-nixos-free',
 )

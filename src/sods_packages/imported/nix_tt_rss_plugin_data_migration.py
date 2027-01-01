@@ -21,7 +21,8 @@ nix_tt_rss_plugin_data_migration = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Plugin for TT-RSS to exports and imports *all* articles of a specific user via neutral format (JSON files in a ZIP archive)',
   home_page='https://git.tt-rss.org/fox/ttrss-data-migration.git/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

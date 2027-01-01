@@ -37,7 +37,8 @@ nix_input_fonts = package(
     Phase('install', (_INSTALL,)),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fonts for Code, from Font Bureau',
   home_page='https://input.djr.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

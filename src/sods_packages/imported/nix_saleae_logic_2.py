@@ -16,7 +16,8 @@ nix_saleae_logic_2 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software for Saleae logic analyzers',
   home_page='https://www.saleae.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

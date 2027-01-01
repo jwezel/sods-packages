@@ -43,7 +43,8 @@ nix_lldb = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Next-generation high-performance debugger',
   home_page='https://lldb.llvm.org/',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

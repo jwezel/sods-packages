@@ -20,7 +20,8 @@ nix_ijhttp = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Run HTTP requests from a terminal, e.g. for HTTP request testing',
   home_page='https://www.jetbrains.com/help/idea/http-client-cli.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

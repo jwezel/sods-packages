@@ -31,7 +31,8 @@ nix_re2c = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool for writing very fast and very flexible scanners',
   home_page='https://re2c.org',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

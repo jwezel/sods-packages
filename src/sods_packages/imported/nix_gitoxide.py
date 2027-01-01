@@ -29,7 +29,8 @@ nix_gitoxide = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line application for interacting with git repositories',
   home_page='https://github.com/GitoxideLabs/gitoxide',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -23,7 +23,8 @@ nix_hdrhistogram_c = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='C port or High Dynamic Range (HDR) Histogram',
   home_page='https://github.com/HdrHistogram/HdrHistogram_c',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

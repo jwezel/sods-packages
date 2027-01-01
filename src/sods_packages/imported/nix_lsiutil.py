@@ -16,7 +16,8 @@ nix_lsiutil = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Configuration utility for MPT adapters (FC, SCSI, and SAS/SATA)',
   home_page='https://github.com/exactassembly/meta-xa-stm/tree/master/recipes-support/lsiutil/files',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -20,7 +20,8 @@ nix_rescuetime = package(
     nix_dpkg_1_23_7,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Helps you understand your daily habits so you can focus and be more productive',
   home_page='https://www.rescuetime.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

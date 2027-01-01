@@ -16,7 +16,8 @@ nix_bootstrap_studio = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Drag-and-drop designer for bootstrap',
   home_page='https://bootstrapstudio.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

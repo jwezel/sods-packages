@@ -21,7 +21,8 @@ nix_pngcrush = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='PNG optimizer',
   home_page='http://pmt.sourceforge.net/pngcrush',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -26,7 +26,8 @@ nix_lib25519 = package(
     nix_librandombytes,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Microlibrary for X25519/Ed25519 cryptography',
   home_page='https://lib25519.cr.yp.to',
-  license='',
+  license='LicenseRef-nixos-publicDomain OR CC0-1.0 OR 0BSD OR MIT OR MIT-0',
 )

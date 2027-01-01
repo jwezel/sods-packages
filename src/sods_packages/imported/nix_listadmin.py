@@ -21,7 +21,8 @@ nix_listadmin = package(
     nix_perl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line mailman moderator queue manipulation',
   home_page='https://sourceforge.net/projects/listadmin/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

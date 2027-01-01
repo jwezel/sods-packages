@@ -22,7 +22,8 @@ nix_iscc = package(
     nix_innoextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Compiler for Inno Setup, a tool for creating Windows installers',
   home_page='https://jrsoftware.org/isinfo.php',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

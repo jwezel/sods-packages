@@ -17,7 +17,8 @@ nix_pynitrokey = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Python client for Nitrokey devices',
   home_page='https://github.com/Nitrokey/pynitrokey',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

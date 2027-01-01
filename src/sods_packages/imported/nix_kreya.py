@@ -28,7 +28,8 @@ nix_kreya = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Kreya is a GUI client for gRPC and REST APIs',
   home_page='https://kreya.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

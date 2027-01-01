@@ -28,7 +28,8 @@ nix_fxlinuxprintutil = package(
     nix_tcl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Optional configuration tool for fxlinuxprint',
   home_page='https://support-fb.fujifilm.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

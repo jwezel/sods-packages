@@ -15,7 +15,8 @@ nix_akkadian = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Sumero-Akkadian Cuneiform',
   home_page='https://dn-works.com/ufas/',
-  license='',
+  license='LicenseRef-nixos-dourosFreeFont',
 )

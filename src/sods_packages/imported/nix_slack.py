@@ -120,7 +120,8 @@ nix_slack = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop client for Slack',
   home_page='https://slack.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

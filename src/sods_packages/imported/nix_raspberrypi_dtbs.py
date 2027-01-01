@@ -53,7 +53,8 @@ nix_raspberrypi_dtbs = package(
   phases=Phases.of(Phase('install', (_INSTALL,))),
   inputs=(nix_raspberrypi_firmware,),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='DTBs for the Raspberry Pi',
   home_page='https://github.com/raspberrypi/firmware',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

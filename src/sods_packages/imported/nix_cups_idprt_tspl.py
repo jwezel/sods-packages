@@ -28,7 +28,8 @@ nix_cups_idprt_tspl = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for TSPL-based iDPRT thermal label printers (SP210, SP310, SP320, SP320E, SP410, SP410BT, SP420, SP450, SP460BT)',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

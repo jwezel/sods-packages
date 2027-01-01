@@ -17,7 +17,8 @@ nix_rage = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple, secure and modern encryption tool with small explicit keys, no config options, and UNIX-style composability',
   home_page='https://github.com/str4d/rage',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

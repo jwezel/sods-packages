@@ -27,7 +27,8 @@ nix_redux = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sample-based instrument, with a powerful phrase sequencer',
   home_page='https://www.renoise.com/products/redux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

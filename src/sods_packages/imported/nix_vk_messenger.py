@@ -130,7 +130,8 @@ nix_vk_messenger = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple and Convenient Messaging App for VK',
   home_page='https://vk.com/messenger',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

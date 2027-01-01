@@ -24,7 +24,8 @@ nix_roon_bridge = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Music player for music lovers',
   home_page='https://roonlabs.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

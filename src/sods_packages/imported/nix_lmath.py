@@ -16,7 +16,8 @@ nix_lmath = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple notebook app with LaTeX capabilities',
   home_page='https://lehtodigital.fi/lmath/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

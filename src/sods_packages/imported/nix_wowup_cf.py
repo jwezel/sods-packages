@@ -16,7 +16,8 @@ nix_wowup_cf = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='World of Warcraft addon updater with CurseForge support',
   home_page='https://wowup.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_mph_2b_damase = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='',
   home_page='https://www.wazu.jp/gallery/views/View_MPH2BDamase.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

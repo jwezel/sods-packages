@@ -39,7 +39,8 @@ nix_flopoco = package(
     nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='FloPoCo arithmetic core generator',
   home_page='https://flopoco.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

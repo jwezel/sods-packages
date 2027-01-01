@@ -16,7 +16,8 @@ nix_upbound_main = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI for interacting with Upbound Cloud, Upbound Enterprise, and Universal Crossplane (UXP)',
   home_page='https://upbound.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

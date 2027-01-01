@@ -26,7 +26,8 @@ nix_makerpm = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Clean, simple RPM packager reimplemented completely from scratch',
   home_page='https://github.com/ivan-tkatchev/makerpm/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -16,7 +16,8 @@ nix_iozone = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Filesystem benchmark tool',
   home_page='http://www.iozone.org/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

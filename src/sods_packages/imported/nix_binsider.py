@@ -17,7 +17,8 @@ nix_binsider = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Analyzer of executables using a terminal user interface',
   home_page='https://github.com/orhun/binsider',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

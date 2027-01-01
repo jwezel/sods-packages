@@ -23,7 +23,8 @@ nix_dolbybcsoftwaredecode = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dolby B & C software decoder',
   home_page='https://sourceforge.net/projects/dolbybcsoftwaredecode/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

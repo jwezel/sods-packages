@@ -134,7 +134,8 @@ nix_xmind = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one thinking tool featuring mind mapping, AI generation, and real-time collaboration',
   home_page='https://xmind.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -29,7 +29,8 @@ nix_sourcery = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='AI-powered code review and pair programming tool for Python',
   home_page='https://sourcery.ai',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

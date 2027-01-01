@@ -25,7 +25,8 @@ nix_gfan = package(
     nix_cddlib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Software package for computing Gröbner fans and tropical varieties',
   home_page='http://home.math.au.dk/jensen/software/gfan/gfan.html',
-  license='',
+  license='GPL-2.0-only OR GPL-3.0-only',
 )

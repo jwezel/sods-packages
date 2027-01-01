@@ -20,7 +20,8 @@ nix_intune_portal = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Microsoft Intune Portal allows you to securely access corporate apps, data, and resources',
   home_page='https://www.microsoft.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

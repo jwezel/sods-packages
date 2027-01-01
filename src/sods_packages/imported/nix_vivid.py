@@ -17,7 +17,8 @@ nix_vivid = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Generator for LS_COLORS with support for multiple color themes',
   home_page='https://github.com/sharkdp/vivid',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

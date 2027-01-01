@@ -18,7 +18,8 @@ nix_rime_japanese = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Layout for typing in Japanese with RIME',
   home_page='https://github.com/gkovacs/rime-japanese',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -16,7 +16,8 @@ nix_via = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Yet another keyboard configurator',
   home_page='https://caniusevia.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

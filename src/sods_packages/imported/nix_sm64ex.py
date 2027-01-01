@@ -28,7 +28,8 @@ nix_sm64ex = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Super Mario 64 port based off of decompilation',
   home_page='https://github.com/sm64pc/sm64ex',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

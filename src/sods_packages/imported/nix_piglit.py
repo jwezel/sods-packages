@@ -51,7 +51,8 @@ nix_piglit = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenGL test suite, and test-suite runner',
   home_page='https://gitlab.freedesktop.org/mesa/piglit',
-  license='',
+  license='LicenseRef-nixos-free',
 )

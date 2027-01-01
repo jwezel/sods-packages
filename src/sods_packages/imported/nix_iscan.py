@@ -27,7 +27,8 @@ nix_iscan = package(
     nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='sane-epkowa backend for some epson scanners',
   home_page='http://download.ebz.epson.net/dsc/search/01/search/?OSC=LX',
-  license='',
+  license='LicenseRef-nixos-epson',
 )

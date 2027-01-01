@@ -18,7 +18,8 @@ nix_rt5677_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Firmware for Realtek rt5677 device',
   home_page='https://github.com/raphael/linux-samus',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

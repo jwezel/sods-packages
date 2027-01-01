@@ -35,7 +35,8 @@ nix_tilemaker = package(
     nix_protobuf_21_12,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Make OpenStreetMap vector tiles without the stack',
   home_page='https://tilemaker.org/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

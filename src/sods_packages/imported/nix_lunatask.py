@@ -16,7 +16,8 @@ nix_lunatask = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one encrypted todo list, notebook, habit and mood tracker, pomodoro timer, and journaling app',
   home_page='https://lunatask.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

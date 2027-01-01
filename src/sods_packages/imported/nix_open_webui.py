@@ -18,7 +18,8 @@ nix_open_webui = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Comprehensive suite for LLMs with a user-friendly WebUI',
   home_page='https://github.com/open-webui/open-webui',
-  license='',
+  license='LicenseRef-nixos-openWebUI',
 )

@@ -17,7 +17,8 @@ nix_commit_formatter = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI tool to help you write git commit',
   home_page='https://github.com/Eliot00/commit-formatter',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

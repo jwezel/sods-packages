@@ -22,7 +22,8 @@ nix_redo = package(
     nix_perl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='System for building target files from source files',
   home_page='https://github.com/jdebp/redo',
-  license='',
+  license='BSD-2-Clause OR ISC OR MIT',
 )

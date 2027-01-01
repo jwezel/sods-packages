@@ -124,7 +124,8 @@ nix_smartgit = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Git GUI client',
   home_page='https://www.smartgit.dev/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

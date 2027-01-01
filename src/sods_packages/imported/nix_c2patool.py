@@ -17,7 +17,8 @@ nix_c2patool = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line tool for working with C2PA manifests and media assets',
   home_page='https://github.com/contentauth/c2pa-rs/tree/main/cli',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

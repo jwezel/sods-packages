@@ -17,7 +17,8 @@ nix_cargo_criterion = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo extension for running Criterion.rs benchmarks',
   home_page='https://github.com/bheisler/cargo-criterion',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

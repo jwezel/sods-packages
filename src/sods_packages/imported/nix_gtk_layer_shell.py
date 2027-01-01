@@ -130,7 +130,8 @@ nix_gtk_layer_shell = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library to create panels and other desktop components for Wayland using the Layer Shell protocol',
   home_page='https://github.com/wmww/gtk-layer-shell',
-  license='',
+  license='LGPL-3.0-or-later AND MIT',
 )

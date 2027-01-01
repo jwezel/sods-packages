@@ -25,7 +25,8 @@ nix_uemacs = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Linus Torvalds's random version of microemacs with his personal modifications",
   home_page='https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/about/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

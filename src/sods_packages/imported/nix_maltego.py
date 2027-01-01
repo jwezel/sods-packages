@@ -26,7 +26,8 @@ nix_maltego = package(
     nix_icoutils,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open source intelligence and forensics application, enabling to easily gather information about DNS, domains, IP addresses, websites, persons, and so on',
   home_page='https://www.maltego.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

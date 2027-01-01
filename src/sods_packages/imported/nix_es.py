@@ -24,7 +24,8 @@ nix_es = package(
     bison,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Extensible shell with higher order functions',
   home_page='http://wryun.github.io/es-shell/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

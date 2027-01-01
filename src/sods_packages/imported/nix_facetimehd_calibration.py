@@ -44,7 +44,8 @@ nix_facetimehd_calibration = package(
   phases=Phases.of(Phase('install', (_INSTALL,))),
   inputs=(nix_pkg_7zz_rar,),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='facetimehd calibration',
   home_page='https://support.apple.com/kb/DL1837',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

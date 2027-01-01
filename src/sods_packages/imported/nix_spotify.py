@@ -120,7 +120,8 @@ nix_spotify = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Play music from the Spotify music service',
   home_page='https://www.spotify.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

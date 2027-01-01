@@ -28,7 +28,8 @@ nix_evilwm = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Minimalist window manager for the X Window System',
   home_page='http://www.6809.org.uk/evilwm/',
-  license='',
+  license='LicenseRef-nixos-evilwm',
 )

@@ -19,7 +19,8 @@ nix_intel_ocl = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Official OpenCL runtime for Intel CPUs',
   home_page='https://software.intel.com/en-us/articles/opencl-drivers',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

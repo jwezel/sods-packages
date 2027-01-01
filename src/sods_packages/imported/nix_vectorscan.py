@@ -31,7 +31,8 @@ nix_vectorscan = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Portable fork of the high-performance regular expression matching library',
   home_page='https://www.vectorcamp.gr/vectorscan/',
-  license='',
+  license='BSD-3-Clause AND BSD-2-Clause AND BSL-1.0',
 )

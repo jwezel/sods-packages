@@ -15,7 +15,8 @@ nix_alfaview = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Video-conferencing application, specialized in virtual online meetings, seminars, training sessions and conferences',
   home_page='https://alfaview.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

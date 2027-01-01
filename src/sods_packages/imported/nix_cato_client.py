@@ -24,7 +24,8 @@ nix_cato_client = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Lightweight agent that provides secure zero-trust access to resources everywhere',
   home_page='https://www.catonetworks.com/platform/cato-client/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

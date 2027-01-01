@@ -30,7 +30,8 @@ nix_outfox = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Rhythm game engine forked from StepMania',
   home_page='https://projectoutfox.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

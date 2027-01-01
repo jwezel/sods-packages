@@ -28,7 +28,8 @@ nix_qodem = package(
     nix_sdl12_compat,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Re-implementation of the DOS-era Qmodem serial communications package',
   home_page='https://qodem.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

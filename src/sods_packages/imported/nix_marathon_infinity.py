@@ -15,7 +15,8 @@ nix_marathon_infinity = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Third chapter of the Marathon trilogy',
   home_page='https://alephone.lhowon.org/games/infinity.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

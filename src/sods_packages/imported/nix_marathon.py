@@ -15,7 +15,8 @@ nix_marathon = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='First chapter of the Marathon trilogy',
   home_page='https://alephone.lhowon.org/games/marathon.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

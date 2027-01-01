@@ -21,7 +21,8 @@ nix_dingtalk_workspace_cli = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='DingTalk Workspace command-line client',
   home_page='https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

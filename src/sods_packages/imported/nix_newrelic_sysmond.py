@@ -16,7 +16,8 @@ nix_newrelic_sysmond = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='System-wide monitoring for newrelic',
   home_page='https://newrelic.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

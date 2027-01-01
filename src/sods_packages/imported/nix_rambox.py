@@ -16,7 +16,8 @@ nix_rambox = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Workspace Simplifier - a cross-platform application organizing web services into Workspaces similar to browser profiles',
   home_page='https://rambox.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

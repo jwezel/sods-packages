@@ -19,7 +19,8 @@ nix_adapta_gtk_theme = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Adaptive GTK theme based on Material Design Guidelines',
   home_page='https://github.com/adapta-project/adapta-gtk-theme',
-  license='',
+  license='GPL-2.0 AND CC-BY-SA-4.0',
 )

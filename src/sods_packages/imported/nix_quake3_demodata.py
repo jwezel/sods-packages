@@ -16,7 +16,8 @@ nix_quake3_demodata = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Demo of Quake 3 Arena, a classic first-person shooter',
   home_page='https://www.idsoftware.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

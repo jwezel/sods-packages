@@ -22,7 +22,8 @@ nix_azuredatastudio = package(
     nix_at_spi2_core,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Data management tool that enables working with SQL Server, Azure SQL DB and SQL DW',
   home_page='https://docs.microsoft.com/en-us/sql/azure-data-studio/download-azure-data-studio',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

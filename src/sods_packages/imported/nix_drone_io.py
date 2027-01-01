@@ -22,7 +22,8 @@ nix_drone_io = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Continuous Integration platform built on container technology',
   home_page='https://github.com/harness/harness',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

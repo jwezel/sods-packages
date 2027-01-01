@@ -132,7 +132,8 @@ nix_tableplus = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Database management made easy',
   home_page='https://tableplus.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_nrf5_sdk = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Nordic Semiconductor nRF5 Software Development Kit',
   home_page='https://www.nordicsemi.com/Products/Development-software/nRF5-SDK',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

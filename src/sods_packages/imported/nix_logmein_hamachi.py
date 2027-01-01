@@ -16,7 +16,8 @@ nix_logmein_hamachi = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Hosted VPN service that lets you securely extend LAN-like networks to distributed teams',
   home_page='https://secure.logmein.com/products/hamachi/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -37,7 +37,8 @@ nix_pgpool = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Middleware that works between PostgreSQL servers and PostgreSQL clients',
   home_page='https://pgpool.net/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -25,7 +25,8 @@ nix_rosenpass = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Build post-quantum-secure VPNs with WireGuard',
   home_page='https://rosenpass.eu/',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -15,7 +15,8 @@ nix_rubicon_x = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Unofficial forth chapter of the Marathon series',
   home_page='http://www.marathonrubicon.com/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

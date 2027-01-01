@@ -18,7 +18,8 @@ nix_craft_i18n = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Shared translations and proofing language data for the ArtCraft suite (CRAFT_I18N_DIR)',
   home_page='https://github.com/storytold/craft-i18n',
-  license='',
+  license='MIT OR Apache-2.0',
 )

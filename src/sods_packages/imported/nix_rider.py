@@ -74,7 +74,8 @@ nix_rider = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='.NET IDE from JetBrains',
   home_page='https://www.jetbrains.com/rider/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

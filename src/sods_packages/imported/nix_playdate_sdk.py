@@ -24,7 +24,8 @@ nix_playdate_sdk = package(
     nix_gsettings_desktop_schemas,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Official SDK and development tools for the Playdate handheld console, including Lua/C APIs, simulator, and Mirror capture utility',
   home_page='https://play.date',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

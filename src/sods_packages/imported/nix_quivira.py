@@ -14,7 +14,8 @@ nix_quivira = package(
     recursive=True,
     directory=True,
   ),
+  license_free=True,
   synopsis='Free Unicode font in the OpenType format which is supported by every usual office program or printer',
   home_page='http://www.quivira-font.com/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

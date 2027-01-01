@@ -80,7 +80,8 @@ nix_ut2004 = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='First-person arena shooter',
   home_page='https://oldunreal.com/downloads/ut2004/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -16,7 +16,8 @@ nix_tigerjython = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple development environment for programming in Python',
   home_page='https://www.tigerjython.ch',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

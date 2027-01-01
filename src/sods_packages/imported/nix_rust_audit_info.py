@@ -17,7 +17,8 @@ nix_rust_audit_info = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line tool to extract the dependency trees embedded in binaries by cargo-auditable',
   home_page='https://github.com/rust-secure-code/cargo-auditable/tree/master/rust-audit-info',
-  license='',
+  license='MIT OR Apache-2.0',
 )

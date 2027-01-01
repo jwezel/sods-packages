@@ -15,7 +15,8 @@ nix_amrwb = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='AMR Wide-Band Codec',
   home_page='http://www.penguin.cz/~utx/amr',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_git_my = package(
     nix_bash_interactive,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="List remote branches if they're merged and/or available locally",
   home_page='https://github.com/davidosomething/git-my',
-  license='',
+  license='LicenseRef-nixos-free',
 )

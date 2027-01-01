@@ -20,7 +20,8 @@ nix_claude_code = package(
     zstd,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster',
   home_page='https://github.com/anthropics/claude-code',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

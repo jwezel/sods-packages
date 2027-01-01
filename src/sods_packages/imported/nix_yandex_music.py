@@ -22,7 +22,8 @@ nix_yandex_music = package(
     nix_asar,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Personal recommendations, selections for any occasion and new music',
   home_page='https://music.yandex.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

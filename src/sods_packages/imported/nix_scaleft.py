@@ -20,7 +20,8 @@ nix_scaleft = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Zero Trust software which you can use to secure your internal servers and services',
   home_page='https://www.scaleft.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

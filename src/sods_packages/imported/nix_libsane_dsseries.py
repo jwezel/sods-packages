@@ -16,7 +16,8 @@ nix_libsane_dsseries = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother DSSeries SANE backend driver',
   home_page='http://www.brother.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

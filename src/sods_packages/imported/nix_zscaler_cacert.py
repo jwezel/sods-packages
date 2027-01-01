@@ -16,7 +16,8 @@ nix_zscaler_cacert = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='ZScaler Root CA certificate',
   home_page='https://keyserver.dhl.com/certificates',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

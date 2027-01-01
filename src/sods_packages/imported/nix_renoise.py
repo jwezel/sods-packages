@@ -37,7 +37,8 @@ nix_renoise = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Modern tracker-based DAW',
   home_page='https://www.renoise.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

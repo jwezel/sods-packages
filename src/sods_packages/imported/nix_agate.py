@@ -19,7 +19,8 @@ nix_agate = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Very simple server for the Gemini hypertext protocol',
   home_page='https://github.com/mbrubeck/agate',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -23,7 +23,8 @@ nix_font_micro_misc = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Micro pcf font',
   home_page='https://gitlab.freedesktop.org/xorg/font/micro-misc',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

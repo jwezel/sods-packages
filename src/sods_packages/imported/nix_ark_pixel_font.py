@@ -41,7 +41,8 @@ nix_ark_pixel_font = package(
     nix_pixel_font_knife,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Open source pan-CJK pixel font',
   home_page='https://ark-pixel-font.takwolf.com/',
-  license='',
+  license='OFL-1.1 AND MIT',
 )

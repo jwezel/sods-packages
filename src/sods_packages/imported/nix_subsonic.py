@@ -17,7 +17,8 @@ nix_subsonic = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Personal media streamer',
   home_page='http://subsonic.org',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

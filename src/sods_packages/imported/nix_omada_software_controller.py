@@ -20,7 +20,8 @@ nix_omada_software_controller = package(
     nix_bash_interactive,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Omada Software Controller',
   home_page='https://www.tp-link.com/us/business-networking/omada-sdn-controller/omada-software-controller/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

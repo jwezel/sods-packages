@@ -16,7 +16,8 @@ nix_foremost = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Recover files based on their contents',
   home_page='https://foremost.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

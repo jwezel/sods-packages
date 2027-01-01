@@ -21,7 +21,8 @@ nix_corefonts = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Microsoft's TrueType core fonts for the Web",
   home_page='https://corefonts.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -17,7 +17,8 @@ nix_combinatorial_designs = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Data for Combinatorial Designs',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

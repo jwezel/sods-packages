@@ -19,7 +19,8 @@ nix_adreaper = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Enumeration tool for Windows Active Directories',
   home_page='https://github.com/m0n1x90/ADReaper',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

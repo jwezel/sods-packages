@@ -17,7 +17,8 @@ nix_libc7zip = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='C interface to lib7zip, used by butler to extract archives',
   home_page='https://github.com/itchio/libc7zip',
-  license='',
+  license='MIT AND LGPL-2.1-or-later AND MPL-2.0',
 )

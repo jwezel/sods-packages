@@ -16,7 +16,8 @@ nix_xnviewmp = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Efficient multimedia viewer, browser and converter',
   home_page='https://www.xnview.com/en/xnviewmp/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

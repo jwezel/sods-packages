@@ -46,7 +46,8 @@ nix_nice_dcv_client = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-performance remote display protocol',
   home_page='https://aws.amazon.com/hpc/dcv/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -30,7 +30,8 @@ nix_cvc3 = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Prover for satisfiability modulo theory (SMT)',
   home_page='https://cs.nyu.edu/acsys/cvc3/index.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

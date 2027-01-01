@@ -18,7 +18,8 @@ nix_volatility3 = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Volatile memory extraction frameworks',
   home_page='https://www.volatilityfoundation.org/',
-  license='',
+  license='LicenseRef-nixos-vol-sl',
 )

@@ -22,7 +22,8 @@ nix_nx2elf = package(
     nix_lz4,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Convert Nintendo Switch executable files to ELFs',
   home_page='https://github.com/shuffle2/nx2elf',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

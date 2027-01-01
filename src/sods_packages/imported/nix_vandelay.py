@@ -17,7 +17,8 @@ nix_vandelay = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='JMAP importer-exporter (and backup tool)',
   home_page='https://github.com/stalwartlabs/vandelay',
-  license='',
+  license='AGPL-3.0-only OR LicenseRef-nixos-stalwart',
 )

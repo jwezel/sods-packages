@@ -17,7 +17,8 @@ nix_gex = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Git Explorer: cross-platform git workflow improvement tool inspired by Magit',
   home_page='https://codeberg.org/Piturnah/gex',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

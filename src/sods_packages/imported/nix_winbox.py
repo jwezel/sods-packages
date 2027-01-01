@@ -50,7 +50,8 @@ nix_winbox = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Graphical configuration utility for RouterOS-based devices',
   home_page='https://mikrotik.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -21,7 +21,8 @@ nix_kochi_substitute = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Japanese font, a free replacement for MS Gothic and MS Mincho',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-wadalab',
 )

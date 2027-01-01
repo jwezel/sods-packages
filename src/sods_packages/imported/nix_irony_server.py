@@ -23,7 +23,8 @@ nix_irony_server = package(
     nix_clang_21_1_8,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Server part of irony',
   home_page='https://melpa.org/#/irony',
-  license='',
+  license='LicenseRef-nixos-free',
 )

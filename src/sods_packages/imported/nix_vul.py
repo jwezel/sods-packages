@@ -18,7 +18,8 @@ nix_vul = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Latin Vulgate Bible on the Command Line',
   home_page='https://github.com/LukeSmithxyz/vul',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

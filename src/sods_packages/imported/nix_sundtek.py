@@ -16,7 +16,8 @@ nix_sundtek = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sundtek MediaTV driver',
   home_page='https://support.sundtek.com/index.php/topic,1573.0.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

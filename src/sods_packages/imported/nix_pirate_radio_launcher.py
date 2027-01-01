@@ -34,7 +34,8 @@ nix_pirate_radio_launcher = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unofficial launcher for the game Knockout City',
   home_page='https://kocity.cc/launcher',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

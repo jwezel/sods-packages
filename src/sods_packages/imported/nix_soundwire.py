@@ -110,7 +110,8 @@ nix_soundwire = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Turn your Android device into wireless headphones / wireless speaker',
   home_page='https://georgielabs.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

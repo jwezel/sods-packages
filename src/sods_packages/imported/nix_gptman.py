@@ -17,7 +17,8 @@ nix_gptman = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GPT manager that allows you to copy partitions from one disk to another and more',
   home_page='https://github.com/rust-disk-partition-management/gptman',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

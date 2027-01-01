@@ -22,7 +22,8 @@ nix_elvis = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Vi clone for Unix and other operating systems',
   home_page='https://elvis.the-little-red-haired-girl.org/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

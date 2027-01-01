@@ -24,7 +24,8 @@ nix_gamepad_tool = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple GUI tool to create/modify gamepad mappings for games that use SDL2 Game Controller API',
   home_page='https://generalarcade.com/gamepadtool/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

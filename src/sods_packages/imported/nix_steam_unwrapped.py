@@ -36,7 +36,8 @@ nix_steam_unwrapped = package(
     (Shell(_INSTALL),),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Digital distribution platform',
   home_page='https://store.steampowered.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

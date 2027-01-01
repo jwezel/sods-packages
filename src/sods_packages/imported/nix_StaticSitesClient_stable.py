@@ -32,7 +32,8 @@ nix_StaticSitesClient_stable = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Azure static sites client',
   home_page='https://github.com/Azure/static-web-apps-cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

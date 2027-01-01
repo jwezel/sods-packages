@@ -41,7 +41,8 @@ nix_vxl = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='C++ Libraries for Computer Vision Research and Implementation',
   home_page='https://vxl.sourceforge.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

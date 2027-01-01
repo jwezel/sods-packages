@@ -17,7 +17,8 @@ nix_cauwugo = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Alternative cargo frontend that implements dynamic shell completion for usual cargo commands',
   home_page='https://github.com/pacak/bpaf/tree/master/bpaf_cauwugo',
-  license='',
+  license='MIT OR Apache-2.0',
 )

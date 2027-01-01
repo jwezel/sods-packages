@@ -200,7 +200,8 @@ nix_tango_icon_theme = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Basic set of icons',
   home_page='https://tango.freedesktop.org/Tango_Icon_Library',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

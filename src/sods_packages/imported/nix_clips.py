@@ -17,7 +17,8 @@ nix_clips = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool for Building Expert Systems',
   home_page='http://www.clipsrules.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

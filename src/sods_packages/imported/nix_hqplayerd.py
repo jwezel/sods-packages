@@ -42,7 +42,8 @@ nix_hqplayerd = package(
     nix_cairo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-end upsampling multichannel software embedded HD-audio player',
   home_page='https://www.signalyst.com/custom.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

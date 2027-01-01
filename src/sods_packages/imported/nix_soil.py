@@ -26,7 +26,8 @@ nix_soil = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple OpenGL Image Library',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

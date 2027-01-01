@@ -26,7 +26,8 @@ nix_pam_ssh_agent_auth = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='PAM module for authentication through the SSH agent',
   home_page='https://github.com/jbeverly/pam_ssh_agent_auth',
-  license='',
+  license='BSD-2-Clause AND LicenseRef-nixos-publicDomain',
 )

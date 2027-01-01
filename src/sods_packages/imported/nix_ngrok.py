@@ -16,7 +16,8 @@ nix_ngrok = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Allows you to expose a web server running on your local machine to the internet',
   home_page='https://ngrok.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

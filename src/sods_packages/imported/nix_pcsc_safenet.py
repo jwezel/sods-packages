@@ -28,7 +28,8 @@ nix_pcsc_safenet = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Safenet Authentication Client',
   home_page='https://safenet.gemalto.com/multi-factor-authentication/security-applications/authentication-client-token-management',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

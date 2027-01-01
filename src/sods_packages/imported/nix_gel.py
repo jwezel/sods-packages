@@ -17,7 +17,8 @@ nix_gel = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Gel cli',
   home_page='https://docs.geldata.com/reference/cli',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

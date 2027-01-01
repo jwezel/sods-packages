@@ -22,7 +22,8 @@ nix_breitbandmessung = package(
     nix_asar,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Broadband internet speed test app from the german Bundesnetzagentur',
   home_page='https://www.breitbandmessung.de',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

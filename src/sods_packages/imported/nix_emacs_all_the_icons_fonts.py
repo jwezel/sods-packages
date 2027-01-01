@@ -18,7 +18,8 @@ nix_emacs_all_the_icons_fonts = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Icon fonts for emacs all-the-icons',
   home_page='https://github.com/domtronn/all-the-icons.el',
-  license='',
+  license='LicenseRef-nixos-free',
 )

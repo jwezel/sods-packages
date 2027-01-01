@@ -20,7 +20,8 @@ nix_dawn = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Vectorized 3D PostScript processor with analytical hidden line/surface removal',
   home_page='https://geant4.kek.jp/~tanaka/DAWN/About_DAWN.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

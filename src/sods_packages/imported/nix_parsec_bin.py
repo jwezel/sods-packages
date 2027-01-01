@@ -26,7 +26,8 @@ nix_parsec_bin = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Remote streaming service client',
   home_page='https://parsec.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

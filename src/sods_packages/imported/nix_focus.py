@@ -24,7 +24,8 @@ nix_focus = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Focus window, workspace or monitor by direction or cycle through them',
   home_page='https://github.com/phillbush/focus',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

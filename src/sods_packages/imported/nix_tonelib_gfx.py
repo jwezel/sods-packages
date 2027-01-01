@@ -74,7 +74,8 @@ nix_tonelib_gfx = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tonelib GFX is an amp and effects modeling software for electric guitar and bass',
   home_page='https://tonelib.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

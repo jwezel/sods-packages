@@ -17,7 +17,8 @@ nix_wordcraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Word processor with DOCX, ODT and RTF support',
   home_page='https://github.com/storytold/wordcraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1 AND CC0-1.0 AND LicenseRef-nixos-publicDomain',
 )

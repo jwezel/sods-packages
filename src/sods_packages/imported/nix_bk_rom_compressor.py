@@ -20,7 +20,8 @@ nix_bk_rom_compressor = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Banjo-Kazooie rom compressor/decompressor',
   home_page='https://github.com/MittenzHugg/bk_rom_compressor',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

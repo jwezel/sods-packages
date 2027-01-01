@@ -16,7 +16,8 @@ nix_chalk = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI tool for interacting with the Chalk platform',
   home_page='https://docs.chalk.ai/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

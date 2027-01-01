@@ -22,7 +22,8 @@ nix_broadcom_bt_firmware = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Firmware for Broadcom WIDCOMM® Bluetooth devices',
   home_page='https://www.catalog.update.microsoft.com/Search.aspx?q=Broadcom+bluetooth',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

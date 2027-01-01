@@ -25,7 +25,8 @@ nix_font_bh_lucidatypewriter_100dpi = package(
     nix_font_util,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Lucida Sans Typewriter 100dpi pcf fonts',
   home_page='https://gitlab.freedesktop.org/xorg/font/bh-lucidatypewriter-100dpi',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

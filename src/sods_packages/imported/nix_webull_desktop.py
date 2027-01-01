@@ -102,7 +102,8 @@ nix_webull_desktop = package(
     nix_ngtcp2_1_26_0,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Webull desktop trading application',
   home_page='https://www.webull.com/trading-platforms/desktop-app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

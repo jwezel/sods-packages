@@ -20,7 +20,8 @@ nix_lmstudio_bionic = package(
     nix_graphicsmagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Bionic is an easy to use desktop app for experimenting with local and open-source Large Language Models (LLMs)',
   home_page='https://lmstudio.ai/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

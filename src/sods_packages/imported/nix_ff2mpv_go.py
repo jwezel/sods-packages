@@ -24,7 +24,8 @@ nix_ff2mpv_go = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Native messaging host for ff2mpv written in Go',
   home_page='https://git.clsr.net/util/ff2mpv-go/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

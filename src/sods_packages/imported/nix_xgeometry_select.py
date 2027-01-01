@@ -22,7 +22,8 @@ nix_xgeometry_select = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Select a region with mouse and prints geometry information (x/y/w/h)',
   home_page='https://bbs.archlinux.org/viewtopic.php?pid=660837',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

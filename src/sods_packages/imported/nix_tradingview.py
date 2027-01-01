@@ -134,7 +134,8 @@ nix_tradingview = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Charting platform for traders and investors',
   home_page='https://www.tradingview.com/desktop/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

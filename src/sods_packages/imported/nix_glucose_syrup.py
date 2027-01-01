@@ -23,7 +23,8 @@ nix_glucose_syrup = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Modern, parallel SAT solver (parallel version)',
   home_page='https://www.labri.fr/perso/lsimon/research/glucose/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

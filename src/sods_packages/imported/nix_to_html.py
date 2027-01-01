@@ -17,7 +17,8 @@ nix_to_html = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Terminal wrapper for rendering a terminal on a website by converting ANSI escape sequences to HTML',
   home_page='https://github.com/Aloso/to-html',
-  license='',
+  license='MIT OR Apache-2.0',
 )

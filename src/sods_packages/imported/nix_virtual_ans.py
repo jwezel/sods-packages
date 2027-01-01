@@ -40,7 +40,8 @@ nix_virtual_ans = package(
     nix_libxfixes,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Photoelectronic microtonal/spectral musical instrument',
   home_page='https://warmplace.ru/soft/ans/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

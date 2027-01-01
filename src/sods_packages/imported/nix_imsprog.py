@@ -31,7 +31,8 @@ nix_imsprog = package(
     nix_qttools_6_12_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Free I2C, MicroWire and SPI EEPROM/Flash chip programmer tool for CH341A device',
   home_page='https://github.com/bigbigmdm/IMSProg',
-  license='',
+  license='GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-only AND BSD-1-Clause',
 )

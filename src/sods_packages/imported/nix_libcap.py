@@ -24,7 +24,8 @@ nix_libcap = package(
     nix_linux_pam,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for working with POSIX capabilities',
   home_page='https://sites.google.com/site/fullycapable',
-  license='',
+  license='BSD-3-Clause OR GPL-2.0-only',
 )

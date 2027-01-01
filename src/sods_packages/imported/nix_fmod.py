@@ -20,7 +20,8 @@ nix_fmod = package(
     nix_undmg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Programming library and toolkit for the creation and playback of interactive audio',
   home_page='http://www.fmod.org/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

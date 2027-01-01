@@ -17,7 +17,8 @@ nix_rs_reticulum = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Rust implementation of the Reticulum networking stack',
   home_page='https://github.com/ratspeak/rsReticulum',
-  license='',
+  license='LicenseRef-nixos-reticulum',
 )

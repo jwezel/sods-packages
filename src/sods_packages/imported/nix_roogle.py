@@ -17,7 +17,8 @@ nix_roogle = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Rust API search engine which allows you to search functions by names and type signatures',
   home_page='https://github.com/hkmatsumoto/roogle',
-  license='',
+  license='MIT OR Apache-2.0',
 )

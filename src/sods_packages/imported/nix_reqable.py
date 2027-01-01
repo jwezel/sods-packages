@@ -56,7 +56,8 @@ nix_reqable = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Generation API debugging and testing one-stop solution',
   home_page='https://reqable.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

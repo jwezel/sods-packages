@@ -17,7 +17,8 @@ nix_hexyl = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line hex viewer',
   home_page='https://github.com/sharkdp/hexyl',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

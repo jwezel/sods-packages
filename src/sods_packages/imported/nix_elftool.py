@@ -18,7 +18,8 @@ nix_elftool = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Program for packing and unpacking boot images from Sony mobile devices',
   home_page='https://github.com/osm0sis/elftool',
-  license='',
+  license='LicenseRef-nixos-free',
 )

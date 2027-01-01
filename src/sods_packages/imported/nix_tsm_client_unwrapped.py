@@ -28,7 +28,8 @@ nix_tsm_client_unwrapped = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='IBM Storage Protect (Tivoli Storage Manager) CLI and API',
   home_page='https://www.ibm.com/products/storage-protect',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

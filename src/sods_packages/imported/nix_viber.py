@@ -20,7 +20,8 @@ nix_viber = package(
     nix_dpkg_1_23_7,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Instant messaging and Voice over IP (VoIP) app',
   home_page='https://www.viber.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -38,7 +38,8 @@ nix_openxray = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Improved version of the X-Ray Engine, the game engine used in the world-famous S.T.A.L.K.E.R. game series by GSC Game World',
   home_page='https://github.com/OpenXRay/xray-16/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

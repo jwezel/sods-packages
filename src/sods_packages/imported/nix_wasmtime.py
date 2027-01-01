@@ -29,7 +29,8 @@ nix_wasmtime = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Standalone JIT-style runtime for WebAssembly, using Cranelift',
   home_page='https://wasmtime.dev/',
-  license='',
+  license='Apache-2.0 WITH LLVM-exception',
 )

@@ -124,7 +124,8 @@ nix_smartsynchronize = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='File Manager, File/Directory Compare',
   home_page='https://www.syntevo.com/smartsynchronize/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

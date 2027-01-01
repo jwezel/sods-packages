@@ -21,7 +21,8 @@ nix_kiro_cli_unwrapped = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line interface for Kiro, an agentic IDE',
   home_page='https://kiro.dev',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

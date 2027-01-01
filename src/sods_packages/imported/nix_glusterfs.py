@@ -64,7 +64,8 @@ nix_glusterfs = package(
     nix_acl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Distributed storage system',
   home_page='https://www.gluster.org',
-  license='',
+  license='LGPL-3.0-or-later OR GPL-2.0-only',
 )

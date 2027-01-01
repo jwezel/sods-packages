@@ -24,7 +24,8 @@ nix_opensupaplex = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Decompilation of Supaplex in C and SDL',
   home_page='https://github.com/sergiou87/open-supaplex',
-  license='',
+  license='GPL-3.0-only AND MIT',
 )

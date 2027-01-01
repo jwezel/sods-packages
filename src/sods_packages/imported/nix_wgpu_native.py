@@ -21,7 +21,8 @@ nix_wgpu_native = package(
   build_system=cargo_build_system,
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Native WebGPU implementation based on wgpu-core',
   home_page='https://github.com/gfx-rs/wgpu-native',
-  license='',
+  license='MIT OR Apache-2.0',
 )

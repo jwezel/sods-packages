@@ -20,7 +20,8 @@ nix_factorio_demo = package(
     nix_libpulseaudio,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Game in which you build and maintain factories',
   home_page='https://www.factorio.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

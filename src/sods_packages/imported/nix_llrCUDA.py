@@ -30,7 +30,8 @@ nix_llrCUDA = package(
     nix_cuda_nvcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GPU version of the LLR program',
   home_page='http://jpenne.free.fr/index2.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

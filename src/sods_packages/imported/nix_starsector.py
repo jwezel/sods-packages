@@ -26,7 +26,8 @@ nix_starsector = package(
     nix_libxxf86vm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open-world single-player space-combat, roleplaying, exploration, and economic game',
   home_page='https://fractalsoftworks.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_bws = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Bitwarden Secrets Manager CLI',
   home_page='https://bitwarden.com/help/secrets-manager-cli/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

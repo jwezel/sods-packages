@@ -43,7 +43,8 @@ nix_expect = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool for automating interactive applications',
   home_page='https://expect.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

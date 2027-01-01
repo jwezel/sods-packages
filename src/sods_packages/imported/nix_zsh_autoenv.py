@@ -18,7 +18,8 @@ nix_zsh_autoenv = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Automatically sources whitelisted .autoenv.zsh files',
   home_page='https://github.com/Tarrasch/zsh-autoenv',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

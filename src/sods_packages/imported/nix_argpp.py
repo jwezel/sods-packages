@@ -25,7 +25,8 @@ nix_argpp = package(
     nix_tinycmmc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Argument Parser for C++',
   home_page='https://github.com/Grumbel/argpp',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -83,7 +83,8 @@ nix_urbanterror = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Multiplayer tactical FPS on top of Quake 3 engine',
   home_page='https://www.urbanterror.info',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

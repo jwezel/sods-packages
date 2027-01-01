@@ -146,7 +146,8 @@ nix_wechat = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Messaging and calling app',
   home_page='https://www.wechat.com/en/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -130,7 +130,8 @@ nix_vesta_viewer = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='3D visualization program for structural models, volumetric data such as electron/nuclear densities, and crystal morphologies',
   home_page='https://jp-minerals.org/vesta/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

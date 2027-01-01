@@ -116,7 +116,8 @@ nix_swt = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='A widget toolkit for Java to access the user-interface facilities of\nthe operating systems on which it is implemented.\n',
   home_page='https://www.eclipse.org/swt/',
-  license='',
+  license='EPL-2.0 AND IJG AND LGPL-2.1-only AND MPL-1.1 AND MPL-2.0 AND BSD-2-Clause AND MIT',
 )

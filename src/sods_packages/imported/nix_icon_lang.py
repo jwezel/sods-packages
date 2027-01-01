@@ -26,7 +26,8 @@ nix_icon_lang = package(
     nix_libxpm,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Very high level general-purpose programming language',
   home_page='https://www.cs.arizona.edu/icon/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

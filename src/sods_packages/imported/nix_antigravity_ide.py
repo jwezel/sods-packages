@@ -52,7 +52,8 @@ nix_antigravity_ide = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Agentic development platform, evolving the IDE into the agent-first era',
   home_page='https://antigravity.google/product/antigravity-ide',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

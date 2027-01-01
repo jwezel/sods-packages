@@ -82,11 +82,12 @@ nix_svp = package(
   ),
   inputs=(nix_p7zip,),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis=(
     'SmoothVideo Project 4 (SVP4) converts any video to 60 fps (and even '
     'higher) and performs this in real time right in your favorite video '
     'player'
   ),
   home_page='https://www.svp-team.com/wiki/SVP:Linux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -32,7 +32,8 @@ nix_udebug = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenWrt debugging helper library/service',
   home_page='https://git.openwrt.org/?p=project/udebug.git;a=summary',
-  license='',
+  license='LicenseRef-nixos-free',
 )

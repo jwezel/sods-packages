@@ -34,7 +34,8 @@ nix_ocenaudio = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform, easy to use, fast and functional audio editor',
   home_page='https://www.ocenaudio.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

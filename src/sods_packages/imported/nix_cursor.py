@@ -54,7 +54,8 @@ nix_cursor = package(
     nix_squashfs_tools,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='AI-powered code editor built on vscode',
   home_page='https://cursor.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

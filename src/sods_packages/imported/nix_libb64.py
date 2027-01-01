@@ -18,7 +18,8 @@ nix_libb64 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='ANSI C routines for fast base64 encoding/decoding',
   home_page='https://github.com/libb64/libb64',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

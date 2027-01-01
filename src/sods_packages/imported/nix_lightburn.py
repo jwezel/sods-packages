@@ -44,7 +44,8 @@ nix_lightburn = package(
     nix_libgpg_error,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Layout, editing, and control software for your laser cutter',
   home_page='https://lightburnsoftware.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

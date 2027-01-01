@@ -18,7 +18,8 @@ nix_adafruit_nrfutil = package(
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Modified version of Nordic's nrfutil 0.5.x for use with the Adafruit Feather nRF52",
   home_page='https://github.com/adafruit/Adafruit_nRF52_nrfutil',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

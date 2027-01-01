@@ -130,7 +130,8 @@ nix_termius = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform SSH client with cloud data sync and more',
   home_page='https://termius.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

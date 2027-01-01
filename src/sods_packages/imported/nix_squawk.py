@@ -17,7 +17,8 @@ nix_squawk = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Linter for PostgreSQL, focused on migrations',
   home_page='https://squawkhq.com',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

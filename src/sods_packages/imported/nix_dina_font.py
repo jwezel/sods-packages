@@ -29,7 +29,8 @@ nix_dina_font = package(
     nix_fonttosfnt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Monospace bitmap font aimed at programmers',
   home_page='https://www.dcmembers.com/jibsen/download/61/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -20,7 +20,8 @@ nix_unityhub = package(
     nix_dpkg_1_23_7,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Official Unity3D app to download and manage Unity Projects and installations',
   home_page='https://unity.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

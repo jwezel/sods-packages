@@ -35,7 +35,8 @@ nix_geant4 = package(
     nix_clhep,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Toolkit for the simulation of the passage of particles through matter',
   home_page='https://www.geant4.org',
-  license='',
+  license='LicenseRef-nixos-g4sl',
 )

@@ -20,7 +20,8 @@ nix_jquake = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Real-time earthquake map of Japan',
   home_page='https://jquake.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

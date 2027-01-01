@@ -30,7 +30,8 @@ nix_filebot = package(
     nix_glib_2_90_1,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ultimate TV and Movie Renamer',
   home_page='https://filebot.net',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

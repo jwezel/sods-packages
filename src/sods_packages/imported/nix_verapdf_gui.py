@@ -24,7 +24,8 @@ nix_verapdf_gui = package(
     nix_maven,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line and GUI industry supported PDF/A and PDF/UA Validation',
   home_page='https://github.com/veraPDF/veraPDF-apps',
-  license='',
+  license='GPL-3.0-or-later OR MPL-2.0',
 )

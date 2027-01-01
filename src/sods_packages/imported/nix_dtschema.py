@@ -18,7 +18,8 @@ nix_dtschema = package(
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tooling for devicetree validation using YAML and jsonschema',
   home_page='https://github.com/devicetree-org/dt-schema/',
-  license='',
+  license='BSD-2-Clause OR GPL-2.0-only',
 )

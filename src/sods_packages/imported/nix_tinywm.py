@@ -24,7 +24,8 @@ nix_tinywm = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tiny window manager for X11',
   home_page='http://incise.org/tinywm.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -32,7 +32,8 @@ nix_blast_bin = package(
     nix_libxml2,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Basic Local Alignment Search Tool (BLAST) finds regions of similarity between biological sequences',
   home_page='https://blast.ncbi.nlm.nih.gov/Blast.cgi',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

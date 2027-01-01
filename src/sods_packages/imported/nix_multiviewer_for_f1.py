@@ -64,7 +64,8 @@ nix_multiviewer_for_f1 = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unofficial desktop client for F1 TV',
   home_page='https://multiviewer.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

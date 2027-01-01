@@ -18,7 +18,8 @@ nix_mmixware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='MMIX simulator and assembler',
   home_page='https://www-cs-faculty.stanford.edu/~knuth/mmix-news.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

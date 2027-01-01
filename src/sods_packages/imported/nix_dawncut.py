@@ -16,7 +16,8 @@ nix_dawncut = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to generate a 3D scene data clipped with an arbitrary plane',
   home_page='https://geant4.kek.jp/~tanaka/DAWN/About_DAWNCUT.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

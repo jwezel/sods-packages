@@ -18,7 +18,8 @@ nix_grb = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha',
   home_page='https://github.com/LukeSmithxyz/grb',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

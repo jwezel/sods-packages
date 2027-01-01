@@ -17,7 +17,8 @@ nix_panamax = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Mirror rustup and crates.io repositories for offline Rust and cargo usage',
   home_page='https://github.com/panamax-rs/panamax',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -16,7 +16,8 @@ nix_step_agent = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='step-agent is an automated certificate management agent plugin for step-cli',
   home_page='https://github.com/smallstep/step-agent-plugin/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

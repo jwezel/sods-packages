@@ -22,7 +22,8 @@ nix_plasticscm_client_gui = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='SCM by Unity for game development',
   home_page='https://www.plasticscm.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

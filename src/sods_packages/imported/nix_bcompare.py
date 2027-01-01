@@ -32,7 +32,8 @@ nix_bcompare = package(
     nix_ki18n,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GUI application that allows to quickly and easily compare files and folders',
   home_page='https://www.scootersoftware.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

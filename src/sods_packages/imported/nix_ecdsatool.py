@@ -28,7 +28,8 @@ nix_ecdsatool = package(
     nix_libuecc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Create and manipulate ECC NISTP256 keypairs',
   home_page='https://github.com/kaniini/ecdsatool/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -39,7 +39,8 @@ nix_compcert = package(
     nix_MenhirLib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Formally verified C compiler',
   home_page='https://compcert.org',
-  license='',
+  license='LicenseRef-nixos-inria-compcert',
 )

@@ -30,7 +30,8 @@ nix_soi = package(
     nix_luabind,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Physics-based puzzle game',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

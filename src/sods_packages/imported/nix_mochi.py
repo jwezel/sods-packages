@@ -16,7 +16,8 @@ nix_mochi = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple markdown-powered SRS app',
   home_page='https://mochi.cards/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

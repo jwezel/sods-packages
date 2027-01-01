@@ -22,7 +22,8 @@ nix_jama = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='JAMA/C++ Linear Algebra Package: Java-like matrix C++ templates',
   home_page='https://math.nist.gov/tnt/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

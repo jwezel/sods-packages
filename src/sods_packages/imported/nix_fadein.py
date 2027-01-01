@@ -52,7 +52,8 @@ nix_fadein = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Writing motion picture screenplays',
   home_page='https://www.fadeinpro.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

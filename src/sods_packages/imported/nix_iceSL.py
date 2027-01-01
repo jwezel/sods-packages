@@ -18,7 +18,8 @@ nix_iceSL = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GPU-accelerated procedural modeler and slicer for 3D printing',
   home_page='https://icesl.loria.fr/',
-  license='',
+  license='LicenseRef-nixos-inria-icesl',
 )

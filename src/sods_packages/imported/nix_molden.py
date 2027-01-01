@@ -26,7 +26,8 @@ nix_molden = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Display and manipulate molecular structures',
   home_page='http://www3.cmbi.umcn.nl/molden/',
-  license='',
+  license='LicenseRef-nixos-molden',
 )

@@ -18,7 +18,8 @@ nix_libreelec_dvb_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='DVB firmware from LibreELEC',
   home_page='https://github.com/LibreELEC/dvb-firmware',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

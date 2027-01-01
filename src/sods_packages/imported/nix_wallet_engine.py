@@ -23,7 +23,8 @@ nix_wallet_engine = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cross-platform wallet engine for TON written in Rust',
   home_page='https://github.com/i582/wallet-engine',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

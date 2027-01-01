@@ -17,7 +17,8 @@ nix_cargo_fund = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Discover funding links for your project's dependencies",
   home_page='https://github.com/acfoltzer/cargo-fund',
-  license='',
+  license='MIT OR Apache-2.0',
 )

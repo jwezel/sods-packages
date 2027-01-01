@@ -18,7 +18,8 @@ nix_riffle = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop app for studying HTML and React flashcard decks with quizzes and progress tracking',
   home_page='https://github.com/Naved124/riffle',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

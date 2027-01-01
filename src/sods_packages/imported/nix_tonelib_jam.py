@@ -70,7 +70,8 @@ nix_tonelib_jam = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ToneLib Jam – the learning and practice software for guitar players',
   home_page='https://tonelib.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

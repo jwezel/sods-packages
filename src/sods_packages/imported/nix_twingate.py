@@ -62,7 +62,8 @@ nix_twingate = package(
     nix_lvm2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Twingate Client',
   home_page='https://twingate.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

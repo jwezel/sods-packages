@@ -52,7 +52,8 @@ nix_clonehero = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Clone of Guitar Hero and Rockband-style games',
   home_page='https://clonehero.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

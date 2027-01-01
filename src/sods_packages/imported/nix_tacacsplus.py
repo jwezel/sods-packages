@@ -32,7 +32,8 @@ nix_tacacsplus = package(
     bison,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Protocol for authentication, authorization and accounting (AAA) services for routers and network devices',
   home_page='http://www.shrubbery.net/tac_plus/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

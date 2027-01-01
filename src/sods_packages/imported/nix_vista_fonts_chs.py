@@ -19,7 +19,8 @@ nix_vista_fonts_chs = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='TrueType fonts from Microsoft Windows Vista For Simplified Chinese (Microsoft YaHei)',
   home_page='https://www.microsoft.com/typography/fonts/family.aspx?FID=350',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

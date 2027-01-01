@@ -23,7 +23,8 @@ nix_wuffs = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='memory-safe programming language and standard library for wrangling untrusted data',
   home_page='https://github.com/google/wuffs',
-  license='',
+  license='MIT OR Apache-2.0',
 )

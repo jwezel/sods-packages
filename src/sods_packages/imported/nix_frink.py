@@ -22,7 +22,8 @@ nix_frink = package(
     nix_rlwrap,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Practical calculating tool and programming language',
   home_page='https://frinklang.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

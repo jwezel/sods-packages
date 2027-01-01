@@ -20,7 +20,8 @@ nix_jflap = package(
     nix_openjdk_8u514_b01,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='GUI tool for experimenting with formal languages topics',
   home_page='https://www.jflap.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -150,7 +150,8 @@ nix_trillian_im = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Modern instant messaging for home and work that prioritizes chat interoperability and security',
   home_page='https://www.trillian.im/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

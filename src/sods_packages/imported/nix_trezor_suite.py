@@ -16,7 +16,8 @@ nix_trezor_suite = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Trezor Suite - Desktop App for managing crypto',
   home_page='https://suite.trezor.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

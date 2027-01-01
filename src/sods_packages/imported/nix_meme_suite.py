@@ -24,7 +24,8 @@ nix_meme_suite = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Motif-based sequence analysis tools',
   home_page='https://meme-suite.org/meme/meme-software/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

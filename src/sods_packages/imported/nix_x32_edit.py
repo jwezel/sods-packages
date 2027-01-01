@@ -16,7 +16,8 @@ nix_x32_edit = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Editor for the Behringer X32 digital mixer',
   home_page='https://www.behringer.com/en/products/0603-ACE',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

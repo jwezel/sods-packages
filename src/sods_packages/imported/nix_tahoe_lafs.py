@@ -18,7 +18,8 @@ nix_tahoe_lafs = package(
   build_system=pyproject_build_system,
   outputs=('out', 'doc', 'info', 'man', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tahoe-LAFS, a decentralized, fault-tolerant, distributed storage system',
   home_page='https://tahoe-lafs.org/',
-  license='',
+  license='GPL-2.0-or-later OR LicenseRef-nixos-tgppl10',
 )

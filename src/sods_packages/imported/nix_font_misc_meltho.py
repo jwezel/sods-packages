@@ -21,7 +21,8 @@ nix_font_misc_meltho = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Collection of otf fonts designed for the display of syriac text',
   home_page='https://gitlab.freedesktop.org/xorg/font/misc-meltho',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

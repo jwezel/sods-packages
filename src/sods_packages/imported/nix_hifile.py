@@ -16,7 +16,8 @@ nix_hifile = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dual-pane graphical file manager',
   home_page='https://www.hifile.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

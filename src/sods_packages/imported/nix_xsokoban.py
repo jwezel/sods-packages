@@ -30,7 +30,8 @@ nix_xsokoban = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='X sokoban',
   home_page='https://www.cs.cornell.edu/andru/xsokoban.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -23,7 +23,8 @@ nix_yandex_disk = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free cloud file storage service',
   home_page='https://help.yandex.com/disk/cli-clients.xml',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

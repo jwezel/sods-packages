@@ -24,7 +24,8 @@ nix_pixeluvo = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Beautifully Designed Image and Photo Editor for Windows and Linux',
   home_page='http://www.pixeluvo.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

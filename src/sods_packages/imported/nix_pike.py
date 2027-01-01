@@ -80,7 +80,8 @@ nix_pike = package(
     nix_pike_bootstrap,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Pike programming language',
   home_page='https://pike.lysator.liu.se/',
-  license='',
+  license='GPL-2.0-only OR LGPL-2.0-or-later OR MPL-2.0',
 )

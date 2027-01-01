@@ -22,7 +22,8 @@ nix_pritunl_ssh = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Pritunl Zero SSH client',
   home_page='https://github.com/pritunl/pritunl-zero-client',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

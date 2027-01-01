@@ -16,7 +16,8 @@ nix_fixedsys_excelsior = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Pan-unicode version of Fixedsys, a classic DOS font',
   home_page='https://github.com/chrissimpkins/codeface',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

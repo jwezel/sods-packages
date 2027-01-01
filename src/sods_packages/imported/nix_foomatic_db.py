@@ -36,7 +36,8 @@ nix_foomatic_db = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='OpenPrinting printer support database (free content)',
   home_page='https://openprinting.github.io/projects/02-foomatic/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -52,7 +52,8 @@ nix_libglycin = package(
     nix_libffi,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Sandboxed and extendable image loading library',
   home_page='https://gitlab.gnome.org/GNOME/glycin',
-  license='',
+  license='MPL-2.0 OR LGPL-2.1-or-later',
 )

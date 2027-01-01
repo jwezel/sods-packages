@@ -27,7 +27,8 @@ nix_cgui = package(
     nix_allegro,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Multiplatform basic GUI library',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

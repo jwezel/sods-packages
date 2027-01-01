@@ -27,7 +27,8 @@ nix_cdecl_blocks = package(
     bison,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Translator English -- C/C++ declarations',
   home_page='https://cdecl.org',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -22,7 +22,8 @@ nix_pdf_parser = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Parse a PDF document',
   home_page='https://blog.didierstevens.com/programs/pdf-tools/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

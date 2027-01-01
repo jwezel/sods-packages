@@ -20,7 +20,8 @@ nix_byacc = package(
     Text("--program-transform-name='s,^,b,'"),
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Berkeley YACC',
   home_page='https://invisible-island.net/byacc/byacc.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

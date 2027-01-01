@@ -20,7 +20,8 @@ nix_boa = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Embeddable and experimental Javascript engine written in Rust',
   home_page='https://github.com/boa-dev/boa',
-  license='',
+  license='MIT OR Unlicense',
 )

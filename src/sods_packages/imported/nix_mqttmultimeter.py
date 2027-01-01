@@ -293,7 +293,8 @@ nix_mqttmultimeter = package(
     nix_Avalonia_Native_11_0_9,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='MQTT traffic monitor',
   home_page='https://github.com/chkr1011/mqttMultimeter',
-  license='',
+  license='LicenseRef-nixos-free',
 )

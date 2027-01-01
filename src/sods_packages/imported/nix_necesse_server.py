@@ -18,7 +18,8 @@ nix_necesse_server = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dedicated server for Necesse',
   home_page='https://necessegame.com/server/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

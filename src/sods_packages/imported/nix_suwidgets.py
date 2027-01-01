@@ -104,7 +104,8 @@ nix_suwidgets = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Sigutils-related widgets',
   home_page='https://github.com/BatchDrake/SuWidgets',
-  license='',
+  license='BSD-2-Clause AND GPL-3.0-or-later AND Apache-2.0',
 )

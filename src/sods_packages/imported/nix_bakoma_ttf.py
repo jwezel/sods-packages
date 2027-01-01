@@ -15,7 +15,8 @@ nix_bakoma_ttf = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='TrueType versions of the Computer Modern and AMS TeX Fonts',
   home_page='https://www.ctan.org/tex-archive/fonts/cm/ps-type1/bakoma/ttf/',
-  license='',
+  license='LicenseRef-nixos-bakoma-fonts',
 )

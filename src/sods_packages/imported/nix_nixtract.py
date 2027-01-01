@@ -17,7 +17,8 @@ nix_nixtract = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI tool to extract the graph of derivations from a Nix flake',
   home_page='https://github.com/tweag/nixtract',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -20,7 +20,8 @@ nix_caido_cli = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Caido CLI — lightweight web security auditing toolkit',
   home_page='https://caido.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

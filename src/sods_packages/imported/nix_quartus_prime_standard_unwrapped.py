@@ -24,7 +24,8 @@ nix_quartus_prime_standard_unwrapped = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='FPGA design and simulation software',
   home_page='https://www.altera.com/downloads/fpga-development-tools/quartus-prime-standard-current',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -20,7 +20,8 @@ nix_github_copilot_intellij_agent = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="GitHub copilot IntelliJ plugin's native component",
   home_page='https://plugins.jetbrains.com/plugin/17718-github-copilot',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

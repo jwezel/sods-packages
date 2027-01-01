@@ -21,7 +21,8 @@ nix_tokenspeed_triton_llvm = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of modular and reusable compiler and toolchain technologies',
   home_page='https://github.com/llvm/llvm-project',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

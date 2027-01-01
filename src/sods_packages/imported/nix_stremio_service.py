@@ -17,7 +17,8 @@ nix_stremio_service = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Modern media center that gives you the freedom to watch everything you want (Service only)',
   home_page='https://www.stremio.com/',
-  license='',
+  license='GPL-2.0-only AND LicenseRef-nixos-unfree',
 )

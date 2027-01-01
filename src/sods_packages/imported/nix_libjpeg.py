@@ -17,7 +17,8 @@ nix_libjpeg = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library that implements the JPEG image file format',
   home_page='https://www.ijg.org/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

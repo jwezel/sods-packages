@@ -30,7 +30,8 @@ nix_firefox_bin_unwrapped = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Mozilla Firefox, free web browser (binary package)',
   home_page='https://www.mozilla.org/firefox/',
-  license='',
+  license='LicenseRef-nixos-firefox',
 )

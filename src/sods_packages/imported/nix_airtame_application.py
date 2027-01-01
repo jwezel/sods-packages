@@ -15,7 +15,8 @@ nix_airtame_application = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Airtame official screen streaming application',
   home_page='https://airtame.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

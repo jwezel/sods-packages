@@ -44,7 +44,8 @@ nix_qq = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Messaging app',
   home_page='https://im.qq.com/index/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

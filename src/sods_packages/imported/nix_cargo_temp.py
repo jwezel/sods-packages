@@ -17,7 +17,8 @@ nix_cargo_temp = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI tool that allow you to create a temporary new Rust project using cargo with already installed dependencies',
   home_page='https://github.com/yozhgoor/cargo-temp',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -21,7 +21,8 @@ nix_ccsymbols = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Creative Commons symbol font',
   home_page='https://www.ctrl.blog/entry/creative-commons-unicode-fallback-font.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

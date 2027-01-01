@@ -38,7 +38,8 @@ nix_slib = package(
     nix_boehm_gc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='SLIB Portable Scheme Library',
   home_page='https://people.csail.mit.edu/jaffer/SLIB',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

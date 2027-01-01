@@ -28,7 +28,8 @@ nix_grayjay_frontend = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Grayjay frontend subpackage',
   home_page='https://grayjay.app/desktop/',
-  license='',
+  license='LicenseRef-nixos-sfl',
 )

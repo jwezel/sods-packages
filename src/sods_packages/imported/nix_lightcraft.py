@@ -17,7 +17,8 @@ nix_lightcraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Photo library and raw development, a native Lightroom-style editor',
   home_page='https://github.com/storytold/lightcraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1',
 )

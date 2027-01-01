@@ -36,7 +36,8 @@ nix_musicpresence = package(
     nix_libgpg_error,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Discord music status that works with any media player',
   home_page='https://github.com/ungive/discord-music-presence',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

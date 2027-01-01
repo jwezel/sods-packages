@@ -29,7 +29,8 @@ nix_usbutils = package(
     nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tools for working with USB devices, such as lsusb',
   home_page='https://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usbutils.git/',
-  license='',
+  license='GPL-2.0-only AND GPL-2.0-or-later',
 )

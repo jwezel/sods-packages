@@ -22,7 +22,8 @@ nix_moneydance = package(
     nix_openjdk_25_0_5_1_2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Easy to use and full-featured personal finance app that doesn't compromise your privacy",
   home_page='https://infinitekind.com/moneydance',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

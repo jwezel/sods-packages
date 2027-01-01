@@ -15,7 +15,8 @@ nix_marathon_evil = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='First conversion for Marathon Infinity',
   home_page='https://alephone.lhowon.org/scenarios.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

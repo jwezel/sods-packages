@@ -18,7 +18,8 @@ nix_pritunl_client = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Pritunl OpenVPN client',
   home_page='https://client.pritunl.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

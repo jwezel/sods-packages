@@ -62,7 +62,8 @@ nix_rgp = package(
     nix_libxcb_util,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool from AMD that allows for deep inspection of GPU workloads',
   home_page='https://gpuopen.com/rgp/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

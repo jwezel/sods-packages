@@ -40,7 +40,8 @@ nix_foxglove_studio = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Visualization and observability platform for robotics',
   home_page='https://foxglove.dev/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

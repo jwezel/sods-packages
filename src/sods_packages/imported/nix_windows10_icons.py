@@ -18,7 +18,8 @@ nix_windows10_icons = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Windows 10 icon theme',
   home_page='https://github.com/B00merang-Artwork/Windows-10',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

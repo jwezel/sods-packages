@@ -17,7 +17,8 @@ nix_graphite = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open source vector graphics editor and procedural design engine',
   home_page='https://graphite.art',
-  license='',
+  license='(MIT OR Apache-2.0) AND LicenseRef-nixos-graphite',
 )

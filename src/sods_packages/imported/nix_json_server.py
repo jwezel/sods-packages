@@ -24,7 +24,8 @@ nix_json_server = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Get a full fake REST API with zero coding in less than 30 seconds',
   home_page='https://github.com/typicode/json-server',
-  license='',
+  license='LicenseRef-nixos-fairsource09',
 )

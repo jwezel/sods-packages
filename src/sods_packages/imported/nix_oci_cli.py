@@ -18,7 +18,8 @@ nix_oci_cli = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command Line Interface for Oracle Cloud Infrastructure',
   home_page='https://docs.cloud.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm',
-  license='',
+  license='Apache-2.0 OR UPL-1.0',
 )

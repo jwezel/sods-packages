@@ -32,7 +32,8 @@ nix_ut1999 = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unreal Tournament GOTY (1999) with the OldUnreal patch',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

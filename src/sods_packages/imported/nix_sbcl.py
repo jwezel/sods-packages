@@ -26,7 +26,8 @@ nix_sbcl = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Common Lisp compiler',
   home_page='https://sbcl.org',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

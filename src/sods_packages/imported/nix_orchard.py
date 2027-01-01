@@ -23,7 +23,8 @@ nix_orchard = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Orchestrator for running Tart Virtual Machines on a cluster of Apple Silicon devices',
   home_page='https://github.com/openai/orchard',
-  license='',
+  license='LicenseRef-nixos-fairsource09',
 )

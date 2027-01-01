@@ -23,7 +23,8 @@ nix_pagsuite = package(
     nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Optimization tools for the (P)MCM problem',
   home_page='https://gitlab.com/kumm/pagsuite',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

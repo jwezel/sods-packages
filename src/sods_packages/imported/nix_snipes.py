@@ -24,7 +24,8 @@ nix_snipes = package(
     nix_SDL2_ttf,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Modern port of the classic 1982 text-mode game Snipes',
   home_page='https://www.vogons.org/viewtopic.php?f=7&t=49073',
-  license='',
+  license='LicenseRef-nixos-free',
 )

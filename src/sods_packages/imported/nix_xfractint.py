@@ -40,7 +40,8 @@ nix_xfractint = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='',
   home_page='https://www.fractint.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

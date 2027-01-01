@@ -20,7 +20,8 @@ nix_nbench_byte = package(
     nix_glibc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Synthetic computing benchmark program',
   home_page='https://www.math.utah.edu/~mayer/linux/bmark.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

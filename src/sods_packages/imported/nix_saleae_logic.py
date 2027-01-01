@@ -20,7 +20,8 @@ nix_saleae_logic = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software for Saleae logic analyzers',
   home_page='https://www.saleae.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

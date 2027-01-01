@@ -16,7 +16,8 @@ nix_idnkit = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Provides functionalities about i18n domain name processing',
   home_page='https://jprs.co.jp/idn/index-e.html',
-  license='',
+  license='LicenseRef-nixos-oscl11',
 )

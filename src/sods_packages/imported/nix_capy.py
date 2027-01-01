@@ -62,7 +62,8 @@ nix_capy = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop client for Capy, a platform for running AI coding agents in the cloud',
   home_page='https://capy.ai',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

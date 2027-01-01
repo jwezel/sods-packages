@@ -21,7 +21,8 @@ nix_cf_hero = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool that uses multiple data sources to discover the origin IP addresses of Cloudflare-protected web applications',
   home_page='https://github.com/musana/CF-Hero',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

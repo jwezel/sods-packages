@@ -26,7 +26,8 @@ nix_kisslicer = package(
     nix_glu,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Convert STL files into Gcode',
   home_page='http://www.kisslicer.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

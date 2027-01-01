@@ -22,7 +22,8 @@ nix_libcpucycles = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Microlibrary for counting CPU cycles',
   home_page='https://cpucycles.cr.yp.to/',
-  license='',
+  license='LicenseRef-nixos-publicDomain OR CC0-1.0 OR 0BSD OR MIT OR MIT-0',
 )

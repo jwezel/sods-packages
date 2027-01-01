@@ -15,7 +15,8 @@ nix_ankama_launcher = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ankama Launcher',
   home_page='https://www.ankama.com/en/launcher',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

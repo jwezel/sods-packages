@@ -28,7 +28,8 @@ nix_libfprint_2_tod1_elan = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Elan(04f3:0c4b) driver module for libfprint-2-tod Touch OEM Driver',
   home_page='https://support.lenovo.com/us/en/downloads/ds560939-elan-fingerprint-driver-for-ubuntu-2204-thinkpad-e14-gen-4-e15-gen-4',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

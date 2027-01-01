@@ -15,7 +15,8 @@ nix_amdenc = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='AMD Encode Core Library',
   home_page='https://www.amd.com/en/support/download/drivers.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

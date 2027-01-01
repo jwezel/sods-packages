@@ -25,7 +25,8 @@ nix_hlsdk_portable = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Portable crossplatform Half-Life SDK for GoldSource and Xash3D engines',
   home_page='https://github.com/FWGS/hlsdk-portable',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -133,7 +133,8 @@ nix_veracrypt = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free Open-Source filesystem on-the-fly encryption',
   home_page='https://www.veracrypt.fr/',
-  license='',
+  license='Apache-2.0 AND LicenseRef-nixos-unfree',
 )

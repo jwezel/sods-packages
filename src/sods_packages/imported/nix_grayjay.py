@@ -401,7 +401,8 @@ nix_grayjay = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform application to stream and download content from various sources',
   home_page='https://grayjay.app/desktop/',
-  license='',
+  license='LicenseRef-nixos-sfl',
 )

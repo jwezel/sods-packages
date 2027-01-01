@@ -23,7 +23,8 @@ nix_jam = package(
     nix_gnum4,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Just Another Make',
   home_page='https://swarm.workshop.perforce.com/projects/perforce_software-jam',
-  license='',
+  license='LicenseRef-nixos-free',
 )

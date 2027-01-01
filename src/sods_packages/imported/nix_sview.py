@@ -57,7 +57,8 @@ nix_sview = package(
     nix_ffmpeg,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Viewer for 3D stereoscopic videos and images',
   home_page='https://www.sview.ru/en/',
-  license='',
+  license='CC-BY-4.0 AND MIT AND GPL-3.0-only AND Apache-2.0',
 )

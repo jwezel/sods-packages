@@ -19,7 +19,8 @@ nix_unrar = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Utility for RAR archives',
   home_page='https://www.rarlab.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

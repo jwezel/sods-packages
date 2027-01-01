@@ -29,7 +29,8 @@ nix_libminc = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Medical imaging library based on HDF5',
   home_page='https://github.com/BIC-MNI/libminc',
-  license='',
+  license='LicenseRef-nixos-free',
 )

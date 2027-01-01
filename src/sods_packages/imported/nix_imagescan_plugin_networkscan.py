@@ -17,7 +17,8 @@ nix_imagescan_plugin_networkscan = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Network scan plugin for ImageScan v3',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

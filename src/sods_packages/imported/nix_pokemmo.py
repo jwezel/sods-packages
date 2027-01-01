@@ -22,7 +22,8 @@ nix_pokemmo = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Free-to-play MMORPG',
   home_page='https://pokemmo.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

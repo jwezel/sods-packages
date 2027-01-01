@@ -22,7 +22,8 @@ nix_megacli = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI program for LSI MegaRAID cards, which also works with some Dell PERC RAID cards',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

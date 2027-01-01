@@ -17,7 +17,8 @@ nix_cargo_mobile2 = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Rust on mobile made easy',
   home_page='https://tauri.app/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

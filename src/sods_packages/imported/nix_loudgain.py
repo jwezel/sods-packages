@@ -29,7 +29,8 @@ nix_loudgain = package(
     nix_ffmpeg,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='',
   home_page='https://github.com/Moonbase59/loudgain',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -18,7 +18,8 @@ nix_rkbin = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Rockchip proprietary bootloader blobs',
   home_page='https://github.com/rockchip-linux/rkbin',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

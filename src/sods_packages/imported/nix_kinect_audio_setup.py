@@ -27,7 +27,8 @@ nix_kinect_audio_setup = package(
     nix_libusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tools to enable audio input from the Microsoft Kinect sensor device',
   home_page='https://git.ao2.it/kinect-audio-setup.git',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

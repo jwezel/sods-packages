@@ -17,7 +17,8 @@ nix_cargo_release = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand "release": everything about releasing a rust crate',
   home_page='https://github.com/crate-ci/cargo-release',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

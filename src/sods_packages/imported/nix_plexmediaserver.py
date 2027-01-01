@@ -41,7 +41,8 @@ nix_plexmediaserver = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Media library streaming server',
   home_page='https://plex.tv/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

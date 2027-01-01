@@ -23,7 +23,8 @@ nix_ricty = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-quality Japanese font based on Inconsolata and Migu 1M',
   home_page='https://rictyfonts.github.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

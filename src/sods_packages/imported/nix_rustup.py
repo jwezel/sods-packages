@@ -17,7 +17,8 @@ nix_rustup = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Rust toolchain installer',
   home_page='https://www.rustup.rs/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

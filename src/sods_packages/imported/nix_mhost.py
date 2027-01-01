@@ -17,7 +17,8 @@ nix_mhost = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Modern take on the classic host DNS lookup utility including an easy to use and very fast Rust lookup library',
   home_page='https://github.com/lukaspustina/mhost',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

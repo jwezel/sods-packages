@@ -19,7 +19,8 @@ nix_abuse = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Side-scroller action game that pits you against ruthless alien killers',
   home_page='http://abuse.zoy.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

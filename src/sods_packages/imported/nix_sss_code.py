@@ -17,7 +17,8 @@ nix_sss_code = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Libraries and tools for building screenshots in a high-performance image format',
   home_page='https://github.com/SergioRibera/sss',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -17,7 +17,8 @@ nix_anyk = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for filling forms for the Hungarian government',
   home_page='https://nav.gov.hu/nyomtatvanyok/letoltesek/nyomtatvanykitolto_programok/nyomtatvany_apeh/keretprogramok/javakitolto',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

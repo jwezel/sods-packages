@@ -146,7 +146,8 @@ nix_tonelib_zoom = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ToneLib Zoom – change and save all the settings in your Zoom(r) guitar pedal',
   home_page='https://tonelib.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

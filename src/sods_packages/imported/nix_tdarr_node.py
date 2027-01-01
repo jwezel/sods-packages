@@ -170,7 +170,8 @@ nix_tdarr_node = package(
     nix_pycparser,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Distributed transcode automation node using FFmpeg/HandBrake',
   home_page='https://tdarr.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

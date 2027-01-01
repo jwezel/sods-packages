@@ -44,7 +44,8 @@ nix_codeql = package(
     nix_libxi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Semantic code analysis engine',
   home_page='https://codeql.github.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

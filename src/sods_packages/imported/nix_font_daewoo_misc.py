@@ -23,7 +23,8 @@ nix_font_daewoo_misc = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Daewoo Gothic and Daewoo Mincho pcf fonts',
   home_page='https://gitlab.freedesktop.org/xorg/font/daewoo-misc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

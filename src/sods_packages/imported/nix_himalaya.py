@@ -17,7 +17,8 @@ nix_himalaya = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI to manage emails',
   home_page='https://github.com/pimalaya/himalaya',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

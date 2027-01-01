@@ -17,7 +17,8 @@ nix_effectcraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Motion graphics and visual effects, a native After Effects-style compositor',
   home_page='https://github.com/storytold/effectcraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1',
 )

@@ -16,7 +16,8 @@ nix_steamcmd = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Steam command-line tools',
   home_page='https://developer.valvesoftware.com/wiki/SteamCMD',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

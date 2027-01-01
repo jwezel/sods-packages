@@ -15,7 +15,8 @@ nix_glycin_thumbnailer = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Glycin thumbnailers for several formats',
   home_page='https://gitlab.gnome.org/GNOME/glycin',
-  license='',
+  license='MPL-2.0 OR LGPL-2.1-or-later',
 )

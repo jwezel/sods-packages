@@ -18,7 +18,8 @@ nix_zsh_bd = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Jump back to a specific directory, without doing `cd ../../..`',
   home_page='https://github.com/Tarrasch/zsh-bd',
-  license='',
+  license='LicenseRef-nixos-free',
 )

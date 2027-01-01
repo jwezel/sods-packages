@@ -18,7 +18,8 @@ nix_tinyxxd = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Drop-in replacement and standalone version of the hex dump utility that comes with ViM',
   home_page='https://github.com/xyproto/tinyxxd',
-  license='',
+  license='X11 OR GPL-2.0-only',
 )

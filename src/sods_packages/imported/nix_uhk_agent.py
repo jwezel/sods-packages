@@ -26,7 +26,8 @@ nix_uhk_agent = package(
     nix_asar,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Configuration application of the Ultimate Hacking Keyboard',
   home_page='https://github.com/UltimateHackingKeyboard/agent',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

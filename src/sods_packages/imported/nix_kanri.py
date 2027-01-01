@@ -17,7 +17,8 @@ nix_kanri = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Modern, minimalist Kanban board that works offline',
   home_page='https://www.kanriapp.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

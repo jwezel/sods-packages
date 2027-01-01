@@ -16,7 +16,8 @@ nix_xunlei_uos = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Download manager supporting HTTP, FTP, BitTorrent, and eDonkey network protocols',
   home_page='https://www.xunlei.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

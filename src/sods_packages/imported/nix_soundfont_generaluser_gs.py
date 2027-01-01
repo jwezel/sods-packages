@@ -18,7 +18,8 @@ nix_soundfont_generaluser_gs = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='General MIDI SoundFont with a low memory footprint',
   home_page='https://www.schristiancollins.com/generaluser.php',
-  license='',
+  license='LicenseRef-nixos-generaluser',
 )

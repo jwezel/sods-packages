@@ -49,7 +49,8 @@ nix_netpbm = package(
     nix_libwebp,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Toolkit for manipulation of graphic images',
   home_page='https://netpbm.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

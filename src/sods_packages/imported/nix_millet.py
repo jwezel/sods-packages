@@ -17,7 +17,8 @@ nix_millet = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Language server for Standard ML',
   home_page='https://github.com/azdavis/millet',
-  license='',
+  license='MIT OR Apache-2.0',
 )

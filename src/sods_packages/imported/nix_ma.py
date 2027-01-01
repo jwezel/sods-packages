@@ -22,7 +22,8 @@ nix_ma = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Minimalistic variant of the Acme editor',
   home_page='http://call-with-current-continuation.org/ma/ma.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -23,7 +23,8 @@ nix_peppercarrot_fonts = package(
     nix_fontforge,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Open fonts used in the webcomic Pepper&Carrot',
   home_page='https://www.peppercarrot.com/en/fonts',
-  license='',
+  license='Apache-2.0 AND CC-BY-3.0 AND (GPL-2.0 WITH Font-exception-2.0) AND (GPL-3.0 WITH Font-exception-2.0) AND GPL-3.0 AND mplus AND OFL-1.1 AND OFL-1.0',
 )

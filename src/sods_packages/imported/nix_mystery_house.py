@@ -20,7 +20,8 @@ nix_mystery_house = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Text adventure with Apple II graphics, the first Sierra On-Line game',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -18,7 +18,8 @@ nix_perccli = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Perccli Support for PERC RAID controllers',
   home_page='https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=tdghn',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

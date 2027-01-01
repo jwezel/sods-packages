@@ -17,7 +17,8 @@ nix_cmucl_binary = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CMU implementation of Common Lisp',
   home_page='http://www.cons.org/cmucl/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -22,7 +22,8 @@ nix_facetimehd_firmware = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='facetimehd firmware',
   home_page='https://support.apple.com/kb/DL1877',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -24,7 +24,8 @@ nix_dcraw = package(
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Decoder for many camera raw picture formats',
   home_page='https://www.dechifro.org/dcraw/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

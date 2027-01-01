@@ -43,7 +43,8 @@ nix_libgit2 = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Linkable library implementation of Git that you can use in your application',
   home_page='https://libgit2.org/',
-  license='',
+  license='GPL-2.0-only WITH GCC-exception-2.0',
 )

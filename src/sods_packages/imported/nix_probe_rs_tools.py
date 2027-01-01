@@ -27,7 +27,8 @@ nix_probe_rs_tools = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI tool for on-chip debugging and flashing of ARM chips',
   home_page='https://probe.rs/',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

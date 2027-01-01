@@ -17,7 +17,8 @@ nix_argc = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line options, arguments and sub-commands parser for bash',
   home_page='https://github.com/sigoden/argc',
-  license='',
+  license='MIT OR Apache-2.0',
 )

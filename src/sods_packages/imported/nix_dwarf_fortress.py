@@ -41,7 +41,8 @@ nix_dwarf_fortress = package(
     Phase('install', (_INSTALL,)),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Single-player fantasy game with a randomly generated adventure world',
   home_page='https://www.bay12games.com/dwarves/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

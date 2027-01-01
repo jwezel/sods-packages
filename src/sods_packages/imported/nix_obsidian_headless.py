@@ -28,7 +28,8 @@ nix_obsidian_headless = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Headless client for Obsidian Sync and Obsidian Publish',
   home_page='https://github.com/obsidianmd/obsidian-headless',
-  license='',
+  license='LicenseRef-nixos-obsidian',
 )

@@ -25,7 +25,8 @@ nix_koboredux = package(
     nix_SDL2_image,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Frantic 80's style 2D shooter, similar to XKobo and Kobo Deluxe",
   home_page='https://olofson.itch.io/kobo-redux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

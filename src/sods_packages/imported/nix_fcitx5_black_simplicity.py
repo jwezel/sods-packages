@@ -18,7 +18,8 @@ nix_fcitx5_black_simplicity = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Monochrome skin that gives a simpler look to fcitx5',
   home_page='https://github.com/fuzakebito/fcitx5-Black-Simplicity',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

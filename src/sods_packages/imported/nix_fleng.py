@@ -15,7 +15,8 @@ nix_fleng = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Low level concurrent logic programming language descended from Prolog',
   home_page='http://www.call-with-current-continuation.org/fleng/fleng.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

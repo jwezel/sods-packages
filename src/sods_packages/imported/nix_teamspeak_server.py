@@ -22,7 +22,8 @@ nix_teamspeak_server = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='TeamSpeak voice communication server',
   home_page='https://teamspeak.com/',
-  license='',
+  license='LicenseRef-nixos-teamspeak',
 )

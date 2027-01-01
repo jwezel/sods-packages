@@ -15,7 +15,8 @@ nix_pathways_into_darkness = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Port of the 1993 mac game "Pathways Into Darkness" by Bungie to the Aleph One engine',
   home_page='http://simplici7y.com/items/aleph-one-pathways-into-darkness',
-  license='',
+  license='LicenseRef-nixos-free',
 )

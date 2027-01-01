@@ -17,7 +17,8 @@ nix_gprolog = package(
   build_system=gnu_build_system,
   source_root='src',
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GNU Prolog, a free Prolog compiler with constraint solving over finite domains',
   home_page='https://www.gnu.org/software/gprolog/',
-  license='',
+  license='LGPL-3.0-or-later OR GPL-2.0-or-later',
 )

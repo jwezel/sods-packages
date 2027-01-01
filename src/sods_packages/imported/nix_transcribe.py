@@ -136,7 +136,8 @@ nix_transcribe = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software to help transcribe recorded music',
   home_page='https://www.seventhstring.com/xscribe/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

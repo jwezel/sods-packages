@@ -71,7 +71,8 @@ nix_unigine_valley = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unigine Valley GPU benchmarking tool',
   home_page='https://unigine.com/products/benchmarks/valley/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

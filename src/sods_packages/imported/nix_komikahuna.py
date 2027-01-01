@@ -17,7 +17,8 @@ nix_komikahuna = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='',
   home_page='https://pedroreina.net/apostrophiclab/0049-Komikahuna/komikahuna.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

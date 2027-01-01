@@ -73,7 +73,8 @@ nix_teamviewer = package(
     nix_libffi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop sharing application, providing remote support and online meetings',
   home_page='https://www.teamviewer.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

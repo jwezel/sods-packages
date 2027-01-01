@@ -15,7 +15,8 @@ nix_andyetitmoves = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Physics/Gravity Platform game',
   home_page='http://www.andyetitmoves.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

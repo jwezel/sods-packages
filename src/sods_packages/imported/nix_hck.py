@@ -23,7 +23,8 @@ nix_hck = package(
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Close to drop in replacement for cut that can use a regex delimiter instead of a fixed string',
   home_page='https://github.com/sstadick/hck',
-  license='',
+  license='MIT OR Unlicense',
 )

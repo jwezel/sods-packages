@@ -22,7 +22,8 @@ nix_roomarranger = package(
     nix_qt3d,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='3D room planning software',
   home_page='https://www.roomarranger.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

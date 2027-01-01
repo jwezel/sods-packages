@@ -16,7 +16,8 @@ nix_labymod_launcher = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Minecraft modification that enhances gameplay with features like in-game TeamSpeak integration, custom animations, and additional settings',
   home_page='https://www.labymod.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

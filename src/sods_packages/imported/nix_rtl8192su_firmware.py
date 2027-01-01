@@ -18,7 +18,8 @@ nix_rtl8192su_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Firmware for Realtek RTL8188SU/RTL8191SU/RTL8192SU',
   home_page='https://github.com/chunkeey/rtl8192su',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

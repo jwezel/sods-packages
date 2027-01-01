@@ -25,7 +25,8 @@ nix_resvg = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='SVG rendering library',
   home_page='https://github.com/linebender/resvg',
-  license='',
+  license='MIT OR Apache-2.0',
 )

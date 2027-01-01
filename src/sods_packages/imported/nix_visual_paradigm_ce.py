@@ -16,7 +16,8 @@ nix_visual_paradigm_ce = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one UML CASE tool for software development',
   home_page='https://www.visual-paradigm.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -12,7 +12,8 @@ nix_virtualbox_extpack = package(
     sha256='1rl8j01wgizr8rjx5ywymk9lq1yylhxx61xa1s7lhwymsl4npw1a',
     url='https://download.virtualbox.org/virtualbox/7.2.24/Oracle_VirtualBox_Extension_Pack-7.2.24.vbox-extpack',
   ),
+  license_free=False,
   synopsis='Oracle Extension pack for VirtualBox',
   home_page='https://www.virtualbox.org/',
-  license='',
+  license='LicenseRef-nixos-virtualbox-puel',
 )

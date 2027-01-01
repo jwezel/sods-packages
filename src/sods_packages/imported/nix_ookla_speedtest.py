@@ -17,7 +17,8 @@ nix_ookla_speedtest = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command line internet speedtest tool by Ookla',
   home_page='https://www.speedtest.net/apps/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

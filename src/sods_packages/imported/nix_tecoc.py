@@ -22,7 +22,8 @@ nix_tecoc = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Clone of the good old TECO editor',
   home_page='https://github.com/blakemcbride/TECOC',
-  license='',
+  license='LicenseRef-nixos-tecoc',
 )

@@ -24,7 +24,8 @@ nix_x_create_mouse_void = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Creates an undecorated black window and prevents the mouse from entering that window',
   home_page='https://github.com/cas--/XCreateMouseVoid',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

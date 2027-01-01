@@ -16,7 +16,8 @@ nix_dynamodb_local = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='DynamoDB Local is a small client-side database and server that mimics the DynamoDB service',
   home_page='https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

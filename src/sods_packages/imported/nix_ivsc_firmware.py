@@ -18,7 +18,8 @@ nix_ivsc_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Firmware binaries for the Intel Vision Sensing Controller',
   home_page='https://github.com/intel/ivsc-firmware',
-  license='',
+  license='LicenseRef-nixos-issl',
 )

@@ -160,7 +160,8 @@ nix_synology_drive_client = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop application to synchronize files and folders between the computer and the Synology Drive server',
   home_page='https://www.synology.com/en-global/dsm/feature/drive',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

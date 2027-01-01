@@ -33,7 +33,8 @@ nix_ldmud = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Gamedriver for LPMuds including a LPC compiler, interpreter and runtime',
   home_page='https://github.com/ldmud/ldmud',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

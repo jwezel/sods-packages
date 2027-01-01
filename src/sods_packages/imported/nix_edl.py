@@ -42,7 +42,8 @@ nix_edl = package(
     nix_pyusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Qualcomm EDL tool (Sahara / Firehose / Diag)',
   home_page='https://github.com/bkerler/edl',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_cargo_all_features = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand to build and test all feature flag combinations',
   home_page='https://github.com/frewsxcv/cargo-all-features',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

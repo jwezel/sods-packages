@@ -16,7 +16,8 @@ nix_szip = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Compression library that can be used with the hdf5 library',
   home_page='https://www.hdfgroup.org/doc_resource/SZIP/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

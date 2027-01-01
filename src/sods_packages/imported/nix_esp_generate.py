@@ -17,7 +17,8 @@ nix_esp_generate = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Template generation tool to create no_std applications targeting Espressif's chips",
   home_page='https://github.com/esp-rs/esp-generate',
-  license='',
+  license='MIT OR Apache-2.0',
 )

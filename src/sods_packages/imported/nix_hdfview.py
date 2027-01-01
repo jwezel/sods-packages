@@ -26,7 +26,8 @@ nix_hdfview = package(
     nix_strip_nondeterminism,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Visual tool for browsing and editing HDF4 and HDF5 files',
   home_page='https://www.hdfgroup.org/downloads/hdfview',
-  license='',
+  license='LicenseRef-nixos-free',
 )

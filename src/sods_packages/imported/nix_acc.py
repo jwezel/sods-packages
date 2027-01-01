@@ -19,7 +19,8 @@ nix_acc = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='ACS script compiler for use with ZDoom and Hexen',
   home_page='https://zdoom.org/wiki/ACC',
-  license='',
+  license='LicenseRef-nixos-activision',
 )

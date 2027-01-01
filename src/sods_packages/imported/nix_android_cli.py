@@ -15,7 +15,8 @@ nix_android_cli = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Android Command-Line Tool (CLI) by Google',
   home_page='https://developer.android.com/tools/agents/android-cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

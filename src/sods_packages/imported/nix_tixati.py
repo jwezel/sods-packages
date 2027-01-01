@@ -118,7 +118,8 @@ nix_tixati = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple and Easy to Use Bittorrent Client',
   home_page='https://www.tixati.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

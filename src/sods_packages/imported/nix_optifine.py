@@ -20,7 +20,8 @@ nix_optifine = package(
     nix_openjdk,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Minecraft 1.21.11 optimization mod',
   home_page='https://optifine.net/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

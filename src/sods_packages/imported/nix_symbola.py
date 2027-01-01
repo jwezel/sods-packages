@@ -15,7 +15,8 @@ nix_symbola = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Basic Latin, Greek, Cyrillic and many Symbol blocks of Unicode',
   home_page='https://dn-works.com/ufas/',
-  license='',
+  license='LicenseRef-nixos-dourosFreeFont',
 )

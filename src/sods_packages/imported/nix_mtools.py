@@ -21,7 +21,8 @@ nix_mtools = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Utilities to access MS-DOS disks',
   home_page='https://www.gnu.org/software/mtools/',
-  license='',
+  license='GPL-3.0-or-later AND GFDL-1.3-or-later',
 )

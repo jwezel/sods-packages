@@ -36,7 +36,8 @@ nix_cnijfilter = package(
     nix_autoconf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Canon InkJet printer drivers for the iP5400, MP520, MP210, MP140, iP3500, and MP610 series.  (MP520 drivers also work for MX700.)',
   home_page='http://support-asia.canon-asia.com/content/EN/0100084101.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

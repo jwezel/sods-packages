@@ -24,7 +24,8 @@ nix_touchosc = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Next generation modular control surface',
   home_page='https://hexler.net/touchosc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

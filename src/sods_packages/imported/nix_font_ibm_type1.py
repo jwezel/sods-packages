@@ -21,7 +21,8 @@ nix_font_ibm_type1 = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='IBM Courier Type1 fonts',
   home_page='https://gitlab.freedesktop.org/xorg/font/ibm-type1',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -176,7 +176,8 @@ nix_vscode = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Code editor developed by Microsoft',
   home_page='https://code.visualstudio.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

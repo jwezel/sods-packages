@@ -26,7 +26,8 @@ nix_passmark_performancetest = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Software tool that allows everybody to quickly assess the performance of their computer and compare it to a number of standard 'baseline' computer systems",
   home_page='https://www.passmark.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -26,7 +26,8 @@ nix_mojo_bin = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Programming language and developer toolchain for heterogeneous computing',
   home_page='https://www.modular.com/mojo',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

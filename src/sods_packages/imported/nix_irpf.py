@@ -24,7 +24,8 @@ nix_irpf = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brazilian government application for reporting income tax',
   home_page='https://www.gov.br/receitafederal/pt-br',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

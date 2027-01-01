@@ -22,7 +22,8 @@ nix_pvzge = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Completely remastered PvZ2 for all desktop platforms',
   home_page='https://pvzge.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -55,7 +55,8 @@ nix_xv = package(
     xz,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Classic image viewer and editor for X',
   home_page='http://www.trilon.com/xv/',
-  license='',
+  license='LicenseRef-nixos-xv',
 )

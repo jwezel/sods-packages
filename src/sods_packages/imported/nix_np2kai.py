@@ -36,7 +36,8 @@ nix_np2kai = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='PC-9801 series emulator',
   home_page='https://github.com/AZO234/NP2kai',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

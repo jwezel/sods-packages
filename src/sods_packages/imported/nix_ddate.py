@@ -17,7 +17,8 @@ nix_ddate = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Discordian version of the date program',
   home_page='https://github.com/bo0ts/ddate',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

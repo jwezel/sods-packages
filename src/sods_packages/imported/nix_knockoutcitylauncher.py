@@ -24,7 +24,8 @@ nix_knockoutcitylauncher = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unofficial Knockout City Launcher',
   home_page='https://kocity.xyz/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

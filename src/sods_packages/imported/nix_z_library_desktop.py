@@ -22,7 +22,8 @@ nix_z_library_desktop = package(
     nix_asar,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Client for the online library Z-Library',
   home_page='https://z-library.sk',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

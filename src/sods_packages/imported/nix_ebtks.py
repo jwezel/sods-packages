@@ -21,7 +21,8 @@ nix_ebtks = package(
     nix_libminc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library for working with MINC files',
   home_page='https://github.com/BIC-MNI/EBTKS',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -19,7 +19,8 @@ nix_beneath_a_steel_sky = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='2D point-and-click science fiction thriller set in a bleak vision of the future',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

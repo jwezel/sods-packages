@@ -80,7 +80,8 @@ nix_unigine_tropics = package(
     nix_libxt,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unigine Heaven GPU benchmarking tool',
   home_page='https://benchmark.unigine.com/tropics',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

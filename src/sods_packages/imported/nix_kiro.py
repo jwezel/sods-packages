@@ -53,7 +53,8 @@ nix_kiro = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='IDE for Agentic AI workflows based on VS Code',
   home_page='https://kiro.dev',
-  license='',
+  license='LicenseRef-nixos-amazonsl',
 )

@@ -16,7 +16,8 @@ nix_sysdig_cli_scanner = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool for scanning container images and directories using Sysdig',
   home_page='https://docs.sysdig.com/en/docs/installation/sysdig-secure/install-vulnerability-cli-scanner/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

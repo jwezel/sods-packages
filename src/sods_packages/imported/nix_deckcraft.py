@@ -17,7 +17,8 @@ nix_deckcraft = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Presentation app with PPTX support',
   home_page='https://github.com/storytold/deckcraft',
-  license='',
+  license='(MIT OR Apache-2.0) AND OFL-1.1',
 )

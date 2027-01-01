@@ -24,7 +24,8 @@ nix_dokieli = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Clientside editor for decentralised article publishing, annotations and social interactions',
   home_page='https://github.com/dokieli/dokieli',
-  license='',
+  license='Apache-2.0 AND CC-BY-4.0',
 )

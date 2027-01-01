@@ -16,7 +16,8 @@ nix_mathpix_snipping_tool = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='OCR tool to convert pictures to LaTeX',
   home_page='https://mathpix.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

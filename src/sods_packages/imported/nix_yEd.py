@@ -122,7 +122,8 @@ nix_yEd = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Powerful desktop application that can be used to quickly and effectively generate high-quality diagrams',
   home_page='https://www.yworks.com/products/yed',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_rtl8761b_firmware = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Firmware for Realtek RTL8761b',
   home_page='https://github.com/Realtek-OpenSource/android_hardware_realtek',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

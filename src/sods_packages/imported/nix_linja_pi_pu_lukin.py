@@ -15,7 +15,8 @@ nix_linja_pi_pu_lukin = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sitelen pona font resembling the style found in Toki Pona: The Language of Good (lipu pu), by jan Sa',
   home_page='https://jansa-tp.github.io/linja-pi-pu-lukin/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

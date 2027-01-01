@@ -37,7 +37,8 @@ nix_sm64ap = package(
     nix_ixwebsocket,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fork of sm64ex adding a link to archipelago',
   home_page='https://github.com/N00byKing/sm64ex/tree/archipelago',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

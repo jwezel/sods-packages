@@ -25,7 +25,8 @@ nix_cargo_semver_checks = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to scan your Rust crate for semver violations',
   home_page='https://github.com/obi1kenobi/cargo-semver-checks',
-  license='',
+  license='MIT OR Apache-2.0',
 )

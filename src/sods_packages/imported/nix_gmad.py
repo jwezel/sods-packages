@@ -24,7 +24,8 @@ nix_gmad = package(
     nix_bootil,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Garry's Mod Addon Creator and Extractor",
   home_page='https://github.com/Facepunch/gmad',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

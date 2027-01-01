@@ -24,7 +24,8 @@ nix_datadog_agent = package(
     nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Event collector for the DataDog analysis service\n-- v6 new golang implementation.\n',
   home_page='https://www.datadoghq.com',
-  license='',
+  license='Apache-2.0 AND GPL-2.0-only',
 )

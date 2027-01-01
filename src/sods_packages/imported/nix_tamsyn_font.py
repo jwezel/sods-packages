@@ -21,7 +21,8 @@ nix_tamsyn_font = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Monospace bitmap font aimed at programmers',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

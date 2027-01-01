@@ -34,7 +34,8 @@ nix_marvin = package(
     nix_libxi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Chemical modelling, analysis and structure drawing program',
   home_page='https://www.certara.com/marvin/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -18,7 +18,8 @@ nix_johnny_reborn = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Open-source engine for the classic "Johnny Castaway" screensaver (ready to use, with resources)',
   home_page='https://github.com/xesf/jc_reborn',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

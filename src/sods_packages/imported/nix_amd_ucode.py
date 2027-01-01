@@ -22,7 +22,8 @@ nix_amd_ucode = package(
     nix_libarchive,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='AMD Processor microcode patch',
   home_page='https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributableFirmware',
 )

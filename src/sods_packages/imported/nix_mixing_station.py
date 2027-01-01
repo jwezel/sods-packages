@@ -18,7 +18,8 @@ nix_mixing_station = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Remote control app for digital audio mixers (XAir, X32, dLive, etc.)',
   home_page='https://mixingstation.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

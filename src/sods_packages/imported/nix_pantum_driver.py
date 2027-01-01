@@ -28,7 +28,8 @@ nix_pantum_driver = package(
     nix_libusb,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Pantum universal driver',
   home_page='https://global.pantum.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

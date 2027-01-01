@@ -18,7 +18,8 @@ nix_nengo_gui = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Nengo interactive visualizer',
   home_page='https://nengo.ai/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

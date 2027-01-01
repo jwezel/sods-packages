@@ -16,7 +16,8 @@ nix_marathon_pheonix = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='35-level single player major Marathon conversion',
   home_page='http://www.simplici7y.com/items/marathon-phoenix-2',
-  license='',
+  license='LicenseRef-nixos-free',
 )

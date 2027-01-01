@@ -63,7 +63,8 @@ nix_snd = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Sound editor',
   home_page='https://ccrma.stanford.edu/software/snd/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

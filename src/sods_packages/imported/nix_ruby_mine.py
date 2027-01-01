@@ -102,7 +102,8 @@ nix_ruby_mine = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ruby IDE from JetBrains',
   home_page='https://www.jetbrains.com/ruby/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

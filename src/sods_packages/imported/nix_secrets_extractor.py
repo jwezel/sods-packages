@@ -23,7 +23,8 @@ nix_secrets_extractor = package(
     nix_libpcap,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to check packets for secrets',
   home_page='https://github.com/Xenios91/Secrets-Extractor',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

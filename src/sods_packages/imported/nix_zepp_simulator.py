@@ -140,7 +140,8 @@ nix_zepp_simulator = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Zepp OS Simulator',
   home_page='https://developer.zepp.com/os/home',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

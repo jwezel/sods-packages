@@ -39,7 +39,8 @@ nix_libpwquality = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Password quality checking and random password generation library',
   home_page='https://github.com/libpwquality/libpwquality',
-  license='',
+  license='BSD-3-Clause OR GPL-2.0-or-later',
 )

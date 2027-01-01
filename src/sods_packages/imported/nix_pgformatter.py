@@ -21,7 +21,8 @@ nix_pgformatter = package(
     nix_perl,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='PostgreSQL SQL syntax beautifier that can work as a console program or as a CGI',
   home_page='https://github.com/darold/pgFormatter',
-  license='',
+  license='PostgreSQL AND Artistic-2.0',
 )

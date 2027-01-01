@@ -17,7 +17,8 @@ nix_steam_acf = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to convert Steam .acf files to JSON',
   home_page='https://github.com/chisui/acf',
-  license='',
+  license='MIT OR Apache-2.0',
 )

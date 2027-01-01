@@ -15,7 +15,8 @@ nix_amf = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="AMD's closed source Advanced Media Framework (AMF) driver",
   home_page='https://www.amd.com/en/support/download/drivers.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

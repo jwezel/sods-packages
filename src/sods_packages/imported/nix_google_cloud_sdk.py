@@ -22,7 +22,8 @@ nix_google_cloud_sdk = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tools for the google cloud platform',
   home_page='https://cloud.google.com/sdk/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

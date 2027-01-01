@@ -166,7 +166,8 @@ nix_texturepacker = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sprite sheet creator and game graphics optimizer',
   home_page='https://www.codeandweb.com/texturepacker',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

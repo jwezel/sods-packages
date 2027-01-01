@@ -20,7 +20,8 @@ nix_synthesia = package(
     nix_wine_wow64,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fun way to learn how to play the piano',
   home_page='https://synthesiagame.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

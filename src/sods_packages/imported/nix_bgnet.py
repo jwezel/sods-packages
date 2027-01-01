@@ -24,7 +24,8 @@ nix_bgnet = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Beej’s Guide to Network Programming',
   home_page='https://beej.us/guide/bgnet/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

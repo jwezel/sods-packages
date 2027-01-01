@@ -29,7 +29,8 @@ nix_N3 = package(
     nix_MNI_Perllib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='MRI non-uniformity correction for MINC files',
   home_page='https://github.com/BIC-MNI/N3',
-  license='',
+  license='LicenseRef-nixos-free',
 )

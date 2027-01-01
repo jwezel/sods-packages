@@ -21,7 +21,8 @@ nix_waybackurls = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to fetch all the URLs that the Wayback Machine knows about for a domain',
   home_page='https://github.com/tomnomnom/waybackurls',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

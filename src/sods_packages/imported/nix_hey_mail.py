@@ -96,7 +96,8 @@ nix_hey_mail = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Desktop client for HEY email',
   home_page='https://hey.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

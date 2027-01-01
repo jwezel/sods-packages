@@ -79,7 +79,8 @@ nix_audacity = package(
     nix_ffmpeg,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Sound editor with graphical UI',
   home_page='https://www.audacityteam.org',
-  license='',
+  license='GPL-2.0-or-later AND GPL-3.0-only AND CC-BY-3.0',
 )

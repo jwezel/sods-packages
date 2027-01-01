@@ -16,7 +16,8 @@ nix_proxyman = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Capture, inspect, and manipulate HTTP(s) requests/responses with ease',
   home_page='https://proxyman.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

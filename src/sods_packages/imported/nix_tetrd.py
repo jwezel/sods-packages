@@ -156,7 +156,8 @@ nix_tetrd = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Share your internet connection from your device to your PC and vice versa through a USB cable',
   home_page='https://tetrd.app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

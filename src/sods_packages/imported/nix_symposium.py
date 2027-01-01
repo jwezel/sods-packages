@@ -17,7 +17,8 @@ nix_symposium = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Provides cargo-agents that matches AI coding agent skills, hooks, and MCP servers to a Rust project's dependency graph",
   home_page='https://symposium.dev',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

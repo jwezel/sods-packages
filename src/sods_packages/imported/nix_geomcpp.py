@@ -25,7 +25,8 @@ nix_geomcpp = package(
     nix_tinycmmc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of point, size and rect classes',
   home_page='https://github.com/Grumbel/geomcpp',
-  license='',
+  license='LicenseRef-nixos-free',
 )

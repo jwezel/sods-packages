@@ -17,7 +17,8 @@ nix_tmaze = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple multiplatform maze solving game for terminal',
   home_page='https://github.com/ur-fault/TMaze',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -15,7 +15,8 @@ nix_assyrian = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Neo-Assyrian in Unicode',
   home_page='https://dn-works.com/ufas/',
-  license='',
+  license='LicenseRef-nixos-dourosFreeFont',
 )

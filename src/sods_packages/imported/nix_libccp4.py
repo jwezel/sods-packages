@@ -21,7 +21,8 @@ nix_libccp4 = package(
     nix_hdf5_cpp,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Software for Macromolecular X-Ray Crystallography',
   home_page='https://www.ccp4.ac.uk/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

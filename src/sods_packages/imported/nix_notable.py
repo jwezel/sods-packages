@@ -16,7 +16,8 @@ nix_notable = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Markdown-based note-taking app that doesn't suck",
   home_page='https://github.com/notable/notable',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

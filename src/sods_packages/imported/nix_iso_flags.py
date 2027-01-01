@@ -26,7 +26,8 @@ nix_iso_flags = package(
     nix_inkscape,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='248 country flag SVG & PNG icons with different icon styles',
   home_page='https://github.com/joielechong/iso-country-flags-svg-collection',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

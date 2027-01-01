@@ -25,7 +25,8 @@ nix_loksh = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Linux port of OpenBSD's ksh",
   home_page='https://github.com/dimkr/loksh',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

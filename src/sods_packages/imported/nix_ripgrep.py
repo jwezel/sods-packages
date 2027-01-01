@@ -27,7 +27,8 @@ nix_ripgrep = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Utility that combines the usability of The Silver Searcher with the raw speed of grep',
   home_page='https://github.com/BurntSushi/ripgrep',
-  license='',
+  license='Unlicense OR MIT',
 )

@@ -68,7 +68,8 @@ nix_intellij_idea = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Java, Kotlin, Groovy and Scala IDE from JetBrains',
   home_page='https://www.jetbrains.com/idea/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

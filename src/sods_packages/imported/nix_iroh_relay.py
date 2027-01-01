@@ -17,7 +17,8 @@ nix_iroh_relay = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Efficient IPFS for the whole world right now',
   home_page='https://iroh.computer',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

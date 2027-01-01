@@ -136,7 +136,8 @@ nix_tana = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Intelligent all-in-one workspace',
   home_page='https://tana.inc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

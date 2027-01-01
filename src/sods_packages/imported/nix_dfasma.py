@@ -28,7 +28,8 @@ nix_dfasma = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Analyse and compare audio files in time and frequency',
   home_page='https://gillesdegottex.gitlab.io/dfasma-website/',
-  license='',
+  license='GPL-3.0-or-later AND Apache-2.0',
 )

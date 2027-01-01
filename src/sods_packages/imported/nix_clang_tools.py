@@ -38,7 +38,8 @@ nix_clang_tools = package(
   build_system=gnu_build_system,
   phases=Phases.of(Phase('install', (Shell(_INSTALL),))),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Standalone command line tools for C++ development',
   home_page='https://clang.llvm.org/',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

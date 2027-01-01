@@ -22,7 +22,8 @@ nix_oksh = package(
     ncurses,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Portable OpenBSD ksh, based on the Public Domain Korn Shell (pdksh)',
   home_page='https://github.com/ibara/oksh',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

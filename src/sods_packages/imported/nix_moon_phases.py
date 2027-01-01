@@ -17,7 +17,8 @@ nix_moon_phases = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line/WM bar tool to display the moon phase at a certain date',
   home_page='https://github.com/mirrorwitch/moon-phases',
-  license='',
+  license='LicenseRef-nixos-acsl14',
 )

@@ -22,7 +22,8 @@ nix_runningx = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Program for testing if X is running',
   home_page='http://www.fiction.net/blong/programs/mutt/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

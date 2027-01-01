@@ -30,7 +30,8 @@ nix_util_macros = package(
     nix_automake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GNU autoconf macros shared across X.Org projects',
   home_page='https://gitlab.freedesktop.org/xorg/util/macros',
-  license='',
+  license='HPND-sell-variant AND MIT',
 )

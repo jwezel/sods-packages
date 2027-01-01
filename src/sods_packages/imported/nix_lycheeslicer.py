@@ -16,7 +16,8 @@ nix_lycheeslicer = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one 3D slicer for resin and FDM printers',
   home_page='https://lychee.mango3d.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

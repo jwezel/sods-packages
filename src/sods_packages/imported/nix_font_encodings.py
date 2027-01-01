@@ -21,7 +21,8 @@ nix_font_encodings = package(
     nix_mkfontscale,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Font encoding tables for libfontenc',
   home_page='https://gitlab.freedesktop.org/xorg/font/encodings',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

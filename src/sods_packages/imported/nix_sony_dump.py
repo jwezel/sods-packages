@@ -18,7 +18,8 @@ nix_sony_dump = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to dump Sony Xperia boot images',
   home_page='https://github.com/munjeni/anyxperia_dumper',
-  license='',
+  license='LicenseRef-nixos-free',
 )

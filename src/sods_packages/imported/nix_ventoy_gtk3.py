@@ -158,7 +158,8 @@ nix_ventoy_gtk3 = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='New Bootable USB Solution with GUI support',
   home_page='https://www.ventoy.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

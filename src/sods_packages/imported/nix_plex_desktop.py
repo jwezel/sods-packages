@@ -16,7 +16,8 @@ nix_plex_desktop = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Streaming media player for Plex',
   home_page='https://plex.tv/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

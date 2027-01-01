@@ -17,7 +17,8 @@ nix_sfz = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple static file serving command-line tool written in Rust',
   home_page='https://github.com/weihanglo/sfz',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

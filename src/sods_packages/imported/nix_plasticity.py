@@ -62,7 +62,8 @@ nix_plasticity = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CAD for artists',
   home_page='https://www.plasticity.xyz',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

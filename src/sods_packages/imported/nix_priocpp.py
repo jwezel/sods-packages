@@ -31,7 +31,8 @@ nix_priocpp = package(
     nix_tinycmmc,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Property I/O for C++',
   home_page='https://github.com/Grumbel/priocpp',
-  license='',
+  license='LicenseRef-nixos-free',
 )

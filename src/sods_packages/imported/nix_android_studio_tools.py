@@ -17,7 +17,8 @@ nix_android_studio_tools = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Android Studio CLI Tools',
   home_page='https://developer.android.com/studio',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

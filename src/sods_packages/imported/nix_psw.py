@@ -17,7 +17,8 @@ nix_psw = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command line tool to write random bytes to stdout',
   home_page='https://github.com/Wulfsta/psw',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

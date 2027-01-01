@@ -16,7 +16,8 @@ nix_discord_development = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All-in-one cross-platform voice and text chat for gamers',
   home_page='https://discordapp.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

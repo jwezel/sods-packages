@@ -33,7 +33,8 @@ nix_bionic_translation = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Set of libraries for loading bionic-linked .so files on musl/glibc',
   home_page='https://gitlab.com/android_translation_layer/bionic_translation',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

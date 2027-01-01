@@ -22,7 +22,8 @@ nix_ucspi_tcp = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-line tools for building TCP client-server applications',
   home_page='http://cr.yp.to/ucspi-tcp.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

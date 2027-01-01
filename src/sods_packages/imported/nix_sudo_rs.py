@@ -17,7 +17,8 @@ nix_sudo_rs = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Memory safe implementation of sudo and su',
   home_page='https://github.com/trifectatechfoundation/sudo-rs',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -16,7 +16,8 @@ nix_magento_cloud = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Adobe Commerce Cloud CLI',
   home_page='https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/dev-tools/cloud-cli/cloud-cli-overview',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

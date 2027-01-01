@@ -22,7 +22,8 @@ nix_zapper = package(
     nix_glibc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Zaps arguments and environment from the process list',
   home_page='https://github.com/hackerschoice/zapper',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

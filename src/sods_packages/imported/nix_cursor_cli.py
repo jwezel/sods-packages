@@ -22,7 +22,8 @@ nix_cursor_cli = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cursor CLI',
   home_page='https://cursor.com/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

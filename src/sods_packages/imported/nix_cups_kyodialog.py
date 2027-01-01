@@ -29,7 +29,8 @@ nix_cups_kyodialog = package(
     nix_pypdf3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for several Kyocera printers',
   home_page='https://www.kyoceradocumentsolutions.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

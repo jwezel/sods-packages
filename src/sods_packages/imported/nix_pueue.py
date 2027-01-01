@@ -17,7 +17,8 @@ nix_pueue = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Daemon for managing long running shell commands',
   home_page='https://github.com/Nukesor/pueue',
-  license='',
+  license='MIT OR Apache-2.0',
 )

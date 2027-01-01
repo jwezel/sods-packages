@@ -26,7 +26,8 @@ nix_memtest86_efi = package(
     nix_mtools,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to detect memory errors, to be run from a bootloader',
   home_page='https://www.memtest86.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

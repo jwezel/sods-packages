@@ -21,7 +21,8 @@ nix_padre = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Advanced exploiting tool for Padding Oracle attacks against CBC mode encryption',
   home_page='https://github.com/glebarez/padre',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

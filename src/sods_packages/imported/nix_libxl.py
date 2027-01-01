@@ -16,7 +16,8 @@ nix_libxl = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Library for parsing Excel files',
   home_page='https://www.libxl.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -24,7 +24,8 @@ nix_librandombytes = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple API for applications generating fresh randomness',
   home_page='https://randombytes.cr.yp.to/',
-  license='',
+  license='LicenseRef-nixos-publicDomain OR CC0-1.0 OR 0BSD OR MIT OR MIT-0',
 )

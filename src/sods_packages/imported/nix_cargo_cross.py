@@ -17,7 +17,8 @@ nix_cargo_cross = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Zero setup cross compilation and cross testing',
   home_page='https://github.com/cross-rs/cross',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

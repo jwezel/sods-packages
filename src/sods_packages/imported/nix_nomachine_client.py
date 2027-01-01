@@ -24,7 +24,8 @@ nix_nomachine_client = package(
     nix_jsoncpp,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='NoMachine remote desktop client (nxplayer)',
   home_page='https://www.nomachine.com/',
-  license='',
+  license='LicenseRef-nixos-noMachine',
 )

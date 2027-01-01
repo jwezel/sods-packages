@@ -20,7 +20,8 @@ nix_clickup = package(
     nix_desktop_file_utils,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='All in one project management solution',
   home_page='https://clickup.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

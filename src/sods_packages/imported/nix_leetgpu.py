@@ -16,7 +16,8 @@ nix_leetgpu = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Run CUDA kernels from your terminal',
   home_page='https://leetgpu.com/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

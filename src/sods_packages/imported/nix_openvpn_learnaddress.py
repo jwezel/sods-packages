@@ -29,7 +29,8 @@ nix_openvpn_learnaddress = package(
     coreutils,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Openvpn learn-address script to manage a hosts-like file',
   home_page='https://gist.github.com/offlinehacker/4058733/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -21,7 +21,8 @@ nix_wprecon = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='WordPress vulnerability recognition tool',
   home_page='https://github.com/rangelx64/wprecon',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

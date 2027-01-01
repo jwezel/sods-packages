@@ -22,7 +22,8 @@ nix_paup_cli = package(
     zlib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software package for inferring evolutionary trees',
   home_page='http://phylosolutions.com/paup-test/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

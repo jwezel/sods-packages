@@ -24,7 +24,8 @@ nix_gitkraken = package(
     nix_gtk_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simplifying Git for any OS',
   home_page='https://www.gitkraken.com/git-client',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

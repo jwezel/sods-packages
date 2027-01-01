@@ -17,7 +17,8 @@ nix_zet = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI utility to find the union, intersection, set difference, etc of files considered as sets of lines',
   home_page='https://github.com/yarrow/zet',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

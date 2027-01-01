@@ -20,7 +20,8 @@ nix_codeium = package(
     gzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Codeium language server',
   home_page='https://codeium.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

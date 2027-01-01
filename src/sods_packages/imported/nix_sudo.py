@@ -23,7 +23,8 @@ nix_sudo = package(
     nix_linux_pam,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command to run commands as root',
   home_page='https://www.sudo.ws/',
-  license='',
+  license='ISC AND BSD-ask-to-endorse AND BSD-2-Clause AND BSD-3-Clause AND Zlib',
 )

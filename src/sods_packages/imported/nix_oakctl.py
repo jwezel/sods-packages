@@ -20,7 +20,8 @@ nix_oakctl = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to interact with Luxonis OAK4 cameras',
   home_page='https://docs.luxonis.com/software-v3/oak-apps/oakctl/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

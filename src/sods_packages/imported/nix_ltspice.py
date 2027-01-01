@@ -24,7 +24,8 @@ nix_ltspice = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='SPICE simulator, schematic capture and waveform viewer',
   home_page='https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

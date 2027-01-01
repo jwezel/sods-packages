@@ -50,7 +50,8 @@ nix_github_copilot_app = package(
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Agent-native desktop experience for GitHub repositories',
   home_page='https://github.com/github/app',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

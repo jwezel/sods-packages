@@ -122,7 +122,8 @@ nix_staruml = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Sophisticated software modeler',
   home_page='https://staruml.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

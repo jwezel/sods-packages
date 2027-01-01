@@ -18,7 +18,8 @@ nix_cups_kyocera = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for several Kyocera FS-{1020,1025,1040,1060,1120,1125} printers',
   home_page='https://www.kyoceradocumentsolutions.ru/index/service_support/download_center.false.driver.FS1040._.EN.html#',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -72,7 +72,8 @@ nix_yourkit_java = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Award winning, fully featured low overhead profiler for Java EE and Java SE platforms',
   home_page='https://www.yourkit.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

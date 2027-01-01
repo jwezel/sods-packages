@@ -24,7 +24,8 @@ nix_img4lib = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Library and tool for parsing, manipulating, and patching Apple .img4 container files',
   home_page='https://github.com/xerub/img4lib',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

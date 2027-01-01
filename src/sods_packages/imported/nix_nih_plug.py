@@ -17,7 +17,8 @@ nix_nih_plug = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of CLAP and VST3 audio plugins built with the NIH-plug framework',
   home_page='https://github.com/robbert-vdh/nih-plug',
-  license='',
+  license='ISC AND GPL-3.0-or-later',
 )

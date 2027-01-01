@@ -28,7 +28,8 @@ nix_kodelife = package(
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Real-time GPU shader editor',
   home_page='https://hexler.net/kodelife',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

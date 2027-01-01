@@ -26,7 +26,8 @@ nix_lexmark_aex = package(
     nix_avahi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS drivers for Lexmark B2200 and MB2200 Series printers',
   home_page='https://support.lexmark.com/en_xm/drivers-downloads.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

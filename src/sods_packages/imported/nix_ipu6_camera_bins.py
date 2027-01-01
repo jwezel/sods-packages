@@ -26,7 +26,8 @@ nix_ipu6_camera_bins = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='IPU firmware and proprietary image processing libraries',
   home_page='https://github.com/intel/ipu6-camera-bins',
-  license='',
+  license='LicenseRef-nixos-issl',
 )

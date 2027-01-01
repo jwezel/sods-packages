@@ -64,7 +64,8 @@ nix_dataspell = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Data science IDE from JetBrains',
   home_page='https://www.jetbrains.com/dataspell/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -46,7 +46,8 @@ nix_itgmania = package(
     nix_libmad,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fork of StepMania 5.1, improved for the post-ITG community',
   home_page='https://www.itgmania.com/',
-  license='',
+  license='GPL-3.0-or-later AND CC-BY-NC-4.0',
 )

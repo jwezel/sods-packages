@@ -36,7 +36,8 @@ nix_stereotool = package(
     nix_libxfixes,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Stereo Tool is a software-based audio processor which offers outstanding audio quality and comes with many unique features',
   home_page='https://www.thimeo.com/stereo-tool/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

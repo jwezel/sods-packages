@@ -16,7 +16,8 @@ nix_cgoban = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Client for the KGS Go Server',
   home_page='https://www.gokgs.com/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

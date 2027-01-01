@@ -16,7 +16,8 @@ nix_hamrs = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Simple, portable logger tailored for activities like Parks on the Air, Field Day, and more',
   home_page='https://hamrs.app/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

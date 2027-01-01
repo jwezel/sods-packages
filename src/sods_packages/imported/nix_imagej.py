@@ -22,7 +22,8 @@ nix_imagej = package(
     nix_glib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Image processing and analysis in Java',
   home_page='https://imagej.nih.gov/ij/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

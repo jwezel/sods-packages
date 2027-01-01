@@ -65,7 +65,8 @@ nix_gd = package(
     nix_libdeflate,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Dynamic image creation library',
   home_page='https://libgd.github.io/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

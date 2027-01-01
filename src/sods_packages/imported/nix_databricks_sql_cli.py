@@ -18,7 +18,8 @@ nix_databricks_sql_cli = package(
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI for querying Databricks SQL',
   home_page='https://github.com/databricks/databricks-sql-cli',
-  license='',
+  license='LicenseRef-nixos-databricks',
 )

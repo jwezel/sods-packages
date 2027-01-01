@@ -17,7 +17,8 @@ nix_cargo_audit = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Audit Cargo.lock files for crates with security vulnerabilities',
   home_page='https://rustsec.org',
-  license='',
+  license='MIT OR Apache-2.0',
 )

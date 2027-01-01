@@ -25,7 +25,8 @@ nix_jpsxdec = package(
     nix_ant,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cross-platform PlayStation 1 audio and video converter',
   home_page='https://jpsxdec.blogspot.com/',
-  license='',
+  license='LicenseRef-nixos-jpsxdec',
 )

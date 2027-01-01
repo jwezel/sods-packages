@@ -24,7 +24,8 @@ nix_shogihome = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Shogi frontend supporting USI engines',
   home_page='https://sunfish-shogi.github.io/shogihome/',
-  license='',
+  license='MIT AND Apache-2.0',
 )

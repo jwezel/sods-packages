@@ -16,7 +16,8 @@ nix_fiddler_everywhere = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Web debugging proxy by Telerik',
   home_page='https://www.telerik.com/fiddler/fiddler-everywhere',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

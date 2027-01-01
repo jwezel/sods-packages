@@ -15,7 +15,8 @@ nix_pycharm = package(
   ),
   build_system=setuptools_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Python IDE from JetBrains',
   home_page='https://www.jetbrains.com/pycharm/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

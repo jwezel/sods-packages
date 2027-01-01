@@ -17,7 +17,8 @@ nix_diskus = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Minimal, fast alternative to 'du -sh'",
   home_page='https://github.com/sharkdp/diskus',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

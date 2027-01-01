@@ -18,7 +18,8 @@ nix_vazir_code_font = package(
   build_system=font_build_system,
   outputs=('out', 'webfont'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Persian (farsi) Monospaced Font for coding',
   home_page='https://github.com/rastikerdar/vazir-code-font',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

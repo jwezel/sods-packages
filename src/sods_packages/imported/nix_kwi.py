@@ -42,7 +42,8 @@ nix_kwi = package(
     nix_kxmlgui,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Modern and fast terminal for KDE Plasma and other desktops',
   home_page='https://apps.kde.org/kwi/',
-  license='',
+  license='(LGPL-2.1-only OR LGPL-3.0-only OR LGPL-3.0-or-later) AND (GPL-2.0-only OR GPL-3.0-only OR GPL-3.0-or-later)',
 )

@@ -22,7 +22,8 @@ nix_gams = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='General Algebraic Modeling System',
   home_page='https://www.gams.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

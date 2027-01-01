@@ -16,7 +16,8 @@ nix_m32_edit = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Editor for the Midas M32 digital mixer',
   home_page='https://www.midasconsoles.com/en/products/0603-AEO',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

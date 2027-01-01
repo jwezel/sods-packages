@@ -25,7 +25,8 @@ nix_tempo = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='High volume, minimal dependency trace storage',
   home_page='https://grafana.com/oss/tempo/',
-  license='',
+  license='AGPL-3.0-only AND Apache-2.0',
 )

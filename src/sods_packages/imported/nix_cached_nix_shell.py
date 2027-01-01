@@ -17,7 +17,8 @@ nix_cached_nix_shell = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Instant startup time for nix-shell',
   home_page='https://github.com/xzfc/cached-nix-shell',
-  license='',
+  license='Unlicense OR MIT',
 )

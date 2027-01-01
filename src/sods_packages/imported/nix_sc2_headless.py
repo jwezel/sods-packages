@@ -20,7 +20,8 @@ nix_sc2_headless = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Starcraft II headless linux client for machine learning research',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-starcraft2',
 )

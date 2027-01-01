@@ -36,7 +36,8 @@ nix_graphite_cli = package(
     Phase('install', (_INSTALL,)),
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI that makes creating stacked git changes fast & intuitive',
   home_page='https://graphite.dev/docs/graphite-cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

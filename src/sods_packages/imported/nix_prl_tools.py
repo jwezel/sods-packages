@@ -26,7 +26,8 @@ nix_prl_tools = package(
     nix_bbe,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Parallels Tools for Linux guests',
   home_page='https://parallels.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

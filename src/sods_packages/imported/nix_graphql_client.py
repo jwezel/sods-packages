@@ -17,7 +17,8 @@ nix_graphql_client = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GraphQL tool for Rust projects',
   home_page='https://github.com/graphql-rust/graphql-client',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

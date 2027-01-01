@@ -17,7 +17,8 @@ nix_rust_script = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Run Rust files and expressions as scripts without any setup or compilation step',
   home_page='https://rust-script.org',
-  license='',
+  license='MIT OR Apache-2.0',
 )

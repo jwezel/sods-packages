@@ -17,7 +17,8 @@ nix_flip_link = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Adds zero-cost stack overflow protection to your embedded programs',
   home_page='https://github.com/knurling-rs/flip-link',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -24,7 +24,8 @@ nix_deepgit = package(
     nix_gtk_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool to investigate the history of source code',
   home_page='https://www.syntevo.com/deepgit',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

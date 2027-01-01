@@ -24,7 +24,8 @@ nix_tarsnap = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Online backups for the truly paranoid',
   home_page='http://www.tarsnap.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

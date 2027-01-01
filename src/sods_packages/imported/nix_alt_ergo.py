@@ -105,7 +105,8 @@ nix_alt_ergo = package(
     nix_pp_loc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-performance theorem prover and SMT solver',
   home_page='https://alt-ergo.ocamlpro.com/',
-  license='',
+  license='LicenseRef-nixos-ocamlpro_nc',
 )

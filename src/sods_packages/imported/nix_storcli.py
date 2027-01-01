@@ -18,7 +18,8 @@ nix_storcli = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Storage Command Line Tool',
   home_page='https://www.broadcom.com/support/download-search?pg=&pf=Host+Bus+Adapters&pn=&pa=&po=&dk=storcli&pl=&l=false',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

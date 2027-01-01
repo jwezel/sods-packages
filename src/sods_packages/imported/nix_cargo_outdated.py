@@ -17,7 +17,8 @@ nix_cargo_outdated = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand for displaying when Rust dependencies are out of date',
   home_page='https://github.com/kbknapp/cargo-outdated',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

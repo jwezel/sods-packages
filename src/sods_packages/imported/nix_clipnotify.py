@@ -24,7 +24,8 @@ nix_clipnotify = package(
     nix_libxfixes,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Notify on new X clipboard events',
   home_page='https://github.com/cdown/clipnotify',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

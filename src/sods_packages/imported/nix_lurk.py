@@ -17,7 +17,8 @@ nix_lurk = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple and pretty alternative to strace',
   home_page='https://github.com/jakwai01/lurk',
-  license='',
+  license='MIT OR Apache-2.0',
 )

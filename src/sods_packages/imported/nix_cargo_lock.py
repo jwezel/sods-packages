@@ -17,7 +17,8 @@ nix_cargo_lock = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Self-contained Cargo.lock parser with graph analysis',
   home_page='https://github.com/rustsec/rustsec/tree/main/cargo-lock',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

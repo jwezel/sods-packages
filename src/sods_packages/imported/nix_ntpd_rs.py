@@ -18,7 +18,8 @@ nix_ntpd_rs = package(
   build_system=cargo_build_system,
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Full-featured implementation of the Network Time Protocol',
   home_page='https://tweedegolf.nl/en/pendulum',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -23,7 +23,8 @@ nix_faketty = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Wrapper to execute a command in a pty, even if redirecting the output',
   home_page='https://github.com/dtolnay/faketty',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -30,7 +30,8 @@ nix_docker_sbx = package(
     zstd,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Safe environments for agents',
   home_page='https://docs.docker.com/reference/cli/sbx/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

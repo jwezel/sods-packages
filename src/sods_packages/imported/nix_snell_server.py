@@ -24,7 +24,8 @@ nix_snell_server = package(
     nix_upx,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Lean encrypted proxy protocol',
   home_page='https://kb.nssurge.com/surge-knowledge-base/release-notes/snell',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_frawk = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Small programming language for writing short programs processing textual data',
   home_page='https://github.com/ezrosent/frawk',
-  license='',
+  license='MIT OR Apache-2.0',
 )

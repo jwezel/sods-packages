@@ -23,7 +23,8 @@ nix_biblesync = package(
     nix_cmake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Multicast protocol to Bible software shared conavigation',
   home_page='https://wiki.crosswire.org/BibleSync',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

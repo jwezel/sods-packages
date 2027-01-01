@@ -18,7 +18,8 @@ nix_libmodplug = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='MOD playing library',
   home_page='https://modplug-xmms.sourceforge.net/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

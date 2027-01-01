@@ -20,7 +20,8 @@ nix_broken_sword_2_5 = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Fan game of the Broken Sword series',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

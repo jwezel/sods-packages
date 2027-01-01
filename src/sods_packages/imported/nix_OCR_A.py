@@ -16,7 +16,8 @@ nix_OCR_A = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="ANSI OCR font from the '60s. CYBER",
   home_page='https://sourceforge.net/projects/ocr-a-font/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

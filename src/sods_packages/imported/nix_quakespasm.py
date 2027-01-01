@@ -42,7 +42,8 @@ nix_quakespasm = package(
     nix_libmad,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Engine for iD software's Quake",
   home_page='https://quakespasm.sourceforge.net/',
-  license='',
+  license='GPL-2.0-only AND CC-BY-3.0',
 )

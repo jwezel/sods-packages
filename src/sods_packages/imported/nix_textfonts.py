@@ -15,7 +15,8 @@ nix_textfonts = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Aroania, Anaktoria, Alexander, Avdira and Asea',
   home_page='https://dn-works.com/ufas/',
-  license='',
+  license='LicenseRef-nixos-dourosFreeFont',
 )

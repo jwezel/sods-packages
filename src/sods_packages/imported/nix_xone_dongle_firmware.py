@@ -20,7 +20,8 @@ nix_xone_dongle_firmware = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Xbox One wireless dongle firmware',
   home_page='https://www.microsoft.com/en-us/d/xbox-wireless-adapter-for-windows/91dqrb97l130',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

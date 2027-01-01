@@ -17,7 +17,8 @@ nix_daemontools = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of tools for managing UNIX services',
   home_page='https://cr.yp.to/daemontools.html',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

@@ -17,7 +17,8 @@ nix_radicle_tui = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Radicle terminal user interface',
   home_page='https://radicle.network/nodes/seed.radicle.dev/rad:z39mP9rQAaGmERfUMPULfPUi473tY',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

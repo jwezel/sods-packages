@@ -23,7 +23,8 @@ nix_cargo_deny = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo plugin for linting your dependencies',
   home_page='https://github.com/EmbarkStudios/cargo-deny',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

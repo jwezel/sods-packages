@@ -16,7 +16,8 @@ nix_chatzone_desktop = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Ozon corporate messenger',
   home_page='https://apps.o3team.ru/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

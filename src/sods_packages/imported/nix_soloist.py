@@ -20,7 +20,8 @@ nix_soloist = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Headless Spotify Connect client for Linux',
   home_page='https://developer.spotify.com/documentation/soloist',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

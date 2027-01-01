@@ -21,7 +21,8 @@ nix_ats_acc = package(
     nix_ats2,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Pretty-print error messages of the ATS Compiler',
   home_page='https://github.com/sparverius/ats-acc',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_hack_font = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Typeface designed for source code',
   home_page='https://sourcefoundry.org/hack/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

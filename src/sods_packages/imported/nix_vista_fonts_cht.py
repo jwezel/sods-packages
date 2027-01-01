@@ -19,7 +19,8 @@ nix_vista_fonts_cht = package(
     nix_cabextract,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='TrueType fonts from Microsoft Windows Vista For Traditional Chinese (Microsoft JhengHei)',
   home_page='https://www.microsoft.com/typography/fonts/family.aspx',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -62,7 +62,8 @@ nix_lightworks = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Professional Non-Linear Video Editor',
   home_page='https://www.lwks.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

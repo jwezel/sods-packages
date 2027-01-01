@@ -22,7 +22,8 @@ nix_labelife_label_printer = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CUPS driver for Labelife-compatible thermal label printers',
   home_page='https://labelife.net',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

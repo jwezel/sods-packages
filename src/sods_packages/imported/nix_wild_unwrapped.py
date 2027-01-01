@@ -17,7 +17,8 @@ nix_wild_unwrapped = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Very fast linker for Linux',
   home_page='https://github.com/wild-linker/wild',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

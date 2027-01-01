@@ -40,7 +40,8 @@ nix_muse_sounds_manager = package(
     nix_libxi,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Manage Muse Sounds (Muse Hub) libraries for MuseScore',
   home_page='https://musescore.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

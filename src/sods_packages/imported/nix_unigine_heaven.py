@@ -84,7 +84,8 @@ nix_unigine_heaven = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Unigine Heaven GPU benchmarking tool',
   home_page='https://benchmark.unigine.com/heaven',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

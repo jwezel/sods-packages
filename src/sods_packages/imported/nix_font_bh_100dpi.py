@@ -25,7 +25,8 @@ nix_font_bh_100dpi = package(
     nix_font_util,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Luxi 100dpi pcf fonts',
   home_page='https://gitlab.freedesktop.org/xorg/font/bh-100dpi',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

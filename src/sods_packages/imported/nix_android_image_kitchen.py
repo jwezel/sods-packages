@@ -19,7 +19,8 @@ nix_android_image_kitchen = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Unpack & repack Android boot files',
   home_page='https://github.com/SebaUbuntu/AIK-Linux-mirror',
-  license='',
+  license='LicenseRef-nixos-free',
 )

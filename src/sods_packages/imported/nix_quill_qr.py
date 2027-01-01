@@ -18,7 +18,8 @@ nix_quill_qr = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Print QR codes for use with https://p5deo-6aaaa-aaaab-aaaxq-cai.raw.ic0.app',
   home_page='https://github.com/colonelpanic8/quill-qr',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

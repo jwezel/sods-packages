@@ -21,7 +21,8 @@ nix_reticulum_go = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='High-performance Go implementation of the Reticulum Network Stack',
   home_page='https://github.com/Quad4-Software/Reticulum-Go',
-  license='',
+  license='LicenseRef-nixos-reticulum',
 )

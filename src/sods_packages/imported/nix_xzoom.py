@@ -36,7 +36,8 @@ nix_xzoom = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='X11 screen zoom tool',
   home_page='',
-  license='',
+  license='LicenseRef-nixos-free',
 )

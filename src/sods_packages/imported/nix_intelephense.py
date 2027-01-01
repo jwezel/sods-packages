@@ -22,7 +22,8 @@ nix_intelephense = package(
     nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Professional PHP tooling for any Language Server Protocol capable editor',
   home_page='https://intelephense.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -20,7 +20,8 @@ nix_dreamweb = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='2D point-and-click cyberpunk top-down adventure game',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

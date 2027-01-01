@@ -22,7 +22,8 @@ nix_bootil = package(
     nix_premake,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis="Garry Newman's personal utility library",
   home_page='https://github.com/garrynewman/bootil',
-  license='',
+  license='LicenseRef-nixos-free',
 )

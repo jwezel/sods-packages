@@ -17,7 +17,8 @@ nix_precious = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='One code quality tool to rule them all',
   home_page='https://github.com/houseabsolute/precious',
-  license='',
+  license='MIT OR Apache-2.0',
 )

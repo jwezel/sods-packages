@@ -49,7 +49,8 @@ nix_silicon = package(
     nix_libpng_apng,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Create beautiful image of your source code',
   home_page='https://github.com/Aloxaf/silicon',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -17,7 +17,8 @@ nix_lastools = package(
   ),
   build_system=cmake_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Software for rapid LiDAR processing',
   home_page='http://lastools.org/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_libtelnet = package(
     zlib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Simple RFC-compliant TELNET implementation as a C library',
   home_page='https://github.com/seanmiddleditch/libtelnet',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

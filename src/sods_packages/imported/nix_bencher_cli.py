@@ -17,7 +17,8 @@ nix_bencher_cli = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Command-Line interface for the Bencher continuous benchmarking platform',
   home_page='https://bencher.dev',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

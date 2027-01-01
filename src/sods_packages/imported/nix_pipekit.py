@@ -16,7 +16,8 @@ nix_pipekit = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='CLI for Pipekit. Observability, governance, and scale for Argo Workflows',
   home_page='https://pipekit.io',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

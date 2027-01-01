@@ -21,7 +21,8 @@ nix_mlc = package(
     nix_patchelf,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Intel Memory Latency Checker',
   home_page='https://software.intel.com/content/www/us/en/develop/articles/intelr-memory-latency-checker.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

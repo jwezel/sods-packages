@@ -20,7 +20,8 @@ nix_worker_build = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to be used as a custom build command for a Cloudflare Workers `workers-rs` project',
   home_page='https://github.com/cloudflare/workers-rs',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

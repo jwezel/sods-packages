@@ -17,7 +17,8 @@ nix_jocalsend = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Rust terminal client for Localsend',
   home_page='https://git.kittencollective.com/nebkor/joecalsend',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

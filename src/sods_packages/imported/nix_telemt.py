@@ -17,7 +17,8 @@ nix_telemt = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='MTProxy for Telegram on Rust + Tokio',
   home_page='https://github.com/telemt/telemt',
-  license='',
+  license='LicenseRef-nixos-telemt-pl3',
 )

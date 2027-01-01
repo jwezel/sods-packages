@@ -16,7 +16,8 @@ nix_chainctl = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line interface for the Chainguard platform',
   home_page='https://www.chainguard.dev/docs/platform/chainctl',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

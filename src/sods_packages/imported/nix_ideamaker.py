@@ -42,7 +42,8 @@ nix_ideamaker = package(
     nix_qtbase,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Raise3D's 3D slicer software",
   home_page='https://www.raise3d.com/ideamaker/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

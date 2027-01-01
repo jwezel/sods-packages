@@ -21,7 +21,8 @@ nix_libfprint_2_tod1_goodix = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Goodix driver module for libfprint-2-tod Touch OEM Driver',
   home_page='https://git.launchpad.net/~oem-solutions-engineers/libfprint-2-tod1-goodix/+git/libfprint-2-tod1-goodix/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -118,7 +118,8 @@ nix_sublime_merge_bin = package(
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Git client from the makers of Sublime Text',
   home_page='https://www.sublimemerge.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

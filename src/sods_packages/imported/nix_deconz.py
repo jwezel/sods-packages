@@ -26,7 +26,8 @@ nix_deconz = package(
     nix_qtwebsockets,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Manage Zigbee network with ConBee, ConBee II or RaspBee hardware',
   home_page='https://www.dresden-elektronik.com/wireless/software/deconz.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -16,7 +16,8 @@ nix_postman = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='API Development Environment',
   home_page='https://www.getpostman.com',
-  license='',
+  license='LicenseRef-nixos-postman',
 )

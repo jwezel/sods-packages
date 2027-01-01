@@ -28,7 +28,8 @@ nix_dcpj785dw_cupswrapper = package(
     nix_a2ps,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Brother dcpj785dw printer CUPS wrapper driver',
   home_page='http://www.brother.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -17,7 +17,8 @@ nix_cargo_cache = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Manage cargo cache (${CARGO_HOME}, ~/.cargo/), print sizes of dirs and remove dirs selectively',
   home_page='https://github.com/matthiaskrgr/cargo-cache',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

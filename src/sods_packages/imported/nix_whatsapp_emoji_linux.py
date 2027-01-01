@@ -140,7 +140,8 @@ nix_whatsapp_emoji_linux = package(
     nix_imagemagick,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='WhatsApp Emoji for GNU/Linux',
   home_page='https://github.com/dmlls/whatsapp-emoji-linux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

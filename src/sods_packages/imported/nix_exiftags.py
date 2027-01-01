@@ -16,7 +16,8 @@ nix_exiftags = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Displays EXIF data from JPEG files',
   home_page='http://johnst.org/sw/exiftags/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

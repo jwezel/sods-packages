@@ -22,7 +22,8 @@ nix_neo_cowsay = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cowsay reborn, written in Go',
   home_page='https://github.com/Code-Hex/Neo-cowsay',
-  license='',
+  license='Artistic-2.0 OR GPL-3.0-only',
 )

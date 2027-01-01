@@ -16,7 +16,8 @@ nix_checkra1n = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Jailbreak for iPhone 5s though iPhone X, iOS 12.0 and up',
   home_page='https://checkra.in/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

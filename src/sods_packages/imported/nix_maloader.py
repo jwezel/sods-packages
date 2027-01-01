@@ -24,7 +24,8 @@ nix_maloader = package(
     zlib,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Mach-O loader for Linux',
   home_page='https://github.com/shinh/maloader',
-  license='',
+  license='(BSD-2-Clause OR GPL-3.0-only) AND APSL-1.0',
 )

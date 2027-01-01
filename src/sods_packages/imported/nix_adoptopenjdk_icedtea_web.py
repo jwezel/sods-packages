@@ -19,7 +19,8 @@ nix_adoptopenjdk_icedtea_web = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Java web browser plugin and an implementation of Java Web Start',
   home_page='https://github.com/adoptopenjdk/icedtea-web',
-  license='',
+  license='GPL-2.0-only WITH Classpath-exception-2.0',
 )

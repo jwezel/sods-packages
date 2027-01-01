@@ -16,7 +16,8 @@ nix_yandex_cloud = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command line interface that helps you interact with Yandex Cloud services',
   home_page='https://cloud.yandex/docs/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

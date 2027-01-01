@@ -27,7 +27,8 @@ nix_tome2 = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Dungeon crawler similar to Angband, based on the works of Tolkien',
   home_page='https://github.com/tome2/tome2',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

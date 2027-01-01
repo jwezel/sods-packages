@@ -64,7 +64,8 @@ nix_datagrip = package(
     nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Database IDE from JetBrains',
   home_page='https://www.jetbrains.com/datagrip/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

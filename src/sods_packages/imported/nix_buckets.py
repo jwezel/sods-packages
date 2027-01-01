@@ -16,7 +16,8 @@ nix_buckets = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Private family budgeting app',
   home_page='https://www.budgetwithbuckets.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

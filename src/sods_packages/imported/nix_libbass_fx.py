@@ -24,7 +24,8 @@ nix_libbass_fx = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Shareware audio library',
   home_page='https://www.un4seen.com/',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

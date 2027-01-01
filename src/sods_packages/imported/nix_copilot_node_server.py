@@ -24,7 +24,8 @@ nix_copilot_node_server = package(
     nix_nodejs,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Copilot Node.js server',
   home_page='https://github.com/jfcherng/copilot-node-server',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

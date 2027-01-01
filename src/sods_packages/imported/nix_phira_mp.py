@@ -17,7 +17,8 @@ nix_phira_mp = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Multiplayer server for the rhythm game Phira',
   home_page='https://github.com/TeamFlos/phira-mp',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

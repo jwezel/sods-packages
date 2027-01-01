@@ -16,7 +16,8 @@ nix_kzipmix = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Tool that aggressively optimizes the sizes of Zip archives',
   home_page='http://advsys.net/ken/utils.htm',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

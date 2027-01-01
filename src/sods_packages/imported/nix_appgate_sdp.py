@@ -15,7 +15,8 @@ nix_appgate_sdp = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Appgate SDP (Software Defined Perimeter) desktop client',
   home_page='https://www.appgate.com/support/software-defined-perimeter-support',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

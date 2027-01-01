@@ -30,7 +30,8 @@ nix_uw_ttyp0 = package(
     nix_fonttosfnt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Monospace bitmap screen fonts for X11',
   home_page='https://people.mpi-inf.mpg.de/~uwe/misc/uw-ttyp0/',
-  license='',
+  license='TTYP0 AND MIT',
 )

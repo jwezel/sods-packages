@@ -39,7 +39,8 @@ nix_llvm = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Collection of modular and reusable compiler and toolchain technologies',
   home_page='https://llvm.org/',
-  license='',
+  license='NCSA AND (Apache-2.0 WITH LLVM-exception)',
 )

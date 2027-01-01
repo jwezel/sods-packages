@@ -24,7 +24,8 @@ nix_genymotion = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Fast and easy Android emulation',
   home_page='https://www.genymotion.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

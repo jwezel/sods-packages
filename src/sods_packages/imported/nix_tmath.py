@@ -25,7 +25,8 @@ nix_tmath = package(
     nix_cargo,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='LaTeX math layout for Telegram Desktop in safe Rust',
   home_page='https://github.com/desktop-app/tmath',
-  license='',
+  license='MIT AND Knuth-CTAN AND OFL-1.1 AND LicenseRef-nixos-doublestroke',
 )

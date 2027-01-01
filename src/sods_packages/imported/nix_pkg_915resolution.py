@@ -15,7 +15,8 @@ nix_pkg_915resolution = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Tool to modify Intel 800/900 video BIOS',
   home_page='https://915resolution.mango-lang.org/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

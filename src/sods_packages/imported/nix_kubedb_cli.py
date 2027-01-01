@@ -21,7 +21,8 @@ nix_kubedb_cli = package(
     nix_go,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='kubectl plugin for KubeDB by AppsCode',
   home_page='https://github.com/kubedb/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

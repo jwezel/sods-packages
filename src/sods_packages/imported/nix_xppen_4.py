@@ -116,7 +116,8 @@ nix_xppen_4 = package(
     nix_qtwayland,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='XPPen driver',
   home_page='https://www.xp-pen.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

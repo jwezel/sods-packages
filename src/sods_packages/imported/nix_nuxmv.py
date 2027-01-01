@@ -16,7 +16,8 @@ nix_nuxmv = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Symbolic model checker for analysis of finite and infinite state systems',
   home_page='https://nuxmv.fbk.eu/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

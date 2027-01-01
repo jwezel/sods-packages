@@ -17,7 +17,8 @@ nix_html2pdf = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI tool to convert local HTML files to PDF',
   home_page='https://github.com/ilaborie/html2pdf',
-  license='',
+  license='MIT OR Apache-2.0',
 )

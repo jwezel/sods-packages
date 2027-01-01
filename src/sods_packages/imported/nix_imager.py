@@ -32,7 +32,8 @@ nix_imager = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Interferometric imaging package',
   home_page='https://imager.oasu.u-bordeaux.fr',
-  license='',
+  license='LicenseRef-nixos-free',
 )

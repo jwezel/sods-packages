@@ -20,7 +20,8 @@ nix_blackfire = package(
     nix_dpkg,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Profiler agent and client',
   home_page='https://blackfire.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -22,7 +22,8 @@ nix_celeste_classic_pm = package(
     nix_sdl2_compat,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='PICO-8 platformer about climbing a mountain, made in four days (Practice Mod)',
   home_page='https://celesteclassic.github.io/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

@@ -16,7 +16,8 @@ nix_jpegexiforient = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Utility program to get and set the Exif Orientation Tag',
   home_page='http://sylvana.net/jpegcrop/exif_orientation.html',
-  license='',
+  license='LicenseRef-nixos-free',
 )

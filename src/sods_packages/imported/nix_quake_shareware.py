@@ -20,7 +20,8 @@ nix_quake_shareware = package(
     nix_libarchive,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Quake episode 1, shareware',
   home_page='https://bethesda.net/en/game/quake',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

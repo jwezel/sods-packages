@@ -40,7 +40,8 @@ nix_cloudflare_warp = package(
     nix_tpm2_tss,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Replaces the connection between your device and the Internet with a modern, optimized, protocol',
   home_page='https://pkg.cloudflareclient.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

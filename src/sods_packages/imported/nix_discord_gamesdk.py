@@ -23,7 +23,8 @@ nix_discord_gamesdk = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Library to allow other programs to interact with the Discord desktop application',
   home_page='https://discord.com/developers/docs/game-sdk/sdk-starter-guide',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

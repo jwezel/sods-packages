@@ -23,7 +23,8 @@ nix_dell_command_configure = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Configure BIOS settings on Dell laptops',
   home_page='https://www.dell.com/support/article/us/en/19/sln311302/dell-command-configure',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

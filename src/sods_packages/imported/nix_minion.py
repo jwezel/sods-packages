@@ -18,7 +18,8 @@ nix_minion = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Addon manager for World of Warcraft and The Elder Scrolls Online',
   home_page='https://minion.mmoui.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

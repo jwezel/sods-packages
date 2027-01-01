@@ -20,7 +20,8 @@ nix_msecli = package(
     zlib,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Micron Storage Executive CLI',
   home_page='https://www.micron.com/sales-support/downloads/software-drivers/storage-executive-software',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

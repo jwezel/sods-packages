@@ -24,7 +24,8 @@ nix_unifi_controller = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Controller for Ubiquiti UniFi access points',
   home_page='https://www.ui.com',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

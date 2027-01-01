@@ -17,7 +17,8 @@ nix_cargo_llvm_cov = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Cargo subcommand to easily use LLVM source-based code coverage',
   home_page='https://github.com/taiki-e/cargo-llvm-cov',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

@@ -39,7 +39,8 @@ nix_qbittorrent_enhanced = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Unofficial enhanced version of qBittorrent, a BitTorrent client',
   home_page='https://github.com/c0re100/qBittorrent-Enhanced-Edition',
-  license='',
+  license='GPL-2.0-or-later AND GPL-3.0-or-later',
 )

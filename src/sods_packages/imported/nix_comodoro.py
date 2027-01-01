@@ -17,7 +17,8 @@ nix_comodoro = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='CLI to manage timers',
   home_page='https://github.com/pimalaya/comodoro',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

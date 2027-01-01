@@ -17,7 +17,8 @@ nix_stelliberty = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform desktop proxy client',
   home_page='https://github.com/Kindness-Kismet/stelliberty',
-  license='',
+  license='LicenseRef-nixos-unfreeRedistributable',
 )

@@ -17,7 +17,8 @@ nix_pomsky = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Portable, modern regular expression language',
   home_page='https://pomsky-lang.org',
-  license='',
+  license='MIT OR Apache-2.0',
 )

@@ -17,7 +17,8 @@ nix_devin_cli = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'doc'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis="Cognition's Devin Agent CLI",
   home_page='https://devin.ai/cli',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

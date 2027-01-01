@@ -17,7 +17,8 @@ nix_cdb = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc', 'man'),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='',
   home_page='https://cdb.cr.yp.to/',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )

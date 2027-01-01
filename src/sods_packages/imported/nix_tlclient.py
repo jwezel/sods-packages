@@ -26,7 +26,8 @@ nix_tlclient = package(
     nix_xorgproto,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Linux remote desktop client built on open source technology',
   home_page='https://www.cendio.com/',
-  license='',
+  license='LicenseRef-nixos-cendio',
 )

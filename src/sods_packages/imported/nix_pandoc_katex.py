@@ -17,7 +17,8 @@ nix_pandoc_katex = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Pandoc filter to render math equations using KaTeX',
   home_page='https://github.com/xu-cheng/pandoc-katex',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

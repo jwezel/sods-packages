@@ -37,7 +37,8 @@ nix_ibus_mozc = package(
     nix_python3,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Japanese input method from Google',
   home_page='https://github.com/google/mozc',
-  license='',
+  license='LicenseRef-nixos-free',
 )

@@ -20,7 +20,8 @@ nix_lure_of_the_temptress = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='2D point-and-click adventure game with a fantasy theme',
   home_page='https://www.scummvm.org',
-  license='',
+  license='LicenseRef-nixos-free',
 )

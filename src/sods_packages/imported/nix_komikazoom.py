@@ -17,7 +17,8 @@ nix_komikazoom = package(
   ),
   build_system=font_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='',
   home_page='https://pedroreina.net/apostrophiclab/0046-Komikazoom/komikazoom.html',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

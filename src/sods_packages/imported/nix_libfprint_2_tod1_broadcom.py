@@ -29,7 +29,8 @@ nix_libfprint_2_tod1_broadcom = package(
     nix_openssl,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Broadcom driver module for libfprint-2-tod Touch OEM Driver for Dell ControlVault v3',
   home_page='https://git.launchpad.net/~oem-solutions-engineers/libfprint-2-tod1-broadcom/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

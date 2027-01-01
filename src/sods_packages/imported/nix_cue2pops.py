@@ -18,7 +18,8 @@ nix_cue2pops = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Convert CUE to ISO suitable to POPStarter',
   home_page='https://github.com/makefu/cue2pops-linux',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

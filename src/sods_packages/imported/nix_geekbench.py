@@ -20,7 +20,8 @@ nix_geekbench = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Cross-platform benchmark',
   home_page='https://geekbench.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

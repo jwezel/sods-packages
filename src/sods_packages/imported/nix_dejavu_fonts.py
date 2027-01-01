@@ -35,7 +35,8 @@ nix_dejavu_fonts = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Typeface family based on the Bitstream Vera fonts',
   home_page='https://dejavu-fonts.github.io/',
-  license='',
+  license='LicenseRef-nixos-free',
 )

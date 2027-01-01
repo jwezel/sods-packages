@@ -30,7 +30,8 @@ nix_sympow = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Compute special values of symmetric power elliptic curve L-functions',
   home_page='https://gitlab.com/rezozer/forks/sympow',
-  license='',
+  license='LicenseRef-nixos-sympow',
 )

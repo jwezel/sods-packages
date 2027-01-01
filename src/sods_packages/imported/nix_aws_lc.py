@@ -28,7 +28,8 @@ nix_aws_lc = package(
     nix_ninja,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='General-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers',
   home_page='https://github.com/aws/aws-lc',
-  license='',
+  license='Apache-2.0 OR ISC',
 )

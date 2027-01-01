@@ -28,7 +28,8 @@ nix_reaper = package(
     which,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Digital audio workstation',
   home_page='https://www.reaper.fm/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

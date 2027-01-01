@@ -26,7 +26,8 @@ nix_speedify = package(
     nix_gcc,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Use multiple internet connections in parallel',
   home_page='https://speedify.com/',
-  license='',
+  license='LicenseRef-nixos-unfree',
 )

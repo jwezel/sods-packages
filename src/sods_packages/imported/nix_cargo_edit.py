@@ -17,7 +17,8 @@ nix_cargo_edit = package(
   ),
   build_system=cargo_build_system,
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Utility for managing cargo dependencies from the command line',
   home_page='https://github.com/killercup/cargo-edit',
-  license='',
+  license='Apache-2.0 OR MIT',
 )

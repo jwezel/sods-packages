@@ -32,7 +32,8 @@ nix_rocksdb = package(
     nix_liburing,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Library that provides an embeddable, persistent key-value store for fast storage',
   home_page='https://rocksdb.org',
-  license='',
+  license='GPL-2.0-or-later OR Apache-2.0',
 )

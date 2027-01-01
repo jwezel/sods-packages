@@ -19,7 +19,8 @@ nix_acl2 = package(
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Interpreter and prover for a Lisp dialect',
   home_page='https://www.cs.utexas.edu/users/moore/acl2/',
-  license='',
+  license='BSD-3-Clause AND MIT AND GPL-2.0 AND (LGPL-2.1-only WITH LLGPL) AND CC0-1.0 AND LicenseRef-nixos-publicDomain AND LicenseRef-nixos-unfreeRedistributable',
 )

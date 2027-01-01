@@ -20,7 +20,8 @@ nix_ec2_ami_tools = package(
     nix_unzip,
   ),
   impure_host_toolchain=True,
+  license_free=False,
   synopsis='Command-line tools to create and manage Amazon EC2 virtual machine images',
   home_page='https://aws.amazon.com/developertools/Amazon-EC2/368',
-  license='',
+  license='LicenseRef-nixos-amazonsl',
 )
