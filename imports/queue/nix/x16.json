@@ -2,10 +2,10 @@
   "attempts": 2,
   "attr": "x16",
   "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
-  "last_triage_at": "2026-12-31T22:13:44Z",
-  "last_triage_error": "Session budget expired while building the x16-emulator dependency closure. Fixes kept in sods-packages: (1) imports/nix/imported.json keeps the x16 alias for x16-emulator; (2) nix_ucx.py fetches refs/heads/v1.23.2; (3) nix_numactl.py adds autoreconf before configure; (4) nix_gtk_doc.py adds Meson flags -Dtests=false and -Dyelp_manual=false; (5) nix_libpsl.py adds the pre-configure phase copying public_suffix_list.dat from publicsuffix-list; (6) nix_XML_Parser.py adds the expat input; (7) nix_ngtcp2.py adds ENABLE_LIB_ONLY=ON/ENABLE_SHARED_LIB=ON/ENABLE_STATIC_LIB=OFF; (8) nix_curl.py now carries the static Nixpkgs configure flags plus --with-openssl so TLS is enabled. curl-8.23.0 now builds successfully with SODS (log 2nna07k79ynackrd19g8djgswmr3xbmq-curl-8.23.0.drv.log). The importer was run for x16, but its broad auto-refresh of ~180 stale generated modules was reverted to avoid invalidating already-built dependency store paths; only the intended package fixes were kept. Remaining work: finish building x16-emulator (was compiling cmake-4.5.0 in the sdl2-compat/sdl3 dependency chain when the budget expired), fix any remaining dependency failures, run the offline pytest suite (it did not finish within the 600s command timeout), then remove queue entry imports/queue/nix/x16.json and write the built outcome.",
+  "last_triage_at": "2027-01-01T12:50:54Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
