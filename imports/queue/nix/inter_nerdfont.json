@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "inter-nerdfont",
-  "error": "inter-nerdfont: missing source metadata",
-  "last_triage_at": "2026-12-31T18:08:50Z",
-  "last_triage_error": "Applied and verified: main sods buildsystems.py now sets LD_LIBRARY_PATH (with libc.so.6 guard) in PYTHON_BUILD_ENVIRONMENT_SCRIPT so Python packages work with the --enable-shared python3; test_buildsystems updated and targeted tests pass. sods-packages fixes restored/fixed: nix_nghttp2 duplicate configure_flags removed; nix_expect tcl include/stubs; nix_CUnit autotools touch; nix_giflib install PREFIX; nix_fontforge python3 input + cmake flags; nix_libsysprof_capture meson options; nix_libxslt --without-crypto; nix_python3 --enable-shared; nix_nerd_font_patcher manual FontPatcher.zip install/wrapper; manual nix_inter_nerdfont package plus manifest/registry entries. Remaining: sods build of inter-nerdfont was still compiling the dependency chain (cython/lxml/fontforge closure) when the budget expired; log /home/j/sods-import/triage/tmp/inter-build.log, build dir logs /home/j/sods-import/triage/logs/builds. Finish the build, fix any next dependency failure, verify installed fonts, run the full offline pytest suite, and remove imports/queue/nix/inter_nerdfont.json.",
+  "error": "inter-nerdfont: importer retry converts it to inter-nerdfont, but build validation failed",
+  "last_triage_at": "2027-01-01T08:50:23Z",
+  "last_triage_error": "Session budget exhausted during the inter-nerdfont dependency chain; package still looks buildable. Applied and verified this session: nix_libsepol.py install/build make variable overrides (PREFIX/BINDIR/INCDIR/INCLUDEDIR/MAN3DIR/MAN8DIR/SHLIBDIR) so the multi-output plain-Makefile install no longer writes /usr/include/sepol; nix_libselinux.py matching overrides (PREFIX/INCDIR/INCLUDEDIR/MAN3DIR/MAN5DIR/MAN8DIR/SBINDIR/SHLIBDIR/LIBSEPOLA/ARCH) so its install stays inside its outputs; nix_python3.py configure phase clears the engine's transitive-closure LD_LIBRARY_PATH before GNU_ENVIRONMENT_SCRIPT so Python's configure does not embed undeclared store paths in _sysconfigdata/config Makefile (python3 now builds successfully: k2rl8alqq2z19csv4jd8vvm271z0c5p1-python3-3.14.10). Remaining: glibc-2.44 install fails writing /etc/rpc (make[2]: cannot remove '/etc/rpc': Read-only file system; Nixpkgs installs glibc with install-roots/sysconfdir handling or omits inet /etc files). Fix nix_glibc.py install/configure flags to keep sysconf files out of / (e.g. --sysconfdir under $out or skip etc install), then continue the build of inter-nerdfont through the remaining graph (glib -> glib_2_90_1/fontforge/pango/cython/lxml -> nerd-font-patcher -> inter-nerdfont), verify installed fonts, run the offline pytest suite, and remove imports/queue/nix/inter_nerdfont.json. Restored prior fixes kept: main buildsystems.py PYTHON_BUILD_ENVIRONMENT_SCRIPT LD_LIBRARY_PATH plus test_buildsystems update; nix_nghttp2/nix_expect/nix_CUnit/nix_giflib/nix_fontforge/nix_libsysprof_capture/nix_libxslt/nix_python3 --enable-shared/nix_nerd_font_patcher manual package and nix_inter_nerdfont manual package with manifest/registry entries.",
   "metadata": {
     "attr": "inter-nerdfont",
     "availableOnHost": true,
@@ -19730,5 +19730,6 @@
     "version": "4.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
