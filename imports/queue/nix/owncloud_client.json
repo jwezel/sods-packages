@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "owncloud-client",
   "error": "owncloud-client: importer retry converts it to owncloud-client, but build validation failed",
-  "last_triage_at": "2026-12-31T15:34:12Z",
-  "last_triage_error": "Session ran out of wall time after fixing the Python build-system native-extension search path and rebuilding lxml. Applied main-repo fix in sods/src/sods/pkgs/buildsystems.py: added PYTHON_BUILD_ENVIRONMENT_SCRIPT (PYTHONPATH plus LIBRARY_PATH/CPATH from SODS inputs) and used it in PYTHON_BUILD_SCRIPT, with assertions in sods/tests/lang/test_buildsystems.py; lxml-6.1.3 now builds successfully (out 46jq0c77gpchz44qd0phg37f71wmvkbj-lxml-6.1.3, dist 4kgr1nvdqvl5a6zd3fhs8z6a6c63ag7b-lxml-6.1.3-dist). Restored sods-packages fixes remain in place: nix_sqlite_connector_odbc, nix_CUnit, nix_publicsuffix_list, nix_wayland_scanner, and the generated nix_owncloud_client.py/manifest/registry entries; glibc-locales already builds. Remaining work: run `sods build owncloud-client` to completion, fix any subsequent failure, run the offline pytest suite, remove imports/queue/nix/owncloud_client.json, and write a built outcome.",
+  "last_triage_at": "2027-01-01T05:06:47Z",
+  "last_triage_error": "Session budget exhausted. Removed the restored nix_libxcrypt.py configure_flags (--enable-hashes=strong forced --enable-obsolete-api=no, producing only libcrypt.so.2 and breaking store perl in CUnit/swig builds); reverted the temporary nix_libxcrypt input added to nix_CUnit.py. Main repo buildsystems.py PYTHON_BUILD_ENVIRONMENT_SCRIPT fix and restored sods-packages changes (sqlite_connector_odbc, public suffix list, wayland_scanner, owncloud_client module/manifest/registry) remain in place. Remaining work: `sods build owncloud-client` now fails building glibc-2.44 (status 2, log /home/j/sods-import/triage/logs/builds/k962350dsxhxxbcb8x1skvk61xg9xadi-glibc-2.44.drv.log); inspect/fix that failure, complete the build, run the offline pytest suite, remove imports/queue/nix/owncloud_client.json, and write a built outcome.",
   "metadata": {
     "attr": "owncloud-client",
     "availableOnHost": true,
@@ -45838,5 +45838,6 @@
     "version": "6.0.3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
