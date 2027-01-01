@@ -80,6 +80,10 @@ from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_simplebluez import nix_simplebluez
 
 nix_zmkbatx = package(
   name='zmkbatx',
@@ -170,6 +174,10 @@ nix_zmkbatx = package(
     nix_libffi,
     nix_libjpeg_turbo,
     nix_mesa_libgbm,
+    nix_qtdeclarative,
+    nix_qtsvg,
+    nix_qtbase,
+    nix_simplebluez,
   ),
   impure_host_toolchain=True,
   synopsis='Battery monitoring for ZMK split keyboards',

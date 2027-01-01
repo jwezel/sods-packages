@@ -59,6 +59,13 @@ nix_unbound = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  configure_flags=(
+    Text('--localstatedir=/var'),
+    Text('--sysconfdir=/etc'),
+    Text('--sbindir=@OUT@/bin'),
+    Text('--enable-pie'),
+    Text('--enable-relro-now'),
+  ),
   phases=gnu_build_system.phases.replace(
     'configure',
     (Shell(GNU_ENVIRONMENT_SCRIPT), Shell(_CONFIGURE_SCRIPT)),

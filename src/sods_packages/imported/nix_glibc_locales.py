@@ -59,6 +59,17 @@ nix_glibc_locales = package(
     urls=('https://ftp.nluug.nl/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://mirrors.kernel.org/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.dogado.de/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.tochlab.net/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://ftp.gnu.org/pub/gnu/glibc/glibc-2.44.tar.xz'),
   ),
   build_system=gnu_build_system,
+  configure_flags=(
+    Text('-C'),
+    Text('--enable-add-ons'),
+    Text('--sysconfdir=/etc'),
+    Text('--enable-stack-protector=strong'),
+    Text('--enable-bind-now'),
+    Text('--without-headers'),
+    Text('--disable-profile'),
+    Text('--enable-fortify-source'),
+    Text('--enable-static-pie'),
+  ),
   phases=Phases.of(
     Phase('unpack', (Shell(UNPACK_SCRIPT),)),
     Phase('build', (Shell(_LOCALES),)),

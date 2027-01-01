@@ -23,6 +23,17 @@ nix_tcl = package(
     urls=('https://prdownloads.sourceforge.net/tcl/tcl8.6.16-src.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/tcl/tcl8.6.16-src.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/tcl/tcl8.6.16-src.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/tcl/tcl8.6.16-src.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/tcl/tcl8.6.16-src.tar.gz'),
   ),
   build_system=gnu_build_system,
+  configure_flags=(
+    Text('tcl_cv_sys_version=Linux-'),
+    Text('tcl_cv_strtod_unbroken=ok'),
+    Text('tcl_cv_strtoul_unbroken=ok'),
+    Text('tcl_cv_strstr_unbroken=ok'),
+    Text('--mandir=@OUT@/share/man'),
+    Text('--with-tzdata=no'),
+    Text('--enable-threads'),
+    Text('--enable-man-symlinks'),
+    Text('--enable-64bit'),
+  ),
   source_root='unix',
   phases=gnu_build_system.phases.skip('check').replace(
     'install', (Shell(Text('make install\nmake install-private-headers')),)

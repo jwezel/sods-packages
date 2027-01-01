@@ -105579,6 +105579,9 @@
     "variable": "nix_lao"
   },
   "lapack": {
+    "aliases": [
+      "lapack-ilp64"
+    ],
     "attr": "lapack",
     "module": "nix_lapack",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -201672,6 +201675,9 @@
     "variable": "nix_zmk_studio"
   },
   "zmkbatx": {
+    "aliases": [
+      "zmkBATx"
+    ],
     "attr": "zmkbatx",
     "module": "nix_zmkbatx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
