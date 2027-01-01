@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "xdummy",
   "error": "xdummy: importer retry converts it to xdummy, but build validation failed",
-  "last_triage_at": "2026-12-31T23:20:06Z",
-  "last_triage_error": "Progress on xdummy: fixed itstool's missing Python libxml2 dependency by adding manual package libxml2-python (libxml2 2.13.9 source with --with-python; no doxygen needed) plus registry/manifest entries, and updated nix_itstool.py to add libxml2-python and python3 inputs, pass PYTHON=@INPUT:python3@/bin/python3, and wrap $out/bin/itstool to add the libxml2 site-packages to PYTHONPATH. libxml2-python and itstool now build successfully. Also kept the restored fixes: nix_gtk_doc.py parameterized/itstool inputs, nix_libxslt.py duplicate configure_flags fix and --without-crypto/file input, nix_libtirpc.py source URL/hash change, font package fontrootdir/deps changes, and manual nix_xdummy.py. Remaining: gtk-doc-1.36.1 build still fails (see log /home/j/sods-import/triage/logs/builds/n3s6y98qp7mhy3jmzfbpan499177gkd1-gtk-doc-1.36.1.drv.log); fix that, then build libtirpc, xorg-server, fonts, and xdummy, and run the offline pytest suite.",
+  "last_triage_at": "2027-01-01T14:15:02Z",
+  "last_triage_error": "Applied gtk-doc fix: added configure_flags -Dtests=false and -Dyelp_manual=false (matching Nixpkgs gtk-doc, whose meson default tests=true requires glib-2.0 pkg-config). Retained restored fixes: manual packages libxml2-python and xdummy plus manifest/registry entries; nix_itstool.py libxml2-python/python3 inputs, PYTHON= flag and PYTHONPATH wrapper; nix_gtk_doc.py parameterized/itstool inputs; nix_libxslt.py --without-crypto/file input and configure_flags fix; nix_libtirpc.py sourceforge URL/hash; font packages fontrootdir/deps; nix_xdummy.py manual wrapper. Remaining: the xdummy dependency chain build hit the 1800s timeout after the gtk-doc fix; re-run the sods build for xdummy to continue (deps already built stay in the store), verify xdummy builds, remove the queue entry, and run the offline pytest suite.",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
@@ -54,6 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
