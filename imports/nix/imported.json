@@ -160929,6 +160929,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rss_bridge"
   },
+  "rss-bridge-cli": {
+    "attr": "rss-bridge-cli",
+    "module": "nix_rss_bridge_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rss_bridge_cli"
+  },
   "rss2email": {
     "attr": "rss2email",
     "module": "nix_rss2email",

@@ -26231,6 +26231,7 @@ from sods_packages.imported.nix_rspamd import nix_rspamd
 from sods_packages.imported.nix_rspamd_trainer import nix_rspamd_trainer
 from sods_packages.imported.nix_rsrpc import nix_rsrpc
 from sods_packages.imported.nix_rss_bridge import nix_rss_bridge
+from sods_packages.imported.nix_rss_bridge_cli import nix_rss_bridge_cli
 from sods_packages.imported.nix_rss2email import nix_rss2email
 from sods_packages.imported.nix_rssguard import nix_rssguard
 from sods_packages.imported.nix_rsshub import nix_rsshub
@@ -59187,6 +59188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rspamd-trainer', nix_rspamd_trainer),
   ('rsrpc', nix_rsrpc),
   ('rss-bridge', nix_rss_bridge),
+  ('rss-bridge-cli', nix_rss_bridge_cli),
   ('rss2email', nix_rss2email),
   ('rssguard', nix_rssguard),
   ('rsshub', nix_rsshub),
