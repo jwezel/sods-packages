@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "quake3demo",
   "error": "quake3demo: importer retry converts it to quake3-demo-ioquake3-0-unstable-2026-11-04, but build validation failed",
-  "last_triage_at": "2027-01-01T06:13:20Z",
-  "last_triage_error": "Preserved and kept restored sods-packages fixes (nix_quake3_demodata.py, nix_quake3_pointrelease.py, nix_CUnit.py, nix_gtk_doc.py, manual nix_quake3demo.py with manifest/registry entries). Added and verified build fixes: (1) nix_libpsl.py configure_flags -Ddocs=false plus psl_distfile/psl_file/psl_testfile via @INPUT:publicsuffix-list@ (libpsl now builds); (2) nix_ngtcp2.py configure_flags -DENABLE_LIB_ONLY:BOOL=ON to skip C++23 <print> examples unsupported by host GCC 13 (ngtcp2 builds); (3) new manual nix_opus_models.py fixed-origin package fetching the opus_data-a5177ec6... DNN model tarball (URL/hash from Nixpkgs passthru.models), with manifest/registry entries and verified fetch; (4) nix_libopus.py configure_flags matching Nixpkgs mesonFlags plus custom configure pre-steps writing PACKAGE_VERSION=1.6.1 into package_version and symlinking @INPUT:opus-models@/* into dnn/ (libopus builds); (5) nix_XML_Parser.py added nix_expat input and configure_flags EXPATLIBPATH=@INPUT:expat@/lib and EXPATINCPATH=@INPUT:expat-dev@/include (XML-Parser now builds). Remaining work: continue the root build of quake3-demo-ioquake3-0-unstable-2026-11-04 (next dependency failure after XML-Parser), fix any further dropped Nixpkgs flags/postPatch as needed, verify the full package build, run the offline pytest suite, and remove imports/queue/nix/quake3demo.json.",
+  "last_triage_at": "2027-01-01T06:46:29Z",
+  "last_triage_error": "Kept all restored fixes and added a nix_curl.py fix: restored Nixpkgs configureFlags with @INPUT placeholders (TLS backend --with-openssl=@INPUT:openssl@, brotli/libssh2/krb5/nghttp3/ngtcp2/zstd/libpsl, no libidn2 because its libunistring reference is undeclared in curl's output) so curl-8.23.0 now builds cleanly. Next build now fails at libogg-1.3.6 configure: the SODS-built cmake-4.5.0 binary has no RUNPATH and its own runtime dependencies (openssl 3.5.9 libssl/libcrypto) are not on LD_LIBRARY_PATH when a package that only lists nix_cmake as input invokes cmake, so the host /lib/x86_64-linux-gnu/libssl.so.3 is loaded and errors with 'version OPENSSL_3.2.0 not found'. Remaining work: fix cmake runtime library resolution (e.g. make CMAKE_ENVIRONMENT_SCRIPT/plan propagate the cmake input's dependency libs or link cmake with rpath/wrapper), then continue the quake3-demo dependency chain, run the offline pytest suite, and remove imports/queue/nix/quake3demo.json.",
   "metadata": {
     "attr": "quake3-demo-ioquake3-0-unstable-2026-11-04",
     "availableOnHost": true,
@@ -142,6 +142,6 @@
     "version": "1.11-6"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
