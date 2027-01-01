@@ -47,7 +47,8 @@ nix_util_linux_minimal = package(
     nix_libcap_ng,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Set of system utilities for Linux',
   home_page='https://www.kernel.org/pub/linux/utils/util-linux/',
-  license='',
+  license='GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND EUPL-1.2 AND LicenseRef-nixos-publicDomain',
 )

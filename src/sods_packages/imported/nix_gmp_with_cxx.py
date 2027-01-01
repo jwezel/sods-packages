@@ -29,7 +29,8 @@ nix_gmp_with_cxx = package(
     nix_gnum4,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GNU multiple precision arithmetic library',
   home_page='https://gmplib.org/',
-  license='',
+  license='LGPL-3.0-or-later OR GPL-2.0-or-later',
 )

@@ -30,7 +30,8 @@ nix_versioneer = package(
     nix_installer,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Version-string management for VCS-controlled trees',
   home_page='https://github.com/python-versioneer/python-versioneer',
-  license='',
+  license='LicenseRef-nixos-publicDomain',
 )
