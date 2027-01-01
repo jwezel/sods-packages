@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "owncloud-client",
   "error": "owncloud-client: importer retry converts it to owncloud-client, but build validation failed",
-  "last_triage_at": "2027-01-01T05:06:47Z",
-  "last_triage_error": "Session budget exhausted. Removed the restored nix_libxcrypt.py configure_flags (--enable-hashes=strong forced --enable-obsolete-api=no, producing only libcrypt.so.2 and breaking store perl in CUnit/swig builds); reverted the temporary nix_libxcrypt input added to nix_CUnit.py. Main repo buildsystems.py PYTHON_BUILD_ENVIRONMENT_SCRIPT fix and restored sods-packages changes (sqlite_connector_odbc, public suffix list, wayland_scanner, owncloud_client module/manifest/registry) remain in place. Remaining work: `sods build owncloud-client` now fails building glibc-2.44 (status 2, log /home/j/sods-import/triage/logs/builds/k962350dsxhxxbcb8x1skvk61xg9xadi-glibc-2.44.drv.log); inspect/fix that failure, complete the build, run the offline pytest suite, remove imports/queue/nix/owncloud_client.json, and write a built outcome.",
+  "last_triage_at": "2027-01-01T05:39:40Z",
+  "last_triage_error": "Reviewed restored sods-packages diff: reverted 122 importer-generated configure_flags-only rewrites (including nix_glibc.py, nix_glibc_locales.py and nix_libxcrypt.py) back to the baseline HEAD definitions so the prebuilt store derivations are reused and the glibc /etc/rpc install failure is gone; kept and verified the hand fixes for nix_CUnit.py (autoreconf bootstrap) and nix_sqlite_connector_odbc.py (source_root, configure/install). Package fixes applied this session: added zlib input to nix_fontconfig.py (freetype2/libpng pkg-config requires zlib); added parameterized and itstool inputs to nix_gtk_doc.py; added expat input to nix_XML_Parser.py; added a PERL5LIB configure wrapper to nix_intltool.py so XML::Parser is visible; added nix_libxml2_python.py (manual libxml2-python 2.15.4 package with --with-python). Remaining work: register/import nix_libxml2_python and add it as an input to nix_itstool.py and nix_gtk_doc.py (itstool configure needs Python module libxml2; itstool currently fails at configure with 'Python module libxml2 is needed'), build libxml2-python, then continue `sods build owncloud-client` resolving further missing transitive pkg-config/perl inputs (libxrandr was fixed by adding libxcb/xcb-proto/util-macros/xtrans/libpthread-stubs/libxdmcp/libxau; it has not been rebuilt yet), run the offline pytest suite, remove imports/queue/nix/owncloud_client.json, and write the built outcome.",
   "metadata": {
     "attr": "owncloud-client",
     "availableOnHost": true,
@@ -45838,6 +45838,6 @@
     "version": "6.0.3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
