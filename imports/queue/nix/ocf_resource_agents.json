@@ -1,26 +1,39 @@
 {
   "attempts": 2,
   "attr": "ocf-resource-agents",
-  "error": "ocf-resource-agents: importer retry converts it to ocf-resource-agents, but build validation failed",
-  "last_triage_at": "2027-01-01T18:55:23Z",
-  "last_triage_error": "Restored changes reviewed and kept: main repo tests/lang/test_buildsystems.py (run_setup_py assertions); packages repo configure_flags fixes for gtk-doc/libpsl/p11-kit/ngtcp2/curl, CUnit bootstrap/install fixes, libsepol/libselinux install prefix, libsysprof-capture flags, lxml build phase, and manual nix_ocf_resource_agents.py with manifest/registry entries. This session rebuilt the dependency chain (toolchain/python/meson/ninja/etc.) and cmake-4.5.0 now builds successfully (out 4b3ki8lf879njjaqxj75rynirj96c3zm, debug dz8p711pvx46x2kz9dinj7sfxxsrhjdl). Remaining: build glib, pkgconf/python3 and the rest of the ocf-resource-agents chain; fix any failures in libselinux/libsepol/lxml/gtk-doc/libpsl/p11-kit/ngtcp2/curl; verify ocf-resource-agents builds; run offline pytest suite; then remove imports/queue/nix/ocf_resource_agents.json.",
+  "error": "ocf-resource-agents: missing source metadata",
+  "last_triage_at": "2027-01-01T22:13:28Z",
+  "last_triage_error": "Reviewed restored changes: reverted stale main-repo tests/lang/test_buildsystems.py assertions (now matches buildsystems.py; main repo clean). Fixed manual nix_ocf_resource_agents.py: corrected source hashes/modes from pinned Nixpkgs (resource-agents 0haryi3yrszdfpqnkfnppxj1yiy6ipah6m80snvayc7v0ss0wnir recursive/directory, pacemaker 13a6sppj9m38fd77x1l42i92n3j1alfgmkm8zkr652m278vj8xnv recursive/directory, drbd 1arxlqy8niciyjwkrsmf25njhc8i68rim7mj38dwbdjn212ycqvh flat), handled directory extras in install script, added manifest entry and regenerated src/sods_packages/__init__.py. Remaining blocker: python3-3.14.10 build fails post-build reference scan with undeclared store paths (texinfo-7.3, libcap-ng-0.9.6, file-5.46, bison-3.8.2, libxcrypt-4.5.2, pcre2-10.49, perl-5.42.3, tcl-8.6.16, expect-5.45.4) captured from transitive LD_LIBRARY_PATH into output files. Added _CLEAN_SYSCONFIG phase in nix_python3.py clearing RUNSHARED in config Makefile and _sysconfigdata*.py and deleting _sysconfigdata*.pyc, but references remain \u2014 locate the exact remaining output file(s) referencing those paths (e.g. python-config.py, compiled pyc/libpython) and sanitize them, or fix the systemic LD_LIBRARY_PATH leakage into installed build metadata. Then build glib/pkgconf/ocf-resource-agents chain, fix dependency failures, run offline pytest, remove queue entry.",
   "metadata": {
     "attr": "ocf-resource-agents",
     "availableOnHost": true,
     "buildSystem": "gnu",
+    "cmakeBuildDir": "",
+    "cmakeDir": "",
+    "cmakeFlags": [],
+    "configureFlags": [],
     "dependencyGraph": {
       "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv": {
         "attr": "ocf-resource-agents",
         "availableOnHost": true,
         "buildSystem": "gnu",
+        "cmakeBuildDir": "",
+        "cmakeDir": "",
+        "cmakeFlags": [],
+        "configureFlags": [],
         "dependencies": [],
         "description": "",
         "doCheck": false,
         "dontInstallFonts": false,
         "dontInstallWebfonts": false,
+        "dontUseCmakeBuildDir": false,
         "drvPath": "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv",
         "homepage": "",
+        "installFlags": [],
         "license": "",
+        "licenseFree": null,
+        "makeFlags": [],
+        "mesonFlags": [],
         "name": "ocf-resource-agents",
         "outputs": [
           "out"
@@ -31,6 +44,7 @@
         "source": null,
         "sourceReason": "missing",
         "sourceRoot": "",
+        "sourceRootFromPostUnpack": false,
         "version": ""
       }
     },
@@ -38,9 +52,14 @@
     "doCheck": false,
     "dontInstallFonts": false,
     "dontInstallWebfonts": false,
+    "dontUseCmakeBuildDir": false,
     "drvPath": "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv",
     "homepage": "",
+    "installFlags": [],
     "license": "",
+    "licenseFree": null,
+    "makeFlags": [],
+    "mesonFlags": [],
     "name": "ocf-resource-agents",
     "outputs": [
       "out"
@@ -51,9 +70,10 @@
     "source": null,
     "sourceReason": "missing",
     "sourceRoot": "",
+    "sourceRootFromPostUnpack": false,
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
