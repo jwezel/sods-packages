@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "ocf-resource-agents",
-  "error": "ocf-resource-agents: missing source metadata",
-  "last_triage_at": "2026-12-31T14:54:03Z",
-  "last_triage_error": "Session budget exhausted before building glib and ocf-resource-agents. Fixes applied in sods-packages: (1) nix_lxml.py overrides its build phase to export LIBRARY_PATH/CPATH from SODS_INPUTS so the C extension links zlib and libxml2 (lxml 6.1.3 now builds); (2) registered the restored manual nix_ocf_resource_agents package in imports/nix/imported.json and src/sods_packages/__init__.py (module was present but unregistered); (3) retained restored fixes in nix_CUnit.py, nix_libsepol.py, nix_libselinux.py, nix_libsysprof_capture.py and nix_ocf_resource_agents.py. Main sods repo is clean (no changes). Remaining work: build glib, build ocf-resource-agents and iterate on any further failures, run the offline pytest suite, and remove imports/queue/nix/ocf_resource_agents.json once built.",
+  "error": "ocf-resource-agents: importer retry converts it to ocf-resource-agents, but build validation failed",
+  "last_triage_at": "2027-01-01T03:50:30Z",
+  "last_triage_error": "Session ended before the glib/ocf-resource-agents dependency chain finished. Fixes applied this session: (1) sods main repo src/sods/pkgs/buildsystems.py: PYTHON_BUILD_SCRIPT now defines run_setup_py(), which preloads setuptools so legacy setup.py files importing distutils work on Python 3.12+ during install/sdist; updated tests/lang/test_buildsystems.py accordingly (smartypants-2.0.2 and gtk-doc now build). (2) sods-packages: added configure_flags to nix_gtk_doc.py (-Dtests=false, -Dyelp_manual=false), nix_libpsl.py (-Ddocs=false plus -Dpsl_file/-Dpsl_distfile/-Dpsl_testfile pointing at @INPUT:publicsuffix-list@), nix_p11_kit.py (--sysconfdir=/etc, -Dsystemd=disabled, -Dman=true, -Dtrust_paths) and nix_ngtcp2.py (-DENABLE_LIB_ONLY=ON, -DENABLE_SHARED_LIB=ON, -DENABLE_STATIC_LIB=OFF); retained the restored fixes in nix_lxml.py, nix_CUnit.py, nix_libsepol.py, nix_libselinux.py, nix_libsysprof_capture.py and the manual nix_ocf_resource_agents.py. Remaining work: inspect/fix the current curl-8.23.0 build failure (log /home/j/sods-import/triage/logs/builds/jjajpf49ia555q87mvack2m8vnwqlhm8-curl-8.23.0.drv.log), continue the dependency chain until glib and ocf-resource-agents build, run the offline pytest suite, then remove imports/queue/nix/ocf_resource_agents.json.",
   "metadata": {
     "attr": "ocf-resource-agents",
     "availableOnHost": true,
@@ -54,5 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
