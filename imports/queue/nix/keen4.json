@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "keen4",
   "error": "keen4: importer retry converts it to keen4, but build validation failed",
-  "last_triage_at": "2027-01-01T01:57:55Z",
-  "last_triage_error": "keen4 still not built: the dosbox dependency chain is progressing but did not finish within the session budget. Restored nix_keen4.py, its manifest/registry entries and the nix_SDL_net sdl12_compat input were kept. Additional package fixes applied this session: nix_SDL_sound (added nix_sdl12_compat input), nix_fontconfig (added zlib input for pkg-config Requires in freetype2/libpng), nix_giflib (make_flags PREFIX=@OUT@ plus install phase honoring $SODS_MAKE_FLAGS), nix_p11_kit (configure_flags -Dsystemd=disabled so host systemd.pc is not used), nix_pystemmer (PYSTEMMER_SYSTEM_LIBSTEMMER=1 env and nix_libstemmer input instead of downloading libstemmer_c), nix_libstemmer (manual install of include/libstemmer.h and libstemmer.a, CFLAGS=-O2 -fPIC since upstream has no install target), nix_gtk_doc (added nix_parameterized and nix_itstool inputs). Remaining: fix the current ngtcp2-1.26.0 build failure (log: /home/j/sods-import/triage/logs/builds/wiv84v0nwix6k4lb4jhx4bm2a88yngia-ngtcp2-1.26.0.drv.log) and continue building dosbox then keen4 with the exact sods build command; remove imports/queue/nix/keen4.json once keen4 builds; rerun the offline pytest suite (not run this session due to time).",
+  "last_triage_at": "2027-01-01T02:37:31Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "keen4",
     "availableOnHost": true,
@@ -146,6 +146,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
