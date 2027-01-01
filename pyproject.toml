@@ -6,7 +6,10 @@ build-backend = "poetry.core.masonry.api"
 name = "sods-packages"
 version = "0.1.0"
 description = "Nixpkgs packages imported for SODS"
+readme = "README.md"
 requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+authors = [{ name = "SODS contributors" }]
 dependencies = []
 
 [project.entry-points."sods.package_sets"]
