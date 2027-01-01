@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "xdummy",
   "error": "xdummy: importer retry converts it to xdummy, but build validation failed",
-  "last_triage_at": "2027-01-01T14:15:02Z",
-  "last_triage_error": "Applied gtk-doc fix: added configure_flags -Dtests=false and -Dyelp_manual=false (matching Nixpkgs gtk-doc, whose meson default tests=true requires glib-2.0 pkg-config). Retained restored fixes: manual packages libxml2-python and xdummy plus manifest/registry entries; nix_itstool.py libxml2-python/python3 inputs, PYTHON= flag and PYTHONPATH wrapper; nix_gtk_doc.py parameterized/itstool inputs; nix_libxslt.py --without-crypto/file input and configure_flags fix; nix_libtirpc.py sourceforge URL/hash; font packages fontrootdir/deps; nix_xdummy.py manual wrapper. Remaining: the xdummy dependency chain build hit the 1800s timeout after the gtk-doc fix; re-run the sods build for xdummy to continue (deps already built stay in the store), verify xdummy builds, remove the queue entry, and run the offline pytest suite.",
+  "last_triage_at": "2027-01-01T15:07:20Z",
+  "last_triage_error": "Retained restored fixes: manual packages libxml2-python and xdummy plus manifest/registry entries; nix_itstool.py libxml2-python/python3 inputs, PYTHON= flag and PYTHONPATH wrapper; nix_gtk_doc.py parameterized/itstool inputs and -Dtests=false/-Dyelp_manual=false flags; nix_libxslt.py --without-crypto/file input and configure_flags fix; nix_libtirpc.py sourceforge URL/hash; font packages fontrootdir/deps; nix_xdummy.py manual wrapper. Fixed kmod man-page build failure: added XML_CATALOG_FILES collection from input share/xml, xml/dtd, xml/xsl catalog.xml files to GNU_ENVIRONMENT_SCRIPT in src/sods/pkgs/buildsystems.py with a new test in tests/lang/test_buildsystems.py, and updated nix_docbook_xsl_nons.py install script to add the legacy sourceforge.net URI mappings from Nixpkgs' catalog-legacy-uris.patch. Remaining: re-run the xdummy dependency-chain build to continue (kmod was the last observed failure; dependencies already built stay in the store), verify xdummy builds, remove imports/queue/nix/xdummy.json, and run the offline pytest suite.",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
@@ -54,6 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
