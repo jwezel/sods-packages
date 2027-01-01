@@ -200216,6 +200216,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yquake2"
   },
+  "yquake2-all-games": {
+    "attr": "yquake2-all-games",
+    "module": "nix_yquake2_all_games",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yquake2_all_games"
+  },
   "yquake2-ctf": {
     "attr": "yquake2-ctf",
     "module": "nix_yquake2_ctf",
