@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "tuxclocker-plugins-with-unfree",
   "error": "tuxclocker-plugins-with-unfree: importer retry converts it to tuxclocker-plugins-with-unfree, but build validation failed",
-  "last_triage_at": "2027-01-01T10:02:50Z",
-  "last_triage_error": "Session budget expired while building the tuxclocker-plugins dependency chain (the sods build command was killed at the 1800s timeout before finishing). Restored and kept prior fixes: main-repo postUnpack sourceRoot parsing (imports/nix/eval-package.nix, src/sods/importers/nix.py, tests/importers/test_nix.py); manual nix_boost.py (Boost 1.91 self-hosted b2 bootstrap, builds OK), nix_boost_build.py, nix_python_hwdata.py, nix_nvidia_x11.py (extracts libnvidia-ml only), nix_libXNVCtrl.py (direct NVCtrl.c compile), nix_tuxclocker_plugins.py and nix_tuxclocker_nvidia_plugin.py meson flags plus meson/ninja/pkg-config/python3-hwdata inputs, and nix_tuxclocker_plugins_with_unfree.py. Fixed this session: removed duplicate source_root kwarg in nix_icu4c.py that made the generated package set fail to import. Remaining: re-run sods build tuxclocker-plugins (dependency build should continue from the store), build tuxclocker-nvidia-plugin and tuxclocker-plugins-with-unfree, fix any meson/boost/libpython-embed issues, run offline pytest suite, and remove the queue entry once built.",
+  "last_triage_at": "2027-01-01T10:38:03Z",
+  "last_triage_error": "Session budget expired while building the tuxclocker-plugins-with-unfree dependency chain. Restored fixes kept: main-repo postUnpack sourceRoot parsing (imports/nix/eval-package.nix, src/sods/importers/nix.py, tests/importers/test_nix.py); manual nix_boost.py, nix_boost_build.py, nix_python_hwdata.py, nix_nvidia_x11.py (extracts libnvidia-ml only), nix_libXNVCtrl.py (direct NVCtrl.c compile), nix_tuxclocker_plugins.py and nix_tuxclocker_nvidia_plugin.py meson flags plus meson/ninja/pkg-config/python3-hwdata inputs, nix_tuxclocker_plugins_with_unfree.py, and the registry/manifest entries. Fixed this session: nix_pkg_config.py now passes --with-internal-glib (build failed looking for host glib); nix_libxrandr.py now adds nix_libxcb input (configure failed on x11.pc requiring xcb). Remaining: sanity-check why source-highlight-3.1.9 is pulled into the build (it fails configure on Boost::Regex despite nix_boost being built; no obvious reverse dependency in the tuxclocker closure, so check the build plan/dependency selection), then build tuxclocker-plugins, tuxclocker-nvidia-plugin and tuxclocker-plugins-with-unfree, add nix_python_hwdata to the generated registry/manifest, run the offline pytest suite, and remove the queue entry once built.",
   "metadata": {
     "attr": "tuxclocker-plugins-with-unfree",
     "availableOnHost": true,
@@ -100,6 +100,6 @@
     "version": "1.5.1-unstable-2026-08-19"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
