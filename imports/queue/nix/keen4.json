@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "keen4",
   "error": "keen4: importer retry converts it to keen4, but build validation failed",
-  "last_triage_at": "2027-01-01T02:37:31Z",
-  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
+  "last_triage_at": "2027-01-01T16:11:28Z",
+  "last_triage_error": "Progress: manual nix_keen4 package + dependency fixes from previous attempt retained (SDL_net, SDL_sound, curl, fontconfig, gtk_doc, libpsl, libstemmer, ngtcp2, p11_kit, pystemmer). Fixed giflib: removed the custom install-phase override (it bypassed @OUT@ expansion); now uses default gnu INSTALL_SCRIPT with make_flags PREFIX=@OUT@, and giflib builds. Next blocker in the build chain: libpfm-4.14.1 (dependency) installs to /usr/local (`installing in /usr/local`, cannot create /usr/local/lib/libpfm.a: Read-only file system). Remaining work: give libpfm install_flags/make_flags PREFIX=@OUT@ (or its Makefile's install prefix variable), then continue `sods build keen4`; dosbox and keen4 itself are not yet built. Also offline pytest suite not yet run.",
   "metadata": {
     "attr": "keen4",
     "availableOnHost": true,
@@ -146,6 +146,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
