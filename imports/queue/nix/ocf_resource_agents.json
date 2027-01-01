@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "ocf-resource-agents",
   "error": "ocf-resource-agents: importer retry converts it to ocf-resource-agents, but build validation failed",
-  "last_triage_at": "2027-01-01T04:24:52Z",
-  "last_triage_error": "Session budget exhausted during dependency chain. This session: reviewed restored changes (main repo buildsystems.py run_setup_py fix + tests; packages repo configure_flags fixes for gtk-doc/libpsl/p11-kit/ngtcp2 and restored CUnit/libsepol/libselinux/libsysprof-capture/lxml/manual ocf-resource-agents) and kept them; fixed nix_curl.py, whose generated module had no configure_flags because the importer drops Nix flags with store-path context, by adding configure_flags with @INPUT placeholders (openssl/brotli/libssh2/krb5 base outputs plus static flags) and rebuilt curl-8.23.0 successfully. Remaining: ocf-resource-agents build stopped at cmake-4.5.0 failure, log /home/j/sods-import/triage/logs/builds/j6qidn8gilnwd6bym58185y0bycpkqs3-cmake-4.5.0.drv.log; diagnose/fix that dependency, continue chain until glib and ocf-resource-agents build, run offline pytest suite, then remove imports/queue/nix/ocf_resource_agents.json.",
+  "last_triage_at": "2027-01-01T18:55:23Z",
+  "last_triage_error": "Restored changes reviewed and kept: main repo tests/lang/test_buildsystems.py (run_setup_py assertions); packages repo configure_flags fixes for gtk-doc/libpsl/p11-kit/ngtcp2/curl, CUnit bootstrap/install fixes, libsepol/libselinux install prefix, libsysprof-capture flags, lxml build phase, and manual nix_ocf_resource_agents.py with manifest/registry entries. This session rebuilt the dependency chain (toolchain/python/meson/ninja/etc.) and cmake-4.5.0 now builds successfully (out 4b3ki8lf879njjaqxj75rynirj96c3zm, debug dz8p711pvx46x2kz9dinj7sfxxsrhjdl). Remaining: build glib, pkgconf/python3 and the rest of the ocf-resource-agents chain; fix any failures in libselinux/libsepol/lxml/gtk-doc/libpsl/p11-kit/ngtcp2/curl; verify ocf-resource-agents builds; run offline pytest suite; then remove imports/queue/nix/ocf_resource_agents.json.",
   "metadata": {
     "attr": "ocf-resource-agents",
     "availableOnHost": true,
@@ -54,6 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
