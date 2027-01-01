@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "keen4",
-  "error": "keen4: missing source metadata",
-  "last_triage_at": "2026-12-31T13:45:29Z",
-  "last_triage_error": "keen4 not yet built: manual nix_keen4 package (archive.org source, dosbox wrapper) is restored and registered, but the dosbox dependency build failed at SDL_net (configure could not find SDL 1.2.14). Fixes applied this session: (1) reverted the restored buildsystems.py change that removed PYTHON_ENVIRONMENT_SCRIPT from GNU/CMAKE/MESON environments (it invalidated every autotools/CMake/Meson package hash and broke offline tests); (2) reverted the restored nix_setuptools vendored-file edit that injected /usr/lib/python3/dist-packages and a duplicate nix_packaging input (baseline setuptools is already built and cached); (3) restored src/sods_packages/imported/nix_keen4.py plus its imports/nix/imported.json and __init__.py registry entries; (4) fixed nix_SDL_net by adding nix_sdl12_compat to inputs and dropping the unused git-fetch method/commit fields. Remaining: rebuild SDL_net and continue the dosbox/graphicsmagick chain, fix any further missing-input/pkg-config failures (SDL_sound, libglvnd, graphicsmagick, cairo, etc.), confirm keen4 builds, remove imports/queue/nix/keen4.json, and rerun the offline pytest suite (the pytest run timed out at 600s while competing with the build).",
+  "error": "keen4: importer retry converts it to keen4, but build validation failed",
+  "last_triage_at": "2027-01-01T01:57:55Z",
+  "last_triage_error": "keen4 still not built: the dosbox dependency chain is progressing but did not finish within the session budget. Restored nix_keen4.py, its manifest/registry entries and the nix_SDL_net sdl12_compat input were kept. Additional package fixes applied this session: nix_SDL_sound (added nix_sdl12_compat input), nix_fontconfig (added zlib input for pkg-config Requires in freetype2/libpng), nix_giflib (make_flags PREFIX=@OUT@ plus install phase honoring $SODS_MAKE_FLAGS), nix_p11_kit (configure_flags -Dsystemd=disabled so host systemd.pc is not used), nix_pystemmer (PYSTEMMER_SYSTEM_LIBSTEMMER=1 env and nix_libstemmer input instead of downloading libstemmer_c), nix_libstemmer (manual install of include/libstemmer.h and libstemmer.a, CFLAGS=-O2 -fPIC since upstream has no install target), nix_gtk_doc (added nix_parameterized and nix_itstool inputs). Remaining: fix the current ngtcp2-1.26.0 build failure (log: /home/j/sods-import/triage/logs/builds/wiv84v0nwix6k4lb4jhx4bm2a88yngia-ngtcp2-1.26.0.drv.log) and continue building dosbox then keen4 with the exact sods build command; remove imports/queue/nix/keen4.json once keen4 builds; rerun the offline pytest suite (not run this session due to time).",
   "metadata": {
     "attr": "keen4",
     "availableOnHost": true,
@@ -146,5 +146,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "resume": true,
   "status": "needs-triage"
 }
