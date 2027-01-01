@@ -14,3 +14,12 @@ SODS discovers the entry point `sods.package_sets` named `nix`, registering
 `PACKAGES` from `sods_packages`. The triage queue lives in `imports/queue/nix/`;
 each JSON entry records `attr`, `nixpkgs_rev`, `status`, `error`, and raw
 metadata for agent triage.
+
+The public substitute cache is `https://cache.sods.dev/` (key
+`sods-cache-1:PoEgIIfRg7pl5oTUxRiQNT+lgsNeqUXrhCnMedP0vVQ=`). The starfish
+catch-up service builds license-compatible packages from this set every 8
+hours and publishes their closures plus corresponding sources under
+`https://cache.sods.dev/sources/`. Proprietary/unfree and unknown-license
+packages are excluded. The store is experimental and not every imported
+package is expected to build; see the SODS `OPERATIONS.md` for cache layout
+and verification.
