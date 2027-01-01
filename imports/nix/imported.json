@@ -201713,6 +201713,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_znc"
   },
+  "zod-engine": {
+    "attr": "zod",
+    "module": "nix_zod_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zod_engine"
+  },
   "zoekt": {
     "attr": "zoekt",
     "module": "nix_zoekt",

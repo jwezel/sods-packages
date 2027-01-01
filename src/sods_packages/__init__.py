@@ -32837,6 +32837,7 @@ from sods_packages.imported.nix_zn_poly import nix_zn_poly
 from sods_packages.imported.nix_znake import nix_znake
 from sods_packages.imported.nix_znapzend import nix_znapzend
 from sods_packages.imported.nix_znc import nix_znc
+from sods_packages.imported.nix_zod_engine import nix_zod_engine
 from sods_packages.imported.nix_zoekt import nix_zoekt
 from sods_packages.imported.nix_zoho_mail_desktop import nix_zoho_mail_desktop
 from sods_packages.imported.nix_zola import nix_zola
@@ -65791,6 +65792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('znake', nix_znake),
   ('znapzend', nix_znapzend),
   ('znc', nix_znc),
+  ('zod-engine', nix_zod_engine),
   ('zoekt', nix_zoekt),
   ('zoho-mail-desktop', nix_zoho_mail_desktop),
   ('zola', nix_zola),
