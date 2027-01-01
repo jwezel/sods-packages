@@ -17269,6 +17269,7 @@ from sods_packages.imported.nix_languagetool import nix_languagetool
 from sods_packages.imported.nix_languagetool_rust import nix_languagetool_rust
 from sods_packages.imported.nix_lanraragi import nix_lanraragi
 from sods_packages.imported.nix_lao import nix_lao
+from sods_packages.imported.nix_lapack import nix_lapack
 from sods_packages.imported.nix_lapce import nix_lapce
 from sods_packages.imported.nix_laravel import nix_laravel
 from sods_packages.imported.nix_lark import nix_lark
@@ -50224,6 +50225,7 @@ PACKAGES: Map[str, Package] = Map([
   ('languagetool-rust', nix_languagetool_rust),
   ('lanraragi', nix_lanraragi),
   ('lao', nix_lao),
+  ('lapack', nix_lapack),
   ('lapce', nix_lapce),
   ('laravel', nix_laravel),
   ('lark', nix_lark),
