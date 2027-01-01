@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "wordlists",
   "error": "wordlists: missing source metadata",
-  "last_triage_at": "2027-01-01T11:13:05Z",
-  "last_triage_error": "Time budget exhausted while building the nmap dependency chain; nmap-7.993 itself is still not built (only its source tarball is in the store). Restored fixes kept in place: nix_XML_Parser.py (nix_expat input plus EXPATLIBPATH/EXPATINCPATH via @INPUT placeholder; XML-Parser-2.46 built), nix_curl.py (configure_flags --with-openssl/pkg-config features; curl 8.23.0 built), nix_libpsl.py (publicsuffix list prepare phase; built), nix_ngtcp2.py (cmake flags; built), nix_gtk_doc.py, nix_liblinear.py (manual install phase; built), nix_tree.py (manual install/man output; built), nix_wfuzz.py (wordlist install phase; built), nix_seclists.py and nix_rockyou.py (trivial build system manual install phases; both built). Main repo already contains the @INPUT:<name>@ placeholder expansion in src/sods/lang/plan.py with tests (commits 892b70f and 38693ff). Remaining: (1) finish `sods build ... nmap` (re-run to resume already-built dependencies); (2) create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, merge each input's share/wordlists via symlinks and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove imports/queue/nix/wordlists.json, then report built.",
+  "last_triage_at": "2027-01-01T11:45:48Z",
+  "last_triage_error": "wordlists still needs the nmap dependency chain. Restored fixes kept: nix_XML_Parser.py, nix_curl.py, nix_libpsl.py, nix_ngtcp2.py, nix_gtk_doc.py, nix_liblinear.py, nix_tree.py, nix_wfuzz.py, nix_seclists.py, nix_rockyou.py, nix_nmap.py. Added this session: nix_kmod.py prepare phase writing an XML catalog (docbook-xsl-nons @INPUT placeholder) and exporting XML_CATALOG_FILES so man pages build offline. Remaining: (1) fix the next failing dependency in the nmap chain, lz4-1.10.0 (see /home/j/sods-import/triage/logs/builds/hiakwql8564jfv02xa2jfd227js8sixy-lz4-1.10.0.drv.log), then re-run `sods build ... nmap` until nmap builds; (2) create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree; symlink each input's share/wordlists and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove imports/queue/nix/wordlists.json, report built.",
   "metadata": {
     "attr": "wordlists",
     "availableOnHost": true,
@@ -64,6 +64,6 @@
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
