@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "geany-with-vte",
   "error": "geany-with-vte: importer retry converts it to geany-with-vte, but build validation failed",
-  "last_triage_at": "2027-01-01T07:38:26Z",
-  "last_triage_error": "geany-with-vte manual package (nix_geany_with_vte.py, symlinkJoin recreation over geany+vte) is in place; importer retry had also written a bogus generated nix_geany_with_vte_2_1.py (manifest key geany-with-vte-2.1) that must be removed. Fixed dependency build failures along the chain: nix_fontconfig missing zlib input (propagated pkg-config requirement), nix_XML_Parser missing expat input, nix_gtk_doc missing meson flags -Dtests=false/-Dyelp_manual=false, nix_libpsl missing libidn2 input and @INPUT:publicsuffix-list@ meson path flags. Remaining work: build now fails in smartypants-2.0.2 dist output generation (`python setup.py sdist` fails with No module named distutils under Python 3.14), likely fixed by dropping its unused dist output or making the pyproject sdist step import setuptools' distutils shim; then continue the vte/geany dependency chain to completion and verify tests.",
+  "last_triage_at": "2027-01-01T08:17:53Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "geany-with-vte-2.1",
     "availableOnHost": true,
@@ -212,6 +212,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
