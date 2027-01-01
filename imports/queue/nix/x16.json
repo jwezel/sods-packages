@@ -2,10 +2,10 @@
   "attempts": 2,
   "attr": "x16",
   "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
-  "last_triage_at": "2027-01-01T12:50:54Z",
+  "last_triage_at": "2027-01-01T13:35:00Z",
   "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
