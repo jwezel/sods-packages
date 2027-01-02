@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "tuxclocker-plugins-with-unfree",
   "error": "tuxclocker-plugins-with-unfree: importer retry converts it to tuxclocker-plugins-with-unfree, but build validation failed",
-  "last_triage_at": "2027-01-01T10:38:03Z",
-  "last_triage_error": "Session budget expired while building the tuxclocker-plugins-with-unfree dependency chain. Restored fixes kept: main-repo postUnpack sourceRoot parsing (imports/nix/eval-package.nix, src/sods/importers/nix.py, tests/importers/test_nix.py); manual nix_boost.py, nix_boost_build.py, nix_python_hwdata.py, nix_nvidia_x11.py (extracts libnvidia-ml only), nix_libXNVCtrl.py (direct NVCtrl.c compile), nix_tuxclocker_plugins.py and nix_tuxclocker_nvidia_plugin.py meson flags plus meson/ninja/pkg-config/python3-hwdata inputs, nix_tuxclocker_plugins_with_unfree.py, and the registry/manifest entries. Fixed this session: nix_pkg_config.py now passes --with-internal-glib (build failed looking for host glib); nix_libxrandr.py now adds nix_libxcb input (configure failed on x11.pc requiring xcb). Remaining: sanity-check why source-highlight-3.1.9 is pulled into the build (it fails configure on Boost::Regex despite nix_boost being built; no obvious reverse dependency in the tuxclocker closure, so check the build plan/dependency selection), then build tuxclocker-plugins, tuxclocker-nvidia-plugin and tuxclocker-plugins-with-unfree, add nix_python_hwdata to the generated registry/manifest, run the offline pytest suite, and remove the queue entry once built.",
+  "last_triage_at": "2027-01-02T07:20:45Z",
+  "last_triage_error": "Resumed tuxclocker-plugins-with-unfree. Kept restored manual packages (nix_boost, nix_boost_build, nix_python_hwdata, nix_nvidia_x11, nix_libXNVCtrl, nix_tuxclocker_plugins, nix_tuxclocker_nvidia_plugin, nix_tuxclocker_plugins_with_unfree, nix_pkg_config --with-internal-glib, nix_libxrandr libxcb, manifest/registry entries). Changes this session: nix_libdrm sets -Dvalgrind=disabled and drops nix_valgrind input (source-highlight path was libdrm->valgrind->gdb->source-highlight); registered nix_python_hwdata in imported.json and generated registry; nix_python_hwdata install locates hwdata.py via find (unpack cd's into its html/ subdir) and now builds; restored PEP517 build backend path in main-repo PYTHON_BUILD_SCRIPT (src/sods/pkgs/buildsystems.py) so flit_core/in-tree backends build without pip/setuptools, plus tests (targeted test_buildsystems passed); nix_libxrandr now adds nix_libxdmcp input because xcb.pc requires xdmcp.pc. Progress: python3-hwdata, flit-core, packaging, installer, wheel, meson, pkg-config built; reached libxrandr-1.5.5 (failed configure on missing xdmcp, just fixed). Remaining: rebuild libxrandr then build tuxclocker-plugins, tuxclocker-nvidia-plugin, tuxclocker-plugins-with-unfree, run full offline pytest suite, remove queue entry.",
   "metadata": {
     "attr": "tuxclocker-plugins-with-unfree",
     "availableOnHost": true,
@@ -100,6 +100,6 @@
     "version": "1.5.1-unstable-2026-08-19"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
