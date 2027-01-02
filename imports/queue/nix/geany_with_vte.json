@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "geany-with-vte",
   "error": "geany-with-vte: importer retry converts it to geany-with-vte, but build validation failed",
-  "last_triage_at": "2027-01-02T03:12:50Z",
-  "last_triage_error": "Added fontconfig Nixpkgs install_flags (sysconfdir=@OUT@/etc, fc_cachedir, RUN_FC_CACHE_TEST) after /etc/fonts install failure. Continuing geany-with-vte build; pending validation, offline tests, queue removal.",
+  "last_triage_at": "2027-01-02T04:12:27Z",
+  "last_triage_error": "Session budget exhausted while continuing geany-with-vte dependency build. Progress this session: fixed systemic meson build environment to export XML_CATALOG_FILES from input catalog.xml (main repo buildsystems.py + test), fixing libpsl docs xsltproc failure; added source_root='.' to six and hicolor-icon-theme for flat directory origins with one visible subdir; added --with-openssl to curl; added rhash install-lib-headers and install-lib-so-link (librhash.so symlink for CMake FindLibRHash). Remaining work: rebuild and verify cmake-4.5.0 now configures, then continue geany-with-vte dependency chain (vte/geany/wrapper), run offline pytest suite, validate built package, remove queue entry and write built outcome.",
   "metadata": {
     "attr": "geany-with-vte-2.1",
     "availableOnHost": true,
@@ -212,6 +212,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
