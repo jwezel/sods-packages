@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "quake3demo",
-  "error": "quake3-demo-ioquake3-0-unstable-2026-11-04: missing source metadata",
-  "last_triage_at": "2027-01-02T01:19:17Z",
-  "last_triage_error": "Added libxcb input to libxi (libx11.pc Requires.private xcb). Continuing quake3-demo dependency chain build; remaining: finish chain and run offline pytest suite.",
+  "error": "quake3demo: importer retry converts it to quake3-demo-ioquake3-0-unstable-2026-11-04, but build validation failed",
+  "last_triage_at": "2027-01-02T02:16:22Z",
+  "last_triage_error": "Applied fixed unpack heuristic in buildsystems.py (count all entries incl. dotfiles, enter only a single directory) + test; this fixed six-1.17.0. Dependency chain for quake3-demo-ioquake3-0-unstable-2026-11-04 then built many deps and now fails building python3-3.14.10: its output contains undeclared store paths (/home/j/sods-import/triage/store/q3sghfcd0d4ynjlh8inbkr7vi90f57zi-python3-3.14.10/lib/python3.14/config-3.14-x86_64-linux-gnu/Makefile, _sysconfigdata__linux_x86_64-linux-gnu.py/.json) to build-time inputs texinfo, expect, file, libcap-ng, pcre2, tcl, libxcrypt, perl, bison. Remaining: sanitize/filter build-tool references from python3 sysconfigdata (or prune non-runtime refs) so python3-3.14.10 passes reference validation, finish dependency chain build, and run offline pytest suite.",
   "metadata": {
     "attr": "quake3-demo-ioquake3-0-unstable-2026-11-04",
     "availableOnHost": true,
@@ -166,6 +166,6 @@
     "version": "1.11-6"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
