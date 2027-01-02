@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "wordlists",
   "error": "wordlists: missing source metadata",
-  "last_triage_at": "2027-01-02T09:15:44Z",
-  "last_triage_error": "wordlists still blocked on the nmap dependency chain. Applied and kept this session (sods-packages): nix_lz4.py source_root='build/cmake'; nix_glibc.py make_flags/install_flags (Nixpkgs sysconfdir=@OUT@/etc) - glibc-2.44 now built; restored nix_XML_Parser.py expat configure_flags/input; nix_libpsl.py prepare phase copying publicsuffix-list data; nix_kmod.py XML catalog prepare phase; nix_ngtcp2.py ENABLE_LIB_ONLY=ON/SHARED=ON/STATIC=OFF (built libpsl failed next, not ngtcp2). Restored liblinear/nmap/rockyou/seclists/tree/wfuzz kept. Builds completed: glibc-2.44, glibc-locales, libarchive, gtk-doc. Remaining: (1) nix_libpsl.py build fails at gtkdoc-mkhtml: docbook XSL URL http://docbook.sourceforge.net/release/xsl/current/html/chunk.xsl not resolved; docbook-xsl-nons has catalog.xml at share/xml/docbook-xsl-nons/catalog.xml but libpsl did not pick it up (main build env scans input share/xml/*/catalog.xml; verify why XML_CATALOG_FILES lacked it or add a prepare catalog pointing docbook-xsl-nons @INPUT placeholder like kmod does), then rebuild lz4/nmap chain (gtk-doc, libpsl, curl, cmake, lz4, nmap); (2) create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree; symlink each input share/wordlists and install wordlists + wordlists_path wrappers using tree bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run offline pytest suite, remove imports/queue/nix/wordlists.json.",
+  "last_triage_at": "2027-01-02T10:10:06Z",
+  "last_triage_error": "Ran out of session budget while nmap chain was rebuilding. Applied this session: (main sods) added XML_CATALOG_FILES catalog scanning to CMAKE_ENVIRONMENT_SCRIPT and MESON_ENVIRONMENT_SCRIPT in src/sods/pkgs/buildsystems.py; (sods-packages) nix_docbook_xsl_nons.py now appends legacy docbook.sourceforge.net rewrite entries to catalog.xml like Nixpkgs; nix_libpsl.py added nix_pygments input; built libpsl-0.23.3; nix_curl.py added --with-brotli/@INPUT:brotli@, --with-openssl/@INPUT:openssl@, --with-libssh2/@INPUT:libssh2@, --with-gssapi/@INPUT:krb5@; nix_glibc_locales.py restored LD_LIBRARY_PATH=$glibc/lib for localedef; nix_rhash.py added install_flags install-lib-headers/install-lib-so-link. Remaining: cmake-4.5.0 still fails during configure (status 11; inspect logs/builds/nb62rl7r8hi20h1sfsr3qmgipldq4rj7-cmake-4.5.0.drv.log), then rebuild lz4/nmap chain; create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree, symlink share/wordlists and install wordlists + wordlists_path wrappers using tree bin/tree); add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; build wordlists; run offline pytest suite; remove imports/queue/nix/wordlists.json.",
   "metadata": {
     "attr": "wordlists",
     "availableOnHost": true,
@@ -74,6 +74,6 @@
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
