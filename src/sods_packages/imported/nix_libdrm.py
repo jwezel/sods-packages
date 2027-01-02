@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from sods.core.text import Text
+from sods.pkgs import zlib
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
@@ -11,7 +12,6 @@ from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
-from sods_packages.imported.nix_valgrind import nix_valgrind
 
 nix_libdrm = package(
   name='libdrm',
@@ -27,18 +27,18 @@ nix_libdrm = package(
     Text('-Dcairo-tests=disabled'),
     Text('-Dintel=enabled'),
     Text('-Domap=enabled'),
-    Text('-Dvalgrind=enabled'),
+    Text('-Dvalgrind=disabled'),
     Text('-Dtegra=enabled'),
   ),
   outputs=('out', 'dev', 'bin'),
   inputs=(
+    zlib,
     nix_libpthread_stubs,
     nix_libpciaccess,
     nix_docutils,
     nix_meson,
     nix_python3,
     nix_ninja,
-    nix_valgrind,
   ),
   impure_host_toolchain=True,
   synopsis='Direct Rendering Manager library and headers',

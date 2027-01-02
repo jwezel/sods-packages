@@ -153098,6 +153098,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python3_3_14_10_llm_0_38"
   },
+  "python3-hwdata": {
+    "attr": "python3-hwdata",
+    "module": "nix_python_hwdata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_hwdata"
+  },
   "python3-minimal": {
     "aliases": [
       "python3Minimal"
@@ -184708,6 +184714,12 @@
     "module": "nix_tuxclocker_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tuxclocker_plugins"
+  },
+  "tuxclocker-plugins-with-unfree": {
+    "attr": "tuxclocker-plugins-with-unfree",
+    "module": "nix_tuxclocker_plugins_with_unfree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tuxclocker_plugins_with_unfree"
   },
   "tuxedo": {
     "attr": "tuxedo",

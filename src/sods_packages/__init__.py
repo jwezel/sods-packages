@@ -24952,6 +24952,7 @@ from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
 from sods_packages.imported.nix_python3_3_12_16 import nix_python3_3_12_16
 from sods_packages.imported.nix_python3_3_13_18 import nix_python3_3_13_18
 from sods_packages.imported.nix_python3_3_14_10_llm_0_38 import nix_python3_3_14_10_llm_0_38
+from sods_packages.imported.nix_python_hwdata import nix_python_hwdata
 from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods_packages.imported.nix_python3_openid import nix_python3_openid
 from sods_packages.imported.nix_python3_saml import nix_python3_saml
@@ -30094,6 +30095,7 @@ from sods_packages.imported.nix_tuxbox import nix_tuxbox
 from sods_packages.imported.nix_tuxclocker import nix_tuxclocker
 from sods_packages.imported.nix_tuxclocker_nvidia_plugin import nix_tuxclocker_nvidia_plugin
 from sods_packages.imported.nix_tuxclocker_plugins import nix_tuxclocker_plugins
+from sods_packages.imported.nix_tuxclocker_plugins_with_unfree import nix_tuxclocker_plugins_with_unfree
 from sods_packages.imported.nix_tuxedo import nix_tuxedo
 from sods_packages.imported.nix_tuxedo_rs import nix_tuxedo_rs
 from sods_packages.imported.nix_tuxguitar import nix_tuxguitar
@@ -57909,6 +57911,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python3-3.12.16', nix_python3_3_12_16),
   ('python3-3.13.18', nix_python3_3_13_18),
   ('python3-3.14.10-llm-0.38', nix_python3_3_14_10_llm_0_38),
+  ('python3-hwdata', nix_python_hwdata),
   ('python3-minimal', nix_python3_minimal),
   ('python3-openid', nix_python3_openid),
   ('python3-saml', nix_python3_saml),
@@ -63051,6 +63054,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tuxclocker', nix_tuxclocker),
   ('tuxclocker-nvidia-plugin', nix_tuxclocker_nvidia_plugin),
   ('tuxclocker-plugins', nix_tuxclocker_plugins),
+  ('tuxclocker-plugins-with-unfree', nix_tuxclocker_plugins_with_unfree),
   ('tuxedo', nix_tuxedo),
   ('tuxedo-rs', nix_tuxedo_rs),
   ('tuxguitar', nix_tuxguitar),
