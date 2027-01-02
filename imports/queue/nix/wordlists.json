@@ -2,12 +2,14 @@
   "attempts": 2,
   "attr": "wordlists",
   "error": "wordlists: missing source metadata",
-  "last_triage_at": "2027-01-01T11:45:48Z",
-  "last_triage_error": "wordlists still needs the nmap dependency chain. Restored fixes kept: nix_XML_Parser.py, nix_curl.py, nix_libpsl.py, nix_ngtcp2.py, nix_gtk_doc.py, nix_liblinear.py, nix_tree.py, nix_wfuzz.py, nix_seclists.py, nix_rockyou.py, nix_nmap.py. Added this session: nix_kmod.py prepare phase writing an XML catalog (docbook-xsl-nons @INPUT placeholder) and exporting XML_CATALOG_FILES so man pages build offline. Remaining: (1) fix the next failing dependency in the nmap chain, lz4-1.10.0 (see /home/j/sods-import/triage/logs/builds/hiakwql8564jfv02xa2jfd227js8sixy-lz4-1.10.0.drv.log), then re-run `sods build ... nmap` until nmap builds; (2) create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree; symlink each input's share/wordlists and install wordlists and wordlists_path wrapper scripts using tree's bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run the offline pytest suite, remove imports/queue/nix/wordlists.json, report built.",
+  "last_triage_at": "2027-01-02T09:15:44Z",
+  "last_triage_error": "wordlists still blocked on the nmap dependency chain. Applied and kept this session (sods-packages): nix_lz4.py source_root='build/cmake'; nix_glibc.py make_flags/install_flags (Nixpkgs sysconfdir=@OUT@/etc) - glibc-2.44 now built; restored nix_XML_Parser.py expat configure_flags/input; nix_libpsl.py prepare phase copying publicsuffix-list data; nix_kmod.py XML catalog prepare phase; nix_ngtcp2.py ENABLE_LIB_ONLY=ON/SHARED=ON/STATIC=OFF (built libpsl failed next, not ngtcp2). Restored liblinear/nmap/rockyou/seclists/tree/wfuzz kept. Builds completed: glibc-2.44, glibc-locales, libarchive, gtk-doc. Remaining: (1) nix_libpsl.py build fails at gtkdoc-mkhtml: docbook XSL URL http://docbook.sourceforge.net/release/xsl/current/html/chunk.xsl not resolved; docbook-xsl-nons has catalog.xml at share/xml/docbook-xsl-nons/catalog.xml but libpsl did not pick it up (main build env scans input share/xml/*/catalog.xml; verify why XML_CATALOG_FILES lacked it or add a prepare catalog pointing docbook-xsl-nons @INPUT placeholder like kmod does), then rebuild lz4/nmap chain (gtk-doc, libpsl, curl, cmake, lz4, nmap); (2) create manual src/sods_packages/imported/nix_wordlists.py (version 27.05, inputs nmap/rockyou/seclists/wfuzz/tree; symlink each input share/wordlists and install wordlists + wordlists_path wrappers using tree bin/tree); (3) add wordlists to imports/nix/imported.json and src/sods_packages/__init__.py; (4) build wordlists, run offline pytest suite, remove imports/queue/nix/wordlists.json.",
   "metadata": {
     "attr": "wordlists",
     "availableOnHost": true,
     "buildSystem": "gnu",
+    "cmakeBuildDir": "",
+    "cmakeDir": "",
     "cmakeFlags": [],
     "configureFlags": [],
     "dependencyGraph": {
@@ -15,6 +17,8 @@
         "attr": "wordlists",
         "availableOnHost": true,
         "buildSystem": "gnu",
+        "cmakeBuildDir": "",
+        "cmakeDir": "",
         "cmakeFlags": [],
         "configureFlags": [],
         "dependencies": [],
@@ -22,11 +26,13 @@
         "doCheck": false,
         "dontInstallFonts": false,
         "dontInstallWebfonts": false,
+        "dontUseCmakeBuildDir": false,
         "drvPath": "/nix/store/4c6pdwygnbyaaw5cdq1xd9kx4kylsqac-wordlists-27.05.drv",
         "homepage": "",
         "installFlags": [],
         "license": "",
         "licenseFree": null,
+        "makeFlags": [],
         "mesonFlags": [],
         "name": "wordlists-27.05",
         "outputs": [
@@ -38,6 +44,7 @@
         "source": null,
         "sourceReason": "missing",
         "sourceRoot": "",
+        "sourceRootFromPostUnpack": false,
         "version": "27.05"
       }
     },
@@ -45,11 +52,13 @@
     "doCheck": false,
     "dontInstallFonts": false,
     "dontInstallWebfonts": false,
+    "dontUseCmakeBuildDir": false,
     "drvPath": "/nix/store/4c6pdwygnbyaaw5cdq1xd9kx4kylsqac-wordlists-27.05.drv",
     "homepage": "",
     "installFlags": [],
     "license": "",
     "licenseFree": null,
+    "makeFlags": [],
     "mesonFlags": [],
     "name": "wordlists-27.05",
     "outputs": [
@@ -61,9 +70,10 @@
     "source": null,
     "sourceReason": "missing",
     "sourceRoot": "",
+    "sourceRootFromPostUnpack": false,
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
