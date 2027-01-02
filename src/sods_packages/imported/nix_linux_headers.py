@@ -40,8 +40,6 @@ nix_linux_headers = package(
     Text('SHELL=bash'),
     Text('cc-version:=9999'),
     Text('cc-fullversion:=999999'),
-    Text('HOSTCC:=$(CC_FOR_BUILD)'),
-    Text('HOSTCXX:=$(CXX_FOR_BUILD)'),
     Text('HOST_LFS_CFLAGS=-D_FILE_OFFSET_BITS=64'),
   ),
   phases=gnu_build_system.phases.skip('check')
