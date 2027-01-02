@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "xdummy",
   "error": "xdummy: importer retry converts it to xdummy, but build validation failed",
-  "last_triage_at": "2027-01-02T13:26:47Z",
-  "last_triage_error": "Applied systemic fix in sods/src/sods/pkgs/buildsystems.py UNPACK_SCRIPT: skip the tarball single-top-directory cd heuristic when SODS_SOURCE_KIND=directory (directory sources are already rooted; font-util has a sole man/ subdir so its build ran inside man/ and failed at make). Added test_unpack_keeps_directory_source_root and source_kind parameter to _run_unpack in tests/lang/test_buildsystems.py; unpack tests pass. Kept all restored sods-packages changes as-is. font-util-1.4.2 now builds (store q3hvzk5szr33xlrix10ppj2isgndb06r). Remaining: re-run `sods build ... xdummy` to continue the dependency chain (python3-3.14.10 was still compiling when the session budget ran out; all earlier deps stay in the store), verify xdummy builds, remove imports/queue/nix/xdummy.json, and run the full offline pytest suite (`python -m pytest -q -m 'not network' --ignore=tests/lang/test_hashseed.py`).",
+  "last_triage_at": "2027-01-02T14:32:09Z",
+  "last_triage_error": "Restored changes reviewed and kept; fixed broken sed quoting in docbook-xsl-nons catalog patch and made engine reference validation accept input-closure references (python3 embeds LD_LIBRARY_PATH in RUNSHARED/_sysconfigdata); added test_build_may_reference_input_closure_paths; engine+buildsystems tests pass (54 passed). Rebuild chain now progressed past docbook-xsl-nons but hit a glibc-2.44 build failure (log logs/builds/8nyja2rs4cdy2lfqyxkqvm52llflwd8q-glibc-2.44.drv.log); continue by diagnosing that glibc failure, then finish sods build xdummy, remove imports/queue/nix/xdummy.json, and run the full offline pytest suite.",
   "metadata": {
     "attr": "xdummy",
     "availableOnHost": true,
@@ -54,6 +54,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
