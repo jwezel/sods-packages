@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "geany-with-vte",
   "error": "geany-with-vte: importer retry converts it to geany-with-vte, but build validation failed",
-  "last_triage_at": "2027-01-01T08:17:53Z",
-  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
+  "last_triage_at": "2027-01-02T03:12:50Z",
+  "last_triage_error": "Added fontconfig Nixpkgs install_flags (sysconfdir=@OUT@/etc, fc_cachedir, RUN_FC_CACHE_TEST) after /etc/fonts install failure. Continuing geany-with-vte build; pending validation, offline tests, queue removal.",
   "metadata": {
     "attr": "geany-with-vte-2.1",
     "availableOnHost": true,
@@ -212,6 +212,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
