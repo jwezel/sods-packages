@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "ocf-resource-agents",
-  "error": "ocf-resource-agents: missing source metadata",
-  "last_triage_at": "2027-01-01T22:13:28Z",
-  "last_triage_error": "Reviewed restored changes: reverted stale main-repo tests/lang/test_buildsystems.py assertions (now matches buildsystems.py; main repo clean). Fixed manual nix_ocf_resource_agents.py: corrected source hashes/modes from pinned Nixpkgs (resource-agents 0haryi3yrszdfpqnkfnppxj1yiy6ipah6m80snvayc7v0ss0wnir recursive/directory, pacemaker 13a6sppj9m38fd77x1l42i92n3j1alfgmkm8zkr652m278vj8xnv recursive/directory, drbd 1arxlqy8niciyjwkrsmf25njhc8i68rim7mj38dwbdjn212ycqvh flat), handled directory extras in install script, added manifest entry and regenerated src/sods_packages/__init__.py. Remaining blocker: python3-3.14.10 build fails post-build reference scan with undeclared store paths (texinfo-7.3, libcap-ng-0.9.6, file-5.46, bison-3.8.2, libxcrypt-4.5.2, pcre2-10.49, perl-5.42.3, tcl-8.6.16, expect-5.45.4) captured from transitive LD_LIBRARY_PATH into output files. Added _CLEAN_SYSCONFIG phase in nix_python3.py clearing RUNSHARED in config Makefile and _sysconfigdata*.py and deleting _sysconfigdata*.pyc, but references remain \u2014 locate the exact remaining output file(s) referencing those paths (e.g. python-config.py, compiled pyc/libpython) and sanitize them, or fix the systemic LD_LIBRARY_PATH leakage into installed build metadata. Then build glib/pkgconf/ocf-resource-agents chain, fix dependency failures, run offline pytest, remove queue entry.",
+  "error": "ocf-resource-agents: importer retry converts it to ocf-resource-agents, but build validation failed",
+  "last_triage_at": "2027-01-02T17:52:38Z",
+  "last_triage_error": "Fixes applied: main-repo UNPACK_SCRIPT now skips single-subdirectory descent for directory sources (six documentation/ bug) + test in tests/lang/test_buildsystems.py (targeted unpack tests pass); sods-packages: nix_glibc_locales.py runs localedef with LD_LIBRARY_PATH=$glibc/lib; nix_ngtcp2.py uses -DENABLE_LIB_ONLY=ON/-DENABLE_SHARED_LIB=ON/-DENABLE_STATIC_LIB=OFF; existing nix_python3.py clean-sysconfig phase and manual nix_ocf_resource_agents.py manifest/registry kept (python3-3.14.10, glibc-locales, ngtcp2, six now build; restored lxml tweak left untouched). Remaining: finish building rebuilt python3-dependent closure (build timed out at 1800s; last failure openssl-3.5.9 status -15, likely killed by prior timeout cleanup) then glib/pkgconf/ocf-resource-agents, run offline pytest, remove queue entry.",
   "metadata": {
     "attr": "ocf-resource-agents",
     "availableOnHost": true,
@@ -74,6 +74,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": false,
+  "resume": true,
   "status": "needs-triage"
 }
