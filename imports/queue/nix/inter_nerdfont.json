@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "inter-nerdfont",
-  "error": "inter-nerdfont: missing source metadata",
-  "last_triage_at": "2027-01-02T05:14:07Z",
-  "last_triage_error": "Session budget exhausted while continuing the inter-nerdfont chain. Restored manual package fixes that had been lost by a regeneration: nix_glibc.py install phase runs 'make -C build install sysconfdir=\"$out/etc\"' so sysconf files stay in the output; nix_glibc_locales.py runs store localedef with LD_LIBRARY_PATH=\"$glibc/lib\"; nix_ngtcp2.py uses -DENABLE_LIB_ONLY:BOOL=TRUE; restored manual fixes in nix_CUnit.py, nix_expect.py, nix_giflib.py, nix_libselinux.py, nix_libsepol.py, nix_libxslt.py (--without-crypto), nix_python3.py (configure phases unset LD_LIBRARY_PATH; configure_flags limited to --enable-shared to match cached python3 output), nix_fontforge.py (nix_python3 input), manual nix_nerd_font_patcher.py rewrite, and new manual nix_inter_nerdfont.py with manifest/__init__ entries. Fixed nix_libpsl.py to pass -Ddocs=false and @INPUT:publicsuffix-list@ psl_distfile/psl_file/psl_testfile paths. Fixed nix_curl.py by adding --with-brotli/@INPUT:brotli@, --with-openssl/@INPUT:openssl@, --with-libssh2/@INPUT:libssh2@, --with-gssapi/@INPUT:krb5@ flags dropped by the importer. Remaining work: inter-nerdfont build now fails at cmake-4.5.0 (status 11; log /home/j/sods-import/triage/logs/builds/bi49krzrlj111bns7b72mxzba0pdyybb-cmake-4.5.0.drv.log) - inspect and fix, continue through the rest of the graph (glib-2.90.1 -> fontforge/pango/cython/lxml -> nerd-font-patcher -> inter-nerdfont), verify installed fonts, run the full offline pytest suite, and remove imports/queue/nix/inter_nerdfont.json.",
+  "error": "inter-nerdfont: importer retry converts it to inter-nerdfont, but build validation failed",
+  "last_triage_at": "2027-01-02T06:23:18Z",
+  "last_triage_error": "cmake-4.5.0 now builds. Systemic fix in main repo: imports/nix/eval-package.nix and src/sods/importers/nix.py capture Nixpkgs installTargets and append non-install targets to install_flags (test test_package_from_nix_adds_extra_install_targets in tests/importers/test_nix.py). Package fixes: restored nix_rhash.py install_flags=(install-lib-headers, install-lib-so-link) after regeneration wiped them; nix_cmake.py passes -DLibRHash_LIBRARY/-DLibRHash_INCLUDE_DIR and -DCMAKE_PREFIX_PATH for all its input prefixes because its bootstrap find_package does not search CPATH/LIBRARY_PATH. Remaining: inter-nerdfont chain build failed next at woff2-1.0.2 (status 1, log /home/j/sods-import/triage/logs/builds/2793ri7s5zm8q5fbzagf4ms603lbypza-woff2-1.0.2.drv.log); continue through glib/fontforge/pango/cython/lxml -> nerd-font-patcher -> inter-nerdfont, verify fonts, run full offline pytest suite, and remove imports/queue/nix/inter_nerdfont.json.",
   "metadata": {
     "attr": "inter-nerdfont",
     "availableOnHost": true,
@@ -26701,6 +26701,6 @@
     "version": "4.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
