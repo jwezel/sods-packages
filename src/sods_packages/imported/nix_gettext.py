@@ -26,6 +26,7 @@ nix_gettext = package(
     bash,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Well integrated set of translation tools and documentation',
   home_page='https://www.gnu.org/software/gettext/',
   license='GPL-2.0-or-later',

@@ -36,6 +36,14 @@ nix_linux_headers = package(
     url='https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.xz',
   ),
   build_system=gnu_build_system,
+  make_flags=(
+    Text('SHELL=bash'),
+    Text('cc-version:=9999'),
+    Text('cc-fullversion:=999999'),
+    Text('HOSTCC:=$(CC_FOR_BUILD)'),
+    Text('HOSTCXX:=$(CXX_FOR_BUILD)'),
+    Text('HOST_LFS_CFLAGS=-D_FILE_OFFSET_BITS=64'),
+  ),
   phases=gnu_build_system.phases.skip('check')
   .replace('build', (Shell(_BUILD_SCRIPT),))
   .replace('install', (Shell(_INSTALL_SCRIPT),)),
@@ -44,6 +52,7 @@ nix_linux_headers = package(
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Header files and scripts for Linux kernel',
   home_page='',
   license='GPL-2.0-only',

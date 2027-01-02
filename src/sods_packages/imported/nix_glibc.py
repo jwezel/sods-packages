@@ -20,6 +20,8 @@ nix_glibc = package(
     url='https://ftpmirror.gnu.org/glibc/glibc-2.44.tar.xz',
   ),
   build_system=gnu_out_of_tree_build_system,
+  phases=gnu_out_of_tree_build_system.phases.skip('check'),
+  outputs=('out', 'bin', 'dev', 'static', 'getent', 'debug'),
   configure_flags=(
     Text('-C'),
     Text('--enable-add-ons'),
@@ -32,8 +34,13 @@ nix_glibc = package(
     Text('--enable-cet=permissive'),
     Text('--enable-kernel=3.10.0'),
   ),
-  phases=gnu_out_of_tree_build_system.phases.skip('check'),
-  outputs=('out', 'bin', 'dev', 'static', 'getent', 'debug'),
+  make_flags=(
+    Text('OBJCOPY=objcopy'),
+    Text('zonedir=/usr/share/zoneinfo'),
+  ),
+  install_flags=(
+    Text('sysconfdir=@OUT@/etc'),
+  ),
   inputs=(
     nix_linux_headers,
     nix_python3_minimal,
@@ -42,6 +49,7 @@ nix_glibc = package(
     nix_gnum4,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='GNU C Library',
   home_page='https://www.gnu.org/software/libc/',
   license='LGPL-2.0-or-later',
