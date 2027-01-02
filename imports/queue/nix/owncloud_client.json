@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "owncloud-client",
   "error": "owncloud-client: importer retry converts it to owncloud-client, but build validation failed",
-  "last_triage_at": "2027-01-01T23:18:28Z",
-  "last_triage_error": "Progress for owncloud-client: restored diff reviewed; kept nix_CUnit.py and nix_sqlite_connector_odbc.py fixes; reverted gtk-doc/itstool extras and set itstool inputs to nix_python3 + nix_libxml2_python; registered nix_libxml2_python (libxml2-python 2.13.9) in imports/nix/imported.json and src/sods_packages/__init__.py. Main sods repo fixes: (1) src/sods/engine/build.py declares every output in the input derivation closure (the engine puts closure libraries on LD_LIBRARY_PATH and Python bakes it into RUNSHARED/Makefile), with new test tests/engine/test_build.py::test_input_closure_references_are_declared; tests/engine/test_build.py passes. (2) sods-packages nix_glibc.py gained install_flags=(Text('sysconfdir=@OUT@/etc'),) so glibc installs etc/rpc into $out instead of read-only /etc. Built successfully this session: python3-3.14.10 and glibc-2.44 (all outputs). Remaining: run sods build owncloud-client to rebuild the dependency chain invalidated by the main-repo buildsystems commits 2c99b93/021293b (glibc and python3 are now done; libxml2-python/itstool/gtk-doc/libxrandr still need rebuilding against the new glibc/python3), then run the offline pytest suite and remove imports/queue/nix/owncloud_client.json. Also note the offline test suite has not been run beyond tests/engine/test_build.py.",
+  "last_triage_at": "2027-01-02T00:28:16Z",
+  "last_triage_error": "Applied fixes: nix_glibc_locales localedef LD_LIBRARY_PATH=$glibc/lib; main-repo pyproject_build_system now builds projects via their PEP 517 backend (wheel extract + entry points) when pip is absent and backend is not setuptools (fixes flit_core bootstrap). Rebuilding dependency chain for owncloud-client; offline test suite still pending.",
   "metadata": {
     "attr": "owncloud-client",
     "availableOnHost": true,
@@ -45838,6 +45838,6 @@
     "version": "6.0.3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
