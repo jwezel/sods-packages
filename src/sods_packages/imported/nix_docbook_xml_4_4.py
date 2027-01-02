@@ -22,5 +22,5 @@ nix_docbook_xml_4_4 = package(
   impure_host_toolchain=True,
   synopsis='',
   home_page='',
-  license='',
+  license='DocBook-DTD',
 )

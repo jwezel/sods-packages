@@ -34,5 +34,5 @@ nix_docbook_xml = package(
   impure_host_toolchain=True,
   synopsis='',
   home_page='',
-  license='',
+  license='DocBook-DTD',
 )

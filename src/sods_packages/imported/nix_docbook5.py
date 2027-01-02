@@ -39,5 +39,5 @@ nix_docbook5 = package(
   impure_host_toolchain=True,
   synopsis='Schemas for DocBook 5.0, a semantic markup language for technical documentation',
   home_page='https://docbook.org/xml/5.0/',
-  license='',
+  license='DocBook-Schema',
 )

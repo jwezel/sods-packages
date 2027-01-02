@@ -9,6 +9,7 @@ from sods.pkgs.phases import Phase, Phases, Shell
 # Nixpkgs defines dri-pkgconfig-stub with writeTextFile: a source-less
 # pkg-config stub pointing at the Mesa driver link.  Recreate the same file
 # under $out/lib/pkgconfig instead of importing the source-less derivation.
+# The stub text is authored by Nixpkgs (MIT); Nixpkgs sets no license metadata.
 _INSTALL = Shell(
   Text(
     r'''set -eu
@@ -29,6 +30,8 @@ nix_dri_pkgconfig_stub = package(
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Nixpkgs graphics driver path pkg-config stub',
+  license='MIT',
   needs_source_dir=False,
 )

@@ -82,7 +82,8 @@ nix_glibc_locales = package(
     nix_python3_minimal,
   ),
   impure_host_toolchain=True,
+  license_free=True,
   synopsis='Locale information for the GNU C Library',
   home_page='',
-  license='',
+  license='LGPL-2.0-or-later',
 )
