@@ -1,9 +1,9 @@
 {
   "attempts": 2,
   "attr": "keen4",
-  "error": "keen4: missing source metadata",
-  "last_triage_at": "2027-01-02T15:26:35Z",
-  "last_triage_error": "Resumed keen4; registered manual nix_keen4 in imports/nix/imported.json and generated registry. Built/fixed along the dosbox dependency chain: SDL_sound (sdl12-compat input, --with-sdl-prefix=@INPUT:sdl12-compat@, env LIBS=-lm), linux-headers (removed HOSTCC/HOSTCXX=$(CC_FOR_BUILD), which SODS does not define), ngtcp2 (-DENABLE_LIB_ONLY=TRUE to skip C++23 examples), libpsl (-Dpsl_distfile/-Dpsl_file/-Dpsl_testfile from publicsuffix-list, -Ddocs=false), curl (--with-openssl), glibc-locales (run localedef with LD_LIBRARY_PATH=$glibc/lib; comment must not contain apostrophes inside the single-quoted x86 script). Also restored/maintained prior fixes: libpfm/giflib make_flags PREFIX=@OUT@, libhwy -DHWY_ENABLE_TESTS=OFF, numactl autoreconf bootstrap, roman-numerals source_root=python, libstemmer install script, pystemmer libstemmer env, fontconfig zlib input. Remaining: dosbox build reached cmake-4.5.0 failure (Could NOT find LibRHash; need -DLibRHash_LIBRARY=@INPUT:rhash@/lib/librhash.so and -DLibRHash_INCLUDE_DIR=@INPUT:rhash@/include or CMAKE_PREFIX_PATH for inputs in cmake recipe), then continue dosbox and build keen4, run offline pytest, remove queue entry when promoted.",
+  "error": "keen4: importer retry converts it to keen4, but build validation failed",
+  "last_triage_at": "2027-01-02T16:46:00Z",
+  "last_triage_error": "Resumed keen4; restored package fixes kept. Added LibRHash flags to nix_cmake and exported CMAKE_PREFIX_PATH from GNU_ENVIRONMENT_SCRIPT (main repo, with test assertion) so cmake bootstrap finds SODS inputs. Remaining: rebuild cmake, continue dosbox, build keen4, run offline pytest, remove queue entry when promoted.",
   "metadata": {
     "attr": "keen4",
     "availableOnHost": true,
@@ -166,6 +166,6 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
