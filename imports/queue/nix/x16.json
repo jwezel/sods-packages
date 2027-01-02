@@ -2,10 +2,10 @@
   "attempts": 2,
   "attr": "x16",
   "error": "x16: importer retry converts it to x16-emulator, but build validation failed",
-  "last_triage_at": "2027-01-02T11:19:24Z",
-  "last_triage_error": "Progress on x16-emulator: (1) tools/nix_import.py _refresh_build_system_flags now backfills missing configure_flags/make_flags/install_flags independently (glibc now gets install_flags sysconfdir=@OUT@/etc and built); added test. (2) src/sods/engine/build.py now accepts references to the whole input closure (needed after closure libs are exposed on LD_LIBRARY_PATH; Python sysconfig recorded them); added test. Remaining: linux-headers-7.3 build fails because restored make_flags include HOSTCC:=$(CC_FOR_BUILD)/HOSTCXX:=$(CXX_FOR_BUILD), which expand empty in SODS (bash: line 1: -Wp,-MMD,...: No such file); set HOSTCC/HOSTCXX to host gcc/g++ or drop those make flags in nix_linux_headers.py, then resume `sods build x16-emulator`. Also note restoring/correcting other newly backfilled make_flags may be needed; x16 queue entry was recreated.",
+  "last_triage_at": "2027-01-02T12:16:45Z",
+  "last_triage_error": "Progress on x16-emulator: restored and kept importer flag-backfill changes in tools/nix_import.py + tests and build.py input-closure reference support + test. Package fixes applied: nix_linux_headers.py HOSTCC/HOSTCXX=gcc/g++; nix_libpsl.py -Dpsl_distfile/psl_file/psl_testfile via @INPUT:publicsuffix-list@ and -Ddocs=false (docbook xsl unavailable); nix_ngtcp2.py -DENABLE_LIB_ONLY=TRUE (examples need C++23 <print>); nix_XML_Parser.py added nix_expat input with EXPATLIBPATH/EXPATINCPATH @INPUT placeholders; nix_curl.py added --with-openssl=@INPUT:openssl@ and --with-gssapi=@INPUT:krb5@ (Nix flags dropped for store paths); nix_glibc_locales.py runs localedef through glibc's own ld-linux with --library-path (host libc otherwise loaded). Built so far: linux-headers, glibc, libpsl, ngtcp2, XML-Parser, curl, glibc-locales and others. Remaining: cmake-4.5.0 failed with status 11 (log /home/j/sods-import/triage/logs/builds/sy60vx5qb30gxpyjvwfhhijdrr19930m-cmake-4.5.0.drv.log), resume `sods build x16-emulator` after fixing it; offline pytest suite not yet re-run.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "resume": true,
+  "resume": false,
   "status": "needs-triage"
 }
